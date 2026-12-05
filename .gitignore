@@ -23,3 +23,9 @@ Thumbs.db
 .env.*
 *.pem
 *.key
+
+# Sample media (generated)
+films/*/samples/img/
+films/*/samples/vid/
+films/*/samples/voice/
+films/*/samples/work/

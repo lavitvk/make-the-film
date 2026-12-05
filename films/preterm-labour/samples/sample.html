@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Preterm labour — Case 1 style samples</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1280px;height:720px;overflow:hidden;background:#0e1a3a;font-family:Inter,sans-serif;color:#fff}
+#bg{position:absolute;inset:0;overflow:hidden}
+#bg img,#bg video{position:absolute;left:0;top:0;width:1280px;height:720px;object-fit:cover;transform-origin:center}
+#ov{position:absolute;inset:0;pointer-events:none}
+.card{position:absolute;background:rgba(10,18,44,.82);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:16px 22px;backdrop-filter:blur(6px)}
+.chip{display:inline-flex;align-items:center;gap:10px;background:#fff;color:#1b2340;border-radius:999px;padding:10px 20px;font-weight:700;font-size:24px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.chip .ic{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:20px;color:#fff}
+.big{font-weight:800;font-size:54px;line-height:1.05;letter-spacing:-.01em}
+.sub{font-size:22px;color:#cbd5f0;margin-top:8px;font-weight:500}
+.tag{position:absolute;left:40px;top:30px;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:#ffb3c7;font-weight:700}
+.sty{position:absolute;right:40px;top:30px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.55);font-weight:600}
+.lab{position:absolute;font-weight:800;font-size:26px;color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.6)}
+.subt{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);max-width:1000px;text-align:center;font-size:22px;font-weight:600;color:#fff;background:rgba(8,14,36,.78);padding:8px 18px;border-radius:10px}
+</style></head>
+<body>
+<div id="bg"></div>
+<div id="ov"></div>
+<script>
+const MODE=new URLSearchParams(location.search).get('mode')||'vector';
+let TL=null;
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), ease=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const lerp=(a,b,p)=>a+(b-a)*p, pop=x=>{x=cl(x);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const LINES=["A 26-year-old woman. 31 weeks pregnant.","Painful, regular contractions. Every 5 minutes, for 2 hours.","Her membranes are intact. And there is no bleeding.","On examination, the cervix is 3 cm dilated, and 80% effaced.","Each regular contraction pulls the cervix up, and opens it.","Before 37 weeks, that is preterm labour.","Braxton Hicks would not change the cervix. No fluid rules out rupture. No bleeding argues against abruption.","Regular contractions, plus cervical change, before 37 weeks. Preterm labour."];
+function seg(t){let k=0;for(let i=0;i<TL.segs.length;i++) if(t>=TL.segs[i].start-0.25) k=i; return k;}
+
+// ================= STYLE 1: hand-built vector =================
+function uterusSVG(o){
+  // o: squeeze 0..1, dil 0..1, eff 0..1, fluid 0..1, abrupt 0..1, glow
+  const s=o.squeeze||0, dil=o.dil||0, eff=o.eff||0;
+  const sx=1-0.06*s, sy=1-0.05*s;
+  const cerLen=lerp(120,34,eff), gap=lerp(3,30,dil);
+  const head=`<circle cx="0" cy="${150+gap*0.6}" r="70" fill="url(#skin)"/>
+     <path d="M-52 ${150+gap*.6-30} q20 -40 70 -30" stroke="#e8a58f" stroke-width="6" fill="none" opacity=".6"/>`;
+  const body=`<path d="M-70 120 C-120 40 -110 -120 -20 -150 C60 -175 120 -100 100 -10 C90 50 60 90 50 110 Z" fill="url(#skin2)"/>
+     <path d="M40 -40 C80 -20 80 40 40 60" stroke="#e8a58f" stroke-width="18" fill="none" stroke-linecap="round"/>
+     <path d="M-40 -60 C-60 -10 -40 40 0 50" stroke="#e8a58f" stroke-width="16" fill="none" stroke-linecap="round"/>`;
+  return `<g transform="scale(${sx} ${sy})">
+    <defs>
+     <radialGradient id="mus" cx=".5" cy=".4" r=".7"><stop offset="0" stop-color="#ff9db5"/><stop offset="1" stop-color="#d9557c"/></radialGradient>
+     <radialGradient id="sac" cx=".5" cy=".45" r=".6"><stop offset="0" stop-color="#cfe9ff" stop-opacity=".55"/><stop offset="1" stop-color="#8fc3f2" stop-opacity=".35"/></radialGradient>
+     <radialGradient id="skin" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#ffe1d3"/><stop offset="1" stop-color="#f0ad94"/></radialGradient>
+     <linearGradient id="skin2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd9c8"/><stop offset="1" stop-color="#eaa088"/></linearGradient>
+    </defs>
+    <path d="M0 -300 C190 -300 260 -150 250 0 C240 140 150 215 ${40+gap} 260 L${40+gap} ${260+cerLen} L${-40-gap} ${260+cerLen} L${-40-gap} 260 C-150 215 -240 140 -250 0 C-260 -150 -190 -300 0 -300Z" fill="url(#mus)" stroke="${o.glow?'#fff':'#b8405f'}" stroke-width="${o.glow?6:3}" opacity="1"/>
+    ${[...Array(9)].map((_,i)=>`<path d="M${-200+i*50} -230 C${-230+i*55} -50 ${-200+i*50} 100 ${-120+i*30} 230" stroke="#c94a6e" stroke-width="2" fill="none" opacity=".35"/>`).join('')}
+    <path d="M0 -255 C160 -255 210 -130 205 0 C200 120 120 190 ${gap} 245 L${-gap} 245 C-120 190 -200 120 -205 0 C-210 -130 -160 -255 0 -255Z" fill="#3b1030"/>
+    <path d="M0 -245 C150 -245 198 -125 194 0 C190 115 115 180 ${gap} ${235+gap*.6} C-115 180 -190 115 -194 0 C-198 -125 -150 -245 0 -245Z" fill="url(#sac)" stroke="#d9efff" stroke-width="3"/>
+    <path d="M-120 -230 C-60 -262 60 -262 120 -230 C80 -205 -80 -205 -120 -230Z" fill="#9b2342"/>
+    ${o.abrupt?`<path d="M30 -238 C70 -250 110 -240 120 -228 C90 -214 60 -216 30 -238Z" fill="#5a0d1c" opacity="${o.abrupt}"/>`:''}
+    <path d="M0 -215 C-30 -150 30 -110 10 -40" stroke="#e7c9d4" stroke-width="9" fill="none" stroke-linecap="round" opacity=".85"/>
+    <g transform="translate(0,0)">${body}${head}</g>
+    <path d="M${-40-gap} ${260+cerLen} L${-gap} ${260+cerLen} M${gap} ${260+cerLen} L${40+gap} ${260+cerLen}" stroke="#b8405f" stroke-width="3"/>
+    ${o.fluid?[...Array(4)].map((_,i)=>`<path d="M0 0 q-7 12 0 18 q7 -6 0 -18Z" fill="#8fd3ff" transform="translate(${(i%2?8:-8)},${260+cerLen+20+((o.fluid*120+i*35)%140)})"/>`).join(''):''}
+  </g>`;
+}
+function patientSVG(t,pain){
+  const br=Math.sin(t*1.6)*3;
+  const trace=[...Array(60)].map((_,i)=>{const x=i*6; const ph=(i*0.18+t*2); return `${x},${40-Math.max(0,Math.sin(ph*0.25))*22*(0.4+pain*0.6)-Math.sin(ph*3)*2}`}).join(' ');
+  return `<svg width="1280" height="720" viewBox="0 0 1280 720">
+   <defs><linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe8de"/><stop offset="1" stop-color="#f6c9bd"/></linearGradient>
+   <linearGradient id="sheet" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dfe7f5"/></linearGradient></defs>
+   <rect width="1280" height="720" fill="url(#wall)"/>
+   <rect x="560" y="70" width="230" height="260" rx="14" fill="#bfe3f2" stroke="#fff" stroke-width="12"/>
+   <path d="M560 250 q60 -60 120 -10 q60 40 110 -20 v110 h-230z" fill="#9fd3a8"/>
+   <rect x="0" y="560" width="1280" height="160" fill="#e9b8aa"/>
+   <g transform="translate(840,250)"><rect width="200" height="150" rx="16" fill="#eef2f8" stroke="#c6cfdf" stroke-width="4"/>
+     <rect x="14" y="14" width="172" height="90" rx="8" fill="#0d1f2b"/><polyline points="${trace}" transform="translate(20,40) scale(.45 1)" fill="none" stroke="#5df2a0" stroke-width="3"/>
+     <circle cx="40" cy="125" r="8" fill="#c6cfdf"/><circle cx="70" cy="125" r="8" fill="#c6cfdf"/><rect x="10" y="150" width="14" height="150" fill="#c6cfdf"/></g>
+   <rect x="440" y="430" width="760" height="150" rx="30" fill="#c6cfdf"/>
+   <rect x="1120" y="300" width="30" height="280" rx="12" fill="#aab6cc"/>
+   <g transform="translate(0,${br*0.3})">
+     <ellipse cx="520" cy="420" rx="95" ry="48" fill="#ffffff" stroke="#dfe7f5" stroke-width="4"/>
+     <path d="M545 455 C560 395 620 380 680 390 L700 470 L560 480Z" fill="#ff8fa8"/>
+     <path d="M520 405 C540 395 565 400 580 420 L560 450 C540 440 520 430 520 405Z" fill="#b77a5f"/>
+     <ellipse cx="715" cy="${432+br*0.6}" rx="${105+pain*6}" ry="${74+pain*4}" fill="#ff9fb5"/>
+     <ellipse cx="715" cy="${432+br*0.6}" rx="${105+pain*6}" ry="${74+pain*4}" fill="#fff" opacity="${pain*0.3}"/>
+     <rect x="628" y="424" width="180" height="20" rx="10" fill="#3b4f7a" opacity=".85"/>
+     <path d="M780 470 C900 455 1080 465 1150 478 L1150 560 L540 560 L540 470 C600 476 700 480 780 470Z" fill="url(#sheet)"/>
+     <path d="M590 425 C640 440 690 455 730 440" stroke="#c98a6d" stroke-width="24" fill="none" stroke-linecap="round"/>
+     <circle cx="505" cy="365" r="50" fill="#c98a6d"/>
+     <path d="M455 360 C445 300 540 285 560 335 C548 325 520 318 495 325 C478 330 468 345 470 380Z" fill="#2b1b22"/>
+     <path d="M488 370 q8 ${-4-pain*3} 16 0 M516 366 q8 ${-4-pain*3} 16 0" stroke="#3a2320" stroke-width="4" fill="none" stroke-linecap="round"/>
+     <path d="M502 ${392} q12 ${pain*-6} 24 0" stroke="#7a3b35" stroke-width="4" fill="none" stroke-linecap="round"/>
+     ${pain>0.3?`<path d="M548 335 q6 12 0 18 q-6 -6 0 -18Z" fill="#7fd0ff" opacity="${pain}"/>`:''}
+     ${pain>0.2?[0,1,2].map(i=>`<path d="M${800+i*16} ${380-i*22} q22 ${-8} 30 ${-26}" stroke="#ff5d8a" stroke-width="6" fill="none" stroke-linecap="round" opacity="${pain}"/>`).join(''):''}
+   </g>
+   <defs><linearGradient id="lp" x1="0" x2="1"><stop offset="0" stop-color="#0e1a3a" stop-opacity=".92"/><stop offset=".75" stop-color="#0e1a3a" stop-opacity=".6"/><stop offset="1" stop-color="#0e1a3a" stop-opacity="0"/></linearGradient></defs>
+   <rect width="460" height="720" fill="url(#lp)"/>
+   <rect width="1280" height="720" fill="#0e1a3a" opacity=".0"/>
+  </svg>`;
+}
+function vectorBG(t,k,lt){
+  const bg=document.getElementById('bg');
+  const S=TL.segs;
+  if(k<=1){ // patient scene; pain pulses with contractions every ~3.5s from line1
+    const c=k===1?Math.max(0,Math.sin((t-S[1].start)*Math.PI/3.2)):0.15*Math.max(0,Math.sin(t*1.3));
+    const z=lerp(1,1.12,ease((t)/12));
+    bg.innerHTML=`<div style="position:absolute;inset:0;transform:scale(${z});transform-origin:60% 55%">${patientSVG(t,c)}</div>`;
+  } else {
+    let cam={x:820,y:330,s:0.95}, o={};
+    if(k===2){ o={squeeze:0}; }
+    if(k===3){ const p=ease((t-S[3].start-1.5)/4); o={dil:p,eff:p*0.8}; cam={x:lerp(820,760,ease((t-S[3].start)/1.2)),y:lerp(330,40,ease((t-S[3].start)/1.2)),s:lerp(.95,1.9,ease((t-S[3].start)/1.2))}; }
+    if(k===4){ const c=Math.max(0,Math.sin((t-S[4].start)*Math.PI/2.6)); o={squeeze:c,dil:1,eff:0.8,glow:c>0.5}; }
+    if(k>=5) o={dil:1,eff:.8};
+    const arrows=k===4?(()=>{const c=Math.max(0,Math.sin((t-S[4].start)*Math.PI/2.6));return `<g opacity="${c}" stroke="#fff" stroke-width="10" stroke-linecap="round" fill="none">
+      <path d="M-330 -40 l60 20 M-330 -40 l40 -40"/><path d="M330 -40 l-60 20 M330 -40 l-40 -40"/><path d="M0 -390 l0 60 M-30 -360 l30 30 l30 -30"/>
+      <path d="M-90 300 C-60 250 -40 250 -30 240" /><path d="M90 300 C60 250 40 250 30 240"/></g>`})():'';
+    bg.innerHTML=`<svg width="1280" height="720"><defs><radialGradient id="bgg" cx=".65" cy=".45" r=".8"><stop offset="0" stop-color="#1d2f63"/><stop offset="1" stop-color="#0a1430"/></radialGradient></defs>
+      <rect width="1280" height="720" fill="url(#bgg)"/>
+      <g transform="translate(${cam.x},${cam.y}) scale(${cam.s*0.78})">${uterusSVG(o)}${arrows}</g></svg>`;
+  }
+}
+
+// ================= STYLE 2/3: AI images / video =================
+const IMG={patient:'img/patient.png',uterus:'img/uterus.png',closed:'img/cervix_closed.png',open:'img/cervix_open.png',ddx:'img/ddx.png'};
+function kb(src,z0,z1,x0,x1,y0,y1,p,op=1,extra=''){const z=lerp(z0,z1,p),x=lerp(x0,x1,p),y=lerp(y0,y1,p);
+  return `<img src="${src}" style="opacity:${op};transform:translate(${x}px,${y}px) scale(${z})${extra}">`;}
+function imageBG(t,k){
+  const S=TL.segs, bg=document.getElementById('bg'); const p=s=>cl((t-S[s].start+0.25)/((S[s+1]?S[s+1].start:TL.total)-S[s].start));
+  let h='';
+  if(k<=1){ const q=cl(t/12.2); const c=k===1?Math.max(0,Math.sin((t-S[1].start)*Math.PI/3.2)):0;
+     h=kb(IMG.patient,1.02,1.18,0,-60,0,-10,ease(q),1,` scale(${1+c*0.012})`); }
+  else if(k===2) h=kb(IMG.uterus,1.0,1.08,0,-30,0,0,p(2));
+  else if(k===3){ const q=p(3), m=ease((q-0.3)/0.45);
+     h=kb(IMG.closed,1.0,1.1,-40,-80,0,-20,q)+kb(IMG.open,1.0,1.1,-40,-80,0,-20,q,m); }
+  else if(k===4){ const c=Math.max(0,Math.sin((t-S[4].start)*Math.PI/2.6)); h=kb(IMG.uterus,1.08,1.16,-30,-40,0,-10,p(4),1,` scale(${1-c*0.02},${1-c*0.03})`); }
+  else if(k===5) h=kb(IMG.open,1.1,1.0,-80,-40,-20,0,p(5),0.35);
+  else if(k===6) h=kb(IMG.ddx,1.0,1.04,0,0,0,0,p(6));
+  else h=kb(IMG.open,1.0,1.05,-40,-60,0,0,p(7),0.3);
+  bg.innerHTML=h;
+}
+const NV0=145;
+async function videoBG(t,k){
+  // Style 3: AI video for the patient (lines 0-1); anatomy uses the illustrations (video filter refused anatomy clips)
+  if(k>1){ imageBG(t,k); return; }
+  const fr=Math.min(NV0,1+Math.floor(t*0.48*24));
+  const src=`vid/v0/${String(fr).padStart(3,'0')}.jpg`, bg=document.getElementById('bg');
+  let im=bg.querySelector('img.v'); if(!im){bg.innerHTML='<img class="v">'; im=bg.querySelector('img.v');}
+  if(!im.src.endsWith(src)){ await new Promise(r=>{im.onload=im.onerror=r; im.src=src;}); }
+  im.style.transform=`scale(${lerp(1,1.05,cl(t/12))})`;
+}
+// ================= overlays (shared) =================
+function ov(t,k){
+  const S=TL.segs, lt=t-S[k].start, a=x=>cl((lt-x)/0.35), P=x=>pop((lt-x)/0.45);
+  let h=`<div class="tag">Preterm labour · Case 1</div><div class="sty">${{vector:'Style 1 · hand-built vector',image:'Style 2 · AI illustration',video:'Style 3 · AI video'}[MODE]}</div>`;
+  const chip=(x,y,ic,col,txt,at)=>`<div style="position:absolute;left:${x}px;top:${y}px;opacity:${a(at)};transform:scale(${P(at)});transform-origin:left center"><span class="chip"><span class="ic" style="background:${col}">${ic}</span>${txt}</span></div>`;
+  if(MODE!=='vector'&&k<=1) h+=`<div style="position:absolute;left:0;top:0;width:620px;height:720px;background:linear-gradient(90deg,rgba(10,18,44,.9),rgba(10,18,44,.55) 60%,rgba(10,18,44,0))"></div>`;
+  if(k===0) h+=`<div style="position:absolute;left:60px;top:250px;opacity:${a(.1)};transform:translateY(${(1-a(.1))*20}px)"><div class="big">26 years<br><span style="color:#ff8fab">31 weeks</span></div><div class="sub">pregnant</div></div>`;
+  if(k===1){ const n=Math.min(3,Math.floor(lt/1.6)+1);
+    h+=chip(60,220,'⚡','#ff5d8a','Painful',0.2)+chip(60,290,'⏱','#f59e0b','Every 5 minutes',1.6)+chip(60,360,'⌛','#6366f1','For 2 hours',3.2);
+    h+=`<div style="position:absolute;left:60px;top:450px;display:flex;gap:10px;opacity:${a(1.6)}">${[0,1,2,3,4,5].map(i=>{const on=cl((lt-1.6-i*0.45)/0.2);return `<div style="width:46px;height:${20+30*on}px;align-self:flex-end;border-radius:8px;background:${on>0?'#ff8fab':'rgba(255,255,255,.15)'}"></div>`}).join('')}</div>
+      <div style="position:absolute;left:60px;top:510px;font-size:16px;color:#cbd5f0;opacity:${a(1.6)}">regular · rhythmic</div>`; }
+  if(k===2) h+=chip(60,250,'✓','#10b981','Membranes intact',0.2)+chip(60,330,'✓','#10b981','No bleeding',2.2);
+  if(k===3){ const q=ease((lt-1.5)/4);
+    h+=`<div class="card" style="left:56px;top:210px;width:330px;opacity:${a(.3)}">
+      <div style="font-size:16px;color:#ffb3c7;font-weight:700;letter-spacing:.12em">DILATED</div><div class="big" style="font-size:64px">${(q*3).toFixed(1)}<span style="font-size:30px"> cm</span></div>
+      <div style="height:10px;background:rgba(255,255,255,.15);border-radius:6px;margin-top:6px"><div style="height:10px;width:${q*30}%;background:#ff8fab;border-radius:6px"></div></div>
+      <div style="font-size:16px;color:#ffb3c7;font-weight:700;letter-spacing:.12em;margin-top:18px">EFFACED</div><div class="big" style="font-size:64px">${Math.round(q*80)}<span style="font-size:30px"> %</span></div>
+      <div style="height:10px;background:rgba(255,255,255,.15);border-radius:6px;margin-top:6px"><div style="height:10px;width:${q*80}%;background:#fbbf24;border-radius:6px"></div></div></div>`; }
+  if(k===4) h+=`<div style="position:absolute;left:60px;top:250px;opacity:${a(.2)}"><div class="big" style="font-size:44px">Contraction<br><span style="color:#ff8fab">pulls up</span> &amp;<br><span style="color:#fbbf24">opens</span> the cervix</div></div>`;
+  if(k===5){ const wk=x=>140+(x-20)/(40-20)*1000;
+    h+=`<div style="position:absolute;left:0;top:0;width:1280px;height:720px;background:rgba(10,18,44,${MODE==='vector'?0.55:0.35})"></div>
+    <div style="position:absolute;left:140px;top:380px;width:1000px;height:14px;border-radius:8px;background:rgba(255,255,255,.18);opacity:${a(0)}"></div>
+    <div style="position:absolute;left:${wk(20)}px;top:380px;width:${(wk(37)-wk(20))*ease(lt/1.2)}px;height:14px;border-radius:8px;background:linear-gradient(90deg,#ff5d8a,#fbbf24)"></div>
+    ${[20,24,31,37,40].map(w=>`<div style="position:absolute;left:${wk(w)-30}px;top:405px;width:60px;text-align:center;font-weight:700;font-size:${w===31?24:18}px;color:${w===31?'#fff':'#cbd5f0'};opacity:${a(.4)}">${w}<span style="font-size:12px"> wk</span></div>`).join('')}
+    <div style="position:absolute;left:${wk(31)-14}px;top:${340-10*Math.abs(Math.sin(lt*3))*(lt<2?1:0)}px;font-size:30px;opacity:${a(.6)}">▼</div>
+    <div style="position:absolute;left:${wk(37)-2}px;top:350px;width:4px;height:70px;background:#fff;opacity:${a(.8)}"></div>
+    <div style="position:absolute;left:0;width:1280px;top:180px;text-align:center;opacity:${a(1.3)};transform:scale(${P(1.3)})"><div class="big" style="font-size:64px">Before 37 weeks</div><div class="big" style="font-size:72px;color:#ff8fab">= PRETERM LABOUR</div></div>`; }
+  if(k===6){ const xs=[205,640,1075], items=[['Braxton Hicks','cervix unchanged',0.2],['PPROM','no fluid leak',3.0],['Abruption','no bleeding',5.6]];
+    h+=items.map(([n,w,at],i)=>`<div style="position:absolute;left:${xs[i]-150}px;top:455px;width:300px;text-align:center;opacity:${a(at)}">
+       <div style="display:inline-block;background:#fff;color:#1b2340;border-radius:16px;padding:10px 18px;box-shadow:0 8px 24px rgba(0,0,0,.35);transform:scale(${P(at)})">
+       <div style="display:flex;align-items:center;gap:10px;justify-content:center"><span style="background:#ef4444;color:#fff;border-radius:50%;width:30px;height:30px;display:grid;place-items:center;font-weight:800">✕</span><b style="font-size:22px">${n}</b></div>
+       <div style="font-size:17px;color:#475174;margin-top:4px;font-weight:600">${w}</div></div></div>`).join('');
+    if(MODE==='vector'){ /* drawn below */ } }
+  if(k===7){ const it=[['Regular contractions','#ff5d8a',0.3],['Cervical change','#fbbf24',2.0],['< 37 weeks','#6366f1',3.6]];
+    h+=`<div style="position:absolute;inset:0;background:rgba(10,18,44,.55)"></div><div style="position:absolute;left:0;top:170px;width:1280px;display:flex;justify-content:center;align-items:center;gap:22px">`+
+      it.map(([s,c,at],i)=>`${i?`<div style="font-size:46px;font-weight:800;opacity:${a(at)}">+</div>`:''}<div style="opacity:${a(at)};transform:scale(${P(at)});background:${c};border-radius:20px;padding:22px 26px;font-size:28px;font-weight:800;width:280px;text-align:center">${s}</div>`).join('')+`</div>
+      <div style="position:absolute;left:0;top:360px;width:1280px;text-align:center;opacity:${a(5.4)};transform:scale(${P(5.4)})"><div style="font-size:40px;font-weight:800">=</div><div class="big" style="font-size:80px;color:#ff8fab">PRETERM LABOUR</div></div>`; }
+  h+=`<div class="subt">${LINES[k]}</div>`;
+  document.getElementById('ov').innerHTML=h;
+}
+function vectorDDX(t){
+  const S=TL.segs, lt=t-S[6].start, a=x=>cl((lt-x)/0.4);
+  const one=(x,o,at)=>`<g transform="translate(${x},280) scale(.42)" opacity="${a(at)}">${uterusSVG(o)}</g>`;
+  document.getElementById('bg').innerHTML=`<svg width="1280" height="720"><rect width="1280" height="720" fill="#0e1a3a"/>
+    ${[205,640,1075].map((x,i)=>`<rect x="${x-190}" y="70" width="380" height="560" rx="26" fill="#16244d" opacity="${a([0.2,3,5.6][i])}"/>`).join('')}
+    ${one(205,{},0.2)}${one(640,{fluid:(lt*0.9)%1+0.01},3.0)}${one(1075,{abrupt:1},5.6)}</svg>`;
+}
+async function render(t){
+  if(!TL) return; t=Math.min(t,TL.total-0.01);
+  const k=seg(t);
+  if(MODE==='vector'){ if(k===6) vectorDDX(t); else vectorBG(t,k); }
+  else if(MODE==='image') imageBG(t,k);
+  else await videoBG(t,k);
+  ov(t,k);
+  const f=Math.min(t/0.5,(TL.total-t)/0.8,1); document.body.style.opacity=f;
+}
+window.render=render;
+window.ready=fetch('timeline.json').then(r=>r.json()).then(j=>{TL=j;window.TOTAL=j.total;return Promise.all(Object.values(IMG).map(s=>new Promise(r=>{const i=new Image();i.onload=i.onerror=r;i.src=s;})));});
+</script></body></html>
