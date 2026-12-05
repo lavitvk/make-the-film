@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Preterm Labour — 8 cases</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1280px;height:720px;overflow:hidden;background:#0b1220;font-family:Inter,sans-serif;color:#e6ebf5}
+#stage{position:absolute;inset:0}
+#bar{position:absolute;left:0;top:0;width:1280px;height:62px;display:flex;align-items:center;padding:0 48px;gap:18px;border-bottom:1px solid #1c2740}
+#bar .t{font-weight:700;font-size:18px;letter-spacing:.02em;color:#f28ba8}
+#bar .q{font-size:16px;color:#9fb0cf}
+#bar .ph{margin-left:auto;font-size:14px;text-transform:uppercase;letter-spacing:.14em;color:#fbbf24}
+#prog{position:absolute;left:0;top:60px;height:3px;background:#f28ba8}
+#left{position:absolute;left:48px;top:86px;width:730px;height:610px}
+#right{position:absolute;left:800px;top:86px;width:440px;height:520px}
+#cap{position:absolute;left:800px;top:612px;width:440px;text-align:center;font-size:15px;color:#9fb0cf;line-height:1.35}
+.a{opacity:0}
+h2{font-size:15px;text-transform:uppercase;letter-spacing:.16em;color:#fbbf24;margin-bottom:14px}
+.stem{font-size:21px;line-height:1.48;color:#e6ebf5}
+.opts{margin-top:18px;display:grid;gap:8px}
+.opt{font-size:19px;padding:9px 14px;border:1px solid #26345a;border-radius:10px;background:#111a2e;display:flex;gap:12px;align-items:flex-start}
+.opt b{color:#9fb0cf;width:22px;flex:none}
+.opt.ok{border-color:#34d399;background:#0f2a22}
+.opt.ok b{color:#34d399}
+.opt.no{border-color:#5a2a33;background:#1c1318;color:#c4b5bb}
+.opt .why{display:block;font-size:15px;color:#f4a3a3;margin-top:3px;line-height:1.35}
+.hint{margin-top:16px;font-size:17px;color:#9fd8ff;font-style:italic}
+.chip{display:flex;gap:14px;align-items:baseline;padding:8px 0;border-bottom:1px solid #18223a}
+.chip .qt{font-size:19px;color:#fbbf24;font-weight:600;flex:none;max-width:400px}
+.chip .mn{font-size:17px;color:#cfd8ea}
+.past{margin-top:12px;font-size:17px;color:#9fb0cf}
+.past b{color:#e6ebf5}
+.ml{font-size:19px;line-height:1.45;margin-bottom:13px}
+.ml .k{color:#fbbf24;font-weight:600}
+.ml.q{color:#9fd8ff;font-weight:600}
+.ml.big{font-size:24px;color:#f28ba8;font-weight:700}
+.ans{font-size:22px;margin-bottom:12px}
+.ans span{color:#34d399;font-weight:700}
+.mean{font-size:17px;color:#cfd8ea;margin-bottom:12px;line-height:1.4}
+.pearl{margin-top:80px;padding:30px 34px;border:2px solid #f28ba8;border-radius:18px;background:#1a1426;font-size:29px;line-height:1.4;font-weight:700}
+.pearl small{display:block;font-size:15px;letter-spacing:.16em;text-transform:uppercase;color:#f28ba8;margin-bottom:12px}
+.title{position:absolute;left:48px;top:200px;width:730px}
+.title h1{font-size:68px;font-weight:800;color:#f28ba8;line-height:1.05}
+.title p{font-size:24px;color:#9fb0cf;margin-top:18px}
+.sum{font-size:17px;line-height:1.35;padding:6px 0;border-bottom:1px solid #18223a}
+.sum b{color:#f28ba8}
+</style></head>
+<body><div id="stage">
+<div id="bar"><div class="t">PRETERM LABOUR</div><div class="q" id="qn"></div><div class="ph" id="ph"></div></div>
+<div id="prog"></div>
+<div id="left"></div>
+<div id="right"></div>
+<div id="cap"></div>
+</div>
+<script>
+const Q = [
+{ vis:'uterus', mode:'q1',
+  stem:"A 26-year-old woman is <b>31 weeks</b> pregnant. She has had painful, <b>regular contractions every 5 minutes</b> for 2 hours. Her <b>membranes are intact</b>. There is <b>no vaginal bleeding</b>. The cervix is <b>3 cm dilated and 80% effaced</b>. The fetal heart rate is normal. What is the most likely diagnosis?",
+  opts:["Preterm labour","Braxton Hicks contractions","Preterm prelabour rupture of membranes","Placental abruption"], ok:0,
+  hint:"They are asking for a name. Watch the contractions — and the cervix.",
+  clues:[["31 weeks pregnant","Before 37 weeks: preterm"],["regular contractions every 5 min","Real uterine activity"],["3 cm dilated, 80% effaced","The cervix is changing"],["membranes are intact","Not rupture of membranes"],["no vaginal bleeding","Against abruption"]],
+  past:"Nothing abnormal — no trigger is given.",
+  mq:"How do regular contractions connect to the cervix?",
+  ma:"True labour contractions are strong and regular. They pull the cervix up and open it. False contractions do not change the cervix.",
+  organ:"Uterus and cervix", mech:"Early activation of labour — inflammation, infection, stretch or bleeding starts the labour pathway too early.",
+  leads:"→ Preterm labour: regular contractions + cervical change, 20 (or 24) – 37 weeks",
+  mean:"True labour before 37 weeks.",
+  why:["","Irregular, mostly painless, no cervical change. Here the cervix is 3 cm.","Fluid would leak from the vagina. Her membranes are intact.","Bleeding, hard tender uterus, fetal distress. None present."],
+  pearl:"Regular contractions + cervical change before 37 weeks = preterm labour.",
+  cap:"Contractions pull the cervix up and open it."},
+{ vis:'lungs',
+  stem:"A 24-year-old woman is <b>30 weeks</b> pregnant. She is in <b>preterm labour</b>. Her cervix is <b>4 cm dilated</b>. Membranes are intact and she has <b>no fever</b>. The fetal heart rate is normal. She has <b>not received any medicine yet</b>. Which drug will most improve the baby's outcome?",
+  opts:["Betamethasone","Ampicillin","Progesterone","Oxytocin"], ok:0,
+  hint:"A medicine for the baby. What is the biggest danger at 30 weeks?",
+  clues:[["30 weeks pregnant","24–34 weeks: the window for this drug"],["preterm labour … 4 cm","Birth is likely soon"],["no fever","No sign of infection"],["no medicine yet","First dose is needed now"]],
+  past:"Nothing given — no contraindication.",
+  mq:"How does a baby born at 30 weeks connect to breathing problems?",
+  ma:"The preterm lung makes too little surfactant. Without it the air sacs collapse → respiratory distress syndrome.",
+  organ:"Fetal lungs", mech:"Maturational — corticosteroids speed up lung maturity and surfactant production.",
+  leads:"→ Antenatal corticosteroids: betamethasone 12 mg IM × 2, 24 h apart, 24–34 weeks",
+  mean:"A steroid that reduces RDS, brain bleeding (IVH), NEC and neonatal death.",
+  why:["","No infection. Antibiotics don't mature lungs or stop labour (GBS prophylaxis may still be given if status unknown).","Prevents preterm birth in at-risk women. Useless once labour has started.","Strengthens contractions — speeds up a preterm birth."],
+  pearl:"Preterm labour 24–34 wk → betamethasone 12 mg IM × 2, 24 h apart. Best effect after 24 h, up to 7 days.",
+  cap:"Steroid → surfactant → the air sacs stay open."},
+{ vis:'brain',
+  stem:"A 28-year-old woman is <b>29 weeks</b> pregnant. She is in active preterm labour with the cervix <b>7 cm dilated</b>. She received <b>two doses of betamethasone two days ago</b>. Delivery is expected <b>within the next few hours</b>. Which drug should be given now to protect the baby's brain?",
+  opts:["Magnesium sulfate","Nifedipine","A second course of betamethasone","Indomethacin"], ok:0,
+  hint:"Neuroprotection. Look at the weeks and how soon birth will happen.",
+  clues:[["29 weeks pregnant","Before 32 weeks: high risk of brain damage"],["7 cm dilated","Birth cannot be stopped"],["betamethasone two days ago","Steroids complete and working"],["within the next few hours","Give it before birth"]],
+  past:"Steroid course done — no need to repeat.",
+  mq:"How does very preterm birth connect to the brain?",
+  ma:"The very preterm brain has fragile vessels and white matter. It is easily damaged → cerebral palsy.",
+  organ:"Fetal brain", mech:"Protective — magnesium stabilises brain blood vessels and blocks harmful nerve signals.",
+  leads:"→ Magnesium sulfate for fetal neuroprotection when birth is expected before 32 weeks",
+  mean:"Given before very preterm birth to reduce cerebral palsy.",
+  why:["","A tocolytic. At 7 cm labour cannot be stopped, and steroids are already given.","First course was only two days ago and is still working.","A tocolytic, not neuroprotective — and labour is too advanced."],
+  pearl:"Birth expected before 32 weeks → magnesium sulfate for neuroprotection (reduces cerebral palsy).",
+  cap:"Mg²⁺ steadies fragile vessels before birth."},
+{ vis:'uterus', mode:'q4',
+  stem:"A 25-year-old woman is <b>30 weeks</b> pregnant with regular contractions. Temperature <b>38.6 °C</b>, pulse <b>112/min</b>. The <b>uterus is tender</b>. There is <b>foul-smelling vaginal discharge</b>. Fetal heart rate <b>175/min</b>. White cell count <b>19 × 10⁹/L</b>. What is the most appropriate management?",
+  opts:["IV broad-spectrum antibiotics and delivery","Nifedipine to stop contractions","Steroids and wait 48 hours before any other step","Oral antibiotics and discharge home"], ok:0,
+  hint:"They are asking for a plan. Look for infection in mother and baby.",
+  clues:[["38.6 °C, pulse 112","Maternal fever and tachycardia"],["uterus is tender","The uterus is inflamed"],["foul-smelling discharge","Infection inside the uterus"],["FHR 175/min","Fetal tachycardia: the baby is affected"],["WCC 19 × 10⁹/L","Raised white cells"]],
+  past:"Preterm contractions — infection is a common cause.",
+  mq:"How does infection connect to preterm contractions?",
+  ma:"Bacteria in the uterus cause inflammation. Inflammation releases prostaglandins, which start contractions.",
+  organ:"Uterus, membranes and fetus", mech:"Infectious — infection of membranes and amniotic fluid starts labour.",
+  leads:"→ Chorioamnionitis: the infection will not clear while the baby stays inside",
+  mean:"Treat the infection and remove its source.",
+  why:["","Tocolysis is contraindicated in infection — keeps the baby in an infected uterus.","Waiting allows sepsis. Steroids may be given, but don't delay delivery.","Serious infection needs IV treatment and delivery."],
+  pearl:"Fever + tender uterus + foul discharge + fetal tachycardia = chorioamnionitis → IV antibiotics + delivery. Never tocolysis.",
+  cap:"Bacteria → inflammation → prostaglandins → contractions."},
+{ vis:'ductus',
+  stem:"A 27-year-old woman is <b>33 weeks</b> pregnant. She is in preterm labour. The doctor wants to <b>delay delivery to allow steroids to work</b>. Which tocolytic drug should be avoided at this gestation?",
+  opts:["Indomethacin","Nifedipine","Atosiban","Terbutaline"], ok:0,
+  hint:"Which drug is unsafe for the baby now? Look at the weeks.",
+  clues:[["33 weeks pregnant","After 32 weeks"],["delay delivery … steroids","Goal: tocolysis for 48 hours"]],
+  past:"Nothing given — no maternal heart or kidney disease.",
+  mq:"How does indomethacin connect to the baby's heart?",
+  ma:"Prostaglandins keep the ductus arteriosus open. Indomethacin blocks them. After 32 weeks the ductus is very sensitive and can close too early.",
+  organ:"Fetal heart (ductus) and fetal kidney", mech:"Pharmacological — COX inhibition ↓ prostaglandins → ductus closes, fetal urine falls.",
+  leads:"→ Premature ductal closure + oligohydramnios: indomethacin only < 32 weeks, ≤ 48 h",
+  mean:"An NSAID tocolytic that is unsafe after 32 weeks.",
+  why:["","Safe at 33 weeks and first line. Side effects are maternal: low BP, headache, flushing.","Oxytocin-receptor blocker with few side effects. Safe here.","Doesn't harm the ductus. Maternal tachycardia and high glucose."],
+  pearl:"Indomethacin: only before 32 weeks, max 48 h. Risks: early ductus closure + oligohydramnios. Nifedipine is first line.",
+  cap:"No prostaglandin → the ductus snaps shut."},
+{ vis:'uterus', mode:'q6',
+  stem:"A 29-year-old woman is <b>30 weeks</b> pregnant. She has <b>mild, irregular tightenings</b> for 3 hours. Membranes intact. Speculum: <b>closed cervix</b>. Transvaginal <b>cervical length 35 mm</b>. Fetal heart tracing normal. What is the most appropriate management?",
+  opts:["Reassure and discharge, return if worse","Give betamethasone and nifedipine","Start magnesium sulfate","Place a cervical cerclage"], ok:0,
+  hint:"They are asking for a plan. Look at the cervical length.",
+  clues:[["mild, irregular tightenings","Not typical of true labour"],["closed cervix","No cervical change"],["cervical length 35 mm","Long cervix"],["normal fetal tracing","The baby is well"]],
+  past:"No previous preterm birth — low background risk.",
+  mq:"How does a long cervix connect to the risk of delivery?",
+  ma:"A long, closed cervix means labour has not started. The chance of birth in the next 7 days is very low.",
+  organ:"Cervix", mech:"Reassuring — no cervical shortening means no active labour.",
+  leads:"→ Threatened preterm labour: length > 15 mm (or fFN negative) → labour unlikely",
+  mean:"Avoid treatment she does not need.",
+  why:["","She is not in labour. Unneeded steroids give no benefit and may harm.","For imminent birth before 32 weeks — not expected here.","Her cervix is long. Cerclage is for a short cervix < 24 wk in high-risk women."],
+  pearl:"Symptoms but cervical length > 15 mm or fetal fibronectin negative → labour unlikely → reassure.",
+  cap:"35 mm and closed: the gate is shut."},
+{ vis:'uterus', mode:'q7',
+  stem:"A 30-year-old woman is <b>20 weeks</b> pregnant. She has <b>no symptoms</b>. At her routine anomaly scan, transvaginal <b>cervical length is 18 mm</b>. She has <b>no previous preterm birth</b>. What is the most appropriate management?",
+  opts:["Vaginal progesterone until 34–36 weeks","Betamethasone now","Nifedipine until 34 weeks","Strict bed rest"], ok:0,
+  hint:"They are asking for prevention. Look at the length and the weeks.",
+  clues:[["20 weeks pregnant","Before 24 weeks"],["no symptoms","Not in labour"],["cervical length 18 mm","Short cervix (< 25 mm)"]],
+  past:"No previous preterm birth — short cervix is the only risk factor.",
+  mq:"How does a short cervix connect to preterm birth?",
+  ma:"The cervix is the gate of the uterus. A short cervix opens early, so the risk of early birth is high.",
+  organ:"Cervix", mech:"Hormonal — progesterone keeps the uterus quiet and the cervix firm.",
+  leads:"→ Vaginal progesterone daily from diagnosis until about 34–36 weeks",
+  mean:"A daily pessary or gel to lower the risk of preterm birth.",
+  why:["","20 weeks is too early. Steroids are for birth likely within 7 days, from 24 weeks.","No contractions. Long-term tocolysis has no benefit.","Doesn't prevent preterm birth and raises the risk of clots."],
+  pearl:"Short cervix (< 25 mm) before 24 weeks → vaginal progesterone. Add cerclage if there is also a previous preterm birth.",
+  cap:"Short gate → progesterone keeps it firm."},
+{ vis:'uterus', mode:'q8',
+  stem:"A 22-year-old woman is <b>33 weeks</b> pregnant, in established preterm labour with the cervix <b>5 cm dilated</b>. Her <b>group B streptococcus status is not known</b>. She has <b>no penicillin allergy</b>. What is the most appropriate antibiotic plan?",
+  opts:["IV benzylpenicillin during labour","Oral amoxicillin after delivery","No antibiotics unless she gets a fever","IV erythromycin for 10 days"], ok:0,
+  hint:"An antibiotic plan. Look at GBS status and the weeks.",
+  clues:[["33 weeks pregnant","Preterm: risk of early-onset GBS"],["established labour … 5 cm","Birth will happen soon"],["GBS status not known","Cannot exclude GBS"],["no penicillin allergy","Penicillin can be used"]],
+  past:"Nothing given — preterm birth alone is enough risk.",
+  mq:"How does preterm labour connect to infection in the newborn?",
+  ma:"GBS lives in the vagina. The baby can catch it during birth. Preterm babies have weak immunity → sepsis and meningitis.",
+  organ:"Newborn blood, lungs and meninges", mech:"Infectious — GBS passes to the baby during birth.",
+  leads:"→ Intrapartum GBS prophylaxis: IV penicillin ≥ 4 h before birth if possible",
+  mean:"Antibiotics in labour protect the baby from early-onset GBS.",
+  why:["","Protection must start before birth. After delivery is too late.","GBS can infect the baby without any maternal fever.","Erythromycin is for PPROM, not GBS prophylaxis. Penicillin is the drug of choice."],
+  pearl:"Preterm labour + unknown GBS status → IV benzylpenicillin in labour (clindamycin if allergic).",
+  cap:"Penicillin in labour clears GBS before the baby passes."}
+];
+
+// ---------- timeline ----------
+const PH=[['stem',13],['clues',13],['mech',11],['answer',15],['pearl',6]];
+const QLEN=PH.reduce((s,p)=>s+p[1],0);
+const INTRO=6, OUTRO=9;
+const TOTAL=INTRO+Q.length*QLEN+OUTRO;
+window.TOTAL=TOTAL;
+const PHNAME={stem:'The case',clues:'Spot the clues',mech:'Why it happens',answer:'The answer',pearl:'Remember'};
+function phaseAt(t){
+  if(t<INTRO) return {kind:'intro',lt:t};
+  let u=t-INTRO;
+  if(u>=Q.length*QLEN) return {kind:'outro',lt:u-Q.length*QLEN};
+  const qi=Math.floor(u/QLEN); let qt=u-qi*QLEN, s=0;
+  for(const [n,d] of PH){ if(qt<s+d) return {kind:n,qi,qt,lt:qt-s}; s+=d; }
+}
+const MECH0=PH[0][1]+PH[1][1], ANS0=MECH0+PH[2][1];
+
+// events for the sound track (same clock as picture)
+const EV=[];
+function contractionTimes(q){ // q1 regular every 3.2 s; q6 irregular mild
+  if(q.mode==='q1') {const a=[];for(let x=1;x<QLEN-6;x+=3.2)a.push(x);return a;}
+  if(q.mode==='q6') return [4.1,11.7,15.2,24.9,33.4,46.0];
+  return [];
+}
+(function(){
+  EV.push({t:0.3,type:'whoosh'});EV.push({t:1.2,type:'bell'});
+  for(let i=0;i<Q.length;i++){
+    const q=Q[i], b=INTRO+i*QLEN; let s=0;
+    for(const [n,d] of PH){ EV.push({t:b+s,type:'whoosh'}); s+=d; }
+    q.clues.forEach((c,k)=>EV.push({t:b+PH[0][1]+0.8+k*1.9,type:'tick'}));
+    EV.push({t:b+ANS0+0.6,type:'chime'});
+    [1,2,3].forEach((k,j)=>EV.push({t:b+ANS0+3+j*3,type:'blip'}));
+    EV.push({t:b+ANS0+PH[3][1]+0.4,type:'bell'});
+    contractionTimes(q).forEach(x=>EV.push({t:b+x,type:q.mode==='q6'?'swellsoft':'swell'}));
+    // fetal heart: bpm through the question
+    EV.push({t:b,type:'heart',dur:QLEN,bpm:q.mode==='q4'?[140,175]:[140,140],ramp:[b+MECH0,b+MECH0+6]});
+  }
+  EV.push({t:TOTAL-OUTRO,type:'whoosh'});EV.push({t:TOTAL-2.5,type:'bell'});
+})();
+window.EVENTS=EV;
+
+// ---------- helpers ----------
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const ease=x=>{x=cl(x);return x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2};
+const lerp=(a,b,p)=>a+(b-a)*p;
+const L=document.getElementById('left'), R=document.getElementById('right'), CAP=document.getElementById('cap');
+let built='';
+function reveal(lt){ L.querySelectorAll('[data-at]').forEach(e=>{const p=ease((lt-+e.dataset.at)/0.45);e.style.opacity=p;e.style.transform=`translateY(${(1-p)*10}px)`;}); }
+const ABCD='ABCD';
+
+function buildText(ph){
+  const q=Q[ph.qi];
+  if(ph.kind==='stem'){
+    L.innerHTML=`<h2 data-at="0">Question ${ph.qi+1}</h2><div class="stem" data-at="0.3">${q.stem}</div>
+    <div class="opts">${q.opts.map((o,i)=>`<div class="opt" data-at="${5+i*0.6}"><b>${ABCD[i]}</b><div>${o}</div></div>`).join('')}</div>
+    <div class="hint" data-at="9">${q.hint}</div>`;
+  } else if(ph.kind==='clues'){
+    L.innerHTML=`<h2 data-at="0">Spot the clues</h2>${q.clues.map((c,k)=>`<div class="chip" data-at="${0.8+k*1.9}"><div class="qt">“${c[0]}”</div><div class="mn">${c[1]}</div></div>`).join('')}
+    <div class="past" data-at="${0.8+q.clues.length*1.9+0.4}"><b>Past history:</b> ${q.past}</div>`;
+  } else if(ph.kind==='mech'){
+    L.innerHTML=`<div class="ml q" data-at="0">${q.mq}</div><div class="ml" data-at="1">${q.ma}</div>
+    <div class="ml" data-at="3.5"><span class="k">Organ:</span> ${q.organ}</div>
+    <div class="ml" data-at="5"><span class="k">Mechanism:</span> ${q.mech}</div>
+    <div class="ml big" data-at="7.2">${q.leads}</div>`;
+  } else if(ph.kind==='answer'){
+    const order=[q.ok,...[0,1,2,3].filter(i=>i!==q.ok)];
+    L.innerHTML=`<div class="ans" data-at="0.2">Answer: <span>${q.opts[q.ok]}</span></div><div class="mean" data-at="1">${q.mean}</div>
+    <div class="opts">${order.map((i,j)=>i===q.ok?`<div class="opt ok" data-at="0.6"><b>✓</b><div>${q.opts[i]}</div></div>`:
+      `<div class="opt no" data-at="${3+(j-1)*3}"><b>✗</b><div>${q.opts[i]}<span class="why">${q.why[i]}</span></div></div>`).join('')}</div>`;
+  } else if(ph.kind==='pearl'){
+    L.innerHTML=`<div class="pearl" data-at="0.2"><small>Remember · Q${ph.qi+1}</small>${q.pearl}</div>`;
+  } else if(ph.kind==='intro'){
+    L.innerHTML=`<div class="title"><h1 data-at="0.4">Preterm<br>Labour</h1><p data-at="1.6">8 cases · one question each · watch what the body does</p></div>`;
+  } else if(ph.kind==='outro'){
+    const s=["Contractions + cervical change < 37 wk = preterm labour","24–34 wk → betamethasone × 2","Birth < 32 wk → magnesium sulfate","Chorioamnionitis → IV antibiotics + delivery","Indomethacin only < 32 wk, ≤ 48 h","Cervix > 15 mm / fFN − → reassure","Short cervix < 25 mm → vaginal progesterone","Unknown GBS → IV benzylpenicillin in labour"];
+    L.innerHTML=`<h2 data-at="0">8 rules</h2>${s.map((x,i)=>`<div class="sum" data-at="${0.4+i*0.5}"><b>${i+1}.</b> ${x}</div>`).join('')}
+    <div class="hint" data-at="5.2" style="font-size:22px;font-style:normal;color:#f28ba8;font-weight:700;margin-top:22px">Next: Preterm Rupture of Membranes</div>`;
+  }
+}
+
+// ---------- visuals (all functions of time) ----------
+function uterusSVG(o){
+  // pear uterus: body + lower segment narrowing into the cervix; fetus head-down on the cervix
+  const s=o.squeeze, rx=150-12*s, ry=145-12*s, cy=200+5*s, base=372;
+  const wall=lerp(14,22,s), gap=o.dil, len=o.clen, wc=30;
+  const ls=rx*0.72, ly=cy+ry*0.62;
+  const wallCol=s>0.4?'#ff9ec0':'#e07aa0';
+  const outer=`<ellipse cx="220" cy="${cy}" rx="${rx+wall/2}" ry="${ry+wall/2}" fill="${wallCol}"/>
+    <polygon points="${220-ls-wall/2},${ly} ${220+ls+wall/2},${ly} ${220+gap+wc},${base} ${220-gap-wc},${base}" fill="${wallCol}"/>`;
+  const inner=`<ellipse cx="220" cy="${cy}" rx="${rx-wall/2}" ry="${ry-wall/2}" fill="#3d1a34"/>
+    <polygon points="${220-ls+wall/2},${ly-2} ${220+ls-wall/2},${ly-2} ${220+gap},${base+1} ${220-gap},${base+1}" fill="#3d1a34"/>`;
+  const cervix=`<path d="M${220-gap-wc} ${base-2} L${220-gap} ${base-2} L${220-gap} ${base+len} Q${220-gap-wc/2} ${base+len+12} ${220-gap-wc} ${base+len} Z" fill="#d86a8b"/>
+    <path d="M${220+gap} ${base-2} L${220+gap+wc} ${base-2} L${220+gap+wc} ${base+len} Q${220+gap+wc/2} ${base+len+12} ${220+gap} ${base+len} Z" fill="#d86a8b"/>`;
+  const hy=base-50+gap*0.35;
+  const fetus=`<ellipse cx="${220+6}" cy="${hy-105}" rx="56" ry="78" fill="#f2bfae" transform="rotate(8 220 ${hy-105})"/>
+    <circle cx="220" cy="${hy}" r="46" fill="#f9d6c8"/><circle cx="236" cy="${hy+6}" r="4" fill="#5b4038"/>`;
+  let arrows='';
+  if(s>0.25){ const a=s; arrows=`<g opacity="${a}" stroke="#ff9ec0" stroke-width="5" stroke-linecap="round" fill="none">
+     <path d="M${220-rx-40} ${cy-20} l22 14 M${220-rx-40} ${cy-20} l26 -2"/><path d="M${220+rx+40} ${cy-20} l-22 14 M${220+rx+40} ${cy-20} l-26 -2"/>
+     <path d="M220 ${cy-ry-34} l0 20 M220 ${cy-ry-14} l-9 -9 M220 ${cy-ry-14} l9 -9"/></g>`; }
+  return `<svg width="440" height="520" viewBox="0 0 440 520">${outer}${inner}${fetus}${cervix}${arrows}${o.extra||''}</svg>`;
+}
+function ruler(x,y,lenPx,mm,col){
+  let ticks='';for(let i=0;i<=lenPx;i+=lenPx/7)ticks+=`<line x1="${x}" y1="${y+i}" x2="${x+8}" y2="${y+i}" stroke="${col}" stroke-width="2"/>`;
+  return `<line x1="${x}" y1="${y}" x2="${x}" y2="${y+lenPx}" stroke="${col}" stroke-width="3"/>${ticks}
+   <text x="${x+16}" y="${y+lenPx/2+8}" fill="${col}" font-size="26" font-weight="700" font-family="Inter">${mm} mm</text>`;
+}
+function bacteria(n,cx,cy,rx,ry,qt,seed,col,alpha){
+  let g='';for(let i=0;i<n;i++){const a=i*2.399+seed, r=Math.sqrt((i+.5)/n);
+    const x=cx+Math.cos(a)*rx*r+4*Math.sin(qt*3+i), y=cy+Math.sin(a)*ry*r+4*Math.cos(qt*2.6+i*1.7);
+    g+=`<g transform="translate(${x},${y}) rotate(${(a*57+qt*40)%360})" opacity="${alpha}"><rect x="-8" y="-4" width="16" height="8" rx="4" fill="${col}"/></g>`;}
+  return g;
+}
+function drip(label,col,p){
+  return `<g opacity="${p}"><rect x="352" y="12" width="64" height="86" rx="10" fill="#0f2a22" stroke="${col}" stroke-width="2"/>
+   <text x="384" y="50" text-anchor="middle" fill="${col}" font-size="13" font-weight="700" font-family="Inter">IV</text>
+   <text x="384" y="70" text-anchor="middle" fill="${col}" font-size="11" font-family="Inter">${label}</text>
+   <path d="M384 98 C384 140 340 140 330 170" stroke="${col}" stroke-width="3" fill="none" stroke-dasharray="6 6" stroke-dashoffset="${-p*60}"/></g>`;
+}
+function txt(x,y,s,col,size=20,w=700,anchor='middle'){return `<text x="${x}" y="${y}" fill="${col}" font-size="${size}" font-weight="${w}" text-anchor="${anchor}" font-family="Inter">${s}</text>`;}
+
+function contraction(q,qt){
+  let v=0; for(const c of contractionTimes(q)){const d=qt-c; if(d>0&&d<2.4) v=Math.max(v,Math.sin(Math.PI*d/2.4)*(q.mode==='q6'?0.35:1));} return v;
+}
+function visUterus(q,qt,intro){
+  const mp=ease((qt-MECH0)/7), ap=ease((qt-ANS0-0.6)/4);
+  let sq=intro?Math.max(0,Math.sin(qt*2.2)):contraction(q,qt), dil=0, clen=110, extra='', cap='';
+  if(intro){dil=3;clen=80;}
+  if(q.mode==='q1'){ const prog=ease(qt/(MECH0+7)); dil=lerp(3,40,prog); clen=lerp(90,22,prog);
+     extra=txt(220,505,`${(prog*3).toFixed(1)} cm · ${Math.round(prog*80)}% effaced`,'#fbbf24',24);
+     if(sq>0.2) extra+=txt(20,40,'CONTRACTION','#ff9ec0',16,700,'start').replace('<text','<text opacity="'+sq+'"');}
+  if(q.mode==='q4'){ sq=0.35+0.25*Math.sin(qt*1.7); dil=14; clen=60;
+     const n=Math.round(lerp(10,26,ease(qt/MECH0+mp)));
+     extra=bacteria(n,220,205,110,120,qt,1,'#a3e635',1-ap);
+     const temp=lerp(37,38.6,ease(qt/8)), fhr=Math.round(lerp(140,175,mp));
+     extra+=`<rect x="20" y="40" width="16" height="140" rx="8" fill="#1c2740"/><rect x="20" y="${180-lerp(40,130,ease(qt/8))}" width="16" height="${lerp(40,130,ease(qt/8))}" rx="8" fill="#f87171"/>`+
+       txt(28,205,temp.toFixed(1)+'°','#f87171',18)+txt(220,505,`FHR ${fhr}/min`,fhr>160?'#f87171':'#9fb0cf',24)+drip('antibiotics','#34d399',ap);
+     if(ap>0.5) extra+=`<g opacity="${ease((qt-ANS0-3)/2)}">${txt(330,470,'↓ DELIVER','#34d399',22)}</g>`;}
+  if(q.mode==='q6'){ dil=0; clen=100; const rp=ease((qt-4)/2);
+     extra=`<g opacity="${rp}">${ruler(300,372,100,35,'#34d399')}</g>`+txt(220,30,'mild · irregular','#9fb0cf',16,500)+
+       `<g opacity="${mp}">${txt(370,470,'> 15 mm ✓','#34d399',20)}${txt(220,505,'Gate shut — labour unlikely','#34d399',20)}</g>`;}
+  if(q.mode==='q7'){ sq=0; dil=0; const sp=ease((qt-3)/4); const lenmm=Math.round(lerp(35,18,sp)); clen=lerp(100,51,sp);
+     const col=lenmm<25?'#f87171':'#34d399';
+     extra=ruler(300,372,clen,lenmm,col)+(lenmm<25?txt(370,470,'< 25 mm','#f87171',20):'');
+     let drops=''; for(let i=0;i<8;i++){const y=lerp(540,430+(i%2)*18,cl(mp*1.4-i*0.08)); drops+=`<g transform="translate(${184+(i%4)*24-(i>3?12:0)},${y})"><circle r="9" fill="#c4b5fd"/>${txt(0,4,'P','#2e1065',10)}</g>`;}
+     extra+=`<g opacity="${mp>0?1:0}">${drops}</g>`+`<rect x="${220-36}" y="${372-8}" width="68" height="${clen}" rx="12" fill="none" stroke="#c4b5fd" stroke-width="${4*ap}" opacity="${ap}"/>`+
+       txt(220,30,mp>0.6?'Vaginal progesterone → firm cervix':'20 weeks · no symptoms',mp>0.6?'#c4b5fd':'#9fb0cf',20);}
+  if(q.mode==='q8'){ sq=0.3+0.3*Math.sin(qt*1.4); dil=28; clen=40;
+     // GBS chains rising from below toward the baby, cleared by penicillin
+     let g=''; for(let i=0;i<9;i++){const ph=(qt*0.12+i/9)%1; const y=lerp(510,330,ph*cl(0.3+mp)); const x=220+Math.sin(i*1.9+qt)*26;
+       for(let k=0;k<3;k++) g+=`<circle cx="${x+k*9-9}" cy="${y}" r="4.5" fill="#60a5fa" opacity="${1-ap}"/>`;}
+     extra=g+drip('penicillin','#34d399',ap)+txt(220,30,ap>0.5?'GBS cleared before birth':'GBS in the birth canal',ap>0.5?'#34d399':'#60a5fa',18);}
+  return uterusSVG({squeeze:sq,dil,clen,extra});
+}
+function visLungs(q,qt){
+  const mp=ease((qt-MECH0-1)/7), ap=ease((qt-ANS0)/3);
+  let g='';
+  const lung=(cx,flip)=>{let s=`<path d="M${cx} 120 C${cx-flip*90} 130 ${cx-flip*110} 300 ${cx-flip*95} 400 C${cx-flip*60} 430 ${cx} 420 ${cx} 400 Z" fill="#3a1830" stroke="#e07aa0" stroke-width="4"/>`;
+    for(let i=0;i<14;i++){const a=i*2.399, r=Math.sqrt((i+.5)/14); const x=cx-flip*(45+Math.cos(a)*35*r), y=270+Math.sin(a)*120*r;
+      const rr=lerp(4,14,mp)+ (mp>0.9?1.2*Math.sin(qt*3+i):0);
+      s+=`<circle cx="${x}" cy="${y}" r="${rr}" fill="${mp>0.5?'#fde68a':'#5c2343'}" fill-opacity="${lerp(0.25,0.9,mp)}" stroke="#ffb3c9" stroke-width="2"/>`;} return s;};
+  g+=`<path d="M220 40 L220 120 M220 120 L180 160 M220 120 L260 160" stroke="#9fb0cf" stroke-width="10" fill="none" stroke-linecap="round"/>`;
+  g+=lung(200,1)+lung(240,-1);
+  const syr=`<g transform="translate(330,${lerp(-80,20,ease((qt-MECH0)/2))})"><rect x="0" y="0" width="80" height="26" rx="6" fill="#1c2740" stroke="#34d399" stroke-width="2"/>
+     <rect x="4" y="4" width="${lerp(72,10,mp)}" height="18" rx="4" fill="#34d399" opacity=".6"/>${txt(40,46,'steroid','#34d399',14)}</g>`;
+  g+=syr+txt(220,470,mp<0.3?'Collapsed air sacs — no surfactant':'Surfactant ↑ — air sacs stay open',mp<0.3?'#f87171':'#fde68a',20);
+  g+=`<g opacity="${ap}">${txt(220,505,'12 mg IM × 2 · 24 h apart','#34d399',20)}</g>`;
+  return `<svg width="440" height="520" viewBox="0 0 440 520">${g}</svg>`;
+}
+function visBrain(q,qt){
+  const mp=ease((qt-MECH0-1)/6), ap=ease((qt-ANS0)/3);
+  let g=`<ellipse cx="220" cy="230" rx="170" ry="140" fill="#3a2440" stroke="#e8a4c8" stroke-width="5"/>`;
+  const sulci=["M90 200 C130 170 160 230 200 190","M240 150 C270 190 310 140 350 180","M110 290 C160 260 190 320 240 280","M260 270 C300 300 330 250 360 290","M200 110 C210 150 190 170 220 200"];
+  sulci.forEach(d=>g+=`<path d="${d}" stroke="#c07aa0" stroke-width="4" fill="none"/>`);
+  // fragile vessels: flicker + bleed spots before Mg
+  const ves=["M220 360 C210 300 180 270 140 240","M220 360 C230 300 270 260 320 230","M220 360 C220 300 220 250 230 180"];
+  ves.forEach((d,i)=>g+=`<path d="${d}" stroke="#ef4444" stroke-width="${3+1.5*Math.sin(qt*6+i)*(1-mp)}" fill="none" opacity="${0.6+0.4*(1-mp)*Math.abs(Math.sin(qt*5+i))}"/>`);
+  [[150,245],[300,235],[228,200]].forEach(([x,y],i)=>{const b=cl((qt-3-i*2)/3)*(1-mp); g+=`<circle cx="${x}" cy="${y}" r="${14*b}" fill="#b91c1c" opacity="${0.8*b}"/>`;});
+  // Mg ions flowing in
+  for(let i=0;i<12;i++){const ph=cl(mp*1.6-i*0.05); const x=lerp(420,140+(i*23)%180,ph), y=lerp(40+i*30,150+(i*37)%160,ph);
+    g+=`<g opacity="${ph>0&&ph<1?1:ph>=1?0.5:0}"><circle cx="${x}" cy="${y}" r="10" fill="#60a5fa"/>${txt(x,y+4,'Mg','#0b1220',9)}</g>`;}
+  g+=`<ellipse cx="220" cy="230" rx="${180+4*Math.sin(qt*2)}" ry="${150+4*Math.sin(qt*2)}" fill="none" stroke="#60a5fa" stroke-width="6" opacity="${mp*0.8}"/>`;
+  g+=txt(220,430,mp<0.4?'Fragile vessels · white matter at risk':'Mg²⁺ stabilises · fewer bleeds',mp<0.4?'#f87171':'#60a5fa',20);
+  g+=`<g opacity="${ap}">${txt(220,470,'Birth expected < 32 weeks','#34d399',20)}${txt(220,505,'→ ↓ cerebral palsy','#34d399',20)}</g>`;
+  return `<svg width="440" height="520" viewBox="0 0 440 520">${g}</svg>`;
+}
+function visDuctus(q,qt){
+  const mp=ease((qt-MECH0-2)/6), ap=ease((qt-ANS0)/3);
+  const w=lerp(24,0,mp);
+  let g=`<path d="M120 380 L120 200 C120 90 300 90 300 200 L300 420" stroke="#ef4444" stroke-width="40" fill="none" stroke-linecap="round"/>`+
+    `<path d="M60 400 L60 260 C60 220 90 210 130 210" stroke="#3b82f6" stroke-width="36" fill="none" stroke-linecap="round"/>`+
+    `<path d="M150 230 C190 230 230 230 286 260" stroke="#a855f7" stroke-width="${w}" fill="none" stroke-linecap="round"/>`;
+  for(let i=0;i<6;i++){const ph=(qt*0.5+i/6)%1; const x=lerp(150,286,ph), y=lerp(230,260,ph*ph); g+=`<circle cx="${x}" cy="${y}" r="5" fill="#f5d0fe" opacity="${1-mp}"/>`;}
+  g+=txt(60,450,'Pulmonary','#3b82f6',15,600)+txt(300,450,'Aorta','#ef4444',15,600)+txt(218,200,'ductus','#d8b4fe',16,600);
+  // PG molecules keeping it open, removed by indomethacin
+  for(let i=0;i<5;i++) g+=`<g opacity="${1-mp}">${txt(170+i*26,280+((i%2)*16),'PG','#fbbf24',13)}</g>`;
+  g+=`<g opacity="${mp}">${txt(220,478,'COX blocked → PG ↓','#fbbf24',18)}</g>`;
+  // kidney + urine
+  const u=lerp(1,0.25,mp);
+  g+=`<g transform="translate(370,70)"><path d="M0 0 C-30 0 -36 50 -10 70 C10 84 26 60 14 40 C6 28 26 10 0 0Z" fill="#7c2d12" stroke="#fb923c" stroke-width="3"/>
+     <path d="M0 96 C-10 112 -10 122 0 126 C10 122 10 112 0 96Z" fill="#7dd3fc" transform="scale(${u})" transform-origin="0 110"/></g>`+
+     `<g opacity="${mp}">${txt(370,220,'urine ↓','#7dd3fc',15)}</g>`;
+  g+=txt(220,40,mp<0.3?'33 weeks: ductus very sensitive':'Ductus closes too early',mp<0.3?'#9fb0cf':'#f87171',20);
+  g+=`<g opacity="${ap}">${txt(220,505,'Indomethacin only < 32 wk, ≤ 48 h','#34d399',19)}</g>`;
+  return `<svg width="440" height="520" viewBox="0 0 440 520">${g}</svg>`;
+}
+
+function render(t){
+  t=Math.min(t,TOTAL-0.001);
+  const ph=phaseAt(t), key=ph.kind+(ph.qi??'');
+  if(key!==built){buildText(ph);built=key;}
+  reveal(ph.lt);
+  document.getElementById('prog').style.width=(t/TOTAL*1280)+'px';
+  const qn=document.getElementById('qn'), phl=document.getElementById('ph');
+  if(ph.qi!==undefined){
+    const q=Q[ph.qi]; qn.textContent=`Case ${ph.qi+1} of ${Q.length}`; phl.textContent=PHNAME[ph.kind];
+    R.innerHTML= q.vis==='uterus'?visUterus(q,ph.qt):q.vis==='lungs'?visLungs(q,ph.qt):q.vis==='brain'?visBrain(q,ph.qt):visDuctus(q,ph.qt);
+    CAP.textContent= ph.qt>=MECH0? q.cap : '';
+    CAP.style.opacity=ease((ph.qt-MECH0-1)/0.6);
+    // fade at question edges
+    const edge=Math.min(ph.qt, QLEN-ph.qt);
+    document.getElementById('stage').style.opacity=cl(edge/0.35);
+  } else {
+    qn.textContent=''; phl.textContent=ph.kind==='intro'?'':'Summary';
+    R.innerHTML=visUterus({mode:'intro'},t,true); CAP.textContent='';
+    const edge=ph.kind==='intro'?Math.min(INTRO-ph.lt,9):Math.min(ph.lt,OUTRO-ph.lt);
+    document.getElementById('stage').style.opacity=ph.kind==='intro'?cl(Math.min(t/0.6,(INTRO-t)/0.35)):cl(Math.min(ph.lt/0.35,(OUTRO-ph.lt)/0.8));
+  }
+}
+window.render=render;
+render(new URLSearchParams(location.search).get('t')*1||0);
+</script></body></html>
