@@ -1,0 +1,1465 @@
+[
+{
+"img": "patient",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "intro",
+"big": "Preterm labour",
+"sub": "8 cases · one rule each"
+},
+"lines": [
+"Preterm labour. Eight cases, eight rules."
+]
+},
+{
+"case": 1,
+"img": "patient",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-10
+],
+"ov": {
+"type": "case",
+"n": 1,
+"q": "What is the most likely diagnosis?"
+},
+"lines": [
+"Case one. A twenty-six year old woman, thirty-one weeks pregnant."
+]
+},
+{
+"img": "patient",
+"cam": [
+1.12,
+1.18,
+-50,
+-70,
+-10,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "⚡",
+"col": "#ff5d8a",
+"txt": "Painful, regular",
+"l": 0
+},
+{
+"ic": "⏱",
+"col": "#f59e0b",
+"txt": "Every 5 minutes",
+"l": 0,
+"d": 1.3
+},
+{
+"ic": "⌛",
+"col": "#6366f1",
+"txt": "For 2 hours",
+"l": 0,
+"d": 2.6
+}
+]
+},
+"lines": [
+"She has painful, regular contractions, every five minutes, for two hours."
+]
+},
+{
+"img": "uterus",
+"cam": [
+1.0,
+1.06,
+0,
+-25,
+0,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "Membranes intact",
+"l": 0
+},
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "No bleeding",
+"l": 0,
+"d": 1.6
+}
+]
+},
+"lines": [
+"Her membranes are intact, and there is no bleeding."
+]
+},
+{
+"img": "cervix_closed",
+"img2": "cervix_open",
+"cam": [
+1.0,
+1.08,
+-40,
+-70,
+0,
+-15
+],
+"ov": {
+"type": "stat"
+},
+"lines": [
+"On examination, the cervix is three centimetres dilated, and eighty percent effaced."
+]
+},
+{
+"img": "uterus",
+"cam": [
+1.06,
+1.12,
+-25,
+-40,
+0,
+-10
+],
+"pulse": true,
+"ov": {
+"type": "text",
+"html": "Contraction<br><span style='color:#ff8fab'>pulls up</span> &amp;<br><span style='color:#fbbf24'>opens</span> the cervix"
+},
+"lines": [
+"True labour contractions pull the cervix up, and open it. False contractions do not change the cervix."
+]
+},
+{
+"img": "cervix_open",
+"dim": 0.6,
+"cam": [
+1.08,
+1.0,
+-70,
+-40,
+-15,
+0
+],
+"ov": {
+"type": "timeline",
+"from": 20,
+"to": 40,
+"fill": [
+20,
+37
+],
+"mark": 31,
+"cut": 37,
+"big": "Before 37 weeks",
+"acc": "= PRETERM LABOUR"
+},
+"lines": [
+"Before thirty-seven weeks, that is preterm labour."
+]
+},
+{
+"img": "ddx",
+"cam": [
+1.0,
+1.04,
+0,
+0,
+0,
+0
+],
+"ov": {
+"type": "wrongimg",
+"items": [
+[
+"Braxton Hicks",
+"cervix unchanged",
+0
+],
+[
+"PPROM",
+"no fluid leak",
+1
+],
+[
+"Abruption",
+"no bleeding",
+2
+]
+]
+},
+"lines": [
+"Braxton Hicks would not change the cervix.",
+"No fluid leak rules out rupture of membranes.",
+"And no bleeding argues against abruption."
+]
+},
+{
+"img": "cervix_open",
+"dim": 0.7,
+"cam": [
+1.0,
+1.05,
+-40,
+-60,
+0,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Regular contractions",
+"#ff5d8a"
+],
+[
+"Cervical change",
+"#fbbf24"
+],
+[
+"< 37 weeks",
+"#6366f1"
+]
+],
+"res": "PRETERM LABOUR"
+},
+"lines": [
+"Regular contractions, plus cervical change, before thirty-seven weeks, equals preterm labour."
+]
+},
+{
+"case": 2,
+"img": "injection",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "case",
+"n": 2,
+"q": "Which drug will most improve the baby's outcome?"
+},
+"lines": [
+"Case two. Thirty weeks, in preterm labour. Which drug will most help the baby?"
+]
+},
+{
+"img": "patient",
+"cam": [
+1.04,
+1.12,
+-20,
+-60,
+0,
+-10
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "30",
+"col": "#ff5d8a",
+"txt": "30 weeks",
+"l": 0
+},
+{
+"ic": "4",
+"col": "#f59e0b",
+"txt": "4 cm dilated",
+"l": 0,
+"d": 1.2
+},
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "No fever, membranes intact",
+"l": 1
+},
+{
+"ic": "∅",
+"col": "#6366f1",
+"txt": "No medicine yet",
+"l": 1,
+"d": 1.6
+}
+]
+},
+"lines": [
+"She is four centimetres dilated, so birth is likely soon.",
+"No fever. Membranes intact. And no medicine given yet."
+]
+},
+{
+"img": "lungs_collapsed",
+"cam": [
+1.0,
+1.1,
+0,
+-50,
+0,
+-10
+],
+"ov": {
+"type": "text",
+"html": "Preterm lung<br><span style='color:#ff8fab'>too little surfactant</span><div class='sub'>air sacs collapse → RDS</div>"
+},
+"lines": [
+"The biggest danger at thirty weeks is the lungs. They make too little surfactant, so the air sacs collapse. That is respiratory distress syndrome."
+]
+},
+{
+"img": "injection",
+"cam": [
+1.0,
+1.08,
+0,
+-30,
+0,
+-5
+],
+"ov": {
+"type": "answer",
+"txt": "Betamethasone",
+"sub": "12 mg IM × 2 · 24 hours apart"
+},
+"lines": [
+"So the answer is betamethasone. Twelve milligrams, intramuscular, two doses, twenty-four hours apart."
+]
+},
+{
+"img": "lungs_open",
+"cam": [
+1.0,
+1.1,
+0,
+-50,
+0,
+-10
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "↓",
+"col": "#10b981",
+"txt": "Respiratory distress",
+"l": 0
+},
+{
+"ic": "↓",
+"col": "#10b981",
+"txt": "Brain bleeding (IVH)",
+"l": 0,
+"d": 1.4
+},
+{
+"ic": "↓",
+"col": "#10b981",
+"txt": "NEC",
+"l": 0,
+"d": 2.6
+},
+{
+"ic": "↓",
+"col": "#10b981",
+"txt": "Neonatal death",
+"l": 0,
+"d": 3.4
+}
+]
+},
+"lines": [
+"Steroids speed up surfactant, and cut respiratory distress, brain bleeding, N E C, and neonatal death."
+]
+},
+{
+"img": "injection",
+"dim": 0.6,
+"cam": [
+1.08,
+1.0,
+-30,
+0,
+-5,
+0
+],
+"ov": {
+"type": "wrong",
+"items": [
+[
+"Ampicillin",
+"no infection; does not mature lungs",
+0
+],
+[
+"Progesterone",
+"prevents, but not once labour starts",
+1
+],
+[
+"Oxytocin",
+"makes contractions stronger",
+2
+]
+]
+},
+"lines": [
+"Ampicillin? There is no infection, and antibiotics do not mature the lungs.",
+"Progesterone prevents preterm birth, but cannot stop labour once it has started.",
+"And oxytocin would only make contractions stronger."
+]
+},
+{
+"img": "lungs_open",
+"dim": 0.7,
+"cam": [
+1.0,
+1.05,
+0,
+-30,
+0,
+0
+],
+"ov": {
+"type": "timeline",
+"from": 20,
+"to": 40,
+"fill": [
+24,
+34
+],
+"band": true,
+"big": "Steroids: 24 – 34 weeks",
+"acc": "best from 24 h, up to 7 days"
+},
+"lines": [
+"Rule: preterm labour between twenty-four and thirty-four weeks, give betamethasone. Best effect from twenty-four hours, up to seven days."
+]
+},
+{
+"case": 3,
+"img": "mg_drip",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "case",
+"n": 3,
+"q": "Which drug protects the baby's brain?"
+},
+"lines": [
+"Case three. Twenty-nine weeks, in active labour. Which drug will protect the baby's brain?"
+]
+},
+{
+"img": "mg_drip",
+"cam": [
+1.08,
+1.14,
+-40,
+-60,
+-10,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "29",
+"col": "#ff5d8a",
+"txt": "29 weeks",
+"l": 0
+},
+{
+"ic": "7",
+"col": "#f59e0b",
+"txt": "7 cm dilated",
+"l": 0,
+"d": 1.4
+},
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "Steroids 2 days ago",
+"l": 1
+},
+{
+"ic": "⏱",
+"col": "#6366f1",
+"txt": "Birth within hours",
+"l": 1,
+"d": 1.8
+}
+]
+},
+"lines": [
+"She is seven centimetres dilated, so birth cannot be stopped.",
+"Steroids were given two days ago, and delivery is expected within hours."
+]
+},
+{
+"img": "brain_fragile",
+"cam": [
+1.0,
+1.1,
+0,
+-50,
+0,
+-10
+],
+"ov": {
+"type": "text",
+"html": "Very preterm brain<br><span style='color:#ff8fab'>fragile vessels</span><div class='sub'>damage → cerebral palsy</div>"
+},
+"lines": [
+"Before thirty-two weeks, the brain has fragile vessels and white matter. Damage leads to cerebral palsy."
+]
+},
+{
+"img": "brain_protected",
+"cam": [
+1.0,
+1.1,
+0,
+-50,
+0,
+-10
+],
+"ov": {
+"type": "answer",
+"txt": "Magnesium sulfate",
+"sub": "fetal neuroprotection"
+},
+"lines": [
+"The answer is magnesium sulfate. It stabilises brain vessels, and blocks harmful nerve signals."
+]
+},
+{
+"img": "mg_drip",
+"dim": 0.6,
+"cam": [
+1.1,
+1.0,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"items": [
+[
+"Nifedipine",
+"7 cm: labour cannot be stopped",
+0
+],
+[
+"Repeat steroids",
+"first course still working",
+1
+],
+[
+"Indomethacin",
+"tocolytic, not neuroprotective",
+2
+]
+]
+},
+"lines": [
+"Nifedipine is a tocolytic. At seven centimetres, labour cannot be stopped.",
+"A second steroid course is not needed. The first one is still working.",
+"And indomethacin is a tocolytic, not a brain protector."
+]
+},
+{
+"img": "brain_protected",
+"dim": 0.7,
+"cam": [
+1.0,
+1.05,
+0,
+-30,
+0,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Birth expected",
+"#ff5d8a"
+],
+[
+"< 32 weeks",
+"#6366f1"
+]
+],
+"res": "MAGNESIUM SULFATE",
+"note": "reduces cerebral palsy"
+},
+"lines": [
+"Rule: birth expected before thirty-two weeks, give magnesium sulfate. It reduces cerebral palsy."
+]
+},
+{
+"case": 4,
+"img": "fever_patient",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "case",
+"n": 4,
+"q": "What is the most appropriate management?"
+},
+"lines": [
+"Case four. Thirty weeks, with regular contractions. What is the best management?"
+]
+},
+{
+"img": "fever_patient",
+"cam": [
+1.08,
+1.16,
+-40,
+-70,
+-10,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "🌡",
+"col": "#ef4444",
+"txt": "38.6 °C",
+"l": 0
+},
+{
+"ic": "♥",
+"col": "#ff5d8a",
+"txt": "Pulse 112",
+"l": 0,
+"d": 1.2
+},
+{
+"ic": "✋",
+"col": "#f59e0b",
+"txt": "Tender uterus",
+"l": 1
+},
+{
+"ic": "!",
+"col": "#a16207",
+"txt": "Foul discharge",
+"l": 1,
+"d": 1.4
+},
+{
+"ic": "♥",
+"col": "#6366f1",
+"txt": "Fetal heart 175",
+"l": 2
+},
+{
+"ic": "↑",
+"col": "#64748b",
+"txt": "WCC 19",
+"l": 2,
+"d": 1.5
+}
+]
+},
+"lines": [
+"Her temperature is thirty-eight point six, with a pulse of one hundred and twelve.",
+"The uterus is tender, and there is foul smelling discharge.",
+"The fetal heart rate is one seventy-five, and white cells are nineteen."
+]
+},
+{
+"img": "infected_uterus",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "text",
+"html": "<span style='color:#ff8fab'>Chorioamnionitis</span><div class='sub'>infection → prostaglandins → contractions</div>"
+},
+"lines": [
+"This is chorioamnionitis. Bacteria inflame the membranes, release prostaglandins, and start contractions. The infection will not clear while the baby stays inside."
+]
+},
+{
+"img": "iv_antibiotics",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "answer",
+"txt": "IV antibiotics + delivery",
+"sub": "treat infection · remove the source"
+},
+"lines": [
+"So the answer is intravenous broad-spectrum antibiotics, and delivery."
+]
+},
+{
+"img": "infected_uterus",
+"dim": 0.65,
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"items": [
+[
+"Nifedipine",
+"never tocolysis in infection",
+0
+],
+[
+"Wait 48 hours",
+"sepsis in mother and baby",
+1
+],
+[
+"Oral, go home",
+"needs IV and delivery",
+2
+]
+]
+},
+"lines": [
+"Nifedipine is wrong. Never stop labour when there is infection.",
+"Waiting forty-eight hours allows sepsis in mother and baby.",
+"And oral antibiotics at home is far too little."
+]
+},
+{
+"img": "iv_antibiotics",
+"dim": 0.7,
+"cam": [
+1.0,
+1.05,
+0,
+-30,
+0,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Fever",
+"#ef4444"
+],
+[
+"Tender uterus",
+"#f59e0b"
+],
+[
+"Fetal tachycardia",
+"#6366f1"
+]
+],
+"res": "IV ANTIBIOTICS + DELIVERY",
+"note": "never tocolysis"
+},
+"lines": [
+"Rule: fever, uterine tenderness, foul discharge and fetal tachycardia mean chorioamnionitis. Give IV antibiotics, and deliver. Never tocolysis."
+]
+},
+{
+"case": 5,
+"img": "patient",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "case",
+"n": 5,
+"q": "Which tocolytic should be avoided at 33 weeks?"
+},
+"lines": [
+"Case five. Thirty-three weeks, in preterm labour. Which tocolytic should be avoided?"
+]
+},
+{
+"img": "ductus_open",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "text",
+"html": "Ductus arteriosus<br><span style='color:#fbbf24'>kept open by prostaglandins</span>"
+},
+"lines": [
+"In the fetus, the ductus arteriosus is kept open by prostaglandins."
+]
+},
+{
+"img": "ductus_closed",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "answer",
+"txt": "Indomethacin",
+"sub": "after 32 weeks → ductus closes early"
+},
+"lines": [
+"Indomethacin blocks prostaglandins. After thirty-two weeks, the ductus can close too early. So the answer is indomethacin."
+]
+},
+{
+"img": "kidneys",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "text",
+"html": "Less fetal urine<br><span style='color:#8fd3ff'>→ oligohydramnios</span>"
+},
+"lines": [
+"It also reduces fetal urine, causing oligohydramnios."
+]
+},
+{
+"img": "pills",
+"dim": 0.55,
+"cam": [
+1.0,
+1.06,
+0,
+-20,
+0,
+0
+],
+"ov": {
+"type": "wrong",
+"ok": true,
+"items": [
+[
+"Nifedipine",
+"safe · first line · low BP, headache",
+0
+],
+[
+"Atosiban",
+"oxytocin blocker · few side effects",
+1
+],
+[
+"Terbutaline",
+"maternal tachycardia, high glucose",
+2
+]
+]
+},
+"lines": [
+"Nifedipine is safe at this stage, and first line. Its side effects are in the mother.",
+"Atosiban blocks oxytocin receptors, with few side effects.",
+"Terbutaline does not harm the ductus. It causes maternal tachycardia and high glucose."
+]
+},
+{
+"img": "ductus_closed",
+"dim": 0.7,
+"cam": [
+1.0,
+1.05,
+0,
+-30,
+0,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"< 32 weeks",
+"#6366f1"
+],
+[
+"≤ 48 hours",
+"#f59e0b"
+]
+],
+"res": "INDOMETHACIN OK",
+"note": "after 32 weeks: avoid · nifedipine first line"
+},
+"lines": [
+"Rule: indomethacin only before thirty-two weeks, for forty-eight hours at most. Nifedipine is first line."
+]
+},
+{
+"case": 6,
+"img": "patient_calm",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "case",
+"n": 6,
+"q": "What is the most appropriate management?"
+},
+"lines": [
+"Case six. Thirty weeks, with mild, irregular tightenings for three hours."
+]
+},
+{
+"img": "us_long",
+"cam": [
+1.0,
+1.1,
+0,
+-50,
+0,
+-10
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "~",
+"col": "#94a3b8",
+"txt": "Mild, irregular",
+"l": 0
+},
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "Cervix closed",
+"l": 0,
+"d": 1.4
+},
+{
+"ic": "35",
+"col": "#6366f1",
+"txt": "Cervical length 35 mm",
+"l": 1
+},
+{
+"ic": "♥",
+"col": "#10b981",
+"txt": "Normal fetal heart",
+"l": 1,
+"d": 2.0
+}
+]
+},
+"lines": [
+"Membranes are intact, and the cervix is closed.",
+"Transvaginal scan shows a cervical length of thirty-five millimetres. The baby is well."
+]
+},
+{
+"img": "cervix_closed",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "bar",
+"val": 35,
+"cut": 15,
+"max": 45,
+"lab": "Cervical length",
+"good": true,
+"txt": "Long cervix → labour unlikely in 7 days"
+},
+"lines": [
+"A long, closed cervix means labour has not started. Birth in the next seven days is very unlikely."
+]
+},
+{
+"img": "discharge",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "answer",
+"txt": "Reassure & discharge",
+"sub": "return if symptoms worsen"
+},
+"lines": [
+"So the answer is to reassure, and discharge her, with advice to return if things get worse."
+]
+},
+{
+"img": "patient_calm",
+"dim": 0.6,
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"items": [
+[
+"Steroids + nifedipine",
+"not in labour",
+0
+],
+[
+"Magnesium",
+"birth not imminent",
+1
+],
+[
+"Cerclage",
+"cervix is long",
+2
+]
+]
+},
+"lines": [
+"Steroids and nifedipine? She is not in labour.",
+"Magnesium is only for imminent birth before thirty-two weeks.",
+"And cerclage is for a short cervix, not a long one."
+]
+},
+{
+"img": "us_long",
+"dim": 0.7,
+"cam": [
+1.0,
+1.05,
+0,
+-30,
+0,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Cervix > 15 mm",
+"#10b981"
+],
+[
+"or fFN negative",
+"#6366f1"
+]
+],
+"res": "LABOUR UNLIKELY",
+"note": "reassure"
+},
+"lines": [
+"Rule: a cervical length over fifteen millimetres, or a negative fetal fibronectin, means labour is unlikely."
+]
+},
+{
+"case": 7,
+"img": "us_short",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "case",
+"n": 7,
+"q": "What will lower her risk of preterm birth?"
+},
+"lines": [
+"Case seven. A routine scan at twenty weeks. She has no symptoms, and no previous preterm birth."
+]
+},
+{
+"img": "us_short",
+"cam": [
+1.08,
+1.16,
+-40,
+-70,
+-10,
+-15
+],
+"ov": {
+"type": "bar",
+"val": 18,
+"cut": 25,
+"max": 45,
+"lab": "Cervical length",
+"good": false,
+"txt": "Short cervix (< 25 mm)"
+},
+"lines": [
+"Cervical length is eighteen millimetres. That is a short cervix, under twenty-five."
+]
+},
+{
+"img": "cervix_closed",
+"dim": 0.4,
+"cam": [
+1.0,
+1.06,
+0,
+-30,
+0,
+0
+],
+"ov": {
+"type": "text",
+"html": "The cervix is the <span style='color:#fbbf24'>gate</span><div class='sub'>short gate → opens early</div>"
+},
+"lines": [
+"The cervix is the gate of the uterus. A short gate opens early."
+]
+},
+{
+"img": "progesterone",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "answer",
+"txt": "Vaginal progesterone",
+"sub": "daily until 34 – 36 weeks"
+},
+"lines": [
+"Progesterone keeps the uterus quiet and the cervix firm. So the answer is vaginal progesterone, daily, until thirty-four to thirty-six weeks."
+]
+},
+{
+"img": "us_short",
+"dim": 0.6,
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"items": [
+[
+"Betamethasone",
+"20 weeks is too early",
+0
+],
+[
+"Nifedipine",
+"no contractions",
+1
+],
+[
+"Bed rest",
+"no benefit; clot risk",
+2
+]
+]
+},
+"lines": [
+"Betamethasone? Twenty weeks is too early.",
+"Nifedipine? There are no contractions to stop.",
+"And bed rest does not work, and raises the risk of clots."
+]
+},
+{
+"img": "progesterone",
+"dim": 0.7,
+"cam": [
+1.0,
+1.05,
+0,
+-30,
+0,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Cervix < 25 mm",
+"#fbbf24"
+],
+[
+"< 24 weeks",
+"#6366f1"
+]
+],
+"res": "VAGINAL PROGESTERONE",
+"note": "+ cerclage if previous preterm birth"
+},
+"lines": [
+"Rule: short cervix before twenty-four weeks, give vaginal progesterone. Add cerclage if she has had a previous preterm birth."
+]
+},
+{
+"case": 8,
+"img": "iv_penicillin",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "case",
+"n": 8,
+"q": "What is the most appropriate antibiotic plan?"
+},
+"lines": [
+"Case eight. Thirty-three weeks, five centimetres dilated. What antibiotic plan?"
+]
+},
+{
+"img": "patient",
+"cam": [
+1.04,
+1.12,
+-20,
+-60,
+0,
+-10
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "33",
+"col": "#ff5d8a",
+"txt": "Preterm labour",
+"l": 0
+},
+{
+"ic": "?",
+"col": "#f59e0b",
+"txt": "GBS status unknown",
+"l": 0,
+"d": 1.6
+},
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "No penicillin allergy",
+"l": 1
+}
+]
+},
+"lines": [
+"Her group B strep status is not known.",
+"And she has no penicillin allergy."
+]
+},
+{
+"img": "gbs_bacteria",
+"cam": [
+1.0,
+1.1,
+0,
+-50,
+0,
+-10
+],
+"ov": {
+"type": "text",
+"html": "Group B strep<br><span style='color:#c4b5fd'>passes to baby at birth</span><div class='sub'>preterm → sepsis, meningitis</div>"
+},
+"lines": [
+"Group B strep lives in the vagina, and passes to the baby during birth. Preterm babies easily get sepsis and meningitis."
+]
+},
+{
+"img": "iv_penicillin",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "answer",
+"txt": "IV benzylpenicillin",
+"sub": "in labour · ≥ 4 hours before birth"
+},
+"lines": [
+"So the answer is intravenous benzylpenicillin in labour, at least four hours before birth if possible."
+]
+},
+{
+"img": "newborn",
+"dim": 0.6,
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"items": [
+[
+"Amoxicillin after",
+"too late",
+0
+],
+[
+"Wait for fever",
+"GBS infects without fever",
+1
+],
+[
+"Erythromycin",
+"that is for PPROM",
+2
+]
+]
+},
+"lines": [
+"Antibiotics after delivery are too late.",
+"Waiting for fever is wrong. G B S can infect the baby without any fever.",
+"And erythromycin is for P PROM, not for G B S."
+]
+},
+{
+"img": "newborn",
+"dim": 0.7,
+"cam": [
+1.0,
+1.05,
+0,
+-30,
+0,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Preterm labour",
+"#ff5d8a"
+],
+[
+"GBS unknown",
+"#f59e0b"
+]
+],
+"res": "IV BENZYLPENICILLIN",
+"note": "clindamycin if allergic"
+},
+"lines": [
+"Rule: preterm labour with unknown G B S status, give IV benzylpenicillin in labour. Clindamycin if allergic."
+]
+},
+{
+"img": "newborn",
+"cam": [
+1.0,
+1.08,
+0,
+-30,
+0,
+-5
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Preterm rupture of membranes"
+},
+"lines": [
+"That is preterm labour. Next: preterm rupture of membranes."
+]
+}
+]

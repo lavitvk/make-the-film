@@ -1,0 +1,36 @@
+# Build timeline.json + narration.wav + bed.wav from beats.json and voice/line{i}.wav
+import json, wave, numpy as np
+B = json.load(open('beats.json'))
+SR = 44100
+def load(i):
+    w = wave.open(f'voice/line{i}.wav'); a = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32)/32768; return a
+LEAD, IN_BEAT, BEAT_GAP, CASE_GAP, TAIL = 1.2, 0.55, 1.15, 2.0, 3.0
+t, li, segs, clips = LEAD, 0, [], []
+for bi, b in enumerate(B):
+    if bi: t += CASE_GAP if b.get('case') or b['ov']['type']=='outro' else BEAT_GAP
+    start = t - 0.6 if bi else 0.0
+    ls = []
+    for j, _ in enumerate(b['lines']):
+        if j: t += IN_BEAT
+        a = load(li); clips.append((t, a)); ls.append(round(t, 3)); t += len(a)/SR; li += 1
+    segs.append({'start': round(start, 3), 'lines': ls, 'end_audio': round(t, 3)})
+total = round(t + TAIL, 3)
+json.dump({'total': total, 'segs': segs}, open('timeline.json', 'w'))
+n = int(total*SR)+1; nar = np.zeros(n, np.float32)
+for s, a in clips: i = int(s*SR); nar[i:i+len(a)] += a
+def save(name, x):
+    x = np.clip(x, -1, 1); w = wave.open(name, 'wb'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((x*32767).astype(np.int16).tobytes()); w.close()
+save('voice/narration.wav', nar)
+# soft pad bed: slow chord cycle, gentle tremolo, fades
+tt = np.arange(n)/SR
+chords = [[220.0, 261.63, 329.63], [174.61, 220.0, 261.63], [196.0, 246.94, 293.66], [164.81, 207.65, 246.94]]
+bed = np.zeros(n, np.float32); L = 9.0
+for k in range(int(total//L)+2):
+    c = chords[k % 4]; s = k*L - 1.5; e = s + L + 3.0
+    m = (tt >= s) & (tt < e); x = tt[m]
+    env = np.clip((x-s)/2.5, 0, 1)*np.clip((e-x)/2.5, 0, 1)
+    sig = sum(np.sin(2*np.pi*f*x) + 0.35*np.sin(2*np.pi*f*2.0*x+0.3) + 0.5*np.sin(2*np.pi*f/2*x) for f in c)
+    bed[m] += (env*sig*(0.85+0.15*np.sin(2*np.pi*0.2*x))).astype(np.float32)
+bed *= 0.05/np.max(np.abs(bed)); bed *= np.clip(tt/3, 0, 1)*np.clip((total-tt)/3, 0, 1)
+save('voice/bed.wav', bed)
+print('total', total, 'beats', len(segs), 'lines', li)
