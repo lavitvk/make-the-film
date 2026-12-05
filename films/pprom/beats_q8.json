@@ -242,7 +242,7 @@
 "type": "info",
 "lbl": "Organ involved",
 "big": "The membranes and the newborn’s blood",
-"sub": "Key clue: G B S positive status"
+"sub": "Key clue: GBS positive status"
 },
 "lines": [
 "Think of which organ is involved. Here, the membranes and the newborn’s blood are involved. G B S positive status is also an important clue."
@@ -263,7 +263,7 @@
 "type": "info",
 "lbl": "Underlying mechanism",
 "big": "Infectious",
-"sub": "G B S rises through the open membranes, to the baby."
+"sub": "GBS rises through the open membranes, to the baby."
 },
 "lines": [
 "The underlying mechanism is infectious. G B S rises through the open membranes, to the baby."
