@@ -1,0 +1,436 @@
+[
+{
+"img": "term_patient",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 8,
+"topic": "Term PROM with GBS"
+},
+"lines": [
+"Preterm rupture of membranes. Question eight. Term PROM with G B S."
+],
+"dim": 0.2,
+"case": 8
+},
+{
+"img": "term_patient",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "39",
+"col": "#ff5d8a",
+"txt": "39 weeks",
+"l": 0
+},
+{
+"ic": "💧",
+"col": "#6366f1",
+"txt": "Ruptured 2 h · no contractions",
+"l": 1
+},
+{
+"ic": "+",
+"col": "#8b5cf6",
+"txt": "GBS positive at 36 weeks",
+"l": 2
+},
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "Afebrile · CTG normal",
+"l": 3
+}
+]
+},
+"lines": [
+"A twenty-nine year old woman is thirty-nine weeks pregnant.",
+"Her membranes ruptured two hours ago, with clear fluid. She has no contractions.",
+"Her vaginal swab at thirty-six weeks was positive for group B streptococcus.",
+"Temperature and C T G are normal."
+],
+"dim": 0
+},
+{
+"img": "term_patient",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate management?",
+"opts": [
+"Immediate induction of labour with IV penicillin",
+"Wait 48 hours for labour to start",
+"Caesarean section",
+"Oral amoxicillin and discharge home"
+]
+},
+"lines": [
+"What is the most appropriate management?",
+"A. Immediate induction of labour with IV penicillin.",
+"B. Wait forty-eight hours for labour to start.",
+"C. Caesarean section.",
+"D. Oral amoxicillin and discharge home."
+],
+"dim": 0.6
+},
+{
+"img": "term_patient",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for a <b>plan</b>",
+"sub": "Gestation? GBS result?"
+},
+"lines": [
+"They are asking for a plan. Look at the gestation, and her G B S result."
+],
+"dim": 0.35
+},
+{
+"img": "term_patient",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“39 weeks pregnant”",
+"Term: term PROM, not PPROM",
+0
+],
+[
+"“ruptured 2 hours ago”",
+"Prelabour rupture",
+1
+],
+[
+"“no contractions”",
+"Labour has not started",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. thirty-nine weeks pregnant. Term: term PROM, not P PROM.",
+"ruptured two hours ago. Prelabour rupture.",
+"no contractions. Labour has not started."
+],
+"dim": 0.3
+},
+{
+"img": "gbs_bacteria",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“positive for GBS”",
+"Infection risk to the baby",
+0
+],
+[
+"Normal temp & CTG",
+"No infection yet",
+1
+]
+]
+},
+"lines": [
+"positive for G B S. Infection risk to the baby.",
+"Normal temp and C T G. No infection yet."
+],
+"dim": 0.3
+},
+{
+"img": "gbs_bacteria",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "GBS carrier",
+"sub": "The main factor in the decision"
+},
+"lines": [
+"Past history: G B S carrier. The main factor in the decision."
+],
+"dim": 0.3
+},
+{
+"img": "ascend",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does GBS connect to the timing of delivery?",
+"big": "Every hour lets <span style=\"color:#c4b5fd\">GBS climb up</span>",
+"sub": "faster delivery + antibiotics → less sepsis"
+},
+"lines": [
+"How does G B S connect to the timing of delivery?",
+"G B S lives in the vagina. With the membranes open, every hour lets the bacteria climb up to the baby. Faster delivery, and antibiotics, lower the risk of neonatal sepsis."
+],
+"dim": 0
+},
+{
+"img": "gbs_bacteria",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The membranes and the newborn’s blood",
+"sub": "Key clue: G B S positive status"
+},
+"lines": [
+"Think of which organ is involved. Here, the membranes and the newborn’s blood are involved. G B S positive status is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "ascend",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Infectious",
+"sub": "G B S rises through the open membranes, to the baby."
+},
+"lines": [
+"The underlying mechanism is infectious. G B S rises through the open membranes, to the baby."
+],
+"dim": 0
+},
+{
+"img": "mg_drip",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "INDUCE NOW + IV PENICILLIN",
+"sub": "oxytocin induction · no delay",
+"acc": true
+},
+"lines": [
+"It leads to the plan of immediate induction, with G B S prophylaxis.",
+"Start IV penicillin, and induce labour with oxytocin, without delay."
+],
+"dim": 0
+},
+{
+"img": "iv_penicillin",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Immediate induction of labour with IV penicillin",
+"Wait 48 hours for labour to start",
+"Caesarean section",
+"Oral amoxicillin and discharge home"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Immediate induction of labour with IV penicillin. Which means, shortening exposure time, and protecting the baby from G B S."
+],
+"dim": 0.6
+},
+{
+"img": "calendar",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Wait 48 hours",
+"why": "GBS carrier should not wait",
+"i": 0
+},
+"lines": [
+"Now, the other options. Waiting forty-eight hours for labour is wrong. A G B S carrier with ruptured membranes should not wait. The risk of neonatal sepsis rises with time."
+],
+"dim": 0.5
+},
+{
+"img": "theatre",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Caesarean section",
+"why": "No obstetric indication",
+"i": 1
+},
+"lines": [
+"Caesarean section is wrong. There is no obstetric indication. G B S alone does not need a caesarean."
+],
+"dim": 0.5
+},
+{
+"img": "discharge",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Oral amoxicillin, home",
+"why": "Must be IV, in hospital",
+"i": 2
+},
+"lines": [
+"Oral amoxicillin and discharge home is wrong. G B S prophylaxis must be IV in labour, and she needs to stay in hospital."
+],
+"dim": 0.5
+},
+{
+"img": "newborn",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Term PROM",
+"#6366f1"
+],
+[
+"GBS positive",
+"#8b5cf6"
+]
+],
+"res": "IV PENICILLIN + INDUCE NOW",
+"note": "no GBS: induce, or wait up to 24 h"
+},
+"lines": [
+"Rule: term P R O M with G B S positive, give IV penicillin, and induce immediately. Without G B S, induction, or waiting up to twenty-four hours, is acceptable."
+],
+"dim": 0.7
+},
+{
+"img": "newborn",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Postpartum haemorrhage"
+},
+"lines": [
+"That is preterm rupture of membranes. Next topic: postpartum haemorrhage."
+],
+"dim": 0.5
+}
+]

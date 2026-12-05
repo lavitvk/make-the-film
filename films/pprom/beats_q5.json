@@ -1,0 +1,444 @@
+[
+{
+"img": "fever_patient",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 5,
+"topic": "Chorioamnionitis"
+},
+"lines": [
+"Preterm rupture of membranes. Question five. Chorioamnionitis."
+],
+"dim": 0.2,
+"case": 5
+},
+{
+"img": "fever_patient",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "32",
+"col": "#ff5d8a",
+"txt": "32 weeks · PPROM 3 days",
+"l": 0
+},
+{
+"ic": "🌡",
+"col": "#ef4444",
+"txt": "38.4 °C · pulse 115",
+"l": 1
+},
+{
+"ic": "!",
+"col": "#f59e0b",
+"txt": "Tender uterus · foul liquor",
+"l": 2
+},
+{
+"ic": "♥",
+"col": "#6366f1",
+"txt": "Fetal heart 170",
+"l": 3
+}
+]
+},
+"lines": [
+"A twenty-four year old woman is thirty-two weeks pregnant. Her membranes ruptured three days ago, and she is on expectant management.",
+"Today her temperature is thirty-eight point four, and pulse is one hundred and fifteen.",
+"Her uterus is tender. The liquor smells bad.",
+"The fetal heart rate is one seventy."
+],
+"dim": 0
+},
+{
+"img": "fever_patient",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate management?",
+"opts": [
+"IV antibiotics and delivery",
+"Continue expectant management",
+"Start nifedipine to stop labour",
+"Oral antibiotics and repeat check in 24 hours"
+]
+},
+"lines": [
+"What is the most appropriate management?",
+"A. IV antibiotics and delivery.",
+"B. Continue expectant management.",
+"C. Start nifedipine to stop labour.",
+"D. Oral antibiotics and repeat check in twenty-four hours."
+],
+"dim": 0.6
+},
+{
+"img": "fever_patient",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for a <b>plan</b>",
+"sub": "Signs of infection in mother and baby?"
+},
+"lines": [
+"They are asking for a plan. Look for signs of infection in mother and baby."
+],
+"dim": 0.35
+},
+{
+"img": "ascend",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“ruptured 3 days ago”",
+"Time for bacteria to climb up",
+0
+],
+[
+"“38.4 °C” · “115/min”",
+"Maternal fever and tachycardia",
+1
+],
+[
+"“uterus is tender”",
+"The uterus is inflamed",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. ruptured three days ago. Time for bacteria to climb up.",
+"thirty-eight point four degrees , one hundred and fifteen per minute. Maternal fever and tachycardia.",
+"uterus is tender. The uterus is inflamed."
+],
+"dim": 0.3
+},
+{
+"img": "infected_uterus",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“liquor smells bad”",
+"Infected amniotic fluid",
+0
+],
+[
+"“170/min”",
+"Fetal tachycardia: baby affected",
+1
+]
+]
+},
+"lines": [
+"liquor smells bad. Infected amniotic fluid.",
+"one hundred and seventy per minute. Fetal tachycardia: baby affected."
+],
+"dim": 0.3
+},
+{
+"img": "sac_tear",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "PPROM",
+"sub": "The biggest risk factor for this infection"
+},
+"lines": [
+"Past history: P PROM. The biggest risk factor for this infection."
+],
+"dim": 0.3
+},
+{
+"img": "ascend",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does PPROM connect to fever and fetal tachycardia?",
+"big": "Open membranes → <span style=\"color:#86efac\">bacteria enter</span>",
+"sub": "fluid, membranes, baby infected"
+},
+"lines": [
+"How does P PROM connect to fever and fetal tachycardia?",
+"With the membranes open, vaginal bacteria enter the uterus. They infect the fluid, the membranes, and the baby. This causes fever in the mother, and a fast fetal heart."
+],
+"dim": 0
+},
+{
+"img": "infected_uterus",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The uterus, membranes and fetus",
+"sub": "Key clue: fever with a foul smell"
+},
+"lines": [
+"Think of which organ is involved. Here, the uterus, membranes and fetus are involved. Fever with a foul smell is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "infected_uterus",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Infectious",
+"sub": "Ascending infection of the amniotic cavity."
+},
+"lines": [
+"The underlying mechanism is infectious. Ascending infection of the amniotic cavity."
+],
+"dim": 0
+},
+{
+"img": "infected_uterus",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "CHORIOAMNIONITIS",
+"sub": "will not clear while the baby stays inside",
+"acc": true
+},
+"lines": [
+"It leads to the disease called chorioamnionitis.",
+"The infection will not clear while the baby stays inside."
+],
+"dim": 0
+},
+{
+"img": "iv_antibiotics",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"IV antibiotics and delivery",
+"Continue expectant management",
+"Start nifedipine to stop labour",
+"Oral antibiotics and repeat check in 24 hours"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: IV antibiotics and delivery. Which means, treating the infection, and removing its source."
+],
+"dim": 0.6
+},
+{
+"img": "fever_patient",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Continue expectant care",
+"why": "Waiting → sepsis · infection ends it",
+"i": 0
+},
+"lines": [
+"Now, the other options. Continue expectant management is wrong. Waiting leads to sepsis in mother and baby. Infection ends expectant management."
+],
+"dim": 0.5
+},
+{
+"img": "pills",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Nifedipine",
+"why": "Tocolysis contraindicated in infection",
+"i": 1
+},
+"lines": [
+"Start nifedipine to stop labour is wrong. Tocolysis is contraindicated in infection."
+],
+"dim": 0.5
+},
+{
+"img": "pills",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Oral, recheck in 24 h",
+"why": "Too weak · delay is dangerous",
+"i": 2
+},
+"lines": [
+"Oral antibiotics and a repeat check in twenty-four hours is wrong. Oral treatment is too weak, and the delay is dangerous."
+],
+"dim": 0.5
+},
+{
+"img": "iv_antibiotics",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"PPROM + fever",
+"#ef4444"
+],
+[
+"Tender uterus",
+"#f59e0b"
+],
+[
+"Foul liquor",
+"#8b5cf6"
+],
+[
+"Fetal tachycardia",
+"#6366f1"
+]
+],
+"res": "IV ANTIBIOTICS + DELIVER",
+"note": "= chorioamnionitis"
+},
+"lines": [
+"Rule: P PROM with fever, uterine tenderness, foul liquor, and fetal tachycardia, is chorioamnionitis. Give IV antibiotics, and deliver."
+],
+"dim": 0.7
+},
+{
+"img": "iv_antibiotics",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 6 · Cord prolapse"
+},
+"lines": [
+"Next: question six."
+],
+"dim": 0.5
+}
+]

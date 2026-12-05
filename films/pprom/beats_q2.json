@@ -1,0 +1,419 @@
+[
+{
+"img": "patient_calm",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 2,
+"topic": "First examination"
+},
+"lines": [
+"Preterm rupture of membranes. Question two. First examination."
+],
+"dim": 0.2,
+"case": 2
+},
+{
+"img": "patient_calm",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "30",
+"col": "#ff5d8a",
+"txt": "30 weeks",
+"l": 0
+},
+{
+"ic": "💧",
+"col": "#6366f1",
+"txt": "Leaking watery fluid",
+"l": 1
+},
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "No contractions · afebrile · FHR normal",
+"l": 2
+}
+]
+},
+"lines": [
+"A twenty-eight year old woman is thirty weeks pregnant.",
+"She has been leaking watery fluid since this morning.",
+"She has no contractions. Her temperature is normal, and the fetal heart rate is normal."
+],
+"dim": 0
+},
+{
+"img": "spec_tray",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "options",
+"q": "Which examination should be done first?",
+"opts": [
+"Sterile speculum examination",
+"Digital vaginal examination",
+"Amniocentesis",
+"Transabdominal ultrasound for fetal weight"
+]
+},
+"lines": [
+"Which examination should be done first?",
+"A. Sterile speculum examination.",
+"B. Digital vaginal examination.",
+"C. Amniocentesis.",
+"D. Transabdominal ultrasound for fetal weight."
+],
+"dim": 0.6
+},
+{
+"img": "spec_tray",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for the <b>first exam</b>",
+"sub": "Which exam can bring infection to the baby?"
+},
+"lines": [
+"They are asking for the first exam. Think about which exam can bring infection to the baby."
+],
+"dim": 0.35
+},
+{
+"img": "patient_calm",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“30 weeks pregnant”",
+"Preterm: baby needs more time inside",
+0
+],
+[
+"“leaking watery fluid”",
+"Possible rupture of membranes",
+1
+]
+]
+},
+"lines": [
+"Now focus on the clues. thirty weeks pregnant. Preterm: baby needs more time inside.",
+"leaking watery fluid. Possible rupture of membranes."
+],
+"dim": 0.3
+},
+{
+"img": "patient_calm",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“no contractions”",
+"Not in labour",
+0
+],
+[
+"Normal temp & fetal heart",
+"No infection or distress now",
+1
+]
+]
+},
+"lines": [
+"no contractions. Not in labour.",
+"Normal temp and fetal heart. No infection or distress now."
+],
+"dim": 0.3
+},
+{
+"img": "patient_calm",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Nothing given",
+"sub": "The diagnosis is not yet confirmed"
+},
+"lines": [
+"Past history: Nothing given. The diagnosis is not yet confirmed."
+],
+"dim": 0.3
+},
+{
+"img": "ascend",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does a finger in the cervix connect to infection?",
+"big": "A finger carries <span style=\"color:#86efac\">bacteria up</span>",
+"sub": "↑ chorioamnionitis · ↓ time to labour"
+},
+"lines": [
+"How does a finger in the cervix connect to infection?",
+"When the membranes are broken, nothing protects the baby. A finger carries vaginal bacteria up into the uterus. This raises the risk of chorioamnionitis, and shortens the time to labour."
+],
+"dim": 0
+},
+{
+"img": "ascend",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The cervix and membranes",
+"sub": "Key clue: avoiding infection"
+},
+"lines": [
+"Think of which organ is involved. Here, the cervix and membranes are involved. Avoiding infection is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "ascend",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Infectious",
+"sub": "Bacteria climb up through the open cervix."
+},
+"lines": [
+"The underlying mechanism is infectious. Bacteria climb up through the open cervix."
+],
+"dim": 0
+},
+{
+"img": "spec_tray",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "SPECULUM FIRST",
+"sub": "look · check cervix · swab — no touching inside",
+"acc": true
+},
+"lines": [
+"It leads to the rule of sterile speculum exam first.",
+"The doctor looks for pooling, checks the cervix, and takes swabs, without touching inside."
+],
+"dim": 0
+},
+{
+"img": "spec_tray",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Sterile speculum examination",
+"Digital vaginal examination",
+"Amniocentesis",
+"Transabdominal ultrasound for fetal weight"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Sterile speculum examination. Which means, looking at the cervix, and the fluid pooling, with a sterile speculum."
+],
+"dim": 0.6
+},
+{
+"img": "ascend",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Digital vaginal examination",
+"why": "Brings bacteria up · shortens time to delivery",
+"i": 0
+},
+"lines": [
+"Now, the other options. Digital vaginal examination is wrong. It brings bacteria up, and shortens the time to delivery. Avoid it unless she is in active labour."
+],
+"dim": 0.5
+},
+{
+"img": "amnio_us",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Amniocentesis",
+"why": "Invasive · not needed to diagnose",
+"i": 1
+},
+"lines": [
+"Amniocentesis is wrong. It is invasive, and not needed to diagnose rupture. It is used only in special cases, to look for infection."
+],
+"dim": 0.5
+},
+{
+"img": "amnio_us",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Ultrasound for fetal weight",
+"why": "Shows low fluid · cannot confirm rupture",
+"i": 2
+},
+"lines": [
+"Transabdominal ultrasound for fetal weight is wrong. It can show low fluid, but cannot confirm rupture. The speculum exam comes first."
+],
+"dim": 0.5
+},
+{
+"img": "spec_tray",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Suspected PPROM",
+"#6366f1"
+]
+],
+"res": "STERILE SPECULUM",
+"note": "no digital exam unless in labour"
+},
+"lines": [
+"Rule: suspected P PROM, do a sterile speculum exam. No digital exam, unless she is in labour."
+],
+"dim": 0.7
+},
+{
+"img": "spec_tray",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 3 · Antibiotic of choice"
+},
+"lines": [
+"Next: question three."
+],
+"dim": 0.5
+}
+]

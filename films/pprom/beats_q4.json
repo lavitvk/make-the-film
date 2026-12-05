@@ -1,0 +1,430 @@
+[
+{
+"img": "patient_calm",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 4,
+"topic": "Management before 34 weeks"
+},
+"lines": [
+"Preterm rupture of membranes. Question four. Management before thirty-four weeks."
+],
+"dim": 0.2,
+"case": 4
+},
+{
+"img": "patient_calm",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "30",
+"col": "#ff5d8a",
+"txt": "30 weeks · PPROM 6 h",
+"l": 0
+},
+{
+"ic": "🌡",
+"col": "#10b981",
+"txt": "36.9 °C · pulse 82",
+"l": 1
+},
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "Not tender · no contractions",
+"l": 2
+},
+{
+"ic": "♥",
+"col": "#10b981",
+"txt": "CTG normal",
+"l": 3
+}
+]
+},
+"lines": [
+"A thirty year old woman is thirty weeks pregnant. P PROM was diagnosed six hours ago.",
+"Her temperature is thirty-six point nine, and pulse is eighty-two.",
+"The uterus is not tender. There are no contractions.",
+"And the C T G is normal."
+],
+"dim": 0
+},
+{
+"img": "patient_calm",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate management?",
+"opts": [
+"Steroids, erythromycin and expectant management until 34–37 weeks",
+"Induction of labour now",
+"Emergency caesarean section",
+"Discharge home with no treatment"
+]
+},
+"lines": [
+"What is the most appropriate management?",
+"A. Steroids, erythromycin and expectant management until thirty-four to thirty-seven weeks.",
+"B. Induction of labour now.",
+"C. Emergency caesarean section.",
+"D. Discharge home with no treatment."
+],
+"dim": 0.6
+},
+{
+"img": "patient_calm",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for a <b>plan</b>",
+"sub": "Gestation? Any infection?"
+},
+"lines": [
+"They are asking for a plan. Look at the gestation, and whether there is infection."
+],
+"dim": 0.35
+},
+{
+"img": "patient_calm",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“30 weeks pregnant”",
+"Preterm, before 34 weeks",
+0
+],
+[
+"“36.9 °C · 82” · “not tender”",
+"No sign of infection",
+1
+]
+]
+},
+"lines": [
+"Now focus on the clues. thirty weeks pregnant. Preterm, before thirty-four weeks.",
+"thirty-six point nine degrees , eighty-two , not tender. No sign of infection."
+],
+"dim": 0.3
+},
+{
+"img": "patient_calm",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“no contractions”",
+"Not in labour",
+0
+],
+[
+"“CTG is normal”",
+"The baby is well",
+1
+]
+]
+},
+"lines": [
+"no contractions. Not in labour.",
+"C T G is normal. The baby is well."
+],
+"dim": 0.3
+},
+{
+"img": "patient_calm",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "PPROM only",
+"sub": "No other complication"
+},
+"lines": [
+"Past history: P PROM only. No other complication."
+],
+"dim": 0.3
+},
+{
+"img": "lungs_collapsed",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does the gestation connect to the decision?",
+"big": "30 weeks: <span style=\"color:#ff8fab\">prematurity</span> is the bigger risk",
+"sub": "no infection → staying inside helps more"
+},
+"lines": [
+"How does the gestation connect to the decision?",
+"At thirty weeks, the baby has a high risk from prematurity. If there is no infection, staying inside longer helps the baby more than early delivery."
+],
+"dim": 0
+},
+{
+"img": "lungs_open",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The fetal lungs and the membranes",
+"sub": "Key clue: no infection"
+},
+"lines": [
+"Think of which organ is involved. Here, the fetal lungs and the membranes are involved. No infection is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "calendar",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "A balance of risks",
+"sub": "At this gestation, the risk from prematurity is higher than the risk from infection."
+},
+"lines": [
+"The underlying mechanism is a balance of risks. At this gestation, the risk from prematurity is higher than the risk from infection."
+],
+"dim": 0
+},
+{
+"img": "calendar",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "EXPECTANT CARE",
+"sub": "steroids · erythromycin · monitor · deliver 34–37 wk",
+"acc": true
+},
+"lines": [
+"It leads to expectant, or conservative, management.",
+"Give steroids and erythromycin, monitor for infection, and plan delivery at thirty-four weeks, or up to thirty-seven weeks in some guidelines."
+],
+"dim": 0
+},
+{
+"img": "injection",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Steroids, erythromycin and expectant management until 34–37 weeks",
+"Induction of labour now",
+"Emergency caesarean section",
+"Discharge home with no treatment"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Steroids, erythromycin and expectant management. Which means, waiting safely, while watching closely for infection."
+],
+"dim": 0.6
+},
+{
+"img": "mg_drip",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Induction now",
+"why": "No infection or distress · very preterm baby",
+"i": 0
+},
+"lines": [
+"Now, the other options. Induction of labour now is wrong. There is no infection or distress. Delivery at thirty weeks gives a very preterm baby, without need."
+],
+"dim": 0.5
+},
+{
+"img": "theatre",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Emergency caesarean",
+"why": "Mother and baby stable",
+"i": 1
+},
+"lines": [
+"Emergency caesarean section is wrong. Mother and baby are stable. There is no emergency."
+],
+"dim": 0.5
+},
+{
+"img": "discharge",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Discharge, no treatment",
+"why": "Needs steroids, antibiotics, monitoring",
+"i": 2
+},
+"lines": [
+"Discharge home with no treatment is wrong. She needs steroids, antibiotics, and monitoring for infection."
+],
+"dim": 0.5
+},
+{
+"img": "calendar",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"PPROM < 34 wk",
+"#6366f1"
+],
+[
+"No infection",
+"#10b981"
+]
+],
+"res": "STEROIDS + ERYTHROMYCIN + MONITOR",
+"note": "deliver 34–37 wk · sooner if infection or distress"
+},
+"lines": [
+"Rule: P PROM before thirty-four weeks, with no infection. Give steroids and erythromycin, and monitor. Deliver at thirty-four to thirty-seven weeks, or sooner if there is infection or distress."
+],
+"dim": 0.7
+},
+{
+"img": "calendar",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 5 · Chorioamnionitis"
+},
+"lines": [
+"Next: question five."
+],
+"dim": 0.5
+}
+]

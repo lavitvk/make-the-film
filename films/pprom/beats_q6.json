@@ -1,0 +1,453 @@
+[
+{
+"img": "patient",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 6,
+"topic": "Cord prolapse"
+},
+"lines": [
+"Preterm rupture of membranes. Question six. Cord prolapse."
+],
+"dim": 0.2,
+"case": 6
+},
+{
+"img": "patient",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "33",
+"col": "#ff5d8a",
+"txt": "33 weeks · breech",
+"l": 0
+},
+{
+"ic": "💧",
+"col": "#6366f1",
+"txt": "Membranes ruptured 1 h ago",
+"l": 1
+}
+]
+},
+"lines": [
+"A twenty-seven year old woman is thirty-three weeks pregnant, with a breech baby.",
+"Her membranes ruptured an hour ago."
+],
+"dim": 0
+},
+{
+"img": "ctg_brady",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "♥",
+"col": "#ef4444",
+"txt": "FHR 60 — stays low",
+"l": 0
+},
+{
+"ic": "!",
+"col": "#ef4444",
+"txt": "Cord loop seen in vagina",
+"l": 1
+}
+]
+},
+"lines": [
+"Suddenly, the fetal heart rate drops to sixty, and stays low.",
+"On speculum exam, a loop of umbilical cord is seen in the vagina."
+],
+"dim": 0
+},
+{
+"img": "ctg_brady",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate immediate management?",
+"opts": [
+"Lift the presenting part off the cord and do an emergency caesarean section",
+"Push the cord back into the uterus",
+"Start oxytocin to speed up delivery",
+"Repeat CTG in 30 minutes"
+]
+},
+"lines": [
+"What is the most appropriate immediate management?",
+"A. Lift the presenting part off the cord and do an emergency caesarean section.",
+"B. Push the cord back into the uterus.",
+"C. Start oxytocin to speed up delivery.",
+"D. Repeat C T G in thirty minutes."
+],
+"dim": 0.6
+},
+{
+"img": "ctg_brady",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for the <b>first action</b>",
+"sub": "What is pressing on the cord?"
+},
+"lines": [
+"They are asking for the first action. Look at what is pressing on the cord."
+],
+"dim": 0.35
+},
+{
+"img": "cord",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“breech baby”",
+"Presenting part does not fill the pelvis",
+0
+],
+[
+"“membranes ruptured”",
+"The cord can slip down with the fluid",
+1
+]
+]
+},
+"lines": [
+"Now focus on the clues. breech baby. Presenting part does not fill the pelvis.",
+"membranes ruptured. The cord can slip down with the fluid."
+],
+"dim": 0.3
+},
+{
+"img": "ctg_brady",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“drops to 60/min, stays low”",
+"Severe fetal bradycardia",
+0
+],
+[
+"“loop of cord in the vagina”",
+"Cord prolapse",
+1
+]
+]
+},
+"lines": [
+"drops to sixty per minute, stays low. Severe fetal bradycardia.",
+"loop of cord in the vagina. Cord prolapse."
+],
+"dim": 0.3
+},
+{
+"img": "cord",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "PPROM + malpresentation",
+"sub": "Both are risk factors"
+},
+"lines": [
+"Past history: P PROM + malpresentation. Both are risk factors."
+],
+"dim": 0.3
+},
+{
+"img": "cord",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "How does a prolapsed cord connect to fetal bradycardia?",
+"big": "Compression + <span style=\"color:#fca5a5\">spasm</span>",
+"sub": "oxygen lost within minutes"
+},
+"lines": [
+"How does a prolapsed cord connect to fetal bradycardia?",
+"The cord comes below the baby. The presenting part presses on it, and the cord vessels go into spasm in the cold air. The baby loses oxygen within minutes."
+],
+"dim": 0
+},
+{
+"img": "cord",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The umbilical cord vessels",
+"sub": "Key clue: sudden bradycardia after rupture"
+},
+"lines": [
+"Think of which organ is involved. Here, the umbilical cord vessels are involved. Sudden bradycardia after rupture is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "cord",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Mechanical",
+"sub": "Compression and spasm of the cord cut off fetal blood flow."
+},
+"lines": [
+"The underlying mechanism is mechanical. Compression and spasm of the cord cut off fetal blood flow."
+],
+"dim": 0
+},
+{
+"img": "theatre",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "CORD PROLAPSE",
+"sub": "relieve pressure · deliver fast",
+"acc": true
+},
+"lines": [
+"It leads to the obstetric emergency called cord prolapse.",
+"Relieve the pressure on the cord, and deliver as fast as possible."
+],
+"dim": 0
+},
+{
+"img": "theatre",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Lift the presenting part off the cord and do an emergency caesarean section",
+"Push the cord back into the uterus",
+"Start oxytocin to speed up delivery",
+"Repeat CTG in 30 minutes"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Lift the presenting part off the cord, and emergency caesarean. Which means, keeping the cord free, by hand, knee-chest position, or filling the bladder, until the baby is delivered."
+],
+"dim": 0.6
+},
+{
+"img": "cord",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Push the cord back",
+"why": "More spasm · wastes time",
+"i": 0
+},
+"lines": [
+"Now, the other options. Pushing the cord back into the uterus is wrong. Handling the cord causes more spasm. It also wastes time."
+],
+"dim": 0.5
+},
+{
+"img": "mg_drip",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Start oxytocin",
+"why": "Stronger contractions press the cord harder",
+"i": 1
+},
+"lines": [
+"Starting oxytocin is wrong. Stronger contractions press the cord harder. Vaginal delivery is too slow, unless she is fully dilated."
+],
+"dim": 0.5
+},
+{
+"img": "ctg_brady",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Repeat CTG in 30 min",
+"why": "Baby can die within minutes",
+"i": 2
+},
+"lines": [
+"Repeating the C T G in thirty minutes is wrong. The baby can die, or suffer brain damage, within minutes."
+],
+"dim": 0.5
+},
+{
+"img": "theatre",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Rupture",
+"#6366f1"
+],
+[
+"Sudden bradycardia",
+"#ef4444"
+],
+[
+"Cord in vagina",
+"#f59e0b"
+]
+],
+"res": "LIFT PART · EMERGENCY CS",
+"note": "= cord prolapse · don't handle the cord"
+},
+"lines": [
+"Rule: rupture of membranes, sudden fetal bradycardia, and cord in the vagina, is cord prolapse. Lift the presenting part, don't handle the cord, and do an emergency caesarean."
+],
+"dim": 0.7
+},
+{
+"img": "theatre",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 7 · Pulmonary hypoplasia"
+},
+"lines": [
+"Next: question seven."
+],
+"dim": 0.5
+}
+]

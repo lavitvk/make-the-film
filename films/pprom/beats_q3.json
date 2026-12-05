@@ -1,0 +1,419 @@
+[
+{
+"img": "patient_calm",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 3,
+"topic": "Antibiotic of choice"
+},
+"lines": [
+"Preterm rupture of membranes. Question three. Antibiotic of choice."
+],
+"dim": 0.2,
+"case": 3
+},
+{
+"img": "patient_calm",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "29",
+"col": "#ff5d8a",
+"txt": "29 weeks · PPROM confirmed",
+"l": 0
+},
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "Not in labour · no fever · FHR normal",
+"l": 1
+},
+{
+"ic": "💊",
+"col": "#6366f1",
+"txt": "Antibiotic to delay labour",
+"l": 2
+}
+]
+},
+"lines": [
+"A twenty-six year old woman is twenty-nine weeks pregnant. P PROM was confirmed today.",
+"She is not in labour, and has no fever. The fetal heart rate is normal.",
+"The doctor plans to give an antibiotic, to delay labour and lower infection."
+],
+"dim": 0
+},
+{
+"img": "erythro",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "options",
+"q": "Which antibiotic is recommended?",
+"opts": [
+"Erythromycin",
+"Co-amoxiclav",
+"Ciprofloxacin",
+"Doxycycline"
+]
+},
+"lines": [
+"Which antibiotic is recommended?",
+"A. Erythromycin.",
+"B. Co-amoxiclav.",
+"C. Ciprofloxacin.",
+"D. Doxycycline."
+],
+"dim": 0.6
+},
+{
+"img": "erythro",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for the <b>antibiotic of choice</b>",
+"sub": "Which is safe? Which harms the newborn gut?"
+},
+"lines": [
+"They are asking for the antibiotic of choice. Think about which drug is safe, and which drug harms the newborn gut."
+],
+"dim": 0.35
+},
+{
+"img": "patient_calm",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“29 weeks pregnant”",
+"Preterm baby",
+0
+],
+[
+"“PPROM was confirmed”",
+"Antibiotics are indicated",
+1
+]
+]
+},
+"lines": [
+"Now focus on the clues. twenty-nine weeks pregnant. Preterm baby.",
+"P PROM was confirmed. Antibiotics are indicated."
+],
+"dim": 0.3
+},
+{
+"img": "patient_calm",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“no fever”",
+"Prophylaxis, not treatment",
+0
+],
+[
+"“delay labour, lower infection”",
+"The goal of the antibiotic",
+1
+]
+]
+},
+"lines": [
+"no fever. Prophylaxis, not treatment.",
+"delay labour, lower infection. The goal of the antibiotic."
+],
+"dim": 0.3
+},
+{
+"img": "erythro",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Nothing given",
+"sub": "No allergy"
+},
+"lines": [
+"Past history: Nothing given. No allergy."
+],
+"dim": 0.3
+},
+{
+"img": "ascend",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does an antibiotic connect to delaying labour?",
+"big": "Fewer bacteria → less inflammation",
+"sub": "<span style=\"color:#fff\">more days inside the uterus</span>"
+},
+"lines": [
+"How does an antibiotic connect to delaying labour?",
+"Infection is a major cause of P PROM and labour. Treating hidden bacteria lowers inflammation. This gives the baby more days inside the uterus."
+],
+"dim": 0
+},
+{
+"img": "nec_gut",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The membranes and the baby’s gut",
+"sub": "Key clue: safety for the newborn"
+},
+"lines": [
+"Think of which organ is involved. Here, the membranes and the baby’s gut are involved. Safety for the newborn is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "ascend",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Infectious",
+"sub": "Antibiotics reduce the bacteria that start labour, and infect the baby."
+},
+"lines": [
+"The underlying mechanism is infectious. Antibiotics reduce the bacteria that start labour, and infect the baby."
+],
+"dim": 0
+},
+{
+"img": "erythro",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "ERYTHROMYCIN",
+"sub": "250 mg QID · 10 days or until labour",
+"acc": true
+},
+"lines": [
+"It leads to the use of erythromycin.",
+"Erythromycin, two hundred and fifty milligrams, four times a day, for ten days, or until labour starts."
+],
+"dim": 0
+},
+{
+"img": "erythro",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Erythromycin",
+"Co-amoxiclav",
+"Ciprofloxacin",
+"Doxycycline"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Erythromycin. Which means, a macrolide that prolongs pregnancy, and lowers neonatal infection."
+],
+"dim": 0.6
+},
+{
+"img": "nec_gut",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Co-amoxiclav",
+"why": "↑ necrotising enterocolitis (NEC)",
+"i": 0
+},
+"lines": [
+"Now, the other options. Co-amoxiclav is wrong. It increases the risk of necrotising enterocolitis, N E C, in the newborn."
+],
+"dim": 0.5
+},
+{
+"img": "pills",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Ciprofloxacin",
+"why": "May harm fetal cartilage",
+"i": 1
+},
+"lines": [
+"Ciprofloxacin is wrong. Quinolones may harm fetal cartilage, and are not used in pregnancy."
+],
+"dim": 0.5
+},
+{
+"img": "pills",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Doxycycline",
+"why": "Stains teeth · affects bone growth",
+"i": 2
+},
+"lines": [
+"Doxycycline is wrong. Tetracyclines stain the baby's teeth, and affect bone growth."
+],
+"dim": 0.5
+},
+{
+"img": "erythro",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"PPROM",
+"#6366f1"
+]
+],
+"res": "ERYTHROMYCIN 250 mg QID × 10 days",
+"note": "avoid co-amoxiclav — risk of NEC"
+},
+"lines": [
+"Rule: P PROM, give erythromycin, two fifty milligrams, four times a day, for ten days. Avoid co-amoxiclav, because of the risk of N E C."
+],
+"dim": 0.7
+},
+{
+"img": "erythro",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 4 · Management before 34 weeks"
+},
+"lines": [
+"Next: question four."
+],
+"dim": 0.5
+}
+]

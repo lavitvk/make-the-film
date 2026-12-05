@@ -1,0 +1,479 @@
+[
+{
+"img": "gush",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 1,
+"topic": "Diagnosis"
+},
+"lines": [
+"Preterm rupture of membranes. Question one. Diagnosis."
+],
+"dim": 0.2,
+"case": 1
+},
+{
+"img": "gush",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "31",
+"col": "#ff5d8a",
+"txt": "31 weeks",
+"l": 0
+},
+{
+"ic": "💧",
+"col": "#6366f1",
+"txt": "Sudden gush · stays wet",
+"l": 1
+},
+{
+"ic": "∅",
+"col": "#64748b",
+"txt": "No contractions, no pain",
+"l": 2
+}
+]
+},
+"lines": [
+"A twenty-five year old woman is thirty-one weeks pregnant.",
+"Two hours ago, she felt a sudden gush of clear fluid from the vagina. Since then, her underwear stays wet.",
+"She has no contractions, and no pain."
+],
+"dim": 0
+},
+{
+"img": "spec_tray",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "◎",
+"col": "#6366f1",
+"txt": "Pool of clear fluid",
+"l": 0
+},
+{
+"ic": "pH",
+"col": "#6366f1",
+"txt": "Nitrazine → blue",
+"l": 1
+},
+{
+"ic": "❋",
+"col": "#10b981",
+"txt": "Fern pattern",
+"l": 2
+}
+]
+},
+"lines": [
+"Sterile speculum exam shows a pool of clear fluid in the posterior vagina.",
+"The fluid turns nitrazine paper blue,",
+"and shows a fern pattern under the microscope."
+],
+"dim": 0
+},
+{
+"img": "gush",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most likely diagnosis?",
+"opts": [
+"Preterm prelabour rupture of membranes",
+"Stress urinary incontinence",
+"Bacterial vaginosis",
+"Preterm labour"
+]
+},
+"lines": [
+"What is the most likely diagnosis?",
+"A. Preterm prelabour rupture of membranes.",
+"B. Stress urinary incontinence.",
+"C. Bacterial vaginosis.",
+"D. Preterm labour."
+],
+"dim": 0.6
+},
+{
+"img": "gush",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for a <b>name</b>",
+"sub": "Look at the fluid and the bedside tests"
+},
+"lines": [
+"They are asking for a name. Look at the fluid, and the bedside tests."
+],
+"dim": 0.35
+},
+{
+"img": "gush",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“31 weeks pregnant”",
+"Before 37 weeks: preterm",
+0
+],
+[
+"“sudden gush” · “stays wet”",
+"Continuous leakage",
+1
+],
+[
+"“no contractions”",
+"Not in labour — prelabour",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. thirty-one weeks pregnant. Before thirty-seven weeks: preterm.",
+"sudden gush , stays wet. Continuous leakage.",
+"no contractions. Not in labour — prelabour."
+],
+"dim": 0.3
+},
+{
+"img": "spec_tray",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“pool of clear fluid”",
+"Pooling: the key sign",
+0
+],
+[
+"“nitrazine paper blue”",
+"Alkaline, pH > 6.5, like amniotic fluid",
+1
+],
+[
+"“fern pattern”",
+"Salt crystals from amniotic fluid",
+2
+]
+]
+},
+"lines": [
+"pool of clear fluid. Pooling: the key sign.",
+"nitrazine paper blue. Alkaline, pH more than six point five, like amniotic fluid.",
+"fern pattern. Salt crystals from amniotic fluid."
+],
+"dim": 0.3
+},
+{
+"img": "spec_tray",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Nothing abnormal",
+"sub": "The diagnosis comes from the exam"
+},
+"lines": [
+"Past history: Nothing abnormal. The diagnosis comes from the exam."
+],
+"dim": 0.3
+},
+{
+"img": "fern",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "How does the fern pattern connect to amniotic fluid?",
+"big": "Salts + proteins dry into a <span style=\"color:#6ee7b7\">fern</span>",
+"sub": "Urine and discharge do not fern"
+},
+"lines": [
+"How does the fern pattern connect to amniotic fluid?",
+"Amniotic fluid contains salts and proteins. When it dries on a slide, it makes a fern shape. Urine and vaginal discharge do not do this."
+],
+"dim": 0
+},
+{
+"img": "sac_tear",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The fetal membranes",
+"sub": "Key clue: pooling with positive tests"
+},
+"lines": [
+"Think of which organ is involved. Here, the fetal membranes are involved. Pooling with positive tests is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "sac_tear",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Membrane weakness",
+"sub": "Infection or stretch weakens the membranes, and they break early."
+},
+"lines": [
+"The underlying mechanism is membrane weakness. Infection or stretch weakens the membranes, and they break early."
+],
+"dim": 0
+},
+{
+"img": "sac_tear",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "PPROM",
+"sub": "before 37 weeks · before labour",
+"acc": true
+},
+"lines": [
+"It leads to preterm prelabour rupture of membranes, or P PROM.",
+"The membranes break before thirty-seven weeks, and before labour starts."
+],
+"dim": 0
+},
+{
+"img": "sac_tear",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Preterm prelabour rupture of membranes",
+"Stress urinary incontinence",
+"Bacterial vaginosis",
+"Preterm labour"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Preterm prelabour rupture of membranes. Which means, the bag of waters broke before thirty-seven weeks, without labour."
+],
+"dim": 0.6
+},
+{
+"img": "cough",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Stress urinary incontinence",
+"why": "Leaks with cough · acidic · no fern",
+"i": 0
+},
+"lines": [
+"Now, the other options. Stress urinary incontinence is wrong. Urine leaks with cough or effort. It is acidic, so nitrazine stays yellow, and it does not fern."
+],
+"dim": 0.5
+},
+{
+"img": "gbs_bacteria",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Bacterial vaginosis",
+"why": "Thin grey fishy discharge · no fern",
+"i": 1
+},
+"lines": [
+"Bacterial vaginosis is wrong. It gives a thin, grey, fishy discharge, not a gush of clear fluid, and it does not fern."
+],
+"dim": 0.5
+},
+{
+"img": "patient",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Preterm labour",
+"why": "No contractions · no cervical change",
+"i": 2
+},
+"lines": [
+"Preterm labour is wrong. She has no contractions, and no cervical change. Membrane rupture alone is not labour."
+],
+"dim": 0.5
+},
+{
+"img": "sac_tear",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Gush + pooling",
+"#6366f1"
+],
+[
+"Nitrazine blue",
+"#8b5cf6"
+],
+[
+"Ferning",
+"#10b981"
+]
+],
+"res": "RUPTURED MEMBRANES",
+"note": "< 37 weeks, no labour = PPROM"
+},
+"lines": [
+"Rule: a gush of fluid, pooling on speculum, nitrazine blue, and ferning, means rupture of membranes. Before thirty-seven weeks, with no labour, it is P PROM."
+],
+"dim": 0.7
+},
+{
+"img": "sac_tear",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 2 · First examination"
+},
+"lines": [
+"Next: question two."
+],
+"dim": 0.5
+}
+]

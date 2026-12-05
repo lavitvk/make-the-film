@@ -1,0 +1,449 @@
+[
+{
+"img": "patient_calm",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 7,
+"topic": "Pulmonary hypoplasia"
+},
+"lines": [
+"Preterm rupture of membranes. Question seven. Pulmonary hypoplasia."
+],
+"dim": 0.2,
+"case": 7
+},
+{
+"img": "patient_calm",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "21",
+"col": "#ff5d8a",
+"txt": "21 weeks",
+"l": 0
+},
+{
+"ic": "💧",
+"col": "#6366f1",
+"txt": "Ruptured 1 week ago",
+"l": 1
+}
+]
+},
+"lines": [
+"A twenty-two year old woman is twenty-one weeks pregnant.",
+"Her membranes ruptured one week ago."
+],
+"dim": 0
+},
+{
+"img": "us_long",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "∅",
+"col": "#f59e0b",
+"txt": "Almost no fluid · no infection",
+"l": 0
+},
+{
+"ic": "?",
+"col": "#64748b",
+"txt": "Main risk to the baby?",
+"l": 1
+}
+]
+},
+"lines": [
+"Ultrasound shows almost no amniotic fluid. She has no infection.",
+"She wants to know the main risk to the baby, if the pregnancy continues."
+],
+"dim": 0
+},
+{
+"img": "lungs_small",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most likely complication?",
+"opts": [
+"Pulmonary hypoplasia",
+"Macrosomia",
+"Polyhydramnios",
+"Neural tube defect"
+]
+},
+"lines": [
+"What is the most likely complication?",
+"A. Pulmonary hypoplasia.",
+"B. Macrosomia.",
+"C. Polyhydramnios.",
+"D. Neural tube defect."
+],
+"dim": 0.6
+},
+{
+"img": "lungs_small",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for a <b>fetal complication</b>",
+"sub": "Amount of fluid? Gestation?"
+},
+"lines": [
+"They are asking for a fetal complication. Look at the amount of fluid, and the gestation."
+],
+"dim": 0.35
+},
+{
+"img": "lungs_small",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“21 weeks pregnant”",
+"Very early: lungs still forming",
+0
+],
+[
+"“ruptured 1 week ago”",
+"Long-lasting fluid loss",
+1
+]
+]
+},
+"lines": [
+"Now focus on the clues. twenty-one weeks pregnant. Very early: lungs still forming.",
+"ruptured one week ago. Long-lasting fluid loss."
+],
+"dim": 0.3
+},
+{
+"img": "us_long",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“almost no amniotic fluid”",
+"Severe oligohydramnios",
+0
+],
+[
+"“no infection”",
+"The question is about the fluid",
+1
+]
+]
+},
+"lines": [
+"almost no amniotic fluid. Severe oligohydramnios.",
+"no infection. The question is about the fluid."
+],
+"dim": 0.3
+},
+{
+"img": "sac_tear",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Previable PPROM",
+"sub": "Before 24 weeks"
+},
+"lines": [
+"Past history: Previable P PROM. Before twenty-four weeks."
+],
+"dim": 0.3
+},
+{
+"img": "lungs_open",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "How does low fluid connect to the baby’s lungs?",
+"big": "Breathing fluid <span style=\"color:#8fd3ff\">stretches</span> the lungs",
+"sub": "no fluid → chest pressed → lungs do not grow"
+},
+"lines": [
+"How does low fluid connect to the baby’s lungs?",
+"The baby breathes amniotic fluid in and out. This stretches the lungs, and helps them grow. With no fluid, the chest is pressed, and the lungs do not grow."
+],
+"dim": 0
+},
+{
+"img": "lungs_small",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The fetal lungs and limbs",
+"sub": "Key clue: very early rupture"
+},
+"lines": [
+"Think of which organ is involved. Here, the fetal lungs and limbs are involved. Very early rupture is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "lungs_open",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Compressive",
+"sub": "No fluid means no lung expansion, and a squeezed fetus."
+},
+"lines": [
+"The underlying mechanism is compressive. No fluid means no lung expansion, and a squeezed fetus."
+],
+"dim": 0
+},
+{
+"img": "lungs_small",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "PULMONARY HYPOPLASIA",
+"sub": "+ limb contractures",
+"acc": true
+},
+"lines": [
+"It leads to the complication called pulmonary hypoplasia.",
+"The lungs are too small to support life after birth. Limb deformities, called contractures, can also happen."
+],
+"dim": 0
+},
+{
+"img": "lungs_small",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Pulmonary hypoplasia",
+"Macrosomia",
+"Polyhydramnios",
+"Neural tube defect"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Pulmonary hypoplasia. Which means, underdeveloped lungs, caused by long-lasting low fluid early in pregnancy."
+],
+"dim": 0.6
+},
+{
+"img": "newborn",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Macrosomia",
+"why": "Linked to diabetes · PPROM babies are small",
+"i": 0
+},
+"lines": [
+"Now, the other options. Macrosomia is wrong. It is linked to maternal diabetes, not low fluid. P PROM babies are often small."
+],
+"dim": 0.5
+},
+{
+"img": "sac_tear",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Polyhydramnios",
+"why": "Too much fluid — here it leaks out",
+"i": 1
+},
+"lines": [
+"Polyhydramnios is wrong. It means too much fluid. Here, the fluid is leaking out."
+],
+"dim": 0.5
+},
+{
+"img": "calendar",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Neural tube defect",
+"why": "Forms in the first month",
+"i": 2
+},
+"lines": [
+"Neural tube defect is wrong. It forms in the first month of pregnancy. Membrane rupture at twenty weeks cannot cause it."
+],
+"dim": 0.5
+},
+{
+"img": "lungs_small",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"PPROM < 24 weeks",
+"#6366f1"
+],
+[
+"Severe oligohydramnios",
+"#f59e0b"
+]
+],
+"res": "PULMONARY HYPOPLASIA",
+"note": "+ limb contractures"
+},
+"lines": [
+"Rule: P PROM before twenty-four weeks, with severe oligohydramnios, leads to pulmonary hypoplasia, and limb contractures."
+],
+"dim": 0.7
+},
+{
+"img": "lungs_small",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 8 · Term PROM with GBS"
+},
+"lines": [
+"Next: question eight."
+],
+"dim": 0.5
+}
+]
