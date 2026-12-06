@@ -1,6 +1,6 @@
 [
 {
-"img": "fever_patient",
+"img": "pp_fever",
 "cam": [
 1.0,
 1.08,
@@ -21,7 +21,7 @@
 "case": 10
 },
 {
-"img": "fever_patient",
+"img": "pp_fever",
 "cam": [
 1.08,
 1.0,
@@ -68,7 +68,7 @@
 "dim": 0
 },
 {
-"img": "fever_patient",
+"img": "pp_fever",
 "cam": [
 1.02,
 1.12,
@@ -97,7 +97,7 @@
 "dim": 0.6
 },
 {
-"img": "fever_patient",
+"img": "pp_fever",
 "cam": [
 1.1,
 1.02,
@@ -149,7 +149,7 @@
 "dim": 0.3
 },
 {
-"img": "infected_uterus",
+"img": "endometritis",
 "cam": [
 1.08,
 1.0,
@@ -180,7 +180,7 @@
 "dim": 0.3
 },
 {
-"img": "fever_patient",
+"img": "pp_fever",
 "cam": [
 1.02,
 1.12,
@@ -201,7 +201,7 @@
 "dim": 0.3
 },
 {
-"img": "infected_uterus",
+"img": "endometritis",
 "cam": [
 1.1,
 1.02,
@@ -223,7 +223,7 @@
 "dim": 0
 },
 {
-"img": "infected_uterus",
+"img": "endometritis",
 "cam": [
 1.0,
 1.08,
@@ -244,7 +244,7 @@
 "dim": 0
 },
 {
-"img": "infected_uterus",
+"img": "endometritis",
 "cam": [
 1.08,
 1.0,
@@ -265,7 +265,7 @@
 "dim": 0
 },
 {
-"img": "iv_antibiotics",
+"img": "pp_iv_antibiotics",
 "cam": [
 1.02,
 1.12,
@@ -288,7 +288,7 @@
 "dim": 0
 },
 {
-"img": "iv_antibiotics",
+"img": "pp_iv_antibiotics",
 "cam": [
 1.1,
 1.02,
@@ -315,7 +315,7 @@
 "dim": 0.6
 },
 {
-"img": "fever_patient",
+"img": "pp_fever",
 "cam": [
 1.0,
 1.08,
@@ -357,7 +357,7 @@
 "dim": 0.5
 },
 {
-"img": "discharge",
+"img": "pp_discharge",
 "cam": [
 1.02,
 1.12,
@@ -378,7 +378,7 @@
 "dim": 0.5
 },
 {
-"img": "iv_antibiotics",
+"img": "pp_iv_antibiotics",
 "cam": [
 1.1,
 1.02,
@@ -408,7 +408,7 @@
 "dim": 0.7
 },
 {
-"img": "iv_antibiotics",
+"img": "pp_iv_antibiotics",
 "cam": [
 1.0,
 1.08,

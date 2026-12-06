@@ -160,6 +160,8 @@ function render(t){
 }
 window.render=render;
 window.ready=Promise.all([fetch('timeline_q'+QN+'.json').then(r=>r.json()),fetch('beats_q'+QN+'.json').then(r=>r.json())]).then(([tl,b])=>{TL=tl;B=b;window.TOTAL=tl.total;
+  // consecutive beats on the same picture: alternate a twin element so the crossfade never fades one image over itself
+  for(let k=1;k<b.length;k++){const p=b[k-1].img2||b[k-1].img; if(!b[k].img2&&b[k].img.replace(/~$/,'')===p.replace(/~$/,'')) b[k].img=p.endsWith('~')?p.slice(0,-1):p+'~';}
   const names=[...new Set(b.flatMap(x=>[x.img,x.img2].filter(Boolean)))], bgd=document.getElementById('bg');
-  return Promise.all(names.map(n=>new Promise(r=>{const i=new Image();i.onload=()=>i.decode().then(r,r);i.onerror=r;i.src='jpg/'+n+'.jpg';IMGS[n]=i;bgd.appendChild(i);})));});
+  return Promise.all(names.map(n=>new Promise(r=>{const i=new Image();i.onload=()=>i.decode().then(r,r);i.onerror=r;i.src='jpg/'+n.replace(/~$/,'')+'.jpg';IMGS[n]=i;bgd.appendChild(i);})));});
 </script></body></html>

@@ -20,3 +20,8 @@
 20 https://d8j0ntlcm91z4.cloudfront.net/user_2zfyZMDtB113So428xbF8QeEdyy/hf_20261206_195753_57fd7309-4f4b-46b4-8bbd-2cea42b37e91.png
 21 https://d8j0ntlcm91z4.cloudfront.net/user_2zfyZMDtB113So428xbF8QeEdyy/hf_20261206_195752_c621d2cb-8077-4066-b460-151f74dac399.png
 22 https://d8j0ntlcm91z4.cloudfront.net/user_2zfyZMDtB113So428xbF8QeEdyy/hf_20261206_195752_d17ae12c-c348-4c80-863f-73e9bc2ef96f.png
+pp_fever https://d8j0ntlcm91z4.cloudfront.net/user_2zfyZMDtB113So428xbF8QeEdyy/hf_20261206_204240_27e0c0c8-6dcd-4aa0-99f2-d1ae17310c21.png
+endometritis https://d8j0ntlcm91z4.cloudfront.net/user_2zfyZMDtB113So428xbF8QeEdyy/hf_20261206_204240_23c6c1b3-92a8-424a-8283-ef898c6a8758.png
+pp_iv_antibiotics https://d8j0ntlcm91z4.cloudfront.net/user_2zfyZMDtB113So428xbF8QeEdyy/hf_20261206_204241_99f806ac-a340-4404-9cdc-57a8f8f4e636.png
+pp_discharge https://d8j0ntlcm91z4.cloudfront.net/user_2zfyZMDtB113So428xbF8QeEdyy/hf_20261206_204240_89481938-a224-4af8-8d47-c2acad1ffce6.png
+pp_injection https://d8j0ntlcm91z4.cloudfront.net/user_2zfyZMDtB113So428xbF8QeEdyy/hf_20261206_204241_d51927f8-9006-4098-9284-b668edb54853.png
