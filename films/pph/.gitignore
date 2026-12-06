@@ -4,3 +4,4 @@ voice/
 work/
 *.mp4
 *.log
+__pycache__/
