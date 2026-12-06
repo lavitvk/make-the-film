@@ -1,0 +1,479 @@
+[
+{
+"img": "big_baby",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 1,
+"topic": "Uterine atony"
+},
+"lines": [
+"Postpartum haemorrhage. Question one. Uterine atony."
+],
+"dim": 0.2,
+"case": 1
+},
+{
+"img": "big_baby",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "P4",
+"col": "#ff5d8a",
+"txt": "Para 4 · 4.3 kg baby",
+"l": 0
+},
+{
+"ic": "⏱",
+"col": "#f59e0b",
+"txt": "22 h labour · oxytocin",
+"l": 1
+},
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "Placenta complete",
+"l": 2
+}
+]
+},
+"lines": [
+"A thirty-two year old woman, para four, delivered a four point three kilogram baby vaginally, twenty minutes ago.",
+"Labour lasted twenty-two hours, and needed oxytocin augmentation.",
+"The placenta was delivered complete."
+],
+"dim": 0
+},
+{
+"img": "delivery_bleed",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "🩸",
+"col": "#ef4444",
+"txt": "Bleeding ≈ 900 mL",
+"l": 0
+},
+{
+"ic": "♥",
+"col": "#ef4444",
+"txt": "Pulse 118 · BP 96/60",
+"l": 1
+},
+{
+"ic": "!",
+"col": "#f59e0b",
+"txt": "Soft, boggy, above umbilicus",
+"l": 2
+}
+]
+},
+"lines": [
+"She now has heavy vaginal bleeding, about nine hundred millilitres.",
+"Her pulse is one hundred and eighteen, and blood pressure is ninety-six over sixty.",
+"The uterus is soft, boggy, and felt above the umbilicus."
+],
+"dim": 0
+},
+{
+"img": "delivery_bleed",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most likely cause of the bleeding?",
+"opts": [
+"Uterine atony",
+"Genital tract laceration",
+"Retained placental tissue",
+"Coagulopathy"
+]
+},
+"lines": [
+"What is the most likely cause of the bleeding?",
+"A. Uterine atony.",
+"B. Genital tract laceration.",
+"C. Retained placental tissue.",
+"D. Coagulopathy."
+],
+"dim": 0.6
+},
+{
+"img": "delivery_bleed",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for a <b>cause</b>",
+"sub": "Look at how the uterus feels"
+},
+"lines": [
+"They are asking for a cause. Look at how the uterus feels."
+],
+"dim": 0.35
+},
+{
+"img": "big_baby",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“para 4”",
+"Grand multiparity: tired, stretched muscle",
+0
+],
+[
+"“4.3 kg baby”",
+"Macrosomia: overdistended uterus",
+1
+],
+[
+"“22 hours … oxytocin”",
+"Prolonged labour: exhausted muscle",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. para four. Grand multiparity: tired, stretched muscle.",
+"four point three kilograms baby. Macrosomia: overdistended uterus.",
+"twenty-two hours , oxytocin. Prolonged labour: exhausted muscle."
+],
+"dim": 0.3
+},
+{
+"img": "placenta_dish",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“placenta complete”",
+"Against retained tissue",
+0
+],
+[
+"“soft, boggy, above umbilicus”",
+"The uterus is not contracting",
+1
+],
+[
+"“900 mL” · “pulse 118”",
+"PPH with early shock",
+2
+]
+]
+},
+"lines": [
+"placenta complete. Against retained tissue.",
+"soft, boggy, above umbilicus. The uterus is not contracting.",
+"nine hundred millilitres , pulse one hundred and eighteen. P P H with early shock."
+],
+"dim": 0.3
+},
+{
+"img": "big_baby",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Multiparity · big baby · long labour",
+"sub": "All are risk factors for atony"
+},
+"lines": [
+"Past history: Multiparity , big baby , long labour. All are risk factors for atony."
+],
+"dim": 0.3
+},
+{
+"img": "ligatures",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "How does a soft uterus connect to bleeding?",
+"big": "Muscle fibres are <span style=\"color:#ff8fab\">living ligatures</span>",
+"sub": "no contraction → open vessels keep bleeding"
+},
+"lines": [
+"How does a soft uterus connect to bleeding?",
+"After the placenta separates, the spiral arteries in the placental bed stay open. The uterine muscle fibres contract around them and close them. These are the living ligatures. If the muscle does not contract, the vessels keep bleeding."
+],
+"dim": 0
+},
+{
+"img": "boggy",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The uterus, its muscle the myometrium",
+"sub": "Key clue: a boggy uterus"
+},
+"lines": [
+"Think of which organ is involved. Here, the uterus, its muscle the myometrium is involved. A boggy uterus is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "ligatures",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Failure of contraction",
+"sub": "An overstretched or exhausted myometrium cannot squeeze the placental bed vessels shut."
+},
+"lines": [
+"The underlying mechanism is failure of contraction. An overstretched or exhausted myometrium cannot squeeze the placental bed vessels shut."
+],
+"dim": 0
+},
+{
+"img": "four_ts",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "UTERINE ATONY",
+"sub": "commonest cause · 70–80% · the 4 Ts: Tone, Trauma, Tissue, Thrombin",
+"acc": true
+},
+"lines": [
+"It leads to uterine atony.",
+"It is the commonest cause of primary P P H, about seventy to eighty percent of cases. Remember the four Ts: Tone, Trauma, Tissue, Thrombin."
+],
+"dim": 0
+},
+{
+"img": "boggy",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Uterine atony",
+"Genital tract laceration",
+"Retained placental tissue",
+"Coagulopathy"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Uterine atony. Which means, the uterus fails to contract after delivery."
+],
+"dim": 0.6
+},
+{
+"img": "firm_uterus",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Genital tract laceration",
+"why": "Uterus firm · bleeding continues",
+"i": 0
+},
+"lines": [
+"Now, the other options. Genital tract laceration is wrong. With trauma, the uterus is firm and well contracted, but bleeding continues."
+],
+"dim": 0.5
+},
+{
+"img": "placenta_dish",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Retained placental tissue",
+"why": "Placenta delivered complete",
+"i": 1
+},
+"lines": [
+"Retained placental tissue is wrong. The placenta was delivered complete."
+],
+"dim": 0.5
+},
+{
+"img": "oozing",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Coagulopathy",
+"why": "No abruption, fetal death, or oozing",
+"i": 2
+},
+"lines": [
+"Coagulopathy is wrong. There is no abruption, pre-eclampsia, fetal death, or blood thinners, and no oozing from puncture sites."
+],
+"dim": 0.5
+},
+{
+"img": "four_ts",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"PPH ≥ 500 mL vaginal",
+"#ef4444"
+],
+[
+"≥ 1000 mL caesarean",
+"#f59e0b"
+],
+[
+"Soft boggy uterus",
+"#8b5cf6"
+]
+],
+"res": "UTERINE ATONY",
+"note": "commonest cause · Tone"
+},
+"lines": [
+"Rule: P P H is at least five hundred millilitres after vaginal birth, or one thousand after caesarean. With a soft, boggy uterus, it is uterine atony, the commonest cause."
+],
+"dim": 0.7
+},
+{
+"img": "four_ts",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 2 · First step in atonic PPH"
+},
+"lines": [
+"Next: question two."
+],
+"dim": 0.5
+}
+]

@@ -1,0 +1,281 @@
+{
+ "names": [
+  "delivery_bleed",
+  "big_baby",
+  "boggy",
+  "ligatures",
+  "massage",
+  "oxytocin",
+  "team",
+  "bp_patient",
+  "vessel_squeeze",
+  "inhaler",
+  "clot_mesh",
+  "txa_vial",
+  "balloon",
+  "forceps",
+  "firm_uterus",
+  "repair",
+  "placenta_dish",
+  "retained",
+  "dic_vessels",
+  "oozing",
+  "blood_products",
+  "cord_traction",
+  "collapse",
+  "inversion",
+  "four_ts"
+ ],
+ "requests": [
+  {
+   "index": 0,
+   "params": {
+    "model": "gpt_image_2_6",
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "16:9",
+    "prompt": "Clean modern 2D medical explainer illustration, flat vector style with soft gradients and gentle shading, warm palette of rose pink, coral, cream and deep navy, crisp outlines, premium educational animation look, textbook clarity. A tired, pale young mother lying in a hospital delivery bed under a cream blanket just after childbirth, a concerned midwife in navy scrubs at her side checking her pulse, a monitor glowing nearby, a sense of urgency, tasteful and non-graphic, a small red-tinted absorbent pad hint at the bedside. Leave the left third of the frame calm and empty for captions. No text, no letters, no numbers, no labels, no watermark."
+   }
+  },
+  {
+   "index": 1,
+   "params": {
+    "model": "gpt_image_2_6",
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "16:9",
+    "prompt": "Clean modern 2D medical explainer illustration, flat vector style with soft gradients and gentle shading, warm palette of rose pink, coral, cream and deep navy, crisp outlines, premium educational animation look, textbook clarity. A large chubby healthy newborn baby wrapped in a cream blanket lying on a hospital baby weighing scale, a midwife's hands beside it, soft warm delivery-room light. Leave the left third of the frame calm and empty for captions. No text, no letters, no numbers, no labels, no watermark."
+   }
+  },
+  {
+   "index": 2,
+   "params": {
+    "model": "gpt_image_2_6",
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "16:9",
+    "prompt": "Clean modern 2D medical explainer illustration, flat vector style with soft gradients and gentle shading, warm palette of rose pink, coral, cream and deep navy, crisp outlines, premium educational animation look, textbook clarity. Anatomical diagram of a woman's abdomen outline after childbirth, showing a large, soft, floppy, enlarged uterus rising above the navel, drawn with relaxed wavy muscle fibres and a soft pinkish puffy look, on a deep navy background. Leave the left third of the frame calm and empty for captions. No text, no letters, no numbers, no labels, no watermark."
+   }
+  },
+  {
+   "index": 3,
+   "params": {
+    "model": "gpt_image_2_6",
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "16:9",
+    "prompt": "Clean modern 2D medical explainer illustration, flat vector style with soft gradients and gentle shading, warm palette of rose pink, coral, cream and deep navy, crisp outlines, premium educational animation look, textbook clarity. Medical diagram, close-up cross-section of uterine muscle wall: interlacing pink muscle fibres wrapped in a figure-of-eight pattern around small red spiral blood vessels, the fibres squeezing the vessels shut like natural tourniquets, on deep navy background. Leave the left third of the frame calm and empty for captions. No text, no letters, no numbers, no labels, no watermark."
+   }
+  },
+  {
+   "index": 4,
+   "params": {
+    "model": "gpt_image_2_6",
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "16:9",
+    "prompt": "Clean modern 2D medical explainer illustration, flat vector style with soft gradients and gentle shading, warm palette of rose pink, coral, cream and deep navy, crisp outlines, premium educational animation look, textbook clarity. A doctor's two gloved hands placed on a postpartum woman's lower abdomen over a blanket, gently rubbing the top of the uterus in a circular motion, motion lines showing massage, an outline of the uterus shown faintly beneath, calm clinical scene. Leave the left third of the frame calm and empty for captions. No text, no letters, no numbers, no labels, no watermark."
+   }
+  },
+  {
+   "index": 5,
+   "params": {
+    "model": "gpt_image_2_6",
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "16:9",
+    "prompt": "Clean modern 2D medical explainer illustration, flat vector style with soft gradients and gentle shading, warm palette of rose pink, coral, cream and deep navy, crisp outlines, premium educational animation look, textbook clarity. An IV infusion bag with clear fluid hanging on a drip stand, a tube running to a cannula in a woman's forearm, a small medicine vial and syringe on a tray beside it, hospital setting. Leave the left third of the frame calm and empty for captions. No text, no letters, no numbers, no labels, no watermark."
+   }
+  },
+  {
+   "index": 6,
+   "params": {
+    "model": "gpt_image_2_6",
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "16:9",
+    "prompt": "Clean modern 2D medical explainer illustration, flat vector style with soft gradients and gentle shading, warm palette of rose pink, coral, cream and deep navy, crisp outlines, premium educational animation look, textbook clarity. An obstetric emergency team of three clinicians in navy and teal scrubs rushing to a delivery bed, one placing an IV line in the patient's arm, one holding a phone calling for help, red emergency light glow, organised urgency. Leave the left third of the frame calm and empty for captions. No text, no letters, no numbers, no labels, no watermark."
+   }
+  },
+  {
+   "index": 7,
+   "params": {
+    "model": "gpt_image_2_6",
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "16:9",
+    "prompt": "Clean modern 2D medical explainer illustration, flat vector style with soft gradients and gentle shading, warm palette of rose pink, coral, cream and deep navy, crisp outlines, premium educational animation look, textbook clarity. A postpartum woman in a hospital bed with a blood pressure cuff on her arm, a monitor beside her glowing with a red alert symbol, a worried expression, a faint visual of a throbbing head, clinical setting. Leave the left third of the frame calm and empty for captions. No text, no letters, no numbers, no labels, no watermark."
+   }
+  },
+  {
+   "index": 8,
+   "params": {
+    "model": "gpt_image_2_6",
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "16:9",
+    "prompt": "Clean modern 2D medical explainer illustration, flat vector style with soft gradients and gentle shading, warm palette of rose pink, coral, cream and deep navy, crisp outlines, premium educational animation look, textbook clarity. Medical diagram of a blood vessel being tightly squeezed narrow by surrounding smooth muscle, red pressure arrows, beside a stylised brain and heart outline glowing with warning red, deep navy background. Leave the left third of the frame calm and empty for captions. No text, no letters, no numbers, no labels, no watermark."
+   }
+  },
+  {
+   "index": 9,
+   "params": {
+    "model": "gpt_image_2_6",
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "16:9",
+    "prompt": "Clean modern 2D medical explainer illustration, flat vector style with soft gradients and gentle shading, warm palette of rose pink, coral, cream and deep navy, crisp outlines, premium educational animation look, textbook clarity. A blue asthma inhaler beside an illustration of human lungs with narrowed, tightened airways (bronchospasm), red constriction marks, deep navy background. Leave the left third of the frame calm and empty for captions. No text, no letters, no numbers, no labels, no watermark."
+   }
+  },
+  {
+   "index": 10,
+   "params": {
+    "model": "gpt_image_2_6",
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "16:9",
+    "prompt": "Clean modern 2D medical explainer illustration, flat vector style with soft gradients and gentle shading, warm palette of rose pink, coral, cream and deep navy, crisp outlines, premium educational animation look, textbook clarity. Microscopic illustration of a blood clot: a mesh of cream fibrin strands trapping round red blood cells and small platelets, with a few glowing protective shield particles keeping the mesh intact, deep navy background. Leave the left third of the frame calm and empty for captions. No text, no letters, no numbers, no labels, no watermark."
+   }
+  },
+  {
+   "index": 11,
+   "params": {
+    "model": "gpt_image_2_6",
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "16:9",
+    "prompt": "Clean modern 2D medical explainer illustration, flat vector style with soft gradients and gentle shading, warm palette of rose pink, coral, cream and deep navy, crisp outlines, premium educational animation look, textbook clarity. A glass medicine ampoule and a syringe on a hospital tray next to an IV line, a small clock beside it suggesting urgency of timing, clean clinical style. Leave the left third of the frame calm and empty for captions. No text, no letters, no numbers, no labels, no watermark."
+   }
+  },
+  {
+   "index": 12,
+   "params": {
+    "model": "gpt_image_2_6",
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "16:9",
+    "prompt": "Clean modern 2D medical explainer illustration, flat vector style with soft gradients and gentle shading, warm palette of rose pink, coral, cream and deep navy, crisp outlines, premium educational animation look, textbook clarity. Medical cross-section diagram of a uterus with an inflatable silicone balloon catheter inside the cavity, the balloon filled with clear saline pressing outward evenly against the uterine walls, a tube leading down out of the cervix, deep navy background. Leave the left third of the frame calm and empty for captions. No text, no letters, no numbers, no labels, no watermark."
+   }
+  },
+  {
+   "index": 13,
+   "params": {
+    "model": "gpt_image_2_6",
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "16:9",
+    "prompt": "Clean modern 2D medical explainer illustration, flat vector style with soft gradients and gentle shading, warm palette of rose pink, coral, cream and deep navy, crisp outlines, premium educational animation look, textbook clarity. Obstetric forceps and sterile surgical instruments laid out neatly on a blue draped tray in a delivery room, a bright examination lamp above. Leave the left third of the frame calm and empty for captions. No text, no letters, no numbers, no labels, no watermark."
+   }
+  },
+  {
+   "index": 14,
+   "params": {
+    "model": "gpt_image_2_6",
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "16:9",
+    "prompt": "Clean modern 2D medical explainer illustration, flat vector style with soft gradients and gentle shading, warm palette of rose pink, coral, cream and deep navy, crisp outlines, premium educational animation look, textbook clarity. Anatomical diagram of a woman's abdomen outline after childbirth showing a small, firm, well-contracted, compact rounded uterus at the level of the navel, tight muscle fibres, a green check-like glow of firmness, deep navy background. Leave the left third of the frame calm and empty for captions. No text, no letters, no numbers, no labels, no watermark."
+   }
+  },
+  {
+   "index": 15,
+   "params": {
+    "model": "gpt_image_2_6",
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "16:9",
+    "prompt": "Clean modern 2D medical explainer illustration, flat vector style with soft gradients and gentle shading, warm palette of rose pink, coral, cream and deep navy, crisp outlines, premium educational animation look, textbook clarity. A clinician in scrubs and gloves seated on a stool at the foot of a delivery bed under a bright examination lamp, a sterile suture kit with needle holder and stitches on a tray, the patient covered by a drape, calm focused scene, non-graphic. Leave the left third of the frame calm and empty for captions. No text, no letters, no numbers, no labels, no watermark."
+   }
+  },
+  {
+   "index": 16,
+   "params": {
+    "model": "gpt_image_2_6",
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "16:9",
+    "prompt": "Clean modern 2D medical explainer illustration, flat vector style with soft gradients and gentle shading, warm palette of rose pink, coral, cream and deep navy, crisp outlines, premium educational animation look, textbook clarity. A clinician's gloved hands inspecting a delivered placenta laid in a steel kidney dish, the maternal surface shown as rounded lobes, with one lobe clearly missing leaving a gap, stylised and clean, non-graphic. Leave the left third of the frame calm and empty for captions. No text, no letters, no numbers, no labels, no watermark."
+   }
+  },
+  {
+   "index": 17,
+   "params": {
+    "model": "gpt_image_2_6",
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "16:9",
+    "prompt": "Clean modern 2D medical explainer illustration, flat vector style with soft gradients and gentle shading, warm palette of rose pink, coral, cream and deep navy, crisp outlines, premium educational animation look, textbook clarity. Medical cross-section diagram of a postpartum uterus with a small dark-red fragment of retained placental tissue stuck to the inner wall, small vessels beneath it, deep navy background. Leave the left third of the frame calm and empty for captions. No text, no letters, no numbers, no labels, no watermark."
+   }
+  },
+  {
+   "index": 18,
+   "params": {
+    "model": "gpt_image_2_6",
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "16:9",
+    "prompt": "Clean modern 2D medical explainer illustration, flat vector style with soft gradients and gentle shading, warm palette of rose pink, coral, cream and deep navy, crisp outlines, premium educational animation look, textbook clarity. Medical illustration of a blood vessel interior filled with many tiny scattered micro clots, with very few remaining platelets and thin fibrin strands, and red blood seeping out of the vessel wall, deep navy background. Leave the left third of the frame calm and empty for captions. No text, no letters, no numbers, no labels, no watermark."
+   }
+  },
+  {
+   "index": 19,
+   "params": {
+    "model": "gpt_image_2_6",
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "16:9",
+    "prompt": "Clean modern 2D medical explainer illustration, flat vector style with soft gradients and gentle shading, warm palette of rose pink, coral, cream and deep navy, crisp outlines, premium educational animation look, textbook clarity. Close-up of a woman's forearm with an IV cannula taped in place, with a small amount of blood oozing around the insertion site and bruising, a gauze pad nearby, clinical and non-graphic. Leave the left third of the frame calm and empty for captions. No text, no letters, no numbers, no labels, no watermark."
+   }
+  },
+  {
+   "index": 20,
+   "params": {
+    "model": "gpt_image_2_6",
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "16:9",
+    "prompt": "Clean modern 2D medical explainer illustration, flat vector style with soft gradients and gentle shading, warm palette of rose pink, coral, cream and deep navy, crisp outlines, premium educational animation look, textbook clarity. Hospital blood transfusion bags hanging on a stand: a yellow plasma bag, a pale yellow small cryoprecipitate bag and an amber platelet bag, connected to IV tubing, clean clinical style. Leave the left third of the frame calm and empty for captions. No text, no letters, no numbers, no labels, no watermark."
+   }
+  },
+  {
+   "index": 21,
+   "params": {
+    "model": "gpt_image_2_6",
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "16:9",
+    "prompt": "Clean modern 2D medical explainer illustration, flat vector style with soft gradients and gentle shading, warm palette of rose pink, coral, cream and deep navy, crisp outlines, premium educational animation look, textbook clarity. A midwife's gloved hands holding a clamped umbilical cord, pulling with a strong arrow showing traction, at the foot of a delivery bed with a drape, a warning red glow, non-graphic. Leave the left third of the frame calm and empty for captions. No text, no letters, no numbers, no labels, no watermark."
+   }
+  },
+  {
+   "index": 22,
+   "params": {
+    "model": "gpt_image_2_6",
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "16:9",
+    "prompt": "Clean modern 2D medical explainer illustration, flat vector style with soft gradients and gentle shading, warm palette of rose pink, coral, cream and deep navy, crisp outlines, premium educational animation look, textbook clarity. A young mother suddenly fainting and collapsing back in a hospital delivery bed, very pale face, eyes closed, a monitor showing an alarm, a nurse rushing in, dramatic but non-graphic. Leave the left third of the frame calm and empty for captions. No text, no letters, no numbers, no labels, no watermark."
+   }
+  },
+  {
+   "index": 23,
+   "params": {
+    "model": "gpt_image_2_6",
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "16:9",
+    "prompt": "Clean modern 2D medical explainer illustration, flat vector style with soft gradients and gentle shading, warm palette of rose pink, coral, cream and deep navy, crisp outlines, premium educational animation look, textbook clarity. Simplified medical diagram, side view of the female pelvis outline showing the uterus turned inside out, its top pulled down through the cervix into the vagina, with arrows showing it should be pushed back up, deep navy background, schematic and non-graphic. Leave the left third of the frame calm and empty for captions. No text, no letters, no numbers, no labels, no watermark."
+   }
+  },
+  {
+   "index": 24,
+   "params": {
+    "model": "gpt_image_2_6",
+    "quality": "medium",
+    "resolution": "2k",
+    "aspect_ratio": "16:9",
+    "prompt": "Clean modern 2D medical explainer illustration, flat vector style with soft gradients and gentle shading, warm palette of rose pink, coral, cream and deep navy, crisp outlines, premium educational animation look, textbook clarity. Four large round icons arranged in a row on deep navy background: a contracting muscle, a torn thread with a suture needle, a placenta piece, and a blood drop with clotting strands, bold and clear educational icon style. Leave the left third of the frame calm and empty for captions. No text, no letters, no numbers, no labels, no watermark."
+   }
+  }
+ ]
+}

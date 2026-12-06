@@ -1,0 +1,449 @@
+[
+{
+"img": "bp_patient",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 3,
+"topic": "Drug to avoid"
+},
+"lines": [
+"Postpartum haemorrhage. Question three. Drug to avoid."
+],
+"dim": 0.2,
+"case": 3
+},
+{
+"img": "bp_patient",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "⚠",
+"col": "#ef4444",
+"txt": "Severe pre-eclampsia",
+"l": 0
+},
+{
+"ic": "BP",
+"col": "#ef4444",
+"txt": "BP 164/112",
+"l": 1
+},
+{
+"ic": "🩸",
+"col": "#f59e0b",
+"txt": "Boggy despite oxytocin",
+"l": 2
+}
+]
+},
+"lines": [
+"A thirty year old woman with severe pre-eclampsia delivered vaginally thirty minutes ago.",
+"Her blood pressure is one sixty-four over one hundred and twelve.",
+"She is bleeding heavily. The uterus is soft and boggy, despite massage and an oxytocin infusion."
+],
+"dim": 0
+},
+{
+"img": "injection",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "💉",
+"col": "#6366f1",
+"txt": "Second uterotonic needed",
+"l": 0
+}
+]
+},
+"lines": [
+"The doctor wants to give a second uterotonic."
+],
+"dim": 0
+},
+{
+"img": "bp_patient",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Which drug should be avoided?",
+"opts": [
+"Ergometrine",
+"Carboprost",
+"Misoprostol",
+"Tranexamic acid"
+]
+},
+"lines": [
+"Which drug should be avoided?",
+"A. Ergometrine.",
+"B. Carboprost.",
+"C. Misoprostol.",
+"D. Tranexamic acid."
+],
+"dim": 0.6
+},
+{
+"img": "bp_patient",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for a drug to <b>avoid</b>",
+"sub": "Look at her blood pressure"
+},
+"lines": [
+"They are asking for a drug to avoid. Look at her blood pressure."
+],
+"dim": 0.35
+},
+{
+"img": "bp_patient",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“severe pre-eclampsia”",
+"High risk of stroke and seizures",
+0
+],
+[
+"“164/112”",
+"Severe hypertension now",
+1
+]
+]
+},
+"lines": [
+"Now focus on the clues. severe pre-eclampsia. High risk of stroke and seizures.",
+"one hundred and sixty-four over one hundred and twelve. Severe hypertension now."
+],
+"dim": 0.3
+},
+{
+"img": "boggy",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“boggy despite oxytocin”",
+"Atony not responding to first line",
+0
+],
+[
+"“second uterotonic”",
+"Choosing the next drug",
+1
+]
+]
+},
+"lines": [
+"boggy despite oxytocin. Atony not responding to first line.",
+"second uterotonic. Choosing the next drug."
+],
+"dim": 0.3
+},
+{
+"img": "bp_patient",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Pre-eclampsia",
+"sub": "The key contraindication"
+},
+"lines": [
+"Past history: Pre-eclampsia. The key contraindication."
+],
+"dim": 0.3
+},
+{
+"img": "vessel_squeeze",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "How does ergometrine connect to blood pressure?",
+"big": "Ergometrine <span style=\"color:#ff8fab\">squeezes vessels</span>",
+"sub": "↑ BP → stroke · eclampsia · heart attack"
+},
+"lines": [
+"How does ergometrine connect to blood pressure?",
+"Ergometrine is an ergot alkaloid. It contracts smooth muscle, including the blood vessels. This vasoconstriction raises blood pressure sharply, and can cause stroke, eclampsia, or a heart attack."
+],
+"dim": 0
+},
+{
+"img": "vessel_squeeze",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The uterus, and the blood vessels of the brain and heart",
+"sub": "Key clue: hypertension"
+},
+"lines": [
+"Think of which organ is involved. Here, the uterus, and the blood vessels of the brain and heart are involved. Hypertension is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "vessel_squeeze",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Vasoconstriction",
+"sub": "Alpha-adrenergic and serotonergic stimulation of vascular smooth muscle."
+},
+"lines": [
+"The underlying mechanism is vasoconstriction. Alpha-adrenergic and serotonergic stimulation of vascular smooth muscle."
+],
+"dim": 0
+},
+{
+"img": "vessel_squeeze",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "NO ERGOMETRINE",
+"sub": "use carboprost or misoprostol instead",
+"acc": true
+},
+"lines": [
+"It leads to the contraindication of ergometrine in hypertension and pre-eclampsia.",
+"In this situation, go to carboprost or misoprostol instead."
+],
+"dim": 0
+},
+{
+"img": "vessel_squeeze",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Ergometrine",
+"Carboprost",
+"Misoprostol",
+"Tranexamic acid"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Ergometrine. Which means, the ergot uterotonic, which must not be given with high blood pressure."
+],
+"dim": 0.6
+},
+{
+"img": "inhaler",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Carboprost",
+"why": "Safe in hypertension · avoid in asthma",
+"i": 0
+},
+"lines": [
+"Now, the other options. Carboprost is wrong. It is safe in hypertension. Its contraindication is asthma, because it causes bronchospasm."
+],
+"dim": 0.5
+},
+{
+"img": "pills",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Misoprostol",
+"why": "Safe here · fever, shivering",
+"i": 1
+},
+"lines": [
+"Misoprostol is wrong. It is safe here. Its side effects are fever and shivering."
+],
+"dim": 0.5
+},
+{
+"img": "clot_mesh",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Tranexamic acid",
+"why": "Not a uterotonic · no effect on BP",
+"i": 2
+},
+"lines": [
+"Tranexamic acid is wrong. It is not a uterotonic, and has no effect on blood pressure. It should be given in P P H."
+],
+"dim": 0.5
+},
+{
+"img": "vessel_squeeze",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Hypertension",
+"#ef4444"
+],
+[
+"Pre-eclampsia",
+"#f59e0b"
+]
+],
+"res": "AVOID ERGOMETRINE",
+"note": "asthma → avoid carboprost"
+},
+"lines": [
+"Rule: hypertension or pre-eclampsia, avoid ergometrine. Asthma, avoid carboprost."
+],
+"dim": 0.7
+},
+{
+"img": "vessel_squeeze",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 4 · Tranexamic acid"
+},
+"lines": [
+"Next: question four."
+],
+"dim": 0.5
+}
+]

@@ -1,0 +1,430 @@
+[
+{
+"img": "fever_patient",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 10,
+"topic": "Secondary PPH"
+},
+"lines": [
+"Postpartum haemorrhage. Question ten. Secondary P P H."
+],
+"dim": 0.2,
+"case": 10
+},
+{
+"img": "fever_patient",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "D8",
+"col": "#ff5d8a",
+"txt": "Day 8 after birth",
+"l": 0
+},
+{
+"ic": "🌡",
+"col": "#ef4444",
+"txt": "Fresh bleeding · 38.5 °C",
+"l": 1
+},
+{
+"ic": "!",
+"col": "#f59e0b",
+"txt": "Tender, bulky uterus · foul lochia",
+"l": 2
+},
+{
+"ic": "♥",
+"col": "#6366f1",
+"txt": "Pulse 104 · BP normal",
+"l": 3
+}
+]
+},
+"lines": [
+"A twenty-five year old woman delivered vaginally eight days ago.",
+"She now has heavy fresh vaginal bleeding with clots. Her temperature is thirty-eight point five.",
+"The uterus is tender, and larger than expected for day eight. The lochia smells bad.",
+"Her pulse is one hundred and four, and blood pressure is normal."
+],
+"dim": 0
+},
+{
+"img": "fever_patient",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate initial management?",
+"opts": [
+"IV broad-spectrum antibiotics and pelvic ultrasound",
+"Reassure: heavy lochia is normal",
+"Emergency hysterectomy",
+"Oral iron and discharge"
+]
+},
+"lines": [
+"What is the most appropriate initial management?",
+"A. I V broad-spectrum antibiotics and pelvic ultrasound.",
+"B. Reassure: heavy lochia is normal.",
+"C. Emergency hysterectomy.",
+"D. Oral iron and discharge."
+],
+"dim": 0.6
+},
+{
+"img": "fever_patient",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for a <b>plan</b>",
+"sub": "Time since birth? Signs of infection?"
+},
+"lines": [
+"They are asking for a plan. Look at the time since birth, and the signs of infection."
+],
+"dim": 0.35
+},
+{
+"img": "calendar",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“8 days ago”",
+"24 hours to 12 weeks: secondary PPH",
+0
+],
+[
+"“38.5 °C” · “tender uterus”",
+"Infection: endometritis",
+1
+]
+]
+},
+"lines": [
+"Now focus on the clues. eight days ago. twenty-four hours to twelve weeks: secondary P P H.",
+"thirty-eight point five degrees , tender uterus. Infection: endometritis."
+],
+"dim": 0.3
+},
+{
+"img": "infected_uterus",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“lochia smells bad”",
+"Infection",
+0
+],
+[
+"“larger than expected”",
+"Possible retained products",
+1
+]
+]
+},
+"lines": [
+"lochia smells bad. Infection.",
+"larger than expected. Possible retained products."
+],
+"dim": 0.3
+},
+{
+"img": "fever_patient",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Recent delivery",
+"sub": "Endometritis and retained tissue are the commonest causes"
+},
+"lines": [
+"Past history: Recent delivery. Endometritis and retained tissue are the commonest causes."
+],
+"dim": 0.3
+},
+{
+"img": "infected_uterus",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does infection connect to late bleeding?",
+"big": "Infection → <span style=\"color:#ff8fab\">vessels reopen</span>",
+"sub": "no healing · no involution"
+},
+"lines": [
+"How does infection connect to late bleeding?",
+"Infection of the placental bed, often with retained tissue, prevents normal healing and involution of the uterus. Inflamed vessels in the placental bed reopen, and bleed."
+],
+"dim": 0
+},
+{
+"img": "infected_uterus",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The endometrium and the placental bed",
+"sub": "Key clue: fever with foul lochia"
+},
+"lines": [
+"Think of which organ is involved. Here, the endometrium and the placental bed are involved. Fever with foul lochia is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "infected_uterus",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Infectious",
+"sub": "Endometritis, with or without retained products."
+},
+"lines": [
+"The underlying mechanism is infectious. Endometritis, with or without retained products."
+],
+"dim": 0
+},
+{
+"img": "iv_antibiotics",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "SECONDARY PPH",
+"sub": "IV antibiotics · ultrasound · evacuate if retained products",
+"acc": true
+},
+"lines": [
+"It leads to secondary P P H.",
+"Give I V broad-spectrum antibiotics, such as clindamycin and gentamicin, and do an ultrasound. If bleeding is heavy or persistent, or there are retained products, evacuate under antibiotic cover."
+],
+"dim": 0
+},
+{
+"img": "iv_antibiotics",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"IV broad-spectrum antibiotics and pelvic ultrasound",
+"Reassure: heavy lochia is normal",
+"Emergency hysterectomy",
+"Oral iron and discharge"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: I V broad-spectrum antibiotics and pelvic ultrasound. Which means, treating the infection, and checking for retained tissue."
+],
+"dim": 0.6
+},
+{
+"img": "fever_patient",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Reassure, normal lochia",
+"why": "Fever, foul smell, tender uterus",
+"i": 0
+},
+"lines": [
+"Now, the other options. Reassure, heavy lochia is normal, is wrong. Fever, a foul smell, and a tender uterus are not normal."
+],
+"dim": 0.5
+},
+{
+"img": "theatre",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Emergency hysterectomy",
+"why": "She is stable",
+"i": 1
+},
+"lines": [
+"Emergency hysterectomy is wrong. She is stable. Antibiotics, with or without evacuation, come first."
+],
+"dim": 0.5
+},
+{
+"img": "discharge",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Oral iron and discharge",
+"why": "Infection untreated",
+"i": 2
+},
+"lines": [
+"Oral iron and discharge is wrong. The cause, infection, is untreated."
+],
+"dim": 0.5
+},
+{
+"img": "iv_antibiotics",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"24 h – 12 weeks after birth",
+"#6366f1"
+],
+[
+"Bleeding",
+"#ef4444"
+]
+],
+"res": "SECONDARY PPH",
+"note": "endometritis ± retained products → IV antibiotics + ultrasound"
+},
+"lines": [
+"Rule: bleeding from twenty-four hours to twelve weeks after birth, is secondary P P H. The commonest cause is endometritis, with or without retained products. Give I V antibiotics, do an ultrasound, and evacuate if needed."
+],
+"dim": 0.7
+},
+{
+"img": "iv_antibiotics",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Topic complete",
+"acc": "Tone · Trauma · Tissue · Thrombin"
+},
+"lines": [
+"That completes postpartum haemorrhage. Remember the four Ts: Tone, Trauma, Tissue, Thrombin."
+],
+"dim": 0.5
+}
+]

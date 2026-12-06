@@ -1,0 +1,417 @@
+[
+{
+"img": "delivery_bleed",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 7,
+"topic": "Missing cotyledon"
+},
+"lines": [
+"Postpartum haemorrhage. Question seven. Missing cotyledon."
+],
+"dim": 0.2,
+"case": 7
+},
+{
+"img": "delivery_bleed",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "🩸",
+"col": "#ef4444",
+"txt": "30 min · 850 mL",
+"l": 0
+},
+{
+"ic": "↻",
+"col": "#f59e0b",
+"txt": "Contracts, then soft again",
+"l": 1
+}
+]
+},
+"lines": [
+"A thirty-one year old woman delivered vaginally thirty minutes ago. She continues to bleed, eight hundred and fifty millilitres.",
+"The uterus contracts with massage, but then becomes soft again."
+],
+"dim": 0
+},
+{
+"img": "placenta_dish",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "!",
+"col": "#ef4444",
+"txt": "Cotyledon missing",
+"l": 0
+}
+]
+},
+"lines": [
+"On inspection of the placenta, a cotyledon is missing."
+],
+"dim": 0
+},
+{
+"img": "placenta_dish",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate management?",
+"opts": [
+"Exploration and removal of retained products under anaesthesia",
+"Continue oxytocin infusion only",
+"Repair of the perineum",
+"Observe for 24 hours"
+]
+},
+"lines": [
+"What is the most appropriate management?",
+"A. Exploration and removal of retained products under anaesthesia.",
+"B. Continue oxytocin infusion only.",
+"C. Repair of the perineum.",
+"D. Observe for twenty-four hours."
+],
+"dim": 0.6
+},
+{
+"img": "placenta_dish",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for a <b>plan</b>",
+"sub": "Look at the placenta"
+},
+"lines": [
+"They are asking for a plan. Look at the placenta."
+],
+"dim": 0.35
+},
+{
+"img": "placenta_dish",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“a cotyledon is missing”",
+"Part of the placenta is still inside",
+0
+],
+[
+"“contracts, then soft again”",
+"Something stops it staying contracted",
+1
+],
+[
+"“850 mL”",
+"PPH",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. a cotyledon is missing. Part of the placenta is still inside.",
+"contracts, then soft again. Something stops it staying contracted.",
+"eight hundred and fifty millilitres. P P H."
+],
+"dim": 0.3
+},
+{
+"img": "placenta_dish",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Nothing given",
+"sub": "No other cause suggested"
+},
+"lines": [
+"Past history: Nothing given. No other cause suggested."
+],
+"dim": 0.3
+},
+{
+"img": "placenta_dish",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does retained tissue connect to bleeding?",
+"big": "Retained piece <span style=\"color:#ff8fab\">blocks contraction</span>",
+"sub": "vessels under it stay open"
+},
+"lines": [
+"How does retained tissue connect to bleeding?",
+"A piece of placenta left in the uterus stops the muscle contracting fully around the placental bed. The vessels under it stay open, and keep bleeding."
+],
+"dim": 0
+},
+{
+"img": "placenta_dish",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The uterine cavity and the placenta",
+"sub": "Key clue: an incomplete placenta"
+},
+"lines": [
+"Think of which organ is involved. Here, the uterine cavity and the placenta are involved. An incomplete placenta is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "boggy",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Obstruction to contraction",
+"sub": "Retained tissue keeps the placental bed open."
+},
+"lines": [
+"The underlying mechanism is obstruction to contraction. Retained tissue keeps the placental bed open."
+],
+"dim": 0
+},
+{
+"img": "theatre",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "RETAINED TISSUE",
+"sub": "explore under anaesthesia · remove · antibiotics · uterotonics",
+"acc": true
+},
+"lines": [
+"It leads to P P H due to retained products, the third T, Tissue.",
+"Explore the uterine cavity under anaesthesia in theatre, remove the tissue, give antibiotic cover, and continue uterotonics."
+],
+"dim": 0
+},
+{
+"img": "placenta_dish",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Exploration and removal of retained products under anaesthesia",
+"Continue oxytocin infusion only",
+"Repair of the perineum",
+"Observe for 24 hours"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Exploration and removal of retained products under anaesthesia. Which means, emptying the uterus, so it can contract."
+],
+"dim": 0.6
+},
+{
+"img": "oxytocin",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Oxytocin only",
+"why": "Cannot contract while tissue remains",
+"i": 0
+},
+"lines": [
+"Now, the other options. Continue oxytocin infusion only is wrong. The uterus cannot contract properly while tissue remains."
+],
+"dim": 0.5
+},
+{
+"img": "repair",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Repair of the perineum",
+"why": "No tear · cause is inside",
+"i": 1
+},
+"lines": [
+"Repair of the perineum is wrong. There is no evidence of a tear. The cause is inside the uterus."
+],
+"dim": 0.5
+},
+{
+"img": "delivery_bleed",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Observe for 24 hours",
+"why": "Actively bleeding · shock",
+"i": 2
+},
+"lines": [
+"Observe for twenty-four hours is wrong. She is actively bleeding, and delay causes shock."
+],
+"dim": 0.5
+},
+{
+"img": "placenta_dish",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Incomplete placenta",
+"#f59e0b"
+],
+[
+"PPH",
+"#ef4444"
+]
+],
+"res": "EXPLORE + REMOVE",
+"note": "always inspect the placenta · Tissue"
+},
+"lines": [
+"Rule: incomplete placenta with P P H. Explore, and remove the retained products under anaesthesia. Always inspect the placenta."
+],
+"dim": 0.7
+},
+{
+"img": "placenta_dish",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 8 · Bleeding that will not clot"
+},
+"lines": [
+"Next: question eight."
+],
+"dim": 0.5
+}
+]

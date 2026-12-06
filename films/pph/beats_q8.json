@@ -1,0 +1,459 @@
+[
+{
+"img": "patient",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 8,
+"topic": "Bleeding that will not clot"
+},
+"lines": [
+"Postpartum haemorrhage. Question eight. Bleeding that will not clot."
+],
+"dim": 0.2,
+"case": 8
+},
+{
+"img": "patient",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "!",
+"col": "#ef4444",
+"txt": "Abruption · fetal death",
+"l": 0
+},
+{
+"ic": "🩸",
+"col": "#f59e0b",
+"txt": "Heavy bleeding · uterus firm",
+"l": 1
+}
+]
+},
+"lines": [
+"A twenty-eight year old woman at thirty-six weeks had a severe placental abruption, with intrauterine fetal death.",
+"After vaginal delivery, she has heavy bleeding. The uterus is firm."
+],
+"dim": 0
+},
+{
+"img": "oozing",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "💧",
+"col": "#ef4444",
+"txt": "Oozing · blood does not clot",
+"l": 0
+},
+{
+"ic": "🧪",
+"col": "#8b5cf6",
+"txt": "Plt 45 · fibrinogen 1.0 · PT/APTT ↑",
+"l": 1
+}
+]
+},
+"lines": [
+"Blood is oozing from I V sites and the episiotomy, and blood in the tube does not clot.",
+"Platelets are forty-five, fibrinogen is one point zero, and P T and A P T T are prolonged."
+],
+"dim": 0
+},
+{
+"img": "blood_products",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate treatment?",
+"opts": [
+"Replace clotting factors with FFP, cryoprecipitate and platelets",
+"Give more uterotonic drugs",
+"Start heparin",
+"Give vitamin K only"
+]
+},
+"lines": [
+"What is the most appropriate treatment?",
+"A. Replace clotting factors with F F P, cryoprecipitate and platelets.",
+"B. Give more uterotonic drugs.",
+"C. Start heparin.",
+"D. Give vitamin K only."
+],
+"dim": 0.6
+},
+{
+"img": "blood_products",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for a <b>treatment</b>",
+"sub": "Look at the clotting tests"
+},
+"lines": [
+"They are asking for a treatment. Look at the clotting tests."
+],
+"dim": 0.35
+},
+{
+"img": "patient",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“abruption” · “fetal death”",
+"Classic triggers of DIC",
+0
+],
+[
+"“oozing” · “does not clot”",
+"Coagulopathy",
+1
+],
+[
+"“uterus is firm”",
+"Atony is not the cause",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. abruption , fetal death. Classic triggers of D I C.",
+"oozing , does not clot. Coagulopathy.",
+"uterus is firm. Atony is not the cause."
+],
+"dim": 0.3
+},
+{
+"img": "dic_vessels",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“platelets 45” · “fibrinogen 1.0”",
+"Clotting factors used up",
+0
+],
+[
+"“PT and APTT prolonged”",
+"DIC",
+1
+]
+]
+},
+"lines": [
+"platelets forty-five , fibrinogen one point zero. Clotting factors used up.",
+"P T and A P T T prolonged. D I C."
+],
+"dim": 0.3
+},
+{
+"img": "patient",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Abruption with fetal death",
+"sub": "Releases thromboplastin into the blood"
+},
+"lines": [
+"Past history: Abruption with fetal death. Releases thromboplastin into the blood."
+],
+"dim": 0.3
+},
+{
+"img": "dic_vessels",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "How does abruption connect to bleeding everywhere?",
+"big": "Clotting everywhere → <span style=\"color:#ff8fab\">factors used up</span>",
+"sub": "nothing left to stop bleeding"
+},
+"lines": [
+"How does abruption connect to bleeding everywhere?",
+"Placental tissue factor enters the mother's blood. It starts clotting throughout the body, which uses up platelets and fibrinogen. Then nothing is left to stop bleeding."
+],
+"dim": 0
+},
+{
+"img": "dic_vessels",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The blood clotting system",
+"sub": "Key clue: oozing from I V sites"
+},
+"lines": [
+"Think of which organ is involved. Here, the blood clotting system is involved. Oozing from I V sites is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "dic_vessels",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Consumptive coagulopathy",
+"sub": "Widespread clotting uses up the clotting factors."
+},
+"lines": [
+"The underlying mechanism is consumptive coagulopathy. Widespread clotting uses up the clotting factors."
+],
+"dim": 0
+},
+{
+"img": "blood_products",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "DIC",
+"sub": "cryo if fibrinogen < 2 g/L · FFP if PT/APTT ↑ · platelets if < 75",
+"acc": true
+},
+"lines": [
+"It leads to disseminated intravascular coagulation, D I C, the fourth T, Thrombin.",
+"Treat the cause, and replace what is lost. Cryoprecipitate if fibrinogen is below two, F F P for prolonged clotting times, and platelets if below seventy-five."
+],
+"dim": 0
+},
+{
+"img": "blood_products",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Replace clotting factors with FFP, cryoprecipitate and platelets",
+"Give more uterotonic drugs",
+"Start heparin",
+"Give vitamin K only"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Replace clotting factors with F F P, cryoprecipitate, and platelets. Which means, giving back what D I C has used up."
+],
+"dim": 0.6
+},
+{
+"img": "oxytocin",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "More uterotonics",
+"why": "Uterus already firm",
+"i": 0
+},
+"lines": [
+"Now, the other options. Give more uterotonic drugs is wrong. The uterus is already firm. The problem is clotting."
+],
+"dim": 0.5
+},
+{
+"img": "injection",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Start heparin",
+"why": "Worsens bleeding in obstetric DIC",
+"i": 1
+},
+"lines": [
+"Start heparin is wrong. It worsens bleeding in obstetric D I C."
+],
+"dim": 0.5
+},
+{
+"img": "pills",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Vitamin K only",
+"why": "Too slow · no fibrinogen or platelets",
+"i": 2
+},
+"lines": [
+"Give vitamin K only is wrong. It acts too slowly, and does not replace fibrinogen or platelets."
+],
+"dim": 0.5
+},
+{
+"img": "blood_products",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Abruption · fetal death · AFE",
+"#ef4444"
+],
+[
+"Oozing",
+"#f59e0b"
+],
+[
+"Low fibrinogen",
+"#8b5cf6"
+]
+],
+"res": "DIC → FFP + CRYO + PLATELETS",
+"note": "treat the cause · Thrombin"
+},
+"lines": [
+"Rule: abruption, fetal death, or amniotic fluid embolism, with oozing and low fibrinogen, is D I C. Treat the cause, and give F F P, cryoprecipitate, and platelets."
+],
+"dim": 0.7
+},
+{
+"img": "blood_products",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 9 · Collapse after cord traction"
+},
+"lines": [
+"Next: question nine."
+],
+"dim": 0.5
+}
+]

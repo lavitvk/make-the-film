@@ -1,0 +1,424 @@
+[
+{
+"img": "delivery_bleed",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 4,
+"topic": "Tranexamic acid"
+},
+"lines": [
+"Postpartum haemorrhage. Question four. Tranexamic acid."
+],
+"dim": 0.2,
+"case": 4
+},
+{
+"img": "delivery_bleed",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "1 h",
+"col": "#ff5d8a",
+"txt": "1 hour after birth",
+"l": 0
+},
+{
+"ic": "🩸",
+"col": "#ef4444",
+"txt": "Atonic PPH · 1200 mL",
+"l": 1
+}
+]
+},
+"lines": [
+"A twenty-nine year old woman delivered vaginally one hour ago.",
+"She has P P H from uterine atony, with a blood loss of one thousand two hundred millilitres so far."
+],
+"dim": 0
+},
+{
+"img": "oxytocin",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "Oxytocin given · firmer",
+"l": 0
+},
+{
+"ic": "💧",
+"col": "#f59e0b",
+"txt": "Bleeding continues slowly",
+"l": 1
+}
+]
+},
+"lines": [
+"She has received oxytocin, and the uterus is now firmer.",
+"But bleeding continues slowly."
+],
+"dim": 0
+},
+{
+"img": "txa_vial",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Which additional drug, given within 3 hours of birth, reduces death from bleeding?",
+"opts": [
+"Tranexamic acid",
+"Heparin",
+"Vitamin K",
+"Aspirin"
+]
+},
+"lines": [
+"Which additional drug, given within three hours of birth, reduces death from bleeding?",
+"A. Tranexamic acid.",
+"B. Heparin.",
+"C. Vitamin K.",
+"D. Aspirin."
+],
+"dim": 0.6
+},
+{
+"img": "txa_vial",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for a <b>drug</b>",
+"sub": "Think about clot breakdown"
+},
+"lines": [
+"They are asking for a drug that reduces bleeding deaths. Think about clot breakdown."
+],
+"dim": 0.35
+},
+{
+"img": "txa_vial",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“1 hour ago”",
+"Within the 3-hour window",
+0
+],
+[
+"“1200 mL”",
+"Major PPH",
+1
+],
+[
+"“bleeding continues slowly”",
+"Clots are being broken down",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. one hour ago. Within the three-hour window.",
+"twelve hundred millilitres. Major P P H.",
+"bleeding continues slowly. Clots are being broken down."
+],
+"dim": 0.3
+},
+{
+"img": "delivery_bleed",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Atonic PPH",
+"sub": "The drug is used whatever the cause"
+},
+"lines": [
+"Past history: Atonic P P H. The drug is used whatever the cause."
+],
+"dim": 0.3
+},
+{
+"img": "clot_mesh",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does tranexamic acid connect to bleeding?",
+"big": "Blocks plasmin → <span style=\"color:#6ee7b7\">clots stay</span>",
+"sub": "after birth, fibrinolysis increases"
+},
+"lines": [
+"How does tranexamic acid connect to bleeding?",
+"After birth, fibrinolysis increases, so clots in the placental bed are broken down. Tranexamic acid blocks plasminogen activation, so the clots stay in place."
+],
+"dim": 0
+},
+{
+"img": "clot_mesh",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The blood clotting system",
+"sub": "Key clue: timing within three hours"
+},
+"lines": [
+"Think of which organ is involved. Here, the blood clotting system is involved. Timing within three hours is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "clot_mesh",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Antifibrinolytic",
+"sub": "It stops plasmin from dissolving fibrin."
+},
+"lines": [
+"The underlying mechanism is antifibrinolytic. It stops plasmin from dissolving fibrin."
+],
+"dim": 0
+},
+{
+"img": "txa_vial",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "TRANEXAMIC ACID",
+"sub": "1 g IV over 10 min · within 3 h · repeat 1 g once if needed",
+"acc": true
+},
+"lines": [
+"It leads to the use of tranexamic acid in all P P H, as shown by the WOMAN trial.",
+"Give one gram I V over ten minutes, within three hours of birth. Give a second gram if bleeding continues after thirty minutes, or restarts within twenty-four hours."
+],
+"dim": 0
+},
+{
+"img": "txa_vial",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Tranexamic acid",
+"Heparin",
+"Vitamin K",
+"Aspirin"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Tranexamic acid. Which means, an antifibrinolytic, which reduces death from bleeding when given early."
+],
+"dim": 0.6
+},
+{
+"img": "injection",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Heparin",
+"why": "Anticoagulant · worse bleeding",
+"i": 0
+},
+"lines": [
+"Now, the other options. Heparin is wrong. It is an anticoagulant, and makes bleeding worse."
+],
+"dim": 0.5
+},
+{
+"img": "pills",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Vitamin K",
+"why": "For warfarin reversal or deficiency",
+"i": 1
+},
+"lines": [
+"Vitamin K is wrong. It is for warfarin reversal, or vitamin K deficiency, which she does not have."
+],
+"dim": 0.5
+},
+{
+"img": "pills",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Aspirin",
+"why": "Blocks platelets · ↑ bleeding",
+"i": 2
+},
+"lines": [
+"Aspirin is wrong. It blocks platelets, and increases bleeding."
+],
+"dim": 0.5
+},
+{
+"img": "txa_vial",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Any PPH",
+"#ef4444"
+],
+[
+"Within 3 h of birth",
+"#6366f1"
+]
+],
+"res": "TXA 1 g IV",
+"note": "repeat once if bleeding continues · no benefit after 3 h"
+},
+"lines": [
+"Rule: P P H, give tranexamic acid, one gram I V, within three hours of birth. Repeat once if bleeding continues. There is no benefit after three hours."
+],
+"dim": 0.7
+},
+{
+"img": "txa_vial",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 5 · When drugs fail"
+},
+"lines": [
+"Next: question five."
+],
+"dim": 0.5
+}
+]

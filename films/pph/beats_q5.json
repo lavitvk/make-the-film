@@ -1,0 +1,449 @@
+[
+{
+"img": "delivery_bleed",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 5,
+"topic": "When drugs fail"
+},
+"lines": [
+"Postpartum haemorrhage. Question five. When drugs fail."
+],
+"dim": 0.2,
+"case": 5
+},
+{
+"img": "delivery_bleed",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "🩸",
+"col": "#ef4444",
+"txt": "Atonic PPH · 1800 mL",
+"l": 0
+}
+]
+},
+"lines": [
+"A thirty-four year old woman delivered vaginally forty-five minutes ago. She has atonic P P H of one thousand eight hundred millilitres."
+],
+"dim": 0
+},
+{
+"img": "pills",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "💊",
+"col": "#6366f1",
+"txt": "All drugs + TXA given",
+"l": 0
+},
+{
+"ic": "!",
+"col": "#f59e0b",
+"txt": "Still soft · still bleeding",
+"l": 1
+},
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "Placenta complete · no tears",
+"l": 2
+}
+]
+},
+"lines": [
+"She has received uterine massage, oxytocin, ergometrine, carboprost, misoprostol, and tranexamic acid.",
+"The uterus is still soft, and bleeding continues.",
+"The placenta is complete, and there are no tears."
+],
+"dim": 0
+},
+{
+"img": "balloon",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate next step?",
+"opts": [
+"Intrauterine balloon tamponade",
+"Repeat oxytocin bolus and wait",
+"Immediate hysterectomy",
+"Discharge after transfusion"
+]
+},
+"lines": [
+"What is the most appropriate next step?",
+"A. Intrauterine balloon tamponade.",
+"B. Repeat oxytocin bolus and wait.",
+"C. Immediate hysterectomy.",
+"D. Discharge after transfusion."
+],
+"dim": 0.6
+},
+{
+"img": "balloon",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for the <b>next step</b>",
+"sub": "Least invasive mechanical option"
+},
+"lines": [
+"They are asking for the next step, after all drugs fail. Think of the least invasive mechanical option."
+],
+"dim": 0.35
+},
+{
+"img": "delivery_bleed",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“1800 mL”",
+"Major PPH",
+0
+],
+[
+"“oxytocin, ergometrine, carboprost, misoprostol”",
+"All uterotonics have failed",
+1
+]
+]
+},
+"lines": [
+"Now focus on the clues. eighteen hundred millilitres. Major P P H.",
+"oxytocin, ergometrine, carboprost, misoprostol. All uterotonics have failed."
+],
+"dim": 0.3
+},
+{
+"img": "placenta_dish",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“placenta complete · no tears”",
+"Tissue and trauma excluded",
+0
+],
+[
+"“still soft”",
+"Refractory atony",
+1
+]
+]
+},
+"lines": [
+"placenta complete , no tears. Tissue and trauma excluded.",
+"still soft. Refractory atony."
+],
+"dim": 0.3
+},
+{
+"img": "balloon",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Nothing given",
+"sub": "No contraindication to a balloon"
+},
+"lines": [
+"Past history: Nothing given. No contraindication to a balloon."
+],
+"dim": 0.3
+},
+{
+"img": "balloon",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "How does a balloon connect to stopping the bleeding?",
+"big": "Pressure from <span style=\"color:#6ee7b7\">inside</span>",
+"sub": "direct pressure closes the vessels"
+},
+"lines": [
+"How does a balloon connect to stopping the bleeding?",
+"The balloon is placed in the uterine cavity and filled with saline. It presses on the bleeding placental bed from inside. Direct pressure closes the vessels."
+],
+"dim": 0
+},
+{
+"img": "balloon",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The uterine cavity",
+"sub": "Key clue: failure of medical treatment"
+},
+"lines": [
+"Think of which organ is involved. Here, the uterine cavity is involved. Failure of medical treatment is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "balloon",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Mechanical tamponade",
+"sub": "The pressure inside is higher than the pressure in the bleeding vessels."
+},
+"lines": [
+"The underlying mechanism is mechanical tamponade. The pressure inside is higher than the pressure in the bleeding vessels."
+],
+"dim": 0
+},
+{
+"img": "theatre",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "BALLOON TAMPONADE",
+"sub": "if it fails: B-Lynch · artery ligation · embolisation · hysterectomy last",
+"acc": true
+},
+"lines": [
+"It leads to the use of intrauterine balloon tamponade, such as a Bakri balloon.",
+"It is often the first surgical step. If it fails, go to theatre: B-Lynch suture, uterine or internal iliac artery ligation, embolisation, and lastly hysterectomy."
+],
+"dim": 0
+},
+{
+"img": "balloon",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Intrauterine balloon tamponade",
+"Repeat oxytocin bolus and wait",
+"Immediate hysterectomy",
+"Discharge after transfusion"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Intrauterine balloon tamponade. Which means, pressing on the bleeding from inside the uterus."
+],
+"dim": 0.6
+},
+{
+"img": "oxytocin",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Repeat oxytocin and wait",
+"why": "Drugs already failed · more blood loss",
+"i": 0
+},
+"lines": [
+"Now, the other options. Repeat oxytocin bolus and wait is wrong. The drugs have already failed, and waiting adds blood loss."
+],
+"dim": 0.5
+},
+{
+"img": "theatre",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Immediate hysterectomy",
+"why": "Last resort · fertility-sparing first",
+"i": 1
+},
+"lines": [
+"Immediate hysterectomy is wrong. It is the last resort. Fertility-sparing steps come first, unless the mother is about to die."
+],
+"dim": 0.5
+},
+{
+"img": "discharge",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Discharge after transfusion",
+"why": "Bleeding not controlled",
+"i": 2
+},
+"lines": [
+"Discharge after transfusion is wrong. The bleeding has not been controlled."
+],
+"dim": 0.5
+},
+{
+"img": "balloon",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Atony",
+"#f59e0b"
+],
+[
+"Drugs failed",
+"#ef4444"
+]
+],
+"res": "BALLOON TAMPONADE",
+"note": "→ B-Lynch / ligation / embolisation → hysterectomy last"
+},
+"lines": [
+"Rule: atony not responding to drugs. Balloon tamponade first. Then B-Lynch, artery ligation, or embolisation. Hysterectomy is the last resort."
+],
+"dim": 0.7
+},
+{
+"img": "balloon",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 6 · Bleeding with a firm uterus"
+},
+"lines": [
+"Next: question six."
+],
+"dim": 0.5
+}
+]

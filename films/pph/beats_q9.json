@@ -1,0 +1,466 @@
+[
+{
+"img": "cord_traction",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 9,
+"topic": "Collapse after cord traction"
+},
+"lines": [
+"Postpartum haemorrhage. Question nine. Collapse after cord traction."
+],
+"dim": 0.2,
+"case": 9
+},
+{
+"img": "cord_traction",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "5′",
+"col": "#ff5d8a",
+"txt": "5 min after birth",
+"l": 0
+},
+{
+"ic": "!",
+"col": "#f59e0b",
+"txt": "Cord traction · uterus relaxed",
+"l": 1
+}
+]
+},
+"lines": [
+"A twenty-six year old woman delivered vaginally five minutes ago.",
+"The midwife applied strong cord traction before the uterus contracted."
+],
+"dim": 0
+},
+{
+"img": "collapse",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "⚡",
+"col": "#ef4444",
+"txt": "Severe pain · collapse",
+"l": 0
+},
+{
+"ic": "♥",
+"col": "#ef4444",
+"txt": "BP 70/40 · pulse 60 · bleeding",
+"l": 1
+},
+{
+"ic": "◉",
+"col": "#8b5cf6",
+"txt": "No fundus · mass at introitus",
+"l": 2
+}
+]
+},
+"lines": [
+"She suddenly feels severe lower abdominal pain, and collapses.",
+"Her blood pressure is seventy over forty, and pulse is sixty. There is heavy bleeding.",
+"The fundus cannot be felt. A red, rounded mass is seen at the introitus, with the placenta still attached."
+],
+"dim": 0
+},
+{
+"img": "collapse",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate immediate management?",
+"opts": [
+"Immediate manual replacement of the uterus",
+"Remove the placenta first, then replace the uterus",
+"Give an oxytocin bolus now",
+"Wait for the anaesthetist before any action"
+]
+},
+"lines": [
+"What is the most appropriate immediate management?",
+"A. Immediate manual replacement of the uterus.",
+"B. Remove the placenta first, then replace the uterus.",
+"C. Give an oxytocin bolus now.",
+"D. Wait for the anaesthetist before any action."
+],
+"dim": 0.6
+},
+{
+"img": "collapse",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for the <b>first action</b>",
+"sub": "Where is the uterus?"
+},
+"lines": [
+"They are asking for the first action. Look at where the uterus is."
+],
+"dim": 0.35
+},
+{
+"img": "cord_traction",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“cord traction before contraction”",
+"The classic cause",
+0
+],
+[
+"“fundus cannot be felt”",
+"The uterus has turned inside out",
+1
+],
+[
+"“mass at the introitus”",
+"The inverted uterus",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. cord traction before contraction. The classic cause.",
+"fundus cannot be felt. The uterus has turned inside out.",
+"mass at the introitus. The inverted uterus."
+],
+"dim": 0.3
+},
+{
+"img": "collapse",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“70/40” · “pulse 60”",
+"Shock with bradycardia: vagal",
+0
+],
+[
+"“placenta still attached”",
+"Leave it in place",
+1
+]
+]
+},
+"lines": [
+"seventy over forty , pulse sixty. Shock with bradycardia: vagal.",
+"placenta still attached. Leave it in place."
+],
+"dim": 0.3
+},
+{
+"img": "cord_traction",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Mismanaged third stage",
+"sub": "The main risk factor"
+},
+"lines": [
+"Past history: Mismanaged third stage. The main risk factor."
+],
+"dim": 0.3
+},
+{
+"img": "emergency",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "How does inversion connect to shock?",
+"big": "Pull on ligaments → <span style=\"color:#ff8fab\">vagal shock</span>",
+"sub": "slow pulse · shock out of proportion to bleeding"
+},
+"lines": [
+"How does inversion connect to shock?",
+"The uterus turns inside out, and pulls on the ligaments and peritoneum. This causes vagal shock with a slow pulse, plus haemorrhagic shock from the open placental bed."
+],
+"dim": 0
+},
+{
+"img": "emergency",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The uterus",
+"sub": "Key clue: a missing fundus"
+},
+"lines": [
+"Think of which organ is involved. Here, the uterus is involved. A missing fundus is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "emergency",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Mechanical",
+"sub": "Traction on a relaxed uterus pulls the fundus down through the cervix."
+},
+"lines": [
+"The underlying mechanism is mechanical. Traction on a relaxed uterus pulls the fundus down through the cervix."
+],
+"dim": 0
+},
+{
+"img": "emergency",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "UTERINE INVERSION",
+"sub": "replace at once (Johnson) · stop oxytocin · hydrostatic (O’Sullivan) · uterotonics after",
+"acc": true
+},
+"lines": [
+"It leads to the emergency called acute uterine inversion.",
+"Replace the uterus at once, pushing the fundus back up through the cervix. Stop oxytocin until it is replaced, and resuscitate. If that fails, use hydrostatic replacement, then surgery. Give uterotonics only after replacement."
+],
+"dim": 0
+},
+{
+"img": "emergency",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Immediate manual replacement of the uterus",
+"Remove the placenta first, then replace the uterus",
+"Give an oxytocin bolus now",
+"Wait for the anaesthetist before any action"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Immediate manual replacement of the uterus. Which means, pushing the uterus back, before the cervix closes around it."
+],
+"dim": 0.6
+},
+{
+"img": "placenta_dish",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Remove the placenta first",
+"why": "Opens the placental bed · more bleeding",
+"i": 0
+},
+"lines": [
+"Now, the other options. Removing the placenta first is wrong. It opens the placental bed, and greatly increases bleeding."
+],
+"dim": 0.5
+},
+{
+"img": "oxytocin",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Oxytocin bolus now",
+"why": "Traps the inverted uterus",
+"i": 1
+},
+"lines": [
+"Giving an oxytocin bolus now is wrong. It contracts the cervical ring, and traps the inverted uterus."
+],
+"dim": 0.5
+},
+{
+"img": "collapse",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Wait for the anaesthetist",
+"why": "Cervix tightens · harder to replace",
+"i": 2
+},
+"lines": [
+"Waiting for the anaesthetist is wrong. Delay lets the cervix tighten, and makes replacement harder."
+],
+"dim": 0.5
+},
+{
+"img": "emergency",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"No fundus",
+"#8b5cf6"
+],
+[
+"Mass at introitus",
+"#f59e0b"
+],
+[
+"Shock > blood loss",
+"#ef4444"
+]
+],
+"res": "IMMEDIATE MANUAL REPLACEMENT",
+"note": "leave the placenta · uterotonics after"
+},
+"lines": [
+"Rule: fundus not felt, a mass at the introitus, and shock out of proportion to the bleeding, is uterine inversion. Replace it immediately. Leave the placenta, and give uterotonics after."
+],
+"dim": 0.7
+},
+{
+"img": "emergency",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 10 · Secondary PPH"
+},
+"lines": [
+"Next: question ten."
+],
+"dim": 0.5
+}
+]

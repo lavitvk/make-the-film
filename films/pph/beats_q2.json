@@ -1,0 +1,463 @@
+[
+{
+"img": "delivery_bleed",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 2,
+"topic": "First step in atonic PPH"
+},
+"lines": [
+"Postpartum haemorrhage. Question two. First step in atonic P P H."
+],
+"dim": 0.2,
+"case": 2
+},
+{
+"img": "delivery_bleed",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "15′",
+"col": "#ff5d8a",
+"txt": "15 min after birth · placenta complete",
+"l": 0
+},
+{
+"ic": "🩸",
+"col": "#ef4444",
+"txt": "≈ 700 mL · soft, boggy uterus",
+"l": 1
+},
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "BP 120/80 · no medical problems",
+"l": 2
+}
+]
+},
+"lines": [
+"A twenty-seven year old woman delivered vaginally fifteen minutes ago. The placenta came out complete.",
+"She starts bleeding heavily, about seven hundred millilitres. The uterus is soft and boggy.",
+"Her blood pressure is one twenty over eighty, and she has no medical problems."
+],
+"dim": 0
+},
+{
+"img": "team",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "☎",
+"col": "#6366f1",
+"txt": "Help called · 2 large-bore IV lines",
+"l": 0
+}
+]
+},
+"lines": [
+"Help has been called, and two large-bore I V lines are in place."
+],
+"dim": 0
+},
+{
+"img": "team",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate first step to stop the bleeding?",
+"opts": [
+"Uterine massage and IV oxytocin",
+"IM carboprost",
+"Bakri balloon tamponade",
+"Emergency hysterectomy"
+]
+},
+"lines": [
+"What is the most appropriate first step to stop the bleeding?",
+"A. Uterine massage and I V oxytocin.",
+"B. I M carboprost.",
+"C. Bakri balloon tamponade.",
+"D. Emergency hysterectomy."
+],
+"dim": 0.6
+},
+{
+"img": "team",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for the <b>first step</b>",
+"sub": "Simplest, fastest way to make the uterus contract"
+},
+"lines": [
+"They are asking for the first step. Think of the simplest and fastest way to make the uterus contract."
+],
+"dim": 0.35
+},
+{
+"img": "delivery_bleed",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“15 minutes ago”",
+"Primary PPH, within 24 hours",
+0
+],
+[
+"“soft and boggy”",
+"Atony",
+1
+],
+[
+"“placenta complete”",
+"Tissue is not the cause",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. fifteen minutes ago. Primary P P H, within twenty-four hours.",
+"soft and boggy. Atony.",
+"placenta complete. Tissue is not the cause."
+],
+"dim": 0.3
+},
+{
+"img": "team",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“120/80 · no problems”",
+"No contraindication to any drug",
+0
+],
+[
+"“help called · two IV lines”",
+"Resuscitation has started",
+1
+]
+]
+},
+"lines": [
+"one hundred and twenty over eighty , no problems. No contraindication to any drug.",
+"help called , two I V lines. Resuscitation has started."
+],
+"dim": 0.3
+},
+{
+"img": "team",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Nothing given",
+"sub": "First-line treatment applies"
+},
+"lines": [
+"Past history: Nothing given. First-line treatment applies."
+],
+"dim": 0.3
+},
+{
+"img": "massage",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "How does uterine massage connect to stopping the bleeding?",
+"big": "Massage + oxytocin → <span style=\"color:#6ee7b7\">contraction</span>",
+"sub": "contraction squeezes the vessels shut"
+},
+"lines": [
+"How does uterine massage connect to stopping the bleeding?",
+"Rubbing the fundus, or bimanual compression, makes the muscle contract. Oxytocin acts on uterine oxytocin receptors, causing strong, rhythmic contractions. Both squeeze the open vessels shut."
+],
+"dim": 0
+},
+{
+"img": "massage",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The uterus",
+"sub": "Key clue: first-line treatment"
+},
+"lines": [
+"Think of which organ is involved. Here, the uterus is involved. First-line treatment is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "oxytocin",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Mechanical and hormonal stimulation of the myometrium",
+"sub": "Massage and oxytocin both make the muscle contract."
+},
+"lines": [
+"The underlying mechanism is mechanical and hormonal stimulation of the myometrium. Massage and oxytocin both make the muscle contract."
+],
+"dim": 0
+},
+{
+"img": "oxytocin",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "MASSAGE + OXYTOCIN",
+"sub": "oxytocin 5 IU slow IV (or 10 IU IM) · then 40 IU in 500 mL · catheterise",
+"acc": true
+},
+"lines": [
+"It leads to the first step in atonic P P H: massage plus oxytocin.",
+"Give oxytocin five units by slow I V injection, or ten units I M, then an infusion of forty units in five hundred millilitres. Empty the bladder with a catheter."
+],
+"dim": 0
+},
+{
+"img": "massage",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Uterine massage and IV oxytocin",
+"IM carboprost",
+"Bakri balloon tamponade",
+"Emergency hysterectomy"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Uterine massage and I V oxytocin. Which means, rubbing up the uterus, and giving the first-line uterotonic."
+],
+"dim": 0.6
+},
+{
+"img": "injection",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "IM carboprost",
+"why": "Second-line drug",
+"i": 0
+},
+"lines": [
+"Now, the other options. I M carboprost is wrong. It is a second-line drug, used if oxytocin and ergometrine fail."
+],
+"dim": 0.5
+},
+{
+"img": "balloon",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Bakri balloon",
+"why": "Only when drugs fail",
+"i": 1
+},
+"lines": [
+"Bakri balloon tamponade is wrong. It is used only when the drugs fail."
+],
+"dim": 0.5
+},
+{
+"img": "theatre",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Emergency hysterectomy",
+"why": "Last resort",
+"i": 2
+},
+"lines": [
+"Emergency hysterectomy is wrong. It is the last resort, after medical and conservative surgical steps fail."
+],
+"dim": 0.5
+},
+{
+"img": "oxytocin",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Call for help",
+"#6366f1"
+],
+[
+"Massage",
+"#ff5d8a"
+],
+[
+"Empty bladder",
+"#64748b"
+],
+[
+"Oxytocin",
+"#10b981"
+]
+],
+"res": "FIRST LINE",
+"note": "then ergometrine → carboprost → misoprostol"
+},
+"lines": [
+"Rule: atonic P P H. Call for help, massage the uterus, empty the bladder, and give oxytocin first. Then ergometrine, then carboprost, then misoprostol."
+],
+"dim": 0.7
+},
+{
+"img": "oxytocin",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 3 · Drug to avoid"
+},
+"lines": [
+"Next: question three."
+],
+"dim": 0.5
+}
+]

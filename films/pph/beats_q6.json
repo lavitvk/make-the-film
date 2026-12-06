@@ -1,0 +1,455 @@
+[
+{
+"img": "forceps",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 6,
+"topic": "Bleeding with a firm uterus"
+},
+"lines": [
+"Postpartum haemorrhage. Question six. Bleeding with a firm uterus."
+],
+"dim": 0.2,
+"case": 6
+},
+{
+"img": "forceps",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "🔧",
+"col": "#f59e0b",
+"txt": "Forceps · primigravida · 3.9 kg",
+"l": 0
+},
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "Placenta complete",
+"l": 1
+}
+]
+},
+"lines": [
+"A twenty-four year old primigravida had a forceps delivery of a three point nine kilogram baby, ten minutes ago.",
+"The placenta was delivered complete."
+],
+"dim": 0
+},
+{
+"img": "firm_uterus",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "🩸",
+"col": "#ef4444",
+"txt": "Steady trickle, bright red",
+"l": 0
+},
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "Uterus firm, contracted · pulse 108",
+"l": 1
+}
+]
+},
+"lines": [
+"She has a steady trickle of bright red blood.",
+"The uterus is firm, well contracted, and at the umbilicus. Her pulse is one hundred and eight."
+],
+"dim": 0
+},
+{
+"img": "firm_uterus",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate management?",
+"opts": [
+"Examine the genital tract and repair the tear",
+"Give more oxytocin",
+"Manual removal of retained placenta",
+"Give fresh frozen plasma"
+]
+},
+"lines": [
+"What is the most appropriate management?",
+"A. Examine the genital tract and repair the tear.",
+"B. Give more oxytocin.",
+"C. Manual removal of retained placenta.",
+"D. Give fresh frozen plasma."
+],
+"dim": 0.6
+},
+{
+"img": "firm_uterus",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for a <b>plan</b>",
+"sub": "Is the uterus contracted?"
+},
+"lines": [
+"They are asking for a plan. Look at the uterus. Is it contracted, or not?"
+],
+"dim": 0.35
+},
+{
+"img": "forceps",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“forceps delivery”",
+"Instrumental birth: high risk of tears",
+0
+],
+[
+"“primigravida · 3.9 kg”",
+"Tight birth canal, big baby",
+1
+],
+[
+"“trickle of bright red blood”",
+"Bleeding from a fresh tear",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. forceps delivery. Instrumental birth: high risk of tears.",
+"primigravida , three point nine kilograms. Tight birth canal, big baby.",
+"trickle of bright red blood. Bleeding from a fresh tear."
+],
+"dim": 0.3
+},
+{
+"img": "firm_uterus",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“firm, well contracted”",
+"Atony excluded",
+0
+],
+[
+"“placenta complete”",
+"Retained tissue excluded",
+1
+]
+]
+},
+"lines": [
+"firm, well contracted. Atony excluded.",
+"placenta complete. Retained tissue excluded."
+],
+"dim": 0.3
+},
+{
+"img": "forceps",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Instrumental delivery",
+"sub": "The main risk factor for trauma"
+},
+"lines": [
+"Past history: Instrumental delivery. The main risk factor for trauma."
+],
+"dim": 0.3
+},
+{
+"img": "firm_uterus",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "How does a firm uterus connect to the cause of bleeding?",
+"big": "Firm uterus → <span style=\"color:#ff8fab\">look elsewhere</span>",
+"sub": "cervix · vagina · perineum · haematoma"
+},
+"lines": [
+"How does a firm uterus connect to the cause of bleeding?",
+"If the uterus is contracted, the placental bed is closed. The bleeding must come from somewhere else: tears of the cervix, vagina, or perineum, or a haematoma."
+],
+"dim": 0
+},
+{
+"img": "repair",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The cervix, vagina and perineum",
+"sub": "Key clue: a firm uterus with bleeding"
+},
+"lines": [
+"Think of which organ is involved. Here, the cervix, vagina and perineum are involved. A firm uterus with bleeding is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "repair",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Traumatic",
+"sub": "Tears in the vessels of the lower genital tract."
+},
+"lines": [
+"The underlying mechanism is traumatic. Tears in the vessels of the lower genital tract."
+],
+"dim": 0
+},
+{
+"img": "repair",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "GENITAL TRACT TRAUMA",
+"sub": "examine in good light, with anaesthesia · suture the tear",
+"acc": true
+},
+"lines": [
+"It leads to genital tract trauma, the second T.",
+"Examine the cervix, vagina, and perineum carefully, in good light, with anaesthesia, and suture the bleeding tear."
+],
+"dim": 0
+},
+{
+"img": "repair",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Examine the genital tract and repair the tear",
+"Give more oxytocin",
+"Manual removal of retained placenta",
+"Give fresh frozen plasma"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Examine the genital tract and repair the tear. Which means, finding, and stitching, the source of bleeding."
+],
+"dim": 0.6
+},
+{
+"img": "oxytocin",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "More oxytocin",
+"why": "Uterus already contracted",
+"i": 0
+},
+"lines": [
+"Now, the other options. Give more oxytocin is wrong. The uterus is already contracted. Uterotonics do not close a tear."
+],
+"dim": 0.5
+},
+{
+"img": "placenta_dish",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Manual removal of placenta",
+"why": "Placenta complete",
+"i": 1
+},
+"lines": [
+"Manual removal of retained placenta is wrong. The placenta is complete."
+],
+"dim": 0.5
+},
+{
+"img": "blood_products",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Fresh frozen plasma",
+"why": "No coagulopathy · surgical source",
+"i": 2
+},
+"lines": [
+"Give fresh frozen plasma is wrong. There is no sign of coagulopathy. The bleeding is from a surgical source."
+],
+"dim": 0.5
+},
+{
+"img": "repair",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Bleeding",
+"#ef4444"
+],
+[
+"Firm, contracted uterus",
+"#10b981"
+]
+],
+"res": "GENITAL TRACT TRAUMA",
+"note": "examine and repair · Trauma"
+},
+"lines": [
+"Rule: bleeding with a firm, well-contracted uterus, is genital tract trauma. Examine, and repair."
+],
+"dim": 0.7
+},
+{
+"img": "repair",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 7 · Missing cotyledon"
+},
+"lines": [
+"Next: question seven."
+],
+"dim": 0.5
+}
+]
