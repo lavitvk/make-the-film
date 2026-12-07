@@ -1,0 +1,7 @@
+cs_wound_red https://cdn.openart.ai/openart-ai/production/2026-12/create-image/Ui2Cl7UjZybhl7UCM3yp/gpt-image-2-6-flare-1_1796673232580_d6d0e20f.png
+mastitis_mum https://cdn.openart.ai/openart-ai/production/2026-12/create-image/Ui2Cl7UjZybhl7UCM3yp/gpt-image-2-6-flare-1_1796673234205_bc1465ec.png
+milk_ducts https://cdn.openart.ai/openart-ai/production/2026-12/create-image/Ui2Cl7UjZybhl7UCM3yp/gpt-image-2-6-flare-1_1796673236705_033ab557.png
+abscess_us https://cdn.openart.ai/openart-ai/production/2026-12/create-image/Ui2Cl7UjZybhl7UCM3yp/gpt-image-2-6-flare-1_1796673238472_0ff30c85.png
+strep_chains https://cdn.openart.ai/openart-ai/production/2026-12/create-image/Ui2Cl7UjZybhl7UCM3yp/gpt-image-2-6-flare-1_1796673237099_5cead901.png
+sepsis_tray https://cdn.openart.ai/openart-ai/production/2026-12/create-image/Ui2Cl7UjZybhl7UCM3yp/gpt-image-2-6-flare-1_1796673239346_a19021e0.png
+retained_us https://cdn.openart.ai/openart-ai/production/2026-12/create-image/Ui2Cl7UjZybhl7UCM3yp/gpt-image-2-6-flare-1_1796673238965_0463a455.png

@@ -188,7 +188,7 @@
 "dim": 0.3
 },
 {
-"img": "pelvic_vein_clot",
+"img": "leg_vein",
 "cam": [
 1.1,
 1.02,
@@ -210,7 +210,7 @@
 "dim": 0
 },
 {
-"img": "pelvic_vein_clot",
+"img": "leg_vein",
 "cam": [
 1.0,
 1.08,
@@ -231,7 +231,7 @@
 "dim": 0
 },
 {
-"img": "pelvic_vein_clot",
+"img": "leg_vein",
 "cam": [
 1.08,
 1.0,
@@ -365,7 +365,7 @@
 "dim": 0.5
 },
 {
-"img": "pelvic_vein_clot",
+"img": "leg_vein",
 "cam": [
 1.1,
 1.02,
@@ -403,7 +403,7 @@
 "dim": 0.7
 },
 {
-"img": "pelvic_vein_clot",
+"img": "leg_vein",
 "cam": [
 1.0,
 1.08,
