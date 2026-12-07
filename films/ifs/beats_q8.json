@@ -130,7 +130,7 @@
 "dim": 0.35
 },
 {
-"img": "vasa_vessels",
+"img": "placenta_vessels",
 "cam": [
 1.08,
 1.0,
@@ -188,7 +188,7 @@
 "dim": 0.3
 },
 {
-"img": "vasa_vessels",
+"img": "placenta_vessels",
 "cam": [
 1.1,
 1.02,
@@ -210,7 +210,7 @@
 "dim": 0
 },
 {
-"img": "vasa_vessels",
+"img": "placenta_vessels",
 "cam": [
 1.0,
 1.08,
@@ -231,7 +231,7 @@
 "dim": 0
 },
 {
-"img": "vasa_vessels",
+"img": "placenta_vessels",
 "cam": [
 1.08,
 1.0,

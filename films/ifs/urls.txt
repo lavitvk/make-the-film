@@ -1,0 +1,11 @@
+midwife_doppler https://cdn.openart.ai/openart-ai/production/2026-12/create-image/Ui2Cl7UjZybhl7UCM3yp/gpt-image-2-6-flare-1_1796669258944_416b4d88.png
+meconium_jar https://cdn.openart.ai/openart-ai/production/2026-12/create-image/Ui2Cl7UjZybhl7UCM3yp/gpt-image-2-6-flare-1_1796669262013_f1c3853e.png
+ctg_monitor https://cdn.openart.ai/openart-ai/production/2026-12/create-image/Ui2Cl7UjZybhl7UCM3yp/gpt-image-2-6-flare-1_1796669264461_f6fdd268.png
+cord_squeeze https://cdn.openart.ai/openart-ai/production/2026-12/create-image/Ui2Cl7UjZybhl7UCM3yp/gpt-image-2-6-flare-1_1796669266487_34ae627f.png
+placenta_lowflow https://cdn.openart.ai/openart-ai/production/2026-12/create-image/Ui2Cl7UjZybhl7UCM3yp/gpt-image-2-6-flare-1_1796669268366_554132a6.png
+ctg_decel https://cdn.openart.ai/openart-ai/production/2026-12/create-image/Ui2Cl7UjZybhl7UCM3yp/gpt-image-2-6-flare-1_1796669267274_b3749ef7.png
+fbs_kit https://cdn.openart.ai/openart-ai/production/2026-12/create-image/Ui2Cl7UjZybhl7UCM3yp/gpt-image-2-6-flare-1_1796669268675_57fb31df.png
+ctg_sine https://cdn.openart.ai/openart-ai/production/2026-12/create-image/Ui2Cl7UjZybhl7UCM3yp/gpt-image-2-6-flare-1_1796669279365_36837820.png
+fetal_heart_fast https://cdn.openart.ai/openart-ai/production/2026-12/create-image/Ui2Cl7UjZybhl7UCM3yp/gpt-image-2-6-flare-1_1796669286633_0eb4b1dd.png
+cord_gas https://cdn.openart.ai/openart-ai/production/2026-12/create-image/Ui2Cl7UjZybhl7UCM3yp/gpt-image-2-6-flare-1_1796669284136_b98f6cda.png
+newborn_resus https://cdn.openart.ai/openart-ai/production/2026-12/create-image/Ui2Cl7UjZybhl7UCM3yp/gpt-image-2-6-flare-1_1796669284314_b0d8d154.png
