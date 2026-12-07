@@ -255,7 +255,7 @@
 "type": "info",
 "lbl": "Organ involved",
 "big": "The thyroid axis and the liver",
-"sub": "Key clue: a normal free T four and T S H"
+"sub": "Key clue: a normal free T4 and TSH"
 },
 "lines": [
 "Think of which organ is involved. Here, the thyroid axis and the liver is involved. A normal free T four and T S H is also an important clue."
@@ -276,7 +276,7 @@
 "type": "info",
 "lbl": "Underlying mechanism",
 "big": "Oestrogen raises thyroid-binding globulin",
-"sub": "Bound hormone rises, while free hormone and T S H stay normal."
+"sub": "Bound hormone rises, while free hormone and TSH stay normal."
 },
 "lines": [
 "The underlying mechanism is oestrogen raises thyroid-binding globulin. Bound hormone rises, while free hormone and T S H stay normal."
