@@ -1,0 +1,425 @@
+[
+{
+"img": "labour_ward",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 2,
+"topic": "When to start continuous CTG"
+},
+"lines": [
+"Fetal surveillance. Question two. When to start continuous C T G."
+],
+"dim": 0.2,
+"case": 2
+},
+{
+"img": "labour_ward",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "6",
+"col": "#ff5d8a",
+"txt": "41 weeks · 6 cm · intermittent auscultation",
+"l": 0
+},
+{
+"ic": "!",
+"col": "#ef4444",
+"txt": "Thick dark-green liquor",
+"l": 1
+}
+]
+},
+"lines": [
+"A twenty-eight year old woman, at forty-one weeks, is in labour with intermittent auscultation. Her cervix is six centimetres dilated.",
+"Her membranes rupture, and the liquor is thick, dark green."
+],
+"dim": 0
+},
+{
+"img": "meconium_jar",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "♥",
+"col": "#10b981",
+"txt": "Fetal heart 140/min",
+"l": 0
+}
+]
+},
+"lines": [
+"The fetal heart rate is one hundred and forty per minute."
+],
+"dim": 0
+},
+{
+"img": "meconium_jar",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate next step?",
+"opts": [
+"Switch to continuous CTG",
+"Continue intermittent auscultation",
+"Immediate caesarean section",
+"Fetal blood sampling now"
+]
+},
+"lines": [
+"What is the most appropriate next step?",
+"A. Switch to continuous C T G.",
+"B. Continue intermittent auscultation.",
+"C. Immediate caesarean section.",
+"D. Fetal blood sampling now."
+],
+"dim": 0.6
+},
+{
+"img": "meconium_jar",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>next step</b>",
+"sub": "What changed her risk?"
+},
+"lines": [
+"They are asking for the next step. Think about what has changed her risk."
+],
+"dim": 0.35
+},
+{
+"img": "meconium_jar",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“thick, dark green”",
+"Significant meconium",
+0
+],
+[
+"“41 weeks”",
+"Meconium is more common after term",
+1
+],
+[
+"“heart rate 140”",
+"Normal for now",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. thick, dark green. Significant meconium.",
+"forty-one weeks. Meconium is more common after term.",
+"heart rate one hundred and forty. Normal for now."
+],
+"dim": 0.3
+},
+{
+"img": "labour_ward",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Low risk until now",
+"sub": "Risk can change in labour"
+},
+"lines": [
+"Past history: Low risk until now. Risk can change in labour."
+],
+"dim": 0.3
+},
+{
+"img": "meconium_jar",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does meconium connect to fetal risk?",
+"big": "Significant meconium → <span style=\"color:#ff8fab\">high risk</span>",
+"sub": "hypoxia · aspiration risk"
+},
+"lines": [
+"How does meconium connect to fetal risk?",
+"A stressed baby may pass meconium. Thick meconium is linked to fetal hypoxia, and to meconium aspiration at birth. Her labour is now high risk."
+],
+"dim": 0
+},
+{
+"img": "meconium_jar",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The fetal gut",
+"sub": "Key clue: meconium passed before birth"
+},
+"lines": [
+"Think of which organ is involved. Here, the fetal gut is involved. Meconium passed before birth is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "meconium_jar",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Fetal stress",
+"sub": "Hypoxia relaxes the anal sphincter, and the bowel empties."
+},
+"lines": [
+"The underlying mechanism is fetal stress. Hypoxia relaxes the anal sphincter, and the bowel empties."
+],
+"dim": 0
+},
+{
+"img": "ctg_monitor",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "CONTINUOUS CTG",
+"sub": "significant meconium · neonatal team at birth",
+"acc": true
+},
+"lines": [
+"It leads to continuous C T G.",
+"Change to continuous monitoring, and make sure a neonatal team is ready at birth."
+],
+"dim": 0
+},
+{
+"img": "ctg_monitor",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Switch to continuous CTG",
+"Continue intermittent auscultation",
+"Immediate caesarean section",
+"Fetal blood sampling now"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Switch to continuous C T G. Which means, her labour has become high risk."
+],
+"dim": 0.6
+},
+{
+"img": "midwife_doppler",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Continue intermittent listening",
+"why": "She is now high risk",
+"i": 0
+},
+"lines": [
+"Now, the other options. Continuing intermittent auscultation is wrong. Significant meconium makes her high risk."
+],
+"dim": 0.5
+},
+{
+"img": "theatre",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Immediate caesarean",
+"why": "The heart rate is normal",
+"i": 1
+},
+"lines": [
+"Immediate caesarean is wrong. The fetal heart rate is normal."
+],
+"dim": 0.5
+},
+{
+"img": "fbs_kit",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Fetal blood sampling",
+"why": "No abnormal trace to explain",
+"i": 2
+},
+"lines": [
+"Fetal blood sampling is wrong. There is no abnormal trace yet."
+],
+"dim": 0.5
+},
+{
+"img": "ctg_monitor",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Significant meconium",
+"#ef4444"
+],
+[
+"Oxytocin",
+"#f59e0b"
+],
+[
+"Fever ≥ 38 °C",
+"#f59e0b"
+],
+[
+"Fresh bleeding",
+"#ef4444"
+]
+],
+"res": "HIGH RISK → CONTINUOUS CTG",
+"note": "also if auscultation is abnormal"
+},
+"lines": [
+"Rule: switch to continuous C T G for significant meconium, oxytocin, a fever of thirty-eight degrees or more, fresh bleeding, or an abnormal heart rate on auscultation."
+],
+"dim": 0.7
+},
+{
+"img": "ctg_monitor",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 3 · Early decelerations"
+},
+"lines": [
+"Next: question three."
+],
+"dim": 0.5
+}
+]

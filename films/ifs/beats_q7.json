@@ -1,0 +1,421 @@
+[
+{
+"img": "ctg_monitor",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 7,
+"topic": "Fetal blood sampling result"
+},
+"lines": [
+"Fetal surveillance. Question seven. Fetal blood sampling result."
+],
+"dim": 0.2,
+"case": 7
+},
+{
+"img": "ctg_monitor",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "6",
+"col": "#ff5d8a",
+"txt": "Pathological CTG · 6 cm",
+"l": 0
+},
+{
+"ic": "✗",
+"col": "#ef4444",
+"txt": "No improvement",
+"l": 1
+}
+]
+},
+"lines": [
+"A thirty-one year old woman in labour has a pathological C T G. Her cervix is six centimetres dilated.",
+"Conservative measures have not improved the trace."
+],
+"dim": 0
+},
+{
+"img": "fbs_kit",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "pH",
+"col": "#ef4444",
+"txt": "Fetal scalp pH 7.18",
+"l": 0
+}
+]
+},
+"lines": [
+"A fetal blood sample shows a p H of seven point one eight."
+],
+"dim": 0
+},
+{
+"img": "fbs_kit",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate management?",
+"opts": [
+"Immediate caesarean section",
+"Repeat the sample in 30 minutes",
+"Continue the CTG and review in 1 hour",
+"Start oxytocin"
+]
+},
+"lines": [
+"What is the most appropriate management?",
+"A. Immediate caesarean section.",
+"B. Repeat the sample in thirty minutes.",
+"C. Continue the C T G and review in one hour.",
+"D. Start oxytocin."
+],
+"dim": 0.6
+},
+{
+"img": "fbs_kit",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>management</b>",
+"sub": "Read the pH result"
+},
+"lines": [
+"They are asking for management. Read the p H result."
+],
+"dim": 0.35
+},
+{
+"img": "fbs_kit",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“pH 7.18”",
+"Abnormal: 7.20 or less",
+0
+],
+[
+"“6 cm”",
+"Not fully dilated: caesarean",
+1
+],
+[
+"“pathological CTG”",
+"Hypoxia suspected",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. P H seven point oneeight. Abnormal: seven point twozero or less.",
+"six centimetres. Not fully dilated: caesarean.",
+"pathological C T G. Hypoxia suspected."
+],
+"dim": 0.3
+},
+{
+"img": "ctg_decel",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Pathological trace",
+"sub": "Not improved by conservative measures"
+},
+"lines": [
+"Past history: Pathological trace. Not improved by conservative measures."
+],
+"dim": 0.3
+},
+{
+"img": "abg",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does hypoxia connect to the pH?",
+"big": "Hypoxia → <span style=\"color:#ff8fab\">lactic acidosis</span>",
+"sub": "pH falls"
+},
+"lines": [
+"How does hypoxia connect to the P H?",
+"Without enough oxygen, the baby switches to anaerobic metabolism. Lactic acid builds up, and the blood p H falls. A low p H shows the baby is already acidotic."
+],
+"dim": 0
+},
+{
+"img": "abg",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The fetal blood",
+"sub": "Key clue: a falling pH"
+},
+"lines": [
+"Think of which organ is involved. Here, the fetal blood is involved. A falling P H is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "abg",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Metabolic acidosis",
+"sub": "Anaerobic metabolism makes lactic acid."
+},
+"lines": [
+"The underlying mechanism is metabolic acidosis. Anaerobic metabolism makes lactic acid."
+],
+"dim": 0
+},
+{
+"img": "theatre",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "DELIVER NOW",
+"sub": "≥ 7.25 normal · 7.21–7.24 borderline · ≤ 7.20 abnormal",
+"acc": true
+},
+"lines": [
+"It leads to immediate delivery.",
+"A p H of seven point two or less is abnormal. Deliver urgently, by caesarean, because she is not fully dilated."
+],
+"dim": 0
+},
+{
+"img": "theatre",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Immediate caesarean section",
+"Repeat the sample in 30 minutes",
+"Continue the CTG and review in 1 hour",
+"Start oxytocin"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Immediate caesarean section. Which means, the result confirms fetal acidosis."
+],
+"dim": 0.6
+},
+{
+"img": "fbs_kit",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Repeat in 30 minutes",
+"why": "That is for a borderline result",
+"i": 0
+},
+"lines": [
+"Now, the other options. Repeating in thirty minutes is wrong. That is for a borderline result."
+],
+"dim": 0.5
+},
+{
+"img": "ctg_monitor",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Review in 1 hour",
+"why": "That is for a normal result",
+"i": 1
+},
+"lines": [
+"Reviewing in one hour is wrong. That is for a normal result."
+],
+"dim": 0.5
+},
+{
+"img": "oxytocin",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Start oxytocin",
+"why": "Worsens hypoxia",
+"i": 2
+},
+"lines": [
+"Starting oxytocin is wrong. It would worsen the hypoxia."
+],
+"dim": 0.5
+},
+{
+"img": "theatre",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"≥ 7.25: normal",
+"#10b981"
+],
+[
+"7.21–7.24: repeat",
+"#f59e0b"
+],
+[
+"≤ 7.20: deliver",
+"#ef4444"
+]
+],
+"res": "pH ≤ 7.20 → DELIVER",
+"note": "borderline: repeat within 30 minutes"
+},
+"lines": [
+"Rule: a fetal p H of seven point two five or more is normal. Seven point two one to seven point two four is borderline. Seven point two or less means deliver."
+],
+"dim": 0.7
+},
+{
+"img": "theatre",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 8 · Sinusoidal trace"
+},
+"lines": [
+"Next: question eight."
+],
+"dim": 0.5
+}
+]

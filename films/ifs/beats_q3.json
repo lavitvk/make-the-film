@@ -1,0 +1,425 @@
+[
+{
+"img": "ctg_monitor",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 3,
+"topic": "Early decelerations"
+},
+"lines": [
+"Fetal surveillance. Question three. Early decelerations."
+],
+"dim": 0.2,
+"case": 3
+},
+{
+"img": "ctg_monitor",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "8",
+"col": "#ff5d8a",
+"txt": "8 cm · continuous CTG",
+"l": 0
+},
+{
+"ic": "♥",
+"col": "#10b981",
+"txt": "Baseline 135 · variability 10 · accelerations",
+"l": 1
+}
+]
+},
+"lines": [
+"A twenty-four year old woman is on continuous C T G in labour. Her cervix is eight centimetres dilated.",
+"The baseline is one hundred and thirty-five, variability is ten, and there are accelerations."
+],
+"dim": 0
+},
+{
+"img": "cervix_dilate",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "↓",
+"col": "#f59e0b",
+"txt": "Decelerations mirror contractions",
+"l": 0
+}
+]
+},
+"lines": [
+"There are decelerations that start with each contraction, and return to baseline as it ends."
+],
+"dim": 0
+},
+{
+"img": "ctg_monitor",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate management?",
+"opts": [
+"Continue current care",
+"Fetal blood sampling",
+"Immediate caesarean section",
+"Give oxygen to the mother"
+]
+},
+"lines": [
+"What is the most appropriate management?",
+"A. Continue current care.",
+"B. Fetal blood sampling.",
+"C. Immediate caesarean section.",
+"D. Give oxygen to the mother."
+],
+"dim": 0.6
+},
+{
+"img": "ctg_monitor",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>management</b>",
+"sub": "Name the deceleration"
+},
+"lines": [
+"They are asking for management. Name the deceleration first."
+],
+"dim": 0.35
+},
+{
+"img": "ctg_decel",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“start with each contraction”",
+"Mirror image: early decelerations",
+0
+],
+[
+"“8 cm”",
+"The head is low and compressed",
+1
+],
+[
+"“accelerations”",
+"A well-oxygenated baby",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. start with each contraction. Mirror image: early decelerations.",
+"eight centimetres. The head is low and compressed.",
+"accelerations. A well-oxygenated baby."
+],
+"dim": 0.3
+},
+{
+"img": "term_patient",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Normal pregnancy",
+"sub": "No added risk"
+},
+"lines": [
+"Past history: Normal pregnancy. No added risk."
+],
+"dim": 0.3
+},
+{
+"img": "cervix_dilate",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does head compression connect to the heart rate?",
+"big": "Head compression → <span style=\"color:#ff8fab\">vagal slowing</span>",
+"sub": "mirrors each contraction"
+},
+"lines": [
+"How does head compression connect to the heart rate?",
+"As the uterus contracts, the fetal head is pressed into the pelvis. This triggers a vagal reflex that briefly slows the heart. It recovers as the contraction ends."
+],
+"dim": 0
+},
+{
+"img": "cervix_dilate",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The fetal head",
+"sub": "Key clue: pressure during each contraction"
+},
+"lines": [
+"Think of which organ is involved. Here, the fetal head is involved. Pressure during each contraction is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "cervix_dilate",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "A vagal reflex",
+"sub": "Head compression briefly slows the fetal heart."
+},
+"lines": [
+"The underlying mechanism is a vagal reflex. Head compression briefly slows the fetal heart."
+],
+"dim": 0
+},
+{
+"img": "ctg_normal",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "EARLY = BENIGN",
+"sub": "start and end with the contraction · rest of the trace normal",
+"acc": true
+},
+"lines": [
+"It leads to early decelerations.",
+"They are benign, and the rest of the trace is normal. Continue routine care, and monitoring."
+],
+"dim": 0
+},
+{
+"img": "ctg_normal",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Continue current care",
+"Fetal blood sampling",
+"Immediate caesarean section",
+"Give oxygen to the mother"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Continue current care. Which means, early decelerations are not a sign of hypoxia."
+],
+"dim": 0.6
+},
+{
+"img": "fbs_kit",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Fetal blood sampling",
+"why": "The trace is normal",
+"i": 0
+},
+"lines": [
+"Now, the other options. Fetal blood sampling is wrong. The trace is normal."
+],
+"dim": 0.5
+},
+{
+"img": "theatre",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Immediate caesarean",
+"why": "No sign of hypoxia",
+"i": 1
+},
+"lines": [
+"Immediate caesarean is wrong. There is no sign of hypoxia."
+],
+"dim": 0.5
+},
+{
+"img": "labour_ward",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Maternal oxygen",
+"why": "Only if she is hypoxic",
+"i": 2
+},
+"lines": [
+"Maternal oxygen is wrong. It is only given if the mother herself is hypoxic."
+],
+"dim": 0.5
+},
+{
+"img": "ctg_normal",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Baseline 110–160",
+"#10b981"
+],
+[
+"Variability 5–25",
+"#10b981"
+],
+[
+"Accelerations",
+"#10b981"
+],
+[
+"Early decelerations",
+"#10b981"
+]
+],
+"res": "EARLY DECELERATIONS = BENIGN",
+"note": "head compression · continue care"
+},
+"lines": [
+"Rule: early decelerations mirror contractions, and come from head compression. With a normal trace, continue routine care."
+],
+"dim": 0.7
+},
+{
+"img": "ctg_normal",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 4 · Variable decelerations"
+},
+"lines": [
+"Next: question four."
+],
+"dim": 0.5
+}
+]

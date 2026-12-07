@@ -1,0 +1,450 @@
+[
+{
+"img": "ctg_monitor",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 4,
+"topic": "Variable decelerations"
+},
+"lines": [
+"Fetal surveillance. Question four. Variable decelerations."
+],
+"dim": 0.2,
+"case": 4
+},
+{
+"img": "ctg_monitor",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "6",
+"col": "#ff5d8a",
+"txt": "6 cm · after amniotomy",
+"l": 0
+},
+{
+"ic": "↓",
+"col": "#f59e0b",
+"txt": "Variable shape and timing · rapid drop",
+"l": 1
+}
+]
+},
+"lines": [
+"A thirty year old woman is in labour at six centimetres, after her waters were broken.",
+"The C T G shows decelerations that vary in shape and timing, with a rapid drop and a rapid recovery."
+],
+"dim": 0
+},
+{
+"img": "labour_ward",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "♥",
+"col": "#10b981",
+"txt": "Baseline 140 · normal variability · lying on her back",
+"l": 0
+}
+]
+},
+"lines": [
+"Between them, the baseline is one hundred and forty, with normal variability. She is lying on her back."
+],
+"dim": 0
+},
+{
+"img": "ctg_monitor",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate management?",
+"opts": [
+"Change her position and continue the CTG",
+"Immediate caesarean section",
+"Fetal blood sampling",
+"Stop monitoring: the trace is normal"
+]
+},
+"lines": [
+"What is the most appropriate management?",
+"A. Change her position and continue the C T G.",
+"B. Immediate caesarean section.",
+"C. Fetal blood sampling.",
+"D. Stop monitoring: the trace is normal."
+],
+"dim": 0.6
+},
+{
+"img": "ctg_monitor",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>management</b>",
+"sub": "Name it · find a simple cause"
+},
+"lines": [
+"They are asking for management. Name the deceleration, and look for a simple cause."
+],
+"dim": 0.35
+},
+{
+"img": "ctg_decel",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“vary in shape and timing”",
+"Variable decelerations",
+0
+],
+[
+"“after her waters were broken”",
+"Less fluid cushions the cord",
+1
+]
+]
+},
+"lines": [
+"Now focus on the clues. vary in shape and timing. Variable decelerations.",
+"after her waters were broken. Less fluid cushions the cord."
+],
+"dim": 0.3
+},
+{
+"img": "ctg_normal",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“normal variability”",
+"The baby is coping",
+0
+],
+[
+"“lying on her back”",
+"A position that is easy to change",
+1
+]
+]
+},
+"lines": [
+"normal variability. The baby is coping.",
+"lying on her back. A position that is easy to change."
+],
+"dim": 0.3
+},
+{
+"img": "cord_squeeze",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Membranes recently ruptured",
+"sub": "Less fluid around the cord"
+},
+"lines": [
+"Past history: Membranes recently ruptured. Less fluid around the cord."
+],
+"dim": 0.3
+},
+{
+"img": "cord_squeeze",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "How does the cord connect to a sudden drop?",
+"big": "Cord compression → <span style=\"color:#ff8fab\">sudden drop</span>",
+"sub": "rapid recovery when released"
+},
+"lines": [
+"How does the cord connect to a sudden drop?",
+"When the cord is squeezed, blood flow through it stops for a moment. The fetal heart slows sharply, then recovers once the squeeze is released."
+],
+"dim": 0
+},
+{
+"img": "cord_squeeze",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The umbilical cord",
+"sub": "Key clue: a sudden, brief squeeze"
+},
+"lines": [
+"Think of which organ is involved. Here, the umbilical cord is involved. A sudden, brief squeeze is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "cord_squeeze",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Cord compression",
+"sub": "Squeezing the cord briefly cuts off fetal blood flow."
+},
+"lines": [
+"The underlying mechanism is cord compression. Squeezing the cord briefly cuts off fetal blood flow."
+],
+"dim": 0
+},
+{
+"img": "left_lateral",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "CHANGE POSITION",
+"sub": "left side or upright · keep the CTG on · escalate if features worsen",
+"acc": true
+},
+"lines": [
+"It leads to conservative measures.",
+"Turn her onto her left side, or upright. Check her blood pressure, and the contraction rate. Continue the C T G, and review the whole picture."
+],
+"dim": 0
+},
+{
+"img": "left_lateral",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Change her position and continue the CTG",
+"Immediate caesarean section",
+"Fetal blood sampling",
+"Stop monitoring: the trace is normal"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Change her position and continue the C T G. Which means, variable decelerations with a normal baseline are managed conservatively."
+],
+"dim": 0.6
+},
+{
+"img": "theatre",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Immediate caesarean",
+"why": "The baby is coping",
+"i": 0
+},
+"lines": [
+"Now, the other options. Immediate caesarean is wrong. The baseline and variability show the baby is coping."
+],
+"dim": 0.5
+},
+{
+"img": "fbs_kit",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Fetal blood sampling",
+"why": "Not needed yet",
+"i": 1
+},
+"lines": [
+"Fetal blood sampling is wrong. It is not needed while the rest of the trace is normal."
+],
+"dim": 0.5
+},
+{
+"img": "ctg_decel",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Stop monitoring",
+"why": "Decelerations need watching",
+"i": 2
+},
+"lines": [
+"Stopping monitoring is wrong. The decelerations must be watched."
+],
+"dim": 0.5
+},
+{
+"img": "left_lateral",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Variable shape",
+"#f59e0b"
+],
+[
+"Cord compression",
+"#f59e0b"
+],
+[
+"Change position",
+"#10b981"
+],
+[
+"Keep the CTG on",
+"#6366f1"
+]
+],
+"res": "VARIABLE → REPOSITION",
+"note": "worrying if prolonged, or variability falls"
+},
+"lines": [
+"Rule: variable decelerations come from cord compression. Change her position, continue the C T G, and escalate if the trace worsens."
+],
+"dim": 0.7
+},
+{
+"img": "left_lateral",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 5 · Late decelerations"
+},
+"lines": [
+"Next: question five."
+],
+"dim": 0.5
+}
+]

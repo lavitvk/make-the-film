@@ -1,0 +1,425 @@
+[
+{
+"img": "labour_ward",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 8,
+"topic": "Sinusoidal trace"
+},
+"lines": [
+"Fetal surveillance. Question eight. Sinusoidal trace."
+],
+"dim": 0.2,
+"case": 8
+},
+{
+"img": "labour_ward",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "5",
+"col": "#ff5d8a",
+"txt": "39 weeks · 5 cm · amniotomy",
+"l": 0
+}
+]
+},
+"lines": [
+"A thirty-three year old woman, at thirty-nine weeks, has her membranes ruptured at five centimetres."
+],
+"dim": 0
+},
+{
+"img": "ctg_sine",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "🩸",
+"col": "#ef4444",
+"txt": "Sudden painless bleeding · mother stable",
+"l": 0
+},
+{
+"ic": "∿",
+"col": "#ef4444",
+"txt": "Smooth wave-like pattern",
+"l": 1
+}
+]
+},
+"lines": [
+"There is sudden, painless, fresh vaginal bleeding. Her pulse and blood pressure are normal.",
+"The C T G now shows a smooth, regular, wave-like pattern, with no variability."
+],
+"dim": 0
+},
+{
+"img": "ctg_sine",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate management?",
+"opts": [
+"Category 1 caesarean section",
+"Fetal blood sampling",
+"Observe: the mother is stable",
+"Start oxytocin to speed up labour"
+]
+},
+"lines": [
+"What is the most appropriate management?",
+"A. Category one caesarean section.",
+"B. Fetal blood sampling.",
+"C. Observe: the mother is stable.",
+"D. Start oxytocin to speed up labour."
+],
+"dim": 0.6
+},
+{
+"img": "ctg_sine",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>management</b>",
+"sub": "Whose blood is it?"
+},
+"lines": [
+"They are asking for management. Whose blood is it?"
+],
+"dim": 0.35
+},
+{
+"img": "vasa_vessels",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“after amniotomy”",
+"Vessels torn as the membranes broke",
+0
+],
+[
+"“mother is stable”",
+"The blood is the baby’s",
+1
+],
+[
+"“wave-like pattern”",
+"Sinusoidal: fetal anaemia",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. after amniotomy. Vessels torn as the membranes broke.",
+"mother is stable. The blood is the baby’s.",
+"wave-like pattern. Sinusoidal: fetal anaemia."
+],
+"dim": 0.3
+},
+{
+"img": "term_patient",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Term pregnancy",
+"sub": "No known placental problem"
+},
+"lines": [
+"Past history: Term pregnancy. No known placental problem."
+],
+"dim": 0.3
+},
+{
+"img": "vasa_vessels",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does the bleeding connect to the trace?",
+"big": "Fetal bleeding → <span style=\"color:#ff8fab\">fetal anaemia</span>",
+"sub": "sinusoidal trace"
+},
+"lines": [
+"How does the bleeding connect to the trace?",
+"In vasa praevia, fetal vessels run across the membranes over the cervix. Breaking the waters tears them, so the baby bleeds. A baby has only a small blood volume, so it becomes anaemic very quickly."
+],
+"dim": 0
+},
+{
+"img": "vasa_vessels",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The fetal vessels",
+"sub": "Key clue: a tear over the cervix"
+},
+"lines": [
+"Think of which organ is involved. Here, the fetal vessels are involved. A tear over the cervix is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "vasa_vessels",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Fetal haemorrhage",
+"sub": "The baby loses its own blood, and becomes severely anaemic."
+},
+"lines": [
+"The underlying mechanism is fetal haemorrhage. The baby loses its own blood, and becomes severely anaemic."
+],
+"dim": 0
+},
+{
+"img": "theatre",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "CATEGORY 1 CAESAREAN",
+"sub": "vasa praevia · neonatal team ready to transfuse",
+"acc": true
+},
+"lines": [
+"It leads to a category one caesarean.",
+"Deliver immediately, and alert the neonatal team to give blood to the baby."
+],
+"dim": 0
+},
+{
+"img": "theatre",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Category 1 caesarean section",
+"Fetal blood sampling",
+"Observe: the mother is stable",
+"Start oxytocin to speed up labour"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Category one caesarean section. Which means, the baby is bleeding to death."
+],
+"dim": 0.6
+},
+{
+"img": "fbs_kit",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Fetal blood sampling",
+"why": "Wastes time",
+"i": 0
+},
+"lines": [
+"Now, the other options. Fetal blood sampling is wrong. It wastes time while the baby bleeds."
+],
+"dim": 0.5
+},
+{
+"img": "ctg_sine",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Observe",
+"why": "The baby is losing blood",
+"i": 1
+},
+"lines": [
+"Observation is wrong. The mother is stable, but the baby is losing blood."
+],
+"dim": 0.5
+},
+{
+"img": "oxytocin",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Start oxytocin",
+"why": "Delays the urgent birth",
+"i": 2
+},
+"lines": [
+"Starting oxytocin is wrong. It delays the urgent birth."
+],
+"dim": 0.5
+},
+{
+"img": "theatre",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Bleeding at amniotomy",
+"#ef4444"
+],
+[
+"Mother stable",
+"#f59e0b"
+],
+[
+"Sinusoidal CTG",
+"#ef4444"
+],
+[
+"Category 1",
+"#ef4444"
+]
+],
+"res": "SINUSOIDAL → DELIVER NOW",
+"note": "think fetal anaemia: vasa praevia"
+},
+"lines": [
+"Rule: a sinusoidal trace means severe fetal anaemia. With bleeding at amniotomy, think vasa praevia, and deliver at once."
+],
+"dim": 0.7
+},
+{
+"img": "theatre",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 9 · Fetal tachycardia with maternal fever"
+},
+"lines": [
+"Next: question nine."
+],
+"dim": 0.5
+}
+]

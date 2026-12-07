@@ -1,0 +1,421 @@
+[
+{
+"img": "theatre",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 10,
+"topic": "Cord blood gases"
+},
+"lines": [
+"Fetal surveillance. Question ten. Cord blood gases."
+],
+"dim": 0.2,
+"case": 10
+},
+{
+"img": "theatre",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "!",
+"col": "#ef4444",
+"txt": "Emergency caesarean · pathological CTG",
+"l": 0
+}
+]
+},
+"lines": [
+"A baby is born by emergency caesarean, after a pathological C T G."
+],
+"dim": 0
+},
+{
+"img": "newborn_resus",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "4",
+"col": "#ef4444",
+"txt": "Apgar 4 at 1 minute",
+"l": 0
+},
+{
+"ic": "✂",
+"col": "#6366f1",
+"txt": "Paired cord samples",
+"l": 1
+}
+]
+},
+"lines": [
+"The baby is floppy, with an Apgar score of four at one minute.",
+"The cord is double-clamped, and paired cord blood samples are taken."
+],
+"dim": 0
+},
+{
+"img": "cord_gas",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Which sample best shows the fetal acid–base status?",
+"opts": [
+"Umbilical artery sample",
+"Umbilical vein sample",
+"Maternal arterial blood gas",
+"Baby’s capillary gas at 1 hour"
+]
+},
+"lines": [
+"Which sample best shows the fetal acid to base status?",
+"A. Umbilical artery sample.",
+"B. Umbilical vein sample.",
+"C. Maternal arterial blood gas.",
+"D. Baby’s capillary gas at one hour."
+],
+"dim": 0.6
+},
+{
+"img": "cord_gas",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for the <b>right sample</b>",
+"sub": "Which way does the blood flow?"
+},
+"lines": [
+"They are asking which sample reflects the baby. Think about the direction of blood flow."
+],
+"dim": 0.35
+},
+{
+"img": "cord_gas",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“paired samples”",
+"Artery and vein both taken",
+0
+],
+[
+"“pathological CTG”",
+"Hypoxia suspected",
+1
+],
+[
+"“Apgar 4”",
+"A baby needing assessment",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. paired samples. Artery and vein both taken.",
+"pathological C T G. Hypoxia suspected.",
+"Apgar four. A baby needing assessment."
+],
+"dim": 0.3
+},
+{
+"img": "ctg_decel",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Pathological trace in labour",
+"sub": "Possible hypoxia"
+},
+"lines": [
+"Past history: Pathological trace in labour. Possible hypoxia."
+],
+"dim": 0.3
+},
+{
+"img": "cord_gas",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does blood flow connect to the sample?",
+"big": "Artery = <span style=\"color:#ff8fab\">from the baby</span>",
+"sub": "vein = from the placenta"
+},
+"lines": [
+"How does blood flow connect to the sample?",
+"The umbilical arteries carry blood from the baby to the placenta. So arterial blood shows the baby’s own state. The vein carries blood back from the placenta."
+],
+"dim": 0
+},
+{
+"img": "cord_gas",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The umbilical cord",
+"sub": "Key clue: a pattern of 2 arteries and 1 vein"
+},
+"lines": [
+"Think of which organ is involved. Here, the umbilical cord is involved. A pattern of two arteries and one vein is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "placenta_vessels",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Fetal circulation",
+"sub": "Arteries leave the baby; the vein returns from the placenta."
+},
+"lines": [
+"The underlying mechanism is fetal circulation. Arteries leave the baby; the vein returns from the placenta."
+],
+"dim": 0
+},
+{
+"img": "cord_gas",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "UMBILICAL ARTERY",
+"sub": "pH < 7.0 + large base deficit = significant acidosis",
+"acc": true
+},
+"lines": [
+"It leads to the umbilical artery sample.",
+"It shows the baby’s acid to base state at birth. A p H below seven, with a large base deficit, shows significant acidosis."
+],
+"dim": 0
+},
+{
+"img": "cord_gas",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Umbilical artery sample",
+"Umbilical vein sample",
+"Maternal arterial blood gas",
+"Baby’s capillary gas at 1 hour"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Umbilical artery sample. Which means, it carries blood straight from the baby."
+],
+"dim": 0.6
+},
+{
+"img": "cord_gas",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Umbilical vein",
+"why": "Shows the placenta",
+"i": 0
+},
+"lines": [
+"Now, the other options. The umbilical vein is wrong. It shows the placenta, not the baby."
+],
+"dim": 0.5
+},
+{
+"img": "abg",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Maternal gas",
+"why": "Shows the mother",
+"i": 1
+},
+"lines": [
+"A maternal gas is wrong. It shows the mother, not the baby."
+],
+"dim": 0.5
+},
+{
+"img": "newborn",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Capillary gas at 1 hour",
+"why": "Too late",
+"i": 2
+},
+"lines": [
+"A capillary gas at one hour is wrong. The baby has already started to recover."
+],
+"dim": 0.5
+},
+{
+"img": "newborn_resus",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Artery: the baby",
+"#10b981"
+],
+[
+"Vein: the placenta",
+"#6366f1"
+],
+[
+"Take both",
+"#f59e0b"
+]
+],
+"res": "ARTERY = FETAL STATUS",
+"note": "paired samples check which is which"
+},
+"lines": [
+"Rule: the umbilical artery shows the baby’s acid to base status. Take paired samples, to confirm which is the artery."
+],
+"dim": 0.7
+},
+{
+"img": "newborn_resus",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Topic complete",
+"acc": "Listen · Name it · Fix it · Deliver"
+},
+"lines": [
+"That completes intrapartum fetal surveillance. Remember: listen in low risk, name the deceleration, fix the cause, and deliver if the baby is acidotic."
+],
+"dim": 0.5
+}
+]

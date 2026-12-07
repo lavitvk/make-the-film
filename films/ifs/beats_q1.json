@@ -1,0 +1,425 @@
+[
+{
+"img": "birth_ball",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 1,
+"topic": "Monitoring in low-risk labour"
+},
+"lines": [
+"Fetal surveillance. Question one. Monitoring in low-risk labour."
+],
+"dim": 0.2,
+"case": 1
+},
+{
+"img": "birth_ball",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "5",
+"col": "#ff5d8a",
+"txt": "40 weeks · 5 cm · established labour",
+"l": 0
+},
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "Low risk · normal observations",
+"l": 1
+}
+]
+},
+"lines": [
+"A twenty-six year old woman, in her first pregnancy, is in established labour at forty weeks. Her cervix is five centimetres dilated.",
+"Her pregnancy has been uncomplicated, and her blood pressure and temperature are normal."
+],
+"dim": 0
+},
+{
+"img": "midwife_doppler",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "💧",
+"col": "#6366f1",
+"txt": "Clear liquor · wants to move",
+"l": 0
+}
+]
+},
+"lines": [
+"The liquor is clear, and she wants to stay mobile."
+],
+"dim": 0
+},
+{
+"img": "midwife_doppler",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate method of fetal monitoring?",
+"opts": [
+"Intermittent auscultation every 15 minutes",
+"Continuous CTG",
+"A 20-minute admission CTG",
+"No monitoring until the second stage"
+]
+},
+"lines": [
+"What is the most appropriate method of fetal monitoring?",
+"A. Intermittent auscultation every fifteen minutes.",
+"B. Continuous C T G.",
+"C. A twenty-minute admission C T G.",
+"D. No monitoring until the second stage."
+],
+"dim": 0.6
+},
+{
+"img": "midwife_doppler",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>monitoring</b>",
+"sub": "Low risk or high risk?"
+},
+"lines": [
+"They are asking for the monitoring method. Think about her risk level."
+],
+"dim": 0.35
+},
+{
+"img": "term_patient",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“uncomplicated”",
+"Low-risk pregnancy",
+0
+],
+[
+"“clear liquor”",
+"No meconium",
+1
+],
+[
+"“wants to stay mobile”",
+"Intermittent listening allows it",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. uncomplicated. Low-risk pregnancy.",
+"clear liquor. No meconium.",
+"wants to stay mobile. Intermittent listening allows it."
+],
+"dim": 0.3
+},
+{
+"img": "term_patient",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "First pregnancy, no problems",
+"sub": "No risk factors"
+},
+"lines": [
+"Past history: First pregnancy, no problems. No risk factors."
+],
+"dim": 0.3
+},
+{
+"img": "midwife_doppler",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does intermittent auscultation connect to outcome?",
+"big": "Continuous CTG → <span style=\"color:#ff8fab\">more interventions</span>",
+"sub": "no benefit for low-risk babies"
+},
+"lines": [
+"How does intermittent auscultation connect to outcome?",
+"In low-risk labour, continuous C T G does not improve outcomes for babies. It increases caesarean and instrumental births. Intermittent listening detects problems, while she stays free to move."
+],
+"dim": 0
+},
+{
+"img": "midwife_doppler",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The fetal heart",
+"sub": "Key clue: its rate after each contraction"
+},
+"lines": [
+"Think of which organ is involved. Here, the fetal heart is involved. Its rate after each contraction is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "placenta_vessels",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Normal fetal reserve",
+"sub": "A healthy baby copes well with the brief oxygen dips of contractions."
+},
+"lines": [
+"The underlying mechanism is normal fetal reserve. A healthy baby copes well with the brief oxygen dips of contractions."
+],
+"dim": 0
+},
+{
+"img": "midwife_doppler",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "INTERMITTENT AUSCULTATION",
+"sub": "every 15 min in stage 1 · every 5 min in stage 2 · 1 min after a contraction",
+"acc": true
+},
+"lines": [
+"It leads to intermittent auscultation.",
+"Listen with a Pinard or handheld Doppler, for one full minute straight after a contraction, every fifteen minutes in the first stage, and every five minutes in the second stage. Feel her pulse at the same time."
+],
+"dim": 0
+},
+{
+"img": "midwife_doppler",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Intermittent auscultation every 15 minutes",
+"Continuous CTG",
+"A 20-minute admission CTG",
+"No monitoring until the second stage"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Intermittent auscultation every fifteen minutes. Which means, the recommended monitoring in low-risk labour."
+],
+"dim": 0.6
+},
+{
+"img": "ctg_monitor",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Continuous CTG",
+"why": "No benefit, more interventions",
+"i": 0
+},
+"lines": [
+"Now, the other options. Continuous C T G is wrong. In low-risk labour it adds interventions, without benefit."
+],
+"dim": 0.5
+},
+{
+"img": "ctg_normal",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Admission CTG",
+"why": "Not recommended for low risk",
+"i": 1
+},
+"lines": [
+"An admission C T G is wrong. It is not recommended for low-risk women."
+],
+"dim": 0.5
+},
+{
+"img": "labour_ward",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "No monitoring",
+"why": "The baby must be checked",
+"i": 2
+},
+"lines": [
+"No monitoring is wrong. The fetal heart must be checked throughout labour."
+],
+"dim": 0.5
+},
+{
+"img": "midwife_doppler",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Low risk",
+"#10b981"
+],
+[
+"Pinard or Doppler",
+"#6366f1"
+],
+[
+"Stage 1: every 15 min",
+"#f59e0b"
+],
+[
+"Stage 2: every 5 min",
+"#f59e0b"
+]
+],
+"res": "LOW RISK → LISTEN",
+"note": "for 1 minute after a contraction"
+},
+"lines": [
+"Rule: in low-risk labour, use intermittent auscultation. Every fifteen minutes in the first stage, and every five minutes in the second."
+],
+"dim": 0.7
+},
+{
+"img": "midwife_doppler",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 2 · When to start continuous CTG"
+},
+"lines": [
+"Next: question two."
+],
+"dim": 0.5
+}
+]

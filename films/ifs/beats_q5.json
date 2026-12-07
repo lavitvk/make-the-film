@@ -1,0 +1,425 @@
+[
+{
+"img": "oxytocin",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 5,
+"topic": "Late decelerations"
+},
+"lines": [
+"Fetal surveillance. Question five. Late decelerations."
+],
+"dim": 0.2,
+"case": 5
+},
+{
+"img": "oxytocin",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "7",
+"col": "#ff5d8a",
+"txt": "Oxytocin · 7 cm",
+"l": 0
+},
+{
+"ic": "!",
+"col": "#ef4444",
+"txt": "6 contractions in 10 minutes",
+"l": 1
+}
+]
+},
+"lines": [
+"A thirty-two year old woman is on an oxytocin infusion for slow labour. Her cervix is seven centimetres dilated.",
+"She is having six contractions every ten minutes."
+],
+"dim": 0
+},
+{
+"img": "ctg_decel",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "↓",
+"col": "#ef4444",
+"txt": "Decelerations after each peak",
+"l": 0
+}
+]
+},
+"lines": [
+"The C T G shows decelerations that begin after each contraction peaks, and recover only after it ends."
+],
+"dim": 0
+},
+{
+"img": "ctg_decel",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate first step?",
+"opts": [
+"Stop the oxytocin infusion",
+"Increase the oxytocin",
+"Immediate caesarean section",
+"Fetal blood sampling first"
+]
+},
+"lines": [
+"What is the most appropriate first step?",
+"A. Stop the oxytocin infusion.",
+"B. Increase the oxytocin.",
+"C. Immediate caesarean section.",
+"D. Fetal blood sampling first."
+],
+"dim": 0.6
+},
+{
+"img": "ctg_decel",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>first step</b>",
+"sub": "Find a reversible cause"
+},
+"lines": [
+"They are asking for the first step. Look for a cause you can reverse."
+],
+"dim": 0.35
+},
+{
+"img": "oxytocin",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“6 contractions in 10 minutes”",
+"Too frequent: tachysystole",
+0
+],
+[
+"“after each contraction peaks”",
+"Late decelerations",
+1
+],
+[
+"“oxytocin”",
+"The cause of the overactivity",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. six contractions in ten minutes. Too frequent: tachysystole.",
+"after each contraction peaks. Late decelerations.",
+"oxytocin. The cause of the overactivity."
+],
+"dim": 0.3
+},
+{
+"img": "partogram",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Slow labour",
+"sub": "Oxytocin was started"
+},
+"lines": [
+"Past history: Slow labour. Oxytocin was started."
+],
+"dim": 0.3
+},
+{
+"img": "placenta_lowflow",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How do frequent contractions connect to late decelerations?",
+"big": "Too many contractions → <span style=\"color:#ff8fab\">placental hypoxia</span>",
+"sub": "no time to recover between them"
+},
+"lines": [
+"How do frequent contractions connect to late decelerations?",
+"Each contraction squeezes the blood spaces behind the placenta. With too many contractions, there is no time to refill them with oxygenated blood, so the baby becomes hypoxic after each one."
+],
+"dim": 0
+},
+{
+"img": "placenta_lowflow",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The placenta",
+"sub": "Key clue: reduced flow during each contraction"
+},
+"lines": [
+"Think of which organ is involved. Here, the placenta is involved. Reduced flow during each contraction is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "placenta_lowflow",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Uteroplacental insufficiency",
+"sub": "Blood flow to the placenta falls during contractions."
+},
+"lines": [
+"The underlying mechanism is uteroplacental insufficiency. Blood flow to the placenta falls during contractions."
+],
+"dim": 0
+},
+{
+"img": "oxytocin",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "STOP OXYTOCIN",
+"sub": "left side · fluids · tocolysis if needed · expedite if no recovery",
+"acc": true
+},
+"lines": [
+"It leads to stopping the oxytocin.",
+"Stop the infusion, turn her onto her left side, and give fluids. If the contractions stay too frequent, give a tocolytic such as terbutaline. If the trace does not recover, expedite the birth."
+],
+"dim": 0
+},
+{
+"img": "oxytocin",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Stop the oxytocin infusion",
+"Increase the oxytocin",
+"Immediate caesarean section",
+"Fetal blood sampling first"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Stop the oxytocin infusion. Which means, it removes the cause of the hypoxia."
+],
+"dim": 0.6
+},
+{
+"img": "oxytocin",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Increase oxytocin",
+"why": "Worsens the hypoxia",
+"i": 0
+},
+"lines": [
+"Now, the other options. Increasing oxytocin is wrong. More contractions will worsen the hypoxia."
+],
+"dim": 0.5
+},
+{
+"img": "theatre",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Immediate caesarean",
+"why": "Reverse the cause first",
+"i": 1
+},
+"lines": [
+"Immediate caesarean is wrong as a first step. Reverse the cause first."
+],
+"dim": 0.5
+},
+{
+"img": "fbs_kit",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Fetal blood sampling first",
+"why": "Delays the simple fix",
+"i": 2
+},
+"lines": [
+"Fetal blood sampling first is wrong. It delays the simple fix."
+],
+"dim": 0.5
+},
+{
+"img": "placenta_lowflow",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"More than 5 in 10 minutes",
+"#ef4444"
+],
+[
+"Late decelerations",
+"#ef4444"
+],
+[
+"Stop oxytocin",
+"#10b981"
+],
+[
+"Tocolysis",
+"#6366f1"
+]
+],
+"res": "LATE + OXYTOCIN → STOP IT",
+"note": "late decelerations mean placental hypoxia"
+},
+"lines": [
+"Rule: late decelerations mean placental hypoxia. If oxytocin is causing too many contractions, stop it first."
+],
+"dim": 0.7
+},
+{
+"img": "placenta_lowflow",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 6 · Bradycardia after an epidural"
+},
+"lines": [
+"Next: question six."
+],
+"dim": 0.5
+}
+]

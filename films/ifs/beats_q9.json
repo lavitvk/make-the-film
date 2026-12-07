@@ -1,0 +1,450 @@
+[
+{
+"img": "fever_patient",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 9,
+"topic": "Fetal tachycardia with maternal fever"
+},
+"lines": [
+"Fetal surveillance. Question nine. Fetal tachycardia with maternal fever."
+],
+"dim": 0.2,
+"case": 9
+},
+{
+"img": "fever_patient",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "30h",
+"col": "#ff5d8a",
+"txt": "Membranes ruptured 30 hours ago",
+"l": 0
+},
+{
+"ic": "🌡",
+"col": "#ef4444",
+"txt": "38.6 °C · pulse 110",
+"l": 1
+}
+]
+},
+"lines": [
+"A twenty-five year old woman is in labour, thirty hours after her membranes ruptured.",
+"Her temperature is thirty-eight point six degrees, and her pulse is one hundred and ten."
+],
+"dim": 0
+},
+{
+"img": "ctg_monitor",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "♥",
+"col": "#ef4444",
+"txt": "Fetal baseline 175 · offensive liquor",
+"l": 0
+}
+]
+},
+"lines": [
+"The fetal baseline heart rate has risen to one hundred and seventy-five. The liquor smells offensive."
+],
+"dim": 0
+},
+{
+"img": "fever_patient",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate management?",
+"opts": [
+"IV broad-spectrum antibiotics and paracetamol",
+"Paracetamol alone",
+"Immediate caesarean section",
+"Start oxytocin and wait"
+]
+},
+"lines": [
+"What is the most appropriate management?",
+"A. I V broad-spectrum antibiotics and paracetamol.",
+"B. Paracetamol alone.",
+"C. Immediate caesarean section.",
+"D. Start oxytocin and wait."
+],
+"dim": 0.6
+},
+{
+"img": "fever_patient",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>management</b>",
+"sub": "Why is the heart fast?"
+},
+"lines": [
+"They are asking for management. Find the cause of the fast heart rate."
+],
+"dim": 0.35
+},
+{
+"img": "fever_patient",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“30 hours”",
+"Prolonged rupture of membranes",
+0
+],
+[
+"“38.6 °C”",
+"Maternal fever",
+1
+]
+]
+},
+"lines": [
+"Now focus on the clues. thirty hours. Prolonged rupture of membranes.",
+"thirty-eight point six degrees. Maternal fever."
+],
+"dim": 0.3
+},
+{
+"img": "fetal_heart_fast",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“offensive liquor”",
+"Chorioamnionitis",
+0
+],
+[
+"“baseline 175”",
+"Fetal tachycardia",
+1
+]
+]
+},
+"lines": [
+"offensive liquor. Chorioamnionitis.",
+"baseline one hundred and seventy-five. Fetal tachycardia."
+],
+"dim": 0.3
+},
+{
+"img": "fever_patient",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Prolonged rupture of membranes",
+"sub": "Infection can ascend"
+},
+"lines": [
+"Past history: Prolonged rupture of membranes. Infection can ascend."
+],
+"dim": 0.3
+},
+{
+"img": "fetal_heart_fast",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "How does infection connect to the fetal heart?",
+"big": "Fever → <span style=\"color:#ff8fab\">fetal tachycardia</span>",
+"sub": "baseline above 160"
+},
+"lines": [
+"How does infection connect to the fetal heart?",
+"Infection of the membranes raises the mother’s temperature, and the baby’s. Fever and infection speed up the fetal heart."
+],
+"dim": 0
+},
+{
+"img": "fetal_heart_fast",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The fetal heart",
+"sub": "Key clue: a baseline above 160"
+},
+"lines": [
+"Think of which organ is involved. Here, the fetal heart is involved. A baseline above one hundred and sixty is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "fetal_heart_fast",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Chorioamnionitis",
+"sub": "Infection of the membranes and liquor."
+},
+"lines": [
+"The underlying mechanism is chorioamnionitis. Infection of the membranes and liquor."
+],
+"dim": 0
+},
+{
+"img": "iv_antibiotics",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "ANTIBIOTICS + PARACETAMOL",
+"sub": "continuous CTG · neonatal team · plan birth",
+"acc": true
+},
+"lines": [
+"It leads to treating the infection.",
+"Give intravenous broad-spectrum antibiotics, and paracetamol. Keep the C T G continuous, and plan the birth. Alert the neonatal team."
+],
+"dim": 0
+},
+{
+"img": "iv_antibiotics",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"IV broad-spectrum antibiotics and paracetamol",
+"Paracetamol alone",
+"Immediate caesarean section",
+"Start oxytocin and wait"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: I V broad-spectrum antibiotics and paracetamol. Which means, they treat the cause of the tachycardia."
+],
+"dim": 0.6
+},
+{
+"img": "fever_patient",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Paracetamol alone",
+"why": "Leaves the infection",
+"i": 0
+},
+"lines": [
+"Now, the other options. Paracetamol alone is wrong. It leaves the infection untreated."
+],
+"dim": 0.5
+},
+{
+"img": "theatre",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Immediate caesarean",
+"why": "Treat the infection first",
+"i": 1
+},
+"lines": [
+"Immediate caesarean is wrong. Treat the infection first, unless the trace worsens."
+],
+"dim": 0.5
+},
+{
+"img": "oxytocin",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Oxytocin and wait",
+"why": "Delays treatment",
+"i": 2
+},
+"lines": [
+"Oxytocin and waiting is wrong. It delays treatment."
+],
+"dim": 0.5
+},
+{
+"img": "iv_antibiotics",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Baseline > 160",
+"#ef4444"
+],
+[
+"Maternal fever",
+"#ef4444"
+],
+[
+"IV antibiotics",
+"#10b981"
+],
+[
+"Continuous CTG",
+"#6366f1"
+]
+],
+"res": "TACHYCARDIA → FIND THE CAUSE",
+"note": "fever · infection · dehydration · drugs"
+},
+"lines": [
+"Rule: a fetal tachycardia above one hundred and sixty needs a cause. With maternal fever, treat chorioamnionitis with intravenous antibiotics."
+],
+"dim": 0.7
+},
+{
+"img": "iv_antibiotics",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 10 · Cord blood gases"
+},
+"lines": [
+"Next: question ten."
+],
+"dim": 0.5
+}
+]
