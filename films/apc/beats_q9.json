@@ -1,0 +1,421 @@
+[
+{
+"img": "tired_preg",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 9,
+"topic": "Anaemia in pregnancy"
+},
+"lines": [
+"Antepartum care. Question nine. Anaemia in pregnancy."
+],
+"dim": 0.2,
+"case": 9
+},
+{
+"img": "tired_preg",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "!",
+"col": "#f59e0b",
+"txt": "28 weeks · tired",
+"l": 0
+},
+{
+"ic": "Hb",
+"col": "#ef4444",
+"txt": "Hb 9.6 g/dL · MCV 74 fL",
+"l": 1
+}
+]
+},
+"lines": [
+"A twenty-eight year old woman, at twenty-eight weeks, feels tired.",
+"Her haemoglobin is nine point six grams per decilitre, and her M C V is seventy-four."
+],
+"dim": 0
+},
+{
+"img": "lab_review",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "Fe",
+"col": "#ef4444",
+"txt": "Ferritin low",
+"l": 0
+}
+]
+},
+"lines": [
+"Her ferritin is low. She is otherwise well."
+],
+"dim": 0
+},
+{
+"img": "tired_preg",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate management?",
+"opts": [
+"Oral iron, recheck Hb in 2–3 weeks",
+"Reassure: physiological anaemia",
+"Blood transfusion",
+"IV iron first line"
+]
+},
+"lines": [
+"What is the most appropriate management?",
+"A. Oral iron, recheck haemoglobin in two to three weeks.",
+"B. Reassure: physiological anaemia.",
+"C. Blood transfusion.",
+"D. I V iron first line."
+],
+"dim": 0.6
+},
+{
+"img": "tired_preg",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>management</b>",
+"sub": "Dilution, or true anaemia?"
+},
+"lines": [
+"They are asking for management. First decide: is this normal dilution, or true anaemia?"
+],
+"dim": 0.35
+},
+{
+"img": "lab_review",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“Hb 9.6 g/dL”",
+"Below 10.5 after the first trimester",
+0
+],
+[
+"“MCV 74”",
+"Small cells: iron deficiency",
+1
+],
+[
+"“ferritin low”",
+"Iron stores are empty",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. haemoglobin nine point six grams per decilitre. Below ten point five after the first trimester.",
+"M C V seventy-four. Small cells: iron deficiency.",
+"ferritin low. Iron stores are empty."
+],
+"dim": 0.3
+},
+{
+"img": "tired_preg",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Stable and well",
+"sub": "No need for urgent treatment"
+},
+"lines": [
+"Past history: Stable and well. No need for urgent treatment."
+],
+"dim": 0.3
+},
+{
+"img": "small_rbc",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does pregnancy connect to iron deficiency?",
+"big": "Needs <span style=\"color:#ff8fab\">~1 g extra iron</span>",
+"sub": "stores empty → small, pale red cells"
+},
+"lines": [
+"How does pregnancy connect to iron deficiency?",
+"The baby, the placenta and the mother’s growing red cell mass need about one gram of extra iron in pregnancy. Diet often cannot keep up, so iron stores empty, and the red cells become small and pale."
+],
+"dim": 0
+},
+{
+"img": "small_rbc",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The red blood cells",
+"sub": "Key clue: small cells and a low ferritin"
+},
+"lines": [
+"Think of which organ is involved. Here, the red blood cells are involved. Small cells and a low ferritin is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "small_rbc",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Iron-deficient red cell production",
+"sub": "Without iron, the marrow makes fewer, smaller red cells."
+},
+"lines": [
+"The underlying mechanism is iron-deficient red cell production. Without iron, the marrow makes fewer, smaller red cells."
+],
+"dim": 0
+},
+{
+"img": "iron_tabs",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "ORAL IRON",
+"sub": "40–80 mg elemental iron daily · recheck Hb in 2–3 weeks",
+"acc": true
+},
+"lines": [
+"It leads to oral iron.",
+"Give forty to eighty milligrams of elemental iron daily, and recheck the haemoglobin in two to three weeks."
+],
+"dim": 0
+},
+{
+"img": "iron_tabs",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Oral iron, recheck Hb in 2–3 weeks",
+"Reassure: physiological anaemia",
+"Blood transfusion",
+"IV iron first line"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Oral iron, recheck haemoglobin in two to three weeks. Which means, first-line treatment for iron deficiency."
+],
+"dim": 0.6
+},
+{
+"img": "lab_review",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Physiological anaemia",
+"why": "Hb is below the cut-off",
+"i": 0
+},
+"lines": [
+"Now, the other options. Reassurance is wrong. Her haemoglobin is below the pregnancy cut-off, and her ferritin is low."
+],
+"dim": 0.5
+},
+{
+"img": "tired_preg",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Blood transfusion",
+"why": "She is stable: not needed",
+"i": 1
+},
+"lines": [
+"Blood transfusion is wrong. She is stable, with time to respond to iron."
+],
+"dim": 0.5
+},
+{
+"img": "iron_tabs",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "IV iron first line",
+"why": "For intolerance, poor response, or late pregnancy",
+"i": 2
+},
+"lines": [
+"Intravenous iron first line is wrong. It is kept for intolerance, poor response, or late pregnancy."
+],
+"dim": 0.5
+},
+{
+"img": "iron_tabs",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"1st trimester: < 11",
+"#64748b"
+],
+[
+"Later: < 10.5",
+"#64748b"
+],
+[
+"After birth: < 10",
+"#64748b"
+]
+],
+"res": "ORAL IRON FIRST",
+"note": "Hb in g/dL · recheck in 2–3 weeks"
+},
+"lines": [
+"Rule: anaemia in pregnancy is a haemoglobin below eleven in the first trimester, below ten point five later, and below ten after birth. Treat with oral iron first."
+],
+"dim": 0.7
+},
+{
+"img": "iron_tabs",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 10 · Smoking in pregnancy"
+},
+"lines": [
+"Next: question ten."
+],
+"dim": 0.5
+}
+]

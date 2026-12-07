@@ -1,0 +1,425 @@
+[
+{
+"img": "booking_visit",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 10,
+"topic": "Smoking in pregnancy"
+},
+"lines": [
+"Antepartum care. Question ten. Smoking in pregnancy."
+],
+"dim": 0.2,
+"case": 10
+},
+{
+"img": "booking_visit",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "9",
+"col": "#ff5d8a",
+"txt": "Booking · 9 weeks",
+"l": 0
+},
+{
+"ic": "!",
+"col": "#ef4444",
+"txt": "15 cigarettes a day · wants to stop",
+"l": 1
+}
+]
+},
+"lines": [
+"A twenty-three year old woman books at nine weeks.",
+"She smokes fifteen cigarettes a day, and wants to stop."
+],
+"dim": 0
+},
+{
+"img": "co_monitor",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "CO",
+"col": "#ef4444",
+"txt": "Breath CO raised",
+"l": 0
+}
+]
+},
+"lines": [
+"Her carbon monoxide breath test is raised."
+],
+"dim": 0
+},
+{
+"img": "booking_visit",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate management?",
+"opts": [
+"Refer to stop-smoking support; NRT if needed",
+"Prescribe varenicline",
+"Advise cutting down to 5 a day",
+"Plan to stop at 28 weeks"
+]
+},
+"lines": [
+"What is the most appropriate management?",
+"A. Refer to stop-smoking support; nicotine replacement if needed.",
+"B. Prescribe varenicline.",
+"C. Advise cutting down to five a day.",
+"D. Plan to stop at twenty-eight weeks."
+],
+"dim": 0.6
+},
+{
+"img": "booking_visit",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>management</b>",
+"sub": "Safe, and effective"
+},
+"lines": [
+"They are asking for management. Think about what is safe, and what works."
+],
+"dim": 0.35
+},
+{
+"img": "co_monitor",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“wants to stop”",
+"Motivated: refer now",
+0
+],
+[
+"“15 cigarettes a day”",
+"Heavy smoking",
+1
+],
+[
+"“breath CO raised”",
+"Confirms the exposure",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. wants to stop. Motivated: refer now.",
+"fifteen cigarettes a day. Heavy smoking.",
+"breath carbon monoxide raised. Confirms the exposure."
+],
+"dim": 0.3
+},
+{
+"img": "placenta_smoke",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Daily smoker",
+"sub": "Every cigarette harms the placenta"
+},
+"lines": [
+"Past history: Daily smoker. Every cigarette harms the placenta."
+],
+"dim": 0.3
+},
+{
+"img": "placenta_vessels",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does smoking connect to harm in the baby?",
+"big": "CO + nicotine → <span style=\"color:#ff8fab\">less oxygen</span>",
+"sub": "growth restriction · preterm birth · stillbirth · SIDS"
+},
+"lines": [
+"How does smoking connect to harm in the baby?",
+"Carbon monoxide binds the baby’s haemoglobin, and nicotine narrows the placental vessels. This leads to poor growth, preterm birth, stillbirth, and sudden infant death."
+],
+"dim": 0
+},
+{
+"img": "placenta_vessels",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The placenta",
+"sub": "Key clue: carbon monoxide and narrowed vessels"
+},
+"lines": [
+"Think of which organ is involved. Here, the placenta is involved. Carbon monoxide and narrowed vessels is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "placenta_vessels",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Fetal hypoxia",
+"sub": "Carbon monoxide displaces oxygen, and nicotine constricts placental vessels."
+},
+"lines": [
+"The underlying mechanism is fetal hypoxia. Carbon monoxide displaces oxygen, and nicotine constricts placental vessels."
+],
+"dim": 0
+},
+{
+"img": "nrt_patch",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "REFER + NRT",
+"sub": "stop-smoking service · patches or gum · no varenicline",
+"acc": true
+},
+"lines": [
+"It leads to stop-smoking support.",
+"Refer her to a stop-smoking service. Nicotine replacement, such as patches or gum, can be used if she cannot stop without it."
+],
+"dim": 0
+},
+{
+"img": "nrt_patch",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Refer to stop-smoking support; NRT if needed",
+"Prescribe varenicline",
+"Advise cutting down to 5 a day",
+"Plan to stop at 28 weeks"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Refer to stop-smoking support, with nicotine replacement if needed. Which means, the safe, effective approach."
+],
+"dim": 0.6
+},
+{
+"img": "nrt_patch",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Varenicline",
+"why": "Not recommended in pregnancy",
+"i": 0
+},
+"lines": [
+"Now, the other options. Varenicline is wrong. It is not recommended in pregnancy."
+],
+"dim": 0.5
+},
+{
+"img": "placenta_smoke",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Cut down to 5 a day",
+"why": "Stopping is the goal",
+"i": 1
+},
+"lines": [
+"Cutting down is wrong. Any smoking still harms the baby. Stopping is the goal."
+],
+"dim": 0.5
+},
+{
+"img": "co_monitor",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Stop at 28 weeks",
+"why": "The earlier, the better",
+"i": 2
+},
+"lines": [
+"Stopping at twenty-eight weeks is wrong. The earlier she stops, the greater the benefit."
+],
+"dim": 0.5
+},
+{
+"img": "nrt_patch",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"CO test at booking",
+"#6366f1"
+],
+[
+"Refer",
+"#10b981"
+],
+[
+"NRT allowed",
+"#10b981"
+],
+[
+"No varenicline or bupropion",
+"#ef4444"
+]
+],
+"res": "STOP NOW, WITH SUPPORT",
+"note": "stop-smoking service · nicotine replacement"
+},
+"lines": [
+"Rule: test carbon monoxide at booking, refer every smoker to stop-smoking support, and use nicotine replacement if needed. Avoid varenicline and bupropion."
+],
+"dim": 0.7
+},
+{
+"img": "nrt_patch",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Topic complete",
+"acc": "Date · Screen · Prevent · Vaccinate · Treat"
+},
+"lines": [
+"That completes antepartum care. Remember: date by early scan, give anti-D, screen, prevent, vaccinate, and treat."
+],
+"dim": 0.5
+}
+]

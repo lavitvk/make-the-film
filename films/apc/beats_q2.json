@@ -1,0 +1,446 @@
+[
+{
+"img": "preg28",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 2,
+"topic": "Rhesus-negative mother"
+},
+"lines": [
+"Antepartum care. Question two. Rhesus-negative mother."
+],
+"dim": 0.2,
+"case": 2
+},
+{
+"img": "preg28",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "28",
+"col": "#ff5d8a",
+"txt": "First pregnancy · 28 weeks",
+"l": 0
+},
+{
+"ic": "Rh",
+"col": "#ef4444",
+"txt": "O Rh-negative · partner Rh-positive",
+"l": 1
+}
+]
+},
+"lines": [
+"A thirty year old woman, in her first pregnancy, attends at twenty-eight weeks.",
+"Her blood group is O rhesus negative. Her partner is rhesus positive."
+],
+"dim": 0
+},
+{
+"img": "lab_review",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "Antibody screen negative · no bleeding",
+"l": 0
+}
+]
+},
+"lines": [
+"Her antibody screen is negative, and she has had no bleeding."
+],
+"dim": 0
+},
+{
+"img": "preg28",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate management now?",
+"opts": [
+"Routine anti-D at 28 weeks",
+"No action: no sensitising event",
+"Anti-D only after delivery",
+"Repeat the antibody screen only"
+]
+},
+"lines": [
+"What is the most appropriate management now?",
+"A. Routine anti-D at twenty-eight weeks.",
+"B. No action: no sensitising event.",
+"C. Anti-D only after delivery.",
+"D. Repeat the antibody screen only."
+],
+"dim": 0.6
+},
+{
+"img": "preg28",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>management</b>",
+"sub": "Think about silent fetal bleeding"
+},
+"lines": [
+"They are asking for management. Think about silent bleeding from baby to mother."
+],
+"dim": 0.35
+},
+{
+"img": "rh_cells",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“Rh-negative”",
+"She can make anti-D",
+0
+],
+[
+"“partner Rh-positive”",
+"The baby may be Rh-positive",
+1
+]
+]
+},
+"lines": [
+"Now focus on the clues. rhesus negative. She can make anti-D.",
+"partner rhesus positive. The baby may be rhesus positive."
+],
+"dim": 0.3
+},
+{
+"img": "lab_review",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“antibody screen negative”",
+"Not yet sensitised: still preventable",
+0
+],
+[
+"“28 weeks”",
+"Time for routine prophylaxis",
+1
+]
+]
+},
+"lines": [
+"antibody screen negative. Not yet sensitised: still preventable.",
+"twenty-eight weeks. Time for routine prophylaxis."
+],
+"dim": 0.3
+},
+{
+"img": "preg28",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "First pregnancy",
+"sub": "Prevent sensitisation now"
+},
+"lines": [
+"Past history: First pregnancy. Prevent sensitisation now."
+],
+"dim": 0.3
+},
+{
+"img": "rh_cells",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "How does a rhesus positive baby connect to harm?",
+"big": "Silent mixing → <span style=\"color:#ff8fab\">anti-D antibodies</span>",
+"sub": "later pregnancy: haemolytic disease of the fetus"
+},
+"lines": [
+"How does a rhesus positive baby connect to harm?",
+"Small amounts of fetal blood cross into the mother, often without any bleeding. If the baby is rhesus positive, she can make anti-D antibodies. In a later pregnancy, these cross the placenta and destroy the baby’s red cells."
+],
+"dim": 0
+},
+{
+"img": "rh_cells",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The fetal red blood cells",
+"sub": "Key clue: a future Rh-positive baby"
+},
+"lines": [
+"Think of which organ is involved. Here, the fetal red blood cells are involved. A future rhesus positive baby is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "rh_cells",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Alloimmunisation",
+"sub": "Rh-positive fetal cells trigger maternal antibodies that later attack fetal red cells."
+},
+"lines": [
+"The underlying mechanism is alloimmunisation. rhesus positive fetal cells trigger maternal antibodies that later attack fetal red cells."
+],
+"dim": 0
+},
+{
+"img": "anti_d_inj",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "ROUTINE ANTI-D",
+"sub": "28 weeks · or 28 + 34 weeks · again after birth if baby Rh+",
+"acc": true
+},
+"lines": [
+"It leads to routine anti-D prophylaxis.",
+"Give anti-D immunoglobulin at twenty-eight weeks, as a single dose, or as two doses at twenty-eight and thirty-four weeks. Give more after any sensitising event, and after birth if the baby is rhesus positive."
+],
+"dim": 0
+},
+{
+"img": "anti_d_inj",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Routine anti-D at 28 weeks",
+"No action: no sensitising event",
+"Anti-D only after delivery",
+"Repeat the antibody screen only"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Routine anti-D at twenty-eight weeks. Which means, it prevents sensitisation from silent bleeding."
+],
+"dim": 0.6
+},
+{
+"img": "rh_cells",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "No action",
+"why": "Silent bleeds still sensitise",
+"i": 0
+},
+"lines": [
+"Now, the other options. No action is wrong. Silent bleeds in the third trimester can still sensitise her."
+],
+"dim": 0.5
+},
+{
+"img": "anti_d_inj",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Anti-D only after delivery",
+"why": "Sensitisation can happen before birth",
+"i": 1
+},
+"lines": [
+"Anti-D only after delivery is wrong. Sensitisation can happen before birth."
+],
+"dim": 0.5
+},
+{
+"img": "lab_review",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Repeat the screen only",
+"why": "Detects it, but does not prevent it",
+"i": 2
+},
+"lines": [
+"Repeating the screen only is wrong. It detects sensitisation, but does not prevent it."
+],
+"dim": 0.5
+},
+{
+"img": "anti_d_inj",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Rh-negative",
+"#ef4444"
+],
+[
+"Not sensitised",
+"#10b981"
+],
+[
+"28 weeks",
+"#6366f1"
+]
+],
+"res": "ANTI-D AT 28 WEEKS",
+"note": "plus after any sensitising event · after birth if baby Rh+"
+},
+"lines": [
+"Rule: offer every rhesus negative woman who is not sensitised routine anti-D at twenty-eight weeks, plus after any sensitising event, and after birth if the baby is rhesus positive."
+],
+"dim": 0.7
+},
+{
+"img": "anti_d_inj",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 3 · Screening for Down syndrome"
+},
+"lines": [
+"Next: question three."
+],
+"dim": 0.5
+}
+]

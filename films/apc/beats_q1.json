@@ -1,0 +1,421 @@
+[
+{
+"img": "booking_visit",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 1,
+"topic": "Dating the pregnancy"
+},
+"lines": [
+"Antepartum care. Question one. Dating the pregnancy."
+],
+"dim": 0.2,
+"case": 1
+},
+{
+"img": "booking_visit",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "📅",
+"col": "#6366f1",
+"txt": "Booking visit · ~11 weeks",
+"l": 0
+},
+{
+"ic": "?",
+"col": "#f59e0b",
+"txt": "LMP uncertain · irregular cycles",
+"l": 1
+}
+]
+},
+"lines": [
+"A twenty-six year old woman attends her booking visit at about eleven weeks.",
+"She is unsure of her last menstrual period, because her cycles are irregular."
+],
+"dim": 0
+},
+{
+"img": "dating_scan",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "Well · no bleeding or pain",
+"l": 0
+}
+]
+},
+"lines": [
+"She is well, with no bleeding or pain."
+],
+"dim": 0
+},
+{
+"img": "booking_visit",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most accurate way to date this pregnancy?",
+"opts": [
+"Crown–rump length on ultrasound now",
+"Date from her last menstrual period",
+"Fundal height at the next visit",
+"Serum hCG level"
+]
+},
+"lines": [
+"What is the most accurate way to date this pregnancy?",
+"A. Crown to rump length on ultrasound now.",
+"B. Date from her last menstrual period.",
+"C. Fundal height at the next visit.",
+"D. Serum H C G level."
+],
+"dim": 0.6
+},
+{
+"img": "booking_visit",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>dating</b>",
+"sub": "Which method is most accurate now?"
+},
+"lines": [
+"They are asking for the most accurate dating method. Think about her timing: the first trimester."
+],
+"dim": 0.35
+},
+{
+"img": "dating_scan",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“~11 weeks”",
+"First trimester: the best time to date",
+0
+],
+[
+"“LMP uncertain”",
+"Her dates cannot be trusted",
+1
+],
+[
+"“irregular cycles”",
+"Ovulation timing varies",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. about eleven weeks. First trimester: the best time to date.",
+"last menstrual period uncertain. Her dates cannot be trusted.",
+"irregular cycles. Ovulation timing varies."
+],
+"dim": 0.3
+},
+{
+"img": "calendar",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Irregular cycles",
+"sub": "LMP dating is unreliable"
+},
+"lines": [
+"Past history: Irregular cycles. last menstrual period dating is unreliable."
+],
+"dim": 0.3
+},
+{
+"img": "crl_fetus",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does an early scan connect to accurate dates?",
+"big": "Early growth is <span style=\"color:#6ee7b7\">uniform</span>",
+"sub": "crown–rump length · 10+0 to 13+6 weeks"
+},
+"lines": [
+"How does an early scan connect to accurate dates?",
+"Early in pregnancy, all fetuses grow at almost the same rate. So the crown to rump length, measured between ten and fourteen weeks, gives the gestational age to within about a week."
+],
+"dim": 0
+},
+{
+"img": "crl_fetus",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The fetus",
+"sub": "Key clue: a measurable crown–rump length"
+},
+"lines": [
+"Think of which organ is involved. Here, the fetus is involved. A measurable crown to rump length is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "crl_fetus",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Uniform early growth",
+"sub": "Differences in size are small before 14 weeks, so length predicts age."
+},
+"lines": [
+"The underlying mechanism is uniform early growth. Differences in size are small before fourteen weeks, so length predicts age."
+],
+"dim": 0
+},
+{
+"img": "dating_scan",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "DATING SCAN NOW",
+"sub": "crown–rump length · sets the due date",
+"acc": true
+},
+"lines": [
+"It leads to a dating scan.",
+"Measure the crown to rump length now. This sets the due date, which later scans do not change."
+],
+"dim": 0
+},
+{
+"img": "dating_scan",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Crown–rump length on ultrasound now",
+"Date from her last menstrual period",
+"Fundal height at the next visit",
+"Serum hCG level"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Crown to rump length on ultrasound now. Which means, the most accurate dating method in the first trimester."
+],
+"dim": 0.6
+},
+{
+"img": "calendar",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Date from her LMP",
+"why": "Unreliable: irregular cycles",
+"i": 0
+},
+"lines": [
+"Now, the other options. Dating from her last period is wrong. Her cycles are irregular, so it is unreliable."
+],
+"dim": 0.5
+},
+{
+"img": "booking_visit",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Fundal height",
+"why": "Too crude, and too late",
+"i": 1
+},
+"lines": [
+"Fundal height is wrong. It is too crude, and only useful after twenty-four weeks."
+],
+"dim": 0.5
+},
+{
+"img": "lab_review",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Serum hCG",
+"why": "Varies too widely",
+"i": 2
+},
+"lines": [
+"Serum hours C G is wrong. Levels vary too widely to date a pregnancy."
+],
+"dim": 0.5
+},
+{
+"img": "dating_scan",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"10+0 to 13+6 weeks",
+"#10b981"
+],
+[
+"Crown–rump length",
+"#6366f1"
+],
+[
+"Later: head circumference",
+"#f59e0b"
+]
+],
+"res": "DATE BY EARLY SCAN",
+"note": "CRL up to 84 mm · then head circumference"
+},
+"lines": [
+"Rule: date every pregnancy by ultrasound crown to rump length between ten and fourteen weeks. After that, use the head circumference."
+],
+"dim": 0.7
+},
+{
+"img": "dating_scan",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 2 · Rhesus-negative mother"
+},
+"lines": [
+"Next: question two."
+],
+"dim": 0.5
+}
+]

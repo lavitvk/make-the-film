@@ -1,0 +1,425 @@
+[
+{
+"img": "booking_bmi",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 6,
+"topic": "Screening for gestational diabetes"
+},
+"lines": [
+"Antepartum care. Question six. Screening for gestational diabetes."
+],
+"dim": 0.2,
+"case": 6
+},
+{
+"img": "booking_bmi",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "3",
+"col": "#ff5d8a",
+"txt": "Third pregnancy · 11 weeks",
+"l": 0
+},
+{
+"ic": "!",
+"col": "#f59e0b",
+"txt": "BMI 34 · last baby 4.6 kg",
+"l": 1
+}
+]
+},
+"lines": [
+"A thirty-four year old woman books at eleven weeks in her third pregnancy.",
+"Her body mass index is thirty-four, and her last baby weighed four point six kilograms."
+],
+"dim": 0
+},
+{
+"img": "big_baby",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "!",
+"col": "#f59e0b",
+"txt": "Mother has type 2 diabetes",
+"l": 0
+}
+]
+},
+"lines": [
+"She has never had diabetes, but her mother has type two diabetes."
+],
+"dim": 0
+},
+{
+"img": "booking_bmi",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate screening plan?",
+"opts": [
+"75 g OGTT at 24–28 weeks",
+"Urine glucose at each visit",
+"No test: she is not diabetic",
+"HbA1c at 28 weeks"
+]
+},
+"lines": [
+"What is the most appropriate screening plan?",
+"A. seventy-five gram glucose tolerance test at twenty-four to twenty-eight weeks.",
+"B. Urine glucose at each visit.",
+"C. No test: she is not diabetic.",
+"D. H b A one C at twenty-eight weeks."
+],
+"dim": 0.6
+},
+{
+"img": "booking_bmi",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>screening</b>",
+"sub": "Which test, and when?"
+},
+"lines": [
+"They are asking for a screening plan. Count her risk factors, then choose the test."
+],
+"dim": 0.35
+},
+{
+"img": "booking_bmi",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“BMI 34”",
+"Over 30: a risk factor",
+0
+],
+[
+"“baby 4.6 kg”",
+"Previous big baby: a risk factor",
+1
+],
+[
+"“mother: type 2 diabetes”",
+"Family history: a risk factor",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. B M I thirty-four. Over thirty: a risk factor.",
+"baby four point six kilograms. Previous big baby: a risk factor.",
+"mother: type two diabetes. Family history: a risk factor."
+],
+"dim": 0.3
+},
+{
+"img": "big_baby",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Previous big baby",
+"sub": "4.5 kg or more"
+},
+"lines": [
+"Past history: Previous big baby. four point five kilograms or more."
+],
+"dim": 0.3
+},
+{
+"img": "insulin_lock",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does mid-pregnancy connect to the test timing?",
+"big": "Insulin resistance rises <span style=\"color:#ff8fab\">mid-pregnancy</span>",
+"sub": "test at 24–28 weeks"
+},
+"lines": [
+"How does mid-pregnancy connect to the test timing?",
+"Insulin resistance rises through the second trimester, driven by placental hormones. Testing between twenty-four and twenty-eight weeks catches diabetes as it appears, early enough to treat."
+],
+"dim": 0
+},
+{
+"img": "insulin_lock",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The placenta and pancreas",
+"sub": "Key clue: placental hormones resisting insulin"
+},
+"lines": [
+"Think of which organ is involved. Here, the placenta and pancreas are involved. Placental hormones resisting insulin is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "placenta_hormone",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Rising insulin resistance",
+"sub": "Placental hormones such as hPL block insulin, and the pancreas cannot keep up."
+},
+"lines": [
+"The underlying mechanism is rising insulin resistance. Placental hormones such as H P L block insulin, and the pancreas cannot keep up."
+],
+"dim": 0
+},
+{
+"img": "glucose_drink",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "75 g OGTT",
+"sub": "24–28 weeks · earlier too if previous GDM",
+"acc": true
+},
+"lines": [
+"It leads to a glucose tolerance test.",
+"A seventy-five gram oral glucose tolerance test at twenty-four to twenty-eight weeks. If she had gestational diabetes before, test early as well."
+],
+"dim": 0
+},
+{
+"img": "glucose_drink",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"75 g OGTT at 24–28 weeks",
+"Urine glucose at each visit",
+"No test: she is not diabetic",
+"HbA1c at 28 weeks"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: seventy-five gram glucose tolerance test at twenty-four to twenty-eight weeks. Which means, the screening test for gestational diabetes."
+],
+"dim": 0.6
+},
+{
+"img": "urine_dip",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Urine glucose",
+"why": "Glycosuria is common in pregnancy",
+"i": 0
+},
+"lines": [
+"Now, the other options. Urine glucose is wrong. Glucose in the urine is common in normal pregnancy."
+],
+"dim": 0.5
+},
+{
+"img": "booking_bmi",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "No test",
+"why": "She has three risk factors",
+"i": 1
+},
+"lines": [
+"No test is wrong. She has three risk factors."
+],
+"dim": 0.5
+},
+{
+"img": "lab_review",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "HbA1c at 28 weeks",
+"why": "Not sensitive enough",
+"i": 2
+},
+"lines": [
+"H b A one C is wrong. It is not sensitive enough to diagnose gestational diabetes."
+],
+"dim": 0.5
+},
+{
+"img": "glucose_drink",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"BMI > 30",
+"#f59e0b"
+],
+[
+"Baby ≥ 4.5 kg",
+"#f59e0b"
+],
+[
+"Previous GDM",
+"#ef4444"
+],
+[
+"Family history",
+"#64748b"
+]
+],
+"res": "75 g OGTT",
+"note": "24–28 weeks · also high-risk ethnicity"
+},
+"lines": [
+"Rule: offer a seventy-five gram glucose tolerance test at twenty-four to twenty-eight weeks to any woman with a risk factor for gestational diabetes."
+],
+"dim": 0.7
+},
+{
+"img": "glucose_drink",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 7 · Asymptomatic bacteriuria"
+},
+"lines": [
+"Next: question seven."
+],
+"dim": 0.5
+}
+]

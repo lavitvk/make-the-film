@@ -1,0 +1,417 @@
+[
+{
+"img": "booking_visit",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 7,
+"topic": "Asymptomatic bacteriuria"
+},
+"lines": [
+"Antepartum care. Question seven. Asymptomatic bacteriuria."
+],
+"dim": 0.2,
+"case": 7
+},
+{
+"img": "booking_visit",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "12",
+"col": "#ff5d8a",
+"txt": "12 weeks · booking results",
+"l": 0
+},
+{
+"ic": "!",
+"col": "#ef4444",
+"txt": "Urine culture: E. coli > 10⁵/mL",
+"l": 1
+}
+]
+},
+"lines": [
+"A twenty-five year old woman returns at twelve weeks for her booking results.",
+"Her urine culture grew more than one hundred thousand E coli per millilitre."
+],
+"dim": 0
+},
+{
+"img": "urine_culture",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "No symptoms · no fever",
+"l": 0
+}
+]
+},
+"lines": [
+"She has no urinary symptoms and no fever."
+],
+"dim": 0
+},
+{
+"img": "booking_visit",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate management?",
+"opts": [
+"Treat with an antibiotic, then re-culture",
+"No treatment: she has no symptoms",
+"Repeat the culture at 28 weeks",
+"Treat only if symptoms appear"
+]
+},
+"lines": [
+"What is the most appropriate management?",
+"A. Treat with an antibiotic, then re-culture.",
+"B. No treatment: she has no symptoms.",
+"C. Repeat the culture at twenty-eight weeks.",
+"D. Treat only if symptoms appear."
+],
+"dim": 0.6
+},
+{
+"img": "booking_visit",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>management</b>",
+"sub": "Pregnancy changes the rule"
+},
+"lines": [
+"They are asking for management. Pregnancy changes the rule for bacteria without symptoms."
+],
+"dim": 0.35
+},
+{
+"img": "urine_culture",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“E. coli > 10⁵/mL”",
+"Significant bacteriuria",
+0
+],
+[
+"“no symptoms”",
+"Still treat in pregnancy",
+1
+],
+[
+"“booking results”",
+"Found on routine screening",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. E coli more than one hundred thousand per millilitre. Significant bacteriuria.",
+"no symptoms. Still treat in pregnancy.",
+"booking results. Found on routine screening."
+],
+"dim": 0.3
+},
+{
+"img": "urine_dip",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "No previous UTI",
+"sub": "Screening found it"
+},
+"lines": [
+"Past history: No previous urinary tract infection. Screening found it."
+],
+"dim": 0.3
+},
+{
+"img": "kidney_infection",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How do silent bacteria connect to harm in pregnancy?",
+"big": "Urinary stasis → <span style=\"color:#ff8fab\">pyelonephritis</span>",
+"sub": "linked to preterm birth · low birth weight"
+},
+"lines": [
+"How do silent bacteria connect to harm in pregnancy?",
+"Progesterone relaxes the ureters, and the growing uterus presses on them, so urine flows slowly. Bacteria climb more easily, and untreated bacteriuria often leads to pyelonephritis, which is linked to preterm birth."
+],
+"dim": 0
+},
+{
+"img": "kidney_infection",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The kidneys",
+"sub": "Key clue: bacteria climbing the ureters"
+},
+"lines": [
+"Think of which organ is involved. Here, the kidneys are involved. Bacteria climbing the ureters is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "kidney_infection",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Urinary stasis",
+"sub": "Dilated ureters slow urine flow, letting bacteria climb to the kidney."
+},
+"lines": [
+"The underlying mechanism is urinary stasis. Dilated ureters slow urine flow, letting bacteria climb to the kidney."
+],
+"dim": 0
+},
+{
+"img": "antibiotics",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "TREAT + RE-CULTURE",
+"sub": "by sensitivity · test of cure",
+"acc": true
+},
+"lines": [
+"It leads to antibiotics, then a test of cure.",
+"Choose by sensitivities, for example nitrofurantoin or cefalexin, then repeat the culture after treatment."
+],
+"dim": 0
+},
+{
+"img": "antibiotics",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Treat with an antibiotic, then re-culture",
+"No treatment: she has no symptoms",
+"Repeat the culture at 28 weeks",
+"Treat only if symptoms appear"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Treat with an antibiotic, then re-culture. Which means, treatment prevents pyelonephritis."
+],
+"dim": 0.6
+},
+{
+"img": "kidney_infection",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "No treatment",
+"why": "In pregnancy, always treat",
+"i": 0
+},
+"lines": [
+"Now, the other options. No treatment is wrong. In pregnancy, bacteriuria is treated even without symptoms."
+],
+"dim": 0.5
+},
+{
+"img": "urine_culture",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Repeat culture at 28 weeks",
+"why": "Delays treatment",
+"i": 1
+},
+"lines": [
+"Waiting to repeat the culture is wrong. It delays treatment."
+],
+"dim": 0.5
+},
+{
+"img": "kidney_infection",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Treat only if symptoms appear",
+"why": "Pyelonephritis may come first",
+"i": 2
+},
+"lines": [
+"Treating only if symptoms appear is wrong. Pyelonephritis may be the first sign."
+],
+"dim": 0.5
+},
+{
+"img": "antibiotics",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Booking urine culture",
+"#6366f1"
+],
+[
+"Bacteria, no symptoms",
+"#f59e0b"
+]
+],
+"res": "ALWAYS TREAT",
+"note": "then a test of cure"
+},
+"lines": [
+"Rule: screen every pregnant woman with a urine culture at booking. Treat bacteriuria even without symptoms, then re-culture."
+],
+"dim": 0.7
+},
+{
+"img": "antibiotics",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 8 · Vaccines in pregnancy"
+},
+"lines": [
+"Next: question eight."
+],
+"dim": 0.5
+}
+]

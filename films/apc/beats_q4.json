@@ -1,0 +1,421 @@
+[
+{
+"img": "counselling_preg",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 4,
+"topic": "Higher-chance screening result"
+},
+"lines": [
+"Antepartum care. Question four. Higher-chance screening result."
+],
+"dim": 0.2,
+"case": 4
+},
+{
+"img": "counselling_preg",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "!",
+"col": "#ef4444",
+"txt": "Combined test: 1 in 40 chance",
+"l": 0
+},
+{
+"ic": "?",
+"col": "#f59e0b",
+"txt": "Wants a definite, early answer",
+"l": 1
+}
+]
+},
+"lines": [
+"A thirty-eight year old woman has a combined test result showing a one in forty chance of Down syndrome.",
+"She wants a definite answer, as early as possible."
+],
+"dim": 0
+},
+{
+"img": "nt_scan",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "12",
+"col": "#6366f1",
+"txt": "Single fetus · 12+4 weeks",
+"l": 0
+}
+]
+},
+"lines": [
+"The scan shows a single fetus, at twelve plus four weeks."
+],
+"dim": 0
+},
+{
+"img": "counselling_preg",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate next step?",
+"opts": [
+"Chorionic villus sampling",
+"Amniocentesis now",
+"NIPT as a definite answer",
+"Repeat the combined test"
+]
+},
+"lines": [
+"What is the most appropriate next step?",
+"A. Chorionic villus sampling.",
+"B. Amniocentesis now.",
+"C. N I P T as a definite answer.",
+"D. Repeat the combined test."
+],
+"dim": 0.6
+},
+{
+"img": "counselling_preg",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for a <b>next step</b>",
+"sub": "A diagnosis, early"
+},
+"lines": [
+"They are asking for a next step. She wants a diagnosis, and she wants it early."
+],
+"dim": 0.35
+},
+{
+"img": "counselling_preg",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“1 in 40”",
+"Higher chance: 1 in 150 or more",
+0
+],
+[
+"“definite answer”",
+"Needs a diagnostic test",
+1
+],
+[
+"“12+4 weeks”",
+"Too early for amniocentesis",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. one in forty. Higher chance: one in one hundred and fifty or more.",
+"definite answer. Needs a diagnostic test.",
+"twelve plus four weeks. Too early for amniocentesis."
+],
+"dim": 0.3
+},
+{
+"img": "counselling_preg",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Higher-chance result",
+"sub": "Screening gives a chance, not a diagnosis"
+},
+"lines": [
+"Past history: Higher-chance result. Screening gives a chance, not a diagnosis."
+],
+"dim": 0.3
+},
+{
+"img": "cvs_procedure",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does chorionic villus sampling give a diagnosis?",
+"big": "Placental cells → <span style=\"color:#6ee7b7\">fetal karyotype</span>",
+"sub": "from 11 weeks · amniocentesis only from 15 weeks"
+},
+"lines": [
+"How does chorionic villus sampling give a diagnosis?",
+"Chorionic villi are part of the placenta, and usually share the baby’s chromosomes. Sampling them under ultrasound guidance, from eleven weeks, gives a karyotype much earlier than amniocentesis."
+],
+"dim": 0
+},
+{
+"img": "cvs_procedure",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The placenta",
+"sub": "Key clue: sampling the chorionic villi"
+},
+"lines": [
+"Think of which organ is involved. Here, the placenta is involved. Sampling the chorionic villi is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "chromosomes",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Shared fetal chromosomes",
+"sub": "Placental cells come from the same fertilised egg as the baby."
+},
+"lines": [
+"The underlying mechanism is shared fetal chromosomes. Placental cells come from the same fertilised egg as the baby."
+],
+"dim": 0
+},
+{
+"img": "cvs_procedure",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "CVS NOW",
+"sub": "after counselling · added miscarriage risk < 0.5%",
+"acc": true
+},
+"lines": [
+"It leads to chorionic villus sampling.",
+"Offer it now, after counselling. The added risk of miscarriage is probably below half a percent."
+],
+"dim": 0
+},
+{
+"img": "cvs_procedure",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Chorionic villus sampling",
+"Amniocentesis now",
+"NIPT as a definite answer",
+"Repeat the combined test"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Chorionic villus sampling. Which means, the earliest diagnostic test."
+],
+"dim": 0.6
+},
+{
+"img": "cvs_procedure",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Amniocentesis now",
+"why": "Not before 15 weeks",
+"i": 0
+},
+"lines": [
+"Now, the other options. Amniocentesis now is wrong. It is not done before fifteen weeks."
+],
+"dim": 0.5
+},
+{
+"img": "blood_test_preg",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "NIPT as a definite answer",
+"why": "Still screening: confirm positives",
+"i": 1
+},
+"lines": [
+"N I P T as a definite answer is wrong. It is a very good screening test, but a positive result needs confirming."
+],
+"dim": 0.5
+},
+{
+"img": "nt_scan",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Repeat the combined test",
+"why": "Adds nothing",
+"i": 2
+},
+"lines": [
+"Repeating the combined test is wrong. It adds nothing, and delays a diagnosis."
+],
+"dim": 0.5
+},
+{
+"img": "cvs_procedure",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"CVS: from 11 weeks",
+"#10b981"
+],
+[
+"Amniocentesis: from 15 weeks",
+"#6366f1"
+],
+[
+"NIPT: screening only",
+"#f59e0b"
+]
+],
+"res": "DIAGNOSE BY CVS OR AMNIO",
+"note": "higher chance: 1 in 150 or more · counsel first"
+},
+"lines": [
+"Rule: after a higher-chance result, offer a diagnostic test: chorionic villus sampling from eleven weeks, or amniocentesis from fifteen weeks."
+],
+"dim": 0.7
+},
+{
+"img": "cvs_procedure",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 5 · Preventing pre-eclampsia"
+},
+"lines": [
+"Next: question five."
+],
+"dim": 0.5
+}
+]

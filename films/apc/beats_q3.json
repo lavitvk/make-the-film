@@ -1,0 +1,417 @@
+[
+{
+"img": "booking_visit",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 3,
+"topic": "Screening for Down syndrome"
+},
+"lines": [
+"Antepartum care. Question three. Screening for Down syndrome."
+],
+"dim": 0.2,
+"case": 3
+},
+{
+"img": "booking_visit",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "12",
+"col": "#ff5d8a",
+"txt": "35 years · 12 weeks",
+"l": 0
+},
+{
+"ic": "?",
+"col": "#6366f1",
+"txt": "Asks about Down syndrome screening",
+"l": 1
+}
+]
+},
+"lines": [
+"A thirty-five year old woman is twelve weeks pregnant.",
+"She asks about screening for Down syndrome. She has never had an affected pregnancy."
+],
+"dim": 0
+},
+{
+"img": "dating_scan",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "Single fetus · dates confirmed",
+"l": 0
+}
+]
+},
+"lines": [
+"A dating scan confirms a single, healthy-looking fetus."
+],
+"dim": 0
+},
+{
+"img": "booking_visit",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Which screening test should be offered now?",
+"opts": [
+"Combined test",
+"Amniocentesis",
+"Quadruple test",
+"Anomaly scan at 20 weeks"
+]
+},
+"lines": [
+"Which screening test should be offered now?",
+"A. Combined test.",
+"B. Amniocentesis.",
+"C. Quadruple test.",
+"D. Anomaly scan at twenty weeks."
+],
+"dim": 0.6
+},
+{
+"img": "booking_visit",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>screening</b>",
+"sub": "The gestation decides"
+},
+"lines": [
+"They are asking for a screening test. The gestation decides which one."
+],
+"dim": 0.35
+},
+{
+"img": "nt_scan",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“12 weeks”",
+"Inside the combined-test window",
+0
+],
+[
+"“screening”",
+"Not a diagnostic test",
+1
+],
+[
+"“35 years”",
+"Age raises the chance, not the test",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. twelve weeks. Inside the combined-test window.",
+"screening. Not a diagnostic test.",
+"thirty-five years. Age raises the chance, not the test."
+],
+"dim": 0.3
+},
+{
+"img": "booking_visit",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "No previous affected pregnancy",
+"sub": "Standard screening applies"
+},
+"lines": [
+"Past history: No previous affected pregnancy. Standard screening applies."
+],
+"dim": 0.3
+},
+{
+"img": "nt_scan",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does the combined test connect to the chance of Down syndrome?",
+"big": "NT ↑ · β-hCG ↑ · <span style=\"color:#ff8fab\">PAPP-A ↓</span>",
+"sub": "with maternal age → a chance, not a diagnosis"
+},
+"lines": [
+"How does the combined test connect to the chance of Down syndrome?",
+"The combined test joins the nuchal translucency on ultrasound with two blood markers, beta hours C G and pap A, plus the mother’s age. In Down syndrome, the nuchal translucency and beta hours C G tend to be raised, and pap A tends to be low."
+],
+"dim": 0
+},
+{
+"img": "chromosomes",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The chromosomes",
+"sub": "Key clue: an extra chromosome 21"
+},
+"lines": [
+"Think of which organ is involved. Here, the chromosomes are involved. An extra chromosome twenty-one is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "chromosomes",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Trisomy 21",
+"sub": "An extra copy of chromosome 21 changes fetal growth and placental hormones."
+},
+"lines": [
+"The underlying mechanism is trisomy twenty-one. An extra copy of chromosome twenty-one changes fetal growth and placental hormones."
+],
+"dim": 0
+},
+{
+"img": "nt_scan",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "COMBINED TEST",
+"sub": "11+2 to 14+1 weeks · NT + β-hCG + PAPP-A + age",
+"acc": true
+},
+"lines": [
+"It leads to the combined test.",
+"It is offered from eleven plus two to fourteen plus one weeks. If she presents later, the quadruple test can be used up to twenty weeks."
+],
+"dim": 0
+},
+{
+"img": "nt_scan",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Combined test",
+"Amniocentesis",
+"Quadruple test",
+"Anomaly scan at 20 weeks"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: The combined test. Which means, the first-line screening test at this gestation."
+],
+"dim": 0.6
+},
+{
+"img": "cvs_procedure",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Amniocentesis",
+"why": "Diagnostic, not screening",
+"i": 0
+},
+"lines": [
+"Now, the other options. Amniocentesis is wrong. It is an invasive diagnostic test, offered after a higher-chance result, or by choice."
+],
+"dim": 0.5
+},
+{
+"img": "blood_test_preg",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Quadruple test",
+"why": "Only if she presents after 14+1 weeks",
+"i": 1
+},
+"lines": [
+"The quadruple test is wrong. It is for women who present after fourteen weeks."
+],
+"dim": 0.5
+},
+{
+"img": "dating_scan",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Anomaly scan",
+"why": "Looks for structural anomalies",
+"i": 2
+},
+"lines": [
+"The anomaly scan is wrong. It looks for structural anomalies, and is not used to screen for Down syndrome."
+],
+"dim": 0.5
+},
+{
+"img": "nt_scan",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Combined: 11–14 weeks",
+"#10b981"
+],
+[
+"Quadruple: 14–20 weeks",
+"#f59e0b"
+]
+],
+"res": "SCREEN FIRST",
+"note": "a chance, not a diagnosis"
+},
+"lines": [
+"Rule: offer the combined test between eleven and fourteen weeks. If she books later, offer the quadruple test up to twenty weeks."
+],
+"dim": 0.7
+},
+{
+"img": "nt_scan",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 4 · Higher-chance screening result"
+},
+"lines": [
+"Next: question four."
+],
+"dim": 0.5
+}
+]

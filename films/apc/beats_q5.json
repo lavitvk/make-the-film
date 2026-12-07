@@ -1,0 +1,421 @@
+[
+{
+"img": "booking_visit",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 5,
+"topic": "Preventing pre-eclampsia"
+},
+"lines": [
+"Antepartum care. Question five. Preventing pre-eclampsia."
+],
+"dim": 0.2,
+"case": 5
+},
+{
+"img": "booking_visit",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "2",
+"col": "#ff5d8a",
+"txt": "Second pregnancy · 10 weeks",
+"l": 0
+},
+{
+"ic": "!",
+"col": "#ef4444",
+"txt": "Previous pre-eclampsia · delivered at 34 weeks",
+"l": 1
+}
+]
+},
+"lines": [
+"A thirty-two year old woman books at ten weeks in her second pregnancy.",
+"In her first pregnancy she had pre-eclampsia, and delivered at thirty-four weeks."
+],
+"dim": 0
+},
+{
+"img": "bp_cuff",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "BP",
+"col": "#10b981",
+"txt": "BP 118/74",
+"l": 0
+}
+]
+},
+"lines": [
+"Today her blood pressure is one hundred and eighteen over seventy-four."
+],
+"dim": 0
+},
+{
+"img": "booking_visit",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What should she be offered to reduce her risk?",
+"opts": [
+"Aspirin 75–150 mg daily from 12 weeks",
+"Aspirin only if her BP rises",
+"Labetalol from 12 weeks",
+"LMWH from 12 weeks"
+]
+},
+"lines": [
+"What should she be offered to reduce her risk?",
+"A. Aspirin seventy-five to one hundred and fifty milligrams daily from twelve weeks.",
+"B. Aspirin only if her blood pressure rises.",
+"C. Labetalol from twelve weeks.",
+"D. low molecular weight heparin from twelve weeks."
+],
+"dim": 0.6
+},
+{
+"img": "booking_visit",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>prevention</b>",
+"sub": "Count the risk factors"
+},
+"lines": [
+"They are asking for prevention. Count her risk factors."
+],
+"dim": 0.35
+},
+{
+"img": "placenta_vessels",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“previous pre-eclampsia”",
+"A high-risk factor",
+0
+],
+[
+"“10 weeks”",
+"Start by 12 weeks",
+1
+],
+[
+"“BP 118/74”",
+"Normal now, but still at risk",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. previous pre-eclampsia. A high-risk factor.",
+"ten weeks. Start by twelve weeks.",
+"blood pressure one hundred and eighteen over seventy-four. Normal now, but still at risk."
+],
+"dim": 0.3
+},
+{
+"img": "placenta_vessels",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Previous pre-eclampsia",
+"sub": "One high-risk factor is enough"
+},
+"lines": [
+"Past history: Previous pre-eclampsia. One high-risk factor is enough."
+],
+"dim": 0.3
+},
+{
+"img": "placenta_vessels",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does aspirin connect to less pre-eclampsia?",
+"big": "Better <span style=\"color:#6ee7b7\">placental blood flow</span>",
+"sub": "start early · continue until birth"
+},
+"lines": [
+"How does aspirin connect to less pre-eclampsia?",
+"Pre-eclampsia starts with poor remodelling of the spiral arteries in early pregnancy. Low-dose aspirin, started early, improves placental blood flow and lowers the risk."
+],
+"dim": 0
+},
+{
+"img": "placenta_vessels",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The placenta",
+"sub": "Key clue: abnormal spiral artery remodelling"
+},
+"lines": [
+"Think of which organ is involved. Here, the placenta is involved. Abnormal spiral artery remodelling is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "placenta_vessels",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Placental ischaemia",
+"sub": "Narrow spiral arteries starve the placenta, which releases factors that damage the mother’s vessels."
+},
+"lines": [
+"The underlying mechanism is placental ischaemia. Narrow spiral arteries starve the placenta, which releases factors that damage the mother’s vessels."
+],
+"dim": 0
+},
+{
+"img": "aspirin_tabs",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "ASPIRIN 75–150 mg",
+"sub": "daily · from 12 weeks · until birth",
+"acc": true
+},
+"lines": [
+"It leads to low-dose aspirin.",
+"Aspirin seventy-five to one hundred and fifty milligrams daily, from twelve weeks until the birth."
+],
+"dim": 0
+},
+{
+"img": "aspirin_tabs",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Aspirin 75–150 mg daily from 12 weeks",
+"Aspirin only if her BP rises",
+"Labetalol from 12 weeks",
+"LMWH from 12 weeks"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Aspirin seventy-five to one hundred and fifty milligrams daily from twelve weeks. Which means, for one high-risk factor."
+],
+"dim": 0.6
+},
+{
+"img": "bp_cuff",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Aspirin only if BP rises",
+"why": "Too late to prevent it",
+"i": 0
+},
+"lines": [
+"Now, the other options. Aspirin only if her blood pressure rises is wrong. By then, it is too late to prevent pre-eclampsia."
+],
+"dim": 0.5
+},
+{
+"img": "bp_cuff",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Labetalol",
+"why": "Treats hypertension, does not prevent it",
+"i": 1
+},
+"lines": [
+"Labetalol is wrong. It treats high blood pressure, but does not prevent pre-eclampsia."
+],
+"dim": 0.5
+},
+{
+"img": "placenta_vessels",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "LMWH",
+"why": "Prevents clots, not pre-eclampsia",
+"i": 2
+},
+"lines": [
+"Low molecular weight heparin is wrong. It prevents clots, not pre-eclampsia."
+],
+"dim": 0.5
+},
+{
+"img": "aspirin_tabs",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"1 high-risk factor",
+"#ef4444"
+],
+[
+"or 2 moderate",
+"#f59e0b"
+],
+[
+"From 12 weeks",
+"#6366f1"
+]
+],
+"res": "ASPIRIN 75–150 mg",
+"note": "high risk: previous hypertensive pregnancy · CKD · SLE or APS · diabetes · chronic hypertension"
+},
+"lines": [
+"Rule: give aspirin seventy-five to one hundred and fifty milligrams daily from twelve weeks until birth, for one high-risk factor, or two moderate ones."
+],
+"dim": 0.7
+},
+{
+"img": "aspirin_tabs",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 6 · Screening for gestational diabetes"
+},
+"lines": [
+"Next: question six."
+],
+"dim": 0.5
+}
+]

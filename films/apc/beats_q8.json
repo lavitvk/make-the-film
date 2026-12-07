@@ -1,0 +1,421 @@
+[
+{
+"img": "preg28",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 8,
+"topic": "Vaccines in pregnancy"
+},
+"lines": [
+"Antepartum care. Question eight. Vaccines in pregnancy."
+],
+"dim": 0.2,
+"case": 8
+},
+{
+"img": "preg28",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "28",
+"col": "#ff5d8a",
+"txt": "28 weeks",
+"l": 0
+},
+{
+"ic": "?",
+"col": "#6366f1",
+"txt": "Asks about vaccines · vaccinated as a child",
+"l": 1
+}
+]
+},
+"lines": [
+"A twenty-nine year old woman is twenty-eight weeks pregnant.",
+"She asks which vaccines she needs. She was fully vaccinated as a child."
+],
+"dim": 0
+},
+{
+"img": "tdap_vaccine",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "Flu vaccine already given",
+"l": 0
+}
+]
+},
+"lines": [
+"It is flu season, and she has already had the flu vaccine in this pregnancy."
+],
+"dim": 0
+},
+{
+"img": "preg28",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Which vaccine should she be offered now?",
+"opts": [
+"Pertussis (Tdap)",
+"MMR",
+"None: she was vaccinated as a child",
+"Wait until after delivery"
+]
+},
+"lines": [
+"Which vaccine should she be offered now?",
+"A. Pertussis (T dap).",
+"B. M M R.",
+"C. None: she was vaccinated as a child.",
+"D. Wait until after delivery."
+],
+"dim": 0.6
+},
+{
+"img": "preg28",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for a <b>vaccine</b>",
+"sub": "Who does it protect?"
+},
+"lines": [
+"They are asking for a vaccine. Think about who it really protects."
+],
+"dim": 0.35
+},
+{
+"img": "tdap_vaccine",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“28 weeks”",
+"Inside the pertussis window",
+0
+],
+[
+"“vaccinated as a child”",
+"Immunity fades: give it every pregnancy",
+1
+],
+[
+"“flu vaccine given”",
+"Flu is covered",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. twenty-eight weeks. Inside the pertussis window.",
+"vaccinated as a child. Immunity fades: give it every pregnancy.",
+"flu vaccine given. Flu is covered."
+],
+"dim": 0.3
+},
+{
+"img": "antibody_transfer",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Vaccinated as a child",
+"sub": "Childhood immunity fades"
+},
+"lines": [
+"Past history: Vaccinated as a child. Childhood immunity fades."
+],
+"dim": 0.3
+},
+{
+"img": "antibody_transfer",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does vaccinating the mother protect the baby?",
+"big": "Antibodies cross the <span style=\"color:#6ee7b7\">placenta</span>",
+"sub": "protects the newborn until its own vaccines"
+},
+"lines": [
+"How does vaccinating the mother protect the baby?",
+"Whooping cough is most dangerous in young babies, before their own vaccines work. Antibodies made by the mother cross the placenta, and protect the newborn in its first weeks."
+],
+"dim": 0
+},
+{
+"img": "newborn",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The newborn’s airways",
+"sub": "Key clue: protection before its own vaccines"
+},
+"lines": [
+"Think of which organ is involved. Here, the newborn’s airways are involved. Protection before its own vaccines is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "antibody_transfer",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Passive immunity",
+"sub": "Maternal IgG crosses the placenta, mostly in the third trimester."
+},
+"lines": [
+"The underlying mechanism is passive immunity. Maternal I G G crosses the placenta, mostly in the third trimester."
+],
+"dim": 0
+},
+{
+"img": "tdap_vaccine",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "TDAP EVERY PREGNANCY",
+"sub": "UK 16–32 weeks · US 27–36 weeks · flu: any trimester",
+"acc": true
+},
+"lines": [
+"It leads to the pertussis vaccine.",
+"Offer T dap in every pregnancy: from sixteen to thirty-two weeks in the U K, or twenty-seven to thirty-six weeks in the U S. The flu vaccine is offered in any trimester."
+],
+"dim": 0
+},
+{
+"img": "tdap_vaccine",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Pertussis (Tdap)",
+"MMR",
+"None: she was vaccinated as a child",
+"Wait until after delivery"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Pertussis vaccine (T dap). Which means, it protects her newborn."
+],
+"dim": 0.6
+},
+{
+"img": "mmr_vaccine",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "MMR",
+"why": "Live vaccine: not in pregnancy",
+"i": 0
+},
+"lines": [
+"Now, the other options. M M R is wrong. It is a live vaccine, and is not given in pregnancy."
+],
+"dim": 0.5
+},
+{
+"img": "antibody_transfer",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "None needed",
+"why": "Give it every pregnancy",
+"i": 1
+},
+"lines": [
+"No vaccine is wrong. Pertussis vaccine is given in every pregnancy."
+],
+"dim": 0.5
+},
+{
+"img": "newborn",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Wait until after delivery",
+"why": "The newborn is left unprotected",
+"i": 2
+},
+"lines": [
+"Waiting until after delivery is wrong. The baby would be unprotected in its first weeks."
+],
+"dim": 0.5
+},
+{
+"img": "tdap_vaccine",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Tdap",
+"#10b981"
+],
+[
+"Flu (inactivated)",
+"#10b981"
+],
+[
+"No live vaccines",
+"#ef4444"
+]
+],
+"res": "TDAP EVERY PREGNANCY",
+"note": "avoid MMR · varicella · BCG"
+},
+"lines": [
+"Rule: offer pertussis vaccine in every pregnancy, and flu vaccine in any trimester. Avoid live vaccines."
+],
+"dim": 0.7
+},
+{
+"img": "tdap_vaccine",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 9 · Anaemia in pregnancy"
+},
+"lines": [
+"Next: question nine."
+],
+"dim": 0.5
+}
+]
