@@ -1,0 +1,425 @@
+[
+{
+"img": "couple_plan",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 2,
+"topic": "Folic acid: high dose"
+},
+"lines": [
+"Preconception care. Question two. Folic acid: high dose."
+],
+"dim": 0.2,
+"case": 2
+},
+{
+"img": "couple_plan",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "2",
+"col": "#ff5d8a",
+"txt": "Planning second pregnancy",
+"l": 0
+},
+{
+"ic": "!",
+"col": "#ef4444",
+"txt": "Previous baby with NTD",
+"l": 1
+}
+]
+},
+"lines": [
+"A thirty year old woman is planning her second pregnancy.",
+"Her first pregnancy was terminated at twenty weeks, because the baby had a neural tube defect."
+],
+"dim": 0
+},
+{
+"img": "folic_tabs",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "Healthy · BMI 25",
+"l": 0
+}
+]
+},
+"lines": [
+"She is otherwise healthy, and her body mass index is twenty-five."
+],
+"dim": 0
+},
+{
+"img": "folic_tabs",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What folic acid dose should she take?",
+"opts": [
+"4–5 mg daily",
+"400 µg daily",
+"1 mg daily",
+"No folic acid needed"
+]
+},
+"lines": [
+"What folic acid dose should she take?",
+"A. four to five milligrams daily.",
+"B. four hundred micrograms daily.",
+"C. one milligram daily.",
+"D. No folic acid needed."
+],
+"dim": 0.6
+},
+{
+"img": "folic_tabs",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for a <b>dose</b>",
+"sub": "Look for a high-risk feature"
+},
+"lines": [
+"They are asking for a dose. Look for a high-risk feature."
+],
+"dim": 0.35
+},
+{
+"img": "neural_tube",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“previous baby with NTD”",
+"The strongest risk factor",
+0
+],
+[
+"“planning”",
+"Start before conception",
+1
+],
+[
+"“healthy · BMI 25”",
+"No other risk",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. previous baby with neural tube defect. The strongest risk factor.",
+"planning. Start before conception.",
+"healthy , B M I twenty-five. No other risk."
+],
+"dim": 0.3
+},
+{
+"img": "neural_tube",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Previous neural tube defect",
+"sub": "Recurrence risk is about 2 to 5 percent"
+},
+"lines": [
+"Past history: Previous neural tube defect. Recurrence risk is about two to five percent."
+],
+"dim": 0.3
+},
+{
+"img": "neural_tube",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does a previous defect connect to a higher dose?",
+"big": "High dose cuts recurrence by <span style=\"color:#6ee7b7\">~70%</span>",
+"sub": "recurrence risk 2–5% without it"
+},
+"lines": [
+"How does a previous defect connect to a higher dose?",
+"A woman who had one affected baby has a much higher risk of another. A higher dose of folic acid lowers this recurrence risk by about seventy percent."
+],
+"dim": 0
+},
+{
+"img": "neural_tube",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The neural tube",
+"sub": "Key clue: a previous affected pregnancy"
+},
+"lines": [
+"Think of which organ is involved. Here, the neural tube is involved. A previous affected pregnancy is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "neural_tube",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Greater folate need",
+"sub": "Some women handle folate less well, so they need more to close the neural tube safely."
+},
+"lines": [
+"The underlying mechanism is greater folate need. Some women handle folate less well, so they need more to close the neural tube safely."
+],
+"dim": 0
+},
+{
+"img": "folic_tabs",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "HIGH-DOSE FOLIC ACID",
+"sub": "4–5 mg daily · before conception to 12 weeks",
+"acc": true
+},
+"lines": [
+"It leads to high-dose folic acid.",
+"Four to five milligrams daily, from before conception until twelve weeks."
+],
+"dim": 0
+},
+{
+"img": "folic_tabs",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"4–5 mg daily",
+"400 µg daily",
+"1 mg daily",
+"No folic acid needed"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Four to five milligrams daily. Which means, the high dose for a woman with a previous neural tube defect."
+],
+"dim": 0.6
+},
+{
+"img": "folic_tabs",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "400 µg daily",
+"why": "Standard dose: too low for her",
+"i": 0
+},
+"lines": [
+"Now, the other options. Four hundred micrograms is wrong. It is the standard dose, too low for a high-risk woman."
+],
+"dim": 0.5
+},
+{
+"img": "folic_tabs",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "1 mg daily",
+"why": "Not the recommended high dose",
+"i": 1
+},
+"lines": [
+"One milligram is wrong. It is not the recommended high dose."
+],
+"dim": 0.5
+},
+{
+"img": "neural_tube",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "No folic acid needed",
+"why": "She needs it most",
+"i": 2
+},
+"lines": [
+"No folic acid is wrong. She needs it most of all."
+],
+"dim": 0.5
+},
+{
+"img": "folic_tabs",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Previous NTD",
+"#ef4444"
+],
+[
+"Diabetes",
+"#f59e0b"
+],
+[
+"Antiepileptics",
+"#8b5cf6"
+],
+[
+"BMI ≥ 30",
+"#64748b"
+]
+],
+"res": "HIGH DOSE 4–5 mg",
+"note": "also: either partner with NTD · sickle cell · thalassaemia"
+},
+"lines": [
+"Rule: give high-dose folic acid, four to five milligrams, for a previous neural tube defect, diabetes, antiepileptic drugs, or a body mass index of thirty or more."
+],
+"dim": 0.7
+},
+{
+"img": "folic_tabs",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 3 · Epilepsy on valproate"
+},
+"lines": [
+"Next: question three."
+],
+"dim": 0.5
+}
+]

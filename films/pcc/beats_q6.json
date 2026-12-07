@@ -1,0 +1,417 @@
+[
+{
+"img": "couple_plan",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 6,
+"topic": "Rubella non-immune"
+},
+"lines": [
+"Preconception care. Question six. Rubella non-immune."
+],
+"dim": 0.2,
+"case": 6
+},
+{
+"img": "couple_plan",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "🩸",
+"col": "#6366f1",
+"txt": "Preconception screening",
+"l": 0
+},
+{
+"ic": "!",
+"col": "#ef4444",
+"txt": "Rubella non-immune",
+"l": 1
+}
+]
+},
+"lines": [
+"A twenty-six year old woman has preconception blood tests.",
+"She is not immune to rubella."
+],
+"dim": 0
+},
+{
+"img": "mmr_vaccine",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "Pregnancy test negative",
+"l": 0
+}
+]
+},
+"lines": [
+"She is not pregnant, and her pregnancy test today is negative."
+],
+"dim": 0
+},
+{
+"img": "mmr_vaccine",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate advice?",
+"opts": [
+"MMR now, avoid pregnancy for 1 month",
+"MMR once she is pregnant",
+"No vaccine: avoid sick contacts",
+"MMR now, avoid pregnancy for 3 years"
+]
+},
+"lines": [
+"What is the most appropriate advice?",
+"A. M M R now, avoid pregnancy for one month.",
+"B. M M R once she is pregnant.",
+"C. No vaccine: avoid sick contacts.",
+"D. M M R now, avoid pregnancy for three years."
+],
+"dim": 0.6
+},
+{
+"img": "mmr_vaccine",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>advice</b>",
+"sub": "The vaccine is live"
+},
+"lines": [
+"They are asking for advice. Remember the vaccine is live."
+],
+"dim": 0.35
+},
+{
+"img": "rubella_virus",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“not immune to rubella”",
+"At risk of congenital rubella",
+0
+],
+[
+"“not pregnant”",
+"Safe to vaccinate now",
+1
+],
+[
+"“preconception”",
+"The best time to vaccinate",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. not immune to rubella. At risk of congenital rubella.",
+"not pregnant. Safe to vaccinate now.",
+"preconception. The best time to vaccinate."
+],
+"dim": 0.3
+},
+{
+"img": "rubella_virus",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Never vaccinated, or lost immunity",
+"sub": "At risk"
+},
+"lines": [
+"Past history: Never vaccinated, or lost immunity. At risk."
+],
+"dim": 0.3
+},
+{
+"img": "rubella_virus",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does rubella connect to harm in the baby?",
+"big": "Rubella → <span style=\"color:#ff8fab\">congenital rubella syndrome</span>",
+"sub": "deafness · cataracts · heart defects"
+},
+"lines": [
+"How does rubella connect to harm in the baby?",
+"Rubella in the first sixteen weeks can infect the fetus, causing congenital rubella syndrome: deafness, cataracts and heart defects. The M M R vaccine is a live vaccine, so it is given before pregnancy, never during it."
+],
+"dim": 0
+},
+{
+"img": "rubella_virus",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The fetal eyes, ears and heart",
+"sub": "Key clue: first-trimester infection"
+},
+"lines": [
+"Think of which organ is involved. Here, the fetal eyes, ears and heart are involved. First-trimester infection is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "mmr_vaccine",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Live vaccine",
+"sub": "A live vaccine carries a theoretical risk to the fetus, so pregnancy is avoided for a short time after it."
+},
+"lines": [
+"The underlying mechanism is live vaccine. A live vaccine carries a theoretical risk to the fetus, so pregnancy is avoided for a short time after it."
+],
+"dim": 0
+},
+{
+"img": "mmr_vaccine",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "MMR + 1 MONTH",
+"sub": "live vaccine · never in pregnancy",
+"acc": true
+},
+"lines": [
+"It leads to M M R vaccination before pregnancy.",
+"Avoid pregnancy for one month after the vaccine."
+],
+"dim": 0
+},
+{
+"img": "mmr_vaccine",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"MMR now, avoid pregnancy for 1 month",
+"MMR once she is pregnant",
+"No vaccine: avoid sick contacts",
+"MMR now, avoid pregnancy for 3 years"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: M M R now, and avoid pregnancy for one month. Which means, vaccinate while she is not pregnant."
+],
+"dim": 0.6
+},
+{
+"img": "mmr_vaccine",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "MMR once pregnant",
+"why": "Live vaccine: not in pregnancy",
+"i": 0
+},
+"lines": [
+"Now, the other options. Giving M M R in pregnancy is wrong. It is a live vaccine. Vaccinate after delivery instead."
+],
+"dim": 0.5
+},
+{
+"img": "rubella_virus",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "No vaccine",
+"why": "Leaves her at risk",
+"i": 1
+},
+"lines": [
+"No vaccine is wrong. It leaves her and her baby at risk."
+],
+"dim": 0.5
+},
+{
+"img": "mmr_vaccine",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Avoid pregnancy for 3 years",
+"why": "Far too long",
+"i": 2
+},
+"lines": [
+"Three years is wrong. One month is enough."
+],
+"dim": 0.5
+},
+{
+"img": "mmr_vaccine",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Live vaccines",
+"#ef4444"
+],
+[
+"MMR · varicella",
+"#f59e0b"
+]
+],
+"res": "NOT IN PREGNANCY",
+"note": "give before · avoid pregnancy 1 month after"
+},
+"lines": [
+"Rule: live vaccines, like M M R and varicella, are given before pregnancy, never during it. Avoid pregnancy for one month after."
+],
+"dim": 0.7
+},
+{
+"img": "mmr_vaccine",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 7 · Hypothyroidism before pregnancy"
+},
+"lines": [
+"Next: question seven."
+],
+"dim": 0.5
+}
+]

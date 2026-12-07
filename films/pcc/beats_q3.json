@@ -1,0 +1,442 @@
+[
+{
+"img": "epilepsy_woman",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 3,
+"topic": "Epilepsy on valproate"
+},
+"lines": [
+"Preconception care. Question three. Epilepsy on valproate."
+],
+"dim": 0.2,
+"case": 3
+},
+{
+"img": "epilepsy_woman",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "⚡",
+"col": "#8b5cf6",
+"txt": "Generalised epilepsy · wants pregnancy",
+"l": 0
+},
+{
+"ic": "💊",
+"col": "#f59e0b",
+"txt": "Sodium valproate · seizure-free 2 years",
+"l": 1
+}
+]
+},
+"lines": [
+"A twenty-four year old woman with generalised epilepsy wants to start a family.",
+"She takes sodium valproate, and has been seizure-free for two years."
+],
+"dim": 0
+},
+{
+"img": "contraception",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "On contraception",
+"l": 0
+}
+]
+},
+"lines": [
+"She currently uses the contraceptive pill."
+],
+"dim": 0
+},
+{
+"img": "epilepsy_woman",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate next step?",
+"opts": [
+"Specialist review to switch before conception",
+"Stop valproate now",
+"Continue valproate with high-dose folic acid",
+"Advise her never to get pregnant"
+]
+},
+"lines": [
+"What is the most appropriate next step?",
+"A. Specialist review to switch before conception.",
+"B. Stop valproate now.",
+"C. Continue valproate with high-dose folic acid.",
+"D. Advise her never to get pregnant."
+],
+"dim": 0.6
+},
+{
+"img": "epilepsy_woman",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for a <b>next step</b>",
+"sub": "Think about the drug, and about seizures"
+},
+"lines": [
+"They are asking for a next step. Think about the drug, and about seizure safety."
+],
+"dim": 0.35
+},
+{
+"img": "med_switch",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“sodium valproate”",
+"The most teratogenic antiepileptic",
+0
+],
+[
+"“seizure-free”",
+"Control must be kept",
+1
+]
+]
+},
+"lines": [
+"Now focus on the clues. sodium valproate. The most teratogenic antiepileptic.",
+"seizure-free. Control must be kept."
+],
+"dim": 0.3
+},
+{
+"img": "contraception",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“on contraception”",
+"Time to plan safely",
+0
+],
+[
+"“wants pregnancy”",
+"Act before conception",
+1
+]
+]
+},
+"lines": [
+"on contraception. Time to plan safely.",
+"wants pregnancy. Act before conception."
+],
+"dim": 0.3
+},
+{
+"img": "epilepsy_woman",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Epilepsy, well controlled",
+"sub": "Do not risk a seizure"
+},
+"lines": [
+"Past history: Epilepsy, well controlled. Do not risk a seizure."
+],
+"dim": 0.3
+},
+{
+"img": "fetal_brain",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "How does valproate connect to harm in the baby?",
+"big": "Valproate harms the <span style=\"color:#ff8fab\">developing brain</span>",
+"sub": "~10% malformations · up to 40% developmental delay"
+},
+"lines": [
+"How does valproate connect to harm in the baby?",
+"Valproate taken in pregnancy causes major malformations in about one in ten babies, including neural tube defects. Up to four in ten children have problems with learning and development."
+],
+"dim": 0
+},
+{
+"img": "fetal_brain",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The developing brain and spine",
+"sub": "Key clue: valproate in pregnancy"
+},
+"lines": [
+"Think of which organ is involved. Here, the developing brain and spine are involved. Valproate in pregnancy is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "fetal_brain",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Valproate teratogenicity",
+"sub": "Valproate interferes with folate and with gene regulation in the embryo."
+},
+"lines": [
+"The underlying mechanism is valproate teratogenicity. Valproate interferes with folate and with gene regulation in the embryo."
+],
+"dim": 0
+},
+{
+"img": "med_switch",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "SWITCH BEFORE CONCEPTION",
+"sub": "neurologist · lamotrigine or levetiracetam · 5 mg folic acid",
+"acc": true
+},
+"lines": [
+"It leads to a planned switch, before conception.",
+"A neurologist changes her to a safer drug, such as lamotrigine or levetiracetam, while she stays on contraception. She also takes high-dose folic acid."
+],
+"dim": 0
+},
+{
+"img": "med_switch",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Specialist review to switch before conception",
+"Stop valproate now",
+"Continue valproate with high-dose folic acid",
+"Advise her never to get pregnant"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Specialist review to switch before conception. Which means, a neurologist changes valproate to a safer drug before she tries."
+],
+"dim": 0.6
+},
+{
+"img": "epilepsy_woman",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Stop valproate now",
+"why": "Risks seizures, even death",
+"i": 0
+},
+"lines": [
+"Now, the other options. Stopping valproate now is wrong. Stopping suddenly risks seizures, which can harm or kill mother and baby."
+],
+"dim": 0.5
+},
+{
+"img": "fetal_brain",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Continue with high-dose folic acid",
+"why": "Folic acid does not remove the risk",
+"i": 1
+},
+"lines": [
+"Continuing valproate with folic acid is wrong. Folic acid does not remove valproate’s harm."
+],
+"dim": 0.5
+},
+{
+"img": "couple_plan",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Never get pregnant",
+"why": "Most women with epilepsy can",
+"i": 2
+},
+"lines": [
+"Advising her never to get pregnant is wrong. Most women with epilepsy have healthy babies with good planning."
+],
+"dim": 0.5
+},
+{
+"img": "med_switch",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Valproate",
+"#ef4444"
+],
+[
+"Wants pregnancy",
+"#ff5d8a"
+]
+],
+"res": "SWITCH · NEVER STOP SUDDENLY",
+"note": "specialist plan · contraception until switched"
+},
+"lines": [
+"Rule: a woman on valproate who wants a baby needs a specialist switch to a safer drug before conception. Never stop it suddenly."
+],
+"dim": 0.7
+},
+{
+"img": "med_switch",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 4 · Diabetes before pregnancy"
+},
+"lines": [
+"Next: question four."
+],
+"dim": 0.5
+}
+]

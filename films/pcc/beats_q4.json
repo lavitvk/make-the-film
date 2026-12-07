@@ -1,0 +1,446 @@
+[
+{
+"img": "diabetes_woman",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 4,
+"topic": "Diabetes before pregnancy"
+},
+"lines": [
+"Preconception care. Question four. Diabetes before pregnancy."
+],
+"dim": 0.2,
+"case": 4
+},
+{
+"img": "diabetes_woman",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "T1",
+"col": "#6366f1",
+"txt": "Type 1 diabetes · wants pregnancy",
+"l": 0
+},
+{
+"ic": "A1c",
+"col": "#ef4444",
+"txt": "HbA1c 9.5%",
+"l": 1
+}
+]
+},
+"lines": [
+"A twenty-nine year old woman with type one diabetes wants to become pregnant.",
+"She uses insulin. Her H b A one C is nine point five percent."
+],
+"dim": 0
+},
+{
+"img": "contraception",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "Condoms · no kidney or eye disease",
+"l": 0
+}
+]
+},
+"lines": [
+"She is using condoms, and has no kidney or eye disease."
+],
+"dim": 0
+},
+{
+"img": "diabetes_woman",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate advice?",
+"opts": [
+"Delay pregnancy until HbA1c is below 6.5%",
+"Try to conceive now",
+"Switch insulin to metformin only",
+"Stop contraception and control sugar later"
+]
+},
+"lines": [
+"What is the most appropriate advice?",
+"A. Delay pregnancy until H b A one C is below six point five percent.",
+"B. Try to conceive now.",
+"C. Switch insulin to metformin only.",
+"D. Stop contraception and control sugar later."
+],
+"dim": 0.6
+},
+{
+"img": "diabetes_woman",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>advice</b>",
+"sub": "Look at her HbA1c"
+},
+"lines": [
+"They are asking for advice. Look at her H b A one C."
+],
+"dim": 0.35
+},
+{
+"img": "diabetes_woman",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“type 1 diabetes”",
+"High-risk pregnancy",
+0
+],
+[
+"“HbA1c 9.5%”",
+"Poor control over 3 months",
+1
+]
+]
+},
+"lines": [
+"Now focus on the clues. type one diabetes. High-risk pregnancy.",
+"H b A one C nine point five percent. Poor control over three months."
+],
+"dim": 0.3
+},
+{
+"img": "contraception",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“using condoms”",
+"Keep contraception until ready",
+0
+],
+[
+"“no complications”",
+"Good time to optimise",
+1
+]
+]
+},
+"lines": [
+"using condoms. Keep contraception until ready.",
+"no complications. Good time to optimise."
+],
+"dim": 0.3
+},
+{
+"img": "diabetes_woman",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Type 1 diabetes",
+"sub": "Needs a planned pregnancy"
+},
+"lines": [
+"Past history: Type one diabetes. Needs a planned pregnancy."
+],
+"dim": 0.3
+},
+{
+"img": "glycated_rbc",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "How does high glucose connect to harm in the baby?",
+"big": "High HbA1c → more <span style=\"color:#ff8fab\">defects</span>",
+"sub": "heart · neural tube · miscarriage"
+},
+"lines": [
+"How does high glucose connect to harm in the baby?",
+"High glucose at conception and in the first weeks disturbs organ formation. The higher the H b A one C, the higher the risk of heart and spine defects, and of miscarriage."
+],
+"dim": 0
+},
+{
+"img": "glycated_rbc",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The embryo’s developing organs",
+"sub": "Key clue: a high HbA1c at conception"
+},
+"lines": [
+"Think of which organ is involved. Here, the embryo’s developing organs are involved. A high H b A one C at conception is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "glycated_rbc",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Glucose toxicity in early development",
+"sub": "Organs form in the first eight weeks, before most women book."
+},
+"lines": [
+"The underlying mechanism is glucose toxicity in early development. Organs form in the first eight weeks, before most women book."
+],
+"dim": 0
+},
+{
+"img": "glycated_rbc",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "HbA1c < 6.5% FIRST",
+"sub": "avoid pregnancy if > 10% · 5 mg folic acid",
+"acc": true
+},
+"lines": [
+"It leads to better outcomes with good control before conception.",
+"Aim for H b A one C below six point five percent. Above ten percent, strongly advise against pregnancy. Give high-dose folic acid."
+],
+"dim": 0
+},
+{
+"img": "contraception",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Delay pregnancy until HbA1c is below 6.5%",
+"Try to conceive now",
+"Switch insulin to metformin only",
+"Stop contraception and control sugar later"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Delay pregnancy until H b A one C is below six point five percent. Which means, keep contraception while she improves control."
+],
+"dim": 0.6
+},
+{
+"img": "glycated_rbc",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Try to conceive now",
+"why": "High risk of defects",
+"i": 0
+},
+"lines": [
+"Now, the other options. Trying to conceive now is wrong. Her risk of birth defects and miscarriage is high."
+],
+"dim": 0.5
+},
+{
+"img": "diabetes_woman",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Metformin only",
+"why": "Type 1 needs insulin",
+"i": 1
+},
+"lines": [
+"Switching to metformin alone is wrong. Type one diabetes always needs insulin."
+],
+"dim": 0.5
+},
+{
+"img": "glycated_rbc",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Control sugar later",
+"why": "Organs form early",
+"i": 2
+},
+"lines": [
+"Controlling sugar later is wrong. The organs form in the first weeks."
+],
+"dim": 0.5
+},
+{
+"img": "diabetes_woman",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"HbA1c < 6.5%",
+"#10b981"
+],
+[
+"Folic acid 5 mg",
+"#6366f1"
+],
+[
+"Retina + kidney check",
+"#8b5cf6"
+]
+],
+"res": "PLAN THE PREGNANCY",
+"note": "HbA1c > 10% → avoid pregnancy"
+},
+"lines": [
+"Rule: in diabetes, aim for H b A one C below six point five percent before conception, give five milligrams of folic acid, and check the eyes and kidneys. Above ten percent, avoid pregnancy."
+],
+"dim": 0.7
+},
+{
+"img": "diabetes_woman",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 5 · Hypertension on an ACE inhibitor"
+},
+"lines": [
+"Next: question five."
+],
+"dim": 0.5
+}
+]

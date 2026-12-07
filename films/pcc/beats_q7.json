@@ -1,0 +1,417 @@
+[
+{
+"img": "levo",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 7,
+"topic": "Hypothyroidism before pregnancy"
+},
+"lines": [
+"Preconception care. Question seven. Hypothyroidism before pregnancy."
+],
+"dim": 0.2,
+"case": 7
+},
+{
+"img": "levo",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "T",
+"col": "#6366f1",
+"txt": "Hypothyroidism · planning",
+"l": 0
+},
+{
+"ic": "💊",
+"col": "#10b981",
+"txt": "Levothyroxine 100 µg · TSH 1.8",
+"l": 1
+}
+]
+},
+"lines": [
+"A thirty-one year old woman with hypothyroidism is planning a pregnancy.",
+"She takes levothyroxine one hundred micrograms daily. Her T S H is one point eight."
+],
+"dim": 0
+},
+{
+"img": "couple_plan",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "?",
+"col": "#f59e0b",
+"txt": "What to do in pregnancy?",
+"l": 0
+}
+]
+},
+"lines": [
+"She asks what to do with her tablets when she becomes pregnant."
+],
+"dim": 0
+},
+{
+"img": "levo",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate advice?",
+"opts": [
+"Raise the dose by 25–30% once pregnant",
+"Keep the same dose",
+"Stop levothyroxine in pregnancy",
+"Switch to carbimazole"
+]
+},
+"lines": [
+"What is the most appropriate advice?",
+"A. Raise the dose by twenty-five to thirty percent once pregnant.",
+"B. Keep the same dose.",
+"C. Stop levothyroxine in pregnancy.",
+"D. Switch to carbimazole."
+],
+"dim": 0.6
+},
+{
+"img": "levo",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>advice</b>",
+"sub": "Does the need change in pregnancy?"
+},
+"lines": [
+"They are asking for advice. Think: does the need for thyroid hormone change in pregnancy?"
+],
+"dim": 0.35
+},
+{
+"img": "levo",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“hypothyroidism”",
+"Depends on levothyroxine",
+0
+],
+[
+"“TSH 1.8”",
+"Well controlled now",
+1
+],
+[
+"“when pregnant”",
+"Need rises early",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. hypothyroidism. Depends on levothyroxine.",
+"T S H one point eight. Well controlled now.",
+"when pregnant. Need rises early."
+],
+"dim": 0.3
+},
+{
+"img": "levo",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Hypothyroidism",
+"sub": "On replacement"
+},
+"lines": [
+"Past history: Hypothyroidism. On replacement."
+],
+"dim": 0.3
+},
+{
+"img": "thyroid",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does pregnancy connect to a higher thyroxine need?",
+"big": "Need rises <span style=\"color:#ff8fab\">25–30%</span>",
+"sub": "baby relies on mother’s T4 until ~12 weeks"
+},
+"lines": [
+"How does pregnancy connect to a higher thyroxine need?",
+"Thyroid-binding globulin rises, the volume of distribution grows, and the baby relies on the mother’s thyroxine until about twelve weeks. So her need rises by about a quarter to a third, from the first weeks."
+],
+"dim": 0
+},
+{
+"img": "thyroid",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The thyroid axis, and the fetal brain",
+"sub": "Key clue: the baby relies on her thyroxine"
+},
+"lines": [
+"Think of which organ is involved. Here, the thyroid axis, and the fetal brain are involved. The baby relies on her thyroxine is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "thyroid",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Increased thyroxine demand",
+"sub": "Under-replacement in early pregnancy can affect the baby’s brain development."
+},
+"lines": [
+"The underlying mechanism is increased thyroxine demand. Under-replacement in early pregnancy can affect the baby’s brain development."
+],
+"dim": 0
+},
+{
+"img": "levo",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "RAISE DOSE 25–30%",
+"sub": "as soon as pregnant · TSH every 4 weeks · aim < 2.5",
+"acc": true
+},
+"lines": [
+"It leads to an early dose increase.",
+"Raise the dose by about twenty-five to thirty percent as soon as pregnancy is confirmed, for example two extra tablets a week, and check T S H every four weeks."
+],
+"dim": 0
+},
+{
+"img": "levo",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Raise the dose by 25–30% once pregnant",
+"Keep the same dose",
+"Stop levothyroxine in pregnancy",
+"Switch to carbimazole"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Raise the dose by twenty-five to thirty percent once pregnant. Which means, her need for thyroxine rises early in pregnancy."
+],
+"dim": 0.6
+},
+{
+"img": "thyroid",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Keep the same dose",
+"why": "She will become under-replaced",
+"i": 0
+},
+"lines": [
+"Now, the other options. Keeping the same dose is wrong. She will become under-replaced."
+],
+"dim": 0.5
+},
+{
+"img": "thyroid",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Stop levothyroxine",
+"why": "Harms the baby’s brain",
+"i": 1
+},
+"lines": [
+"Stopping levothyroxine is wrong. Hypothyroidism harms the baby’s brain development."
+],
+"dim": 0.5
+},
+{
+"img": "thyroid",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Switch to carbimazole",
+"why": "A drug for hyperthyroidism",
+"i": 2
+},
+"lines": [
+"Switching to carbimazole is wrong. It treats an overactive thyroid."
+],
+"dim": 0.5
+},
+{
+"img": "levo",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Before: TSH < 2.5",
+"#10b981"
+],
+[
+"Pregnant: dose ↑ 25–30%",
+"#f59e0b"
+]
+],
+"res": "LEVOTHYROXINE",
+"note": "TSH every 4 weeks in the first half"
+},
+"lines": [
+"Rule: before pregnancy, aim for T S H below two point five. Once pregnant, raise levothyroxine by twenty-five to thirty percent, and check T S H every four weeks."
+],
+"dim": 0.7
+},
+{
+"img": "levo",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 8 · Warfarin and a mechanical valve"
+},
+"lines": [
+"Next: question eight."
+],
+"dim": 0.5
+}
+]

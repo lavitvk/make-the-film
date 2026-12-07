@@ -1,0 +1,417 @@
+[
+{
+"img": "acne",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 9,
+"topic": "Isotretinoin"
+},
+"lines": [
+"Preconception care. Question nine. Isotretinoin."
+],
+"dim": 0.2,
+"case": 9
+},
+{
+"img": "acne",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "💊",
+"col": "#f59e0b",
+"txt": "Isotretinoin · 5 months",
+"l": 0
+},
+{
+"ic": "♥",
+"col": "#ff5d8a",
+"txt": "Wants pregnancy soon",
+"l": 1
+}
+]
+},
+"lines": [
+"A twenty-two year old woman has taken isotretinoin for severe acne for five months.",
+"She is getting married soon, and wants to try for a baby straight away."
+],
+"dim": 0
+},
+{
+"img": "contraception",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "Two contraceptive methods",
+"l": 0
+}
+]
+},
+"lines": [
+"She has been using two methods of contraception."
+],
+"dim": 0
+},
+{
+"img": "acne",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate advice?",
+"opts": [
+"Stop it, wait 1 month before trying",
+"Continue it until pregnancy is confirmed",
+"Stop it, wait 3 years before trying",
+"Safe to continue in pregnancy"
+]
+},
+"lines": [
+"What is the most appropriate advice?",
+"A. Stop it, wait one month before trying.",
+"B. Continue it until pregnancy is confirmed.",
+"C. Stop it, wait three years before trying.",
+"D. Safe to continue in pregnancy."
+],
+"dim": 0.6
+},
+{
+"img": "acne",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>advice</b>",
+"sub": "How long does it stay in the body?"
+},
+"lines": [
+"They are asking for advice. How long does this drug stay in the body?"
+],
+"dim": 0.35
+},
+{
+"img": "retinoid_harm",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“isotretinoin”",
+"A powerful teratogen",
+0
+],
+[
+"“two methods of contraception”",
+"Required while taking it",
+1
+],
+[
+"“wants pregnancy soon”",
+"Plan the gap",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. isotretinoin. A powerful teratogen.",
+"two methods of contraception. Required while taking it.",
+"wants pregnancy soon. Plan the gap."
+],
+"dim": 0.3
+},
+{
+"img": "acne",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Severe acne",
+"sub": "Treatment can pause"
+},
+"lines": [
+"Past history: Severe acne. Treatment can pause."
+],
+"dim": 0.3
+},
+{
+"img": "retinoid_harm",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does isotretinoin connect to harm in the baby?",
+"big": "Vitamin A derivative → <span style=\"color:#ff8fab\">severe defects</span>",
+"sub": "face · ears · heart · brain"
+},
+"lines": [
+"How does isotretinoin connect to harm in the baby?",
+"Isotretinoin is a vitamin A derivative. In pregnancy, it causes severe defects of the face, ears, heart and brain. It clears from the body within about a month."
+],
+"dim": 0
+},
+{
+"img": "retinoid_harm",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The embryo’s face, heart and brain",
+"sub": "Key clue: a retinoid in pregnancy"
+},
+"lines": [
+"Think of which organ is involved. Here, the embryo’s face, heart and brain are involved. A retinoid in pregnancy is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "retinoid_harm",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Retinoid embryopathy",
+"sub": "Retinoids disturb the signals that pattern the head and heart."
+},
+"lines": [
+"The underlying mechanism is retinoid embryopathy. Retinoids disturb the signals that pattern the head and heart."
+],
+"dim": 0
+},
+{
+"img": "contraception",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "STOP + 1 MONTH",
+"sub": "contraception until then",
+"acc": true
+},
+"lines": [
+"It leads to a one-month gap.",
+"Stop isotretinoin and keep using contraception for one month before trying to conceive."
+],
+"dim": 0
+},
+{
+"img": "contraception",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Stop it, wait 1 month before trying",
+"Continue it until pregnancy is confirmed",
+"Stop it, wait 3 years before trying",
+"Safe to continue in pregnancy"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Stop it, and wait one month before trying. Which means, isotretinoin clears within a month."
+],
+"dim": 0.6
+},
+{
+"img": "retinoid_harm",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Continue until pregnant",
+"why": "Exposes the embryo",
+"i": 0
+},
+"lines": [
+"Now, the other options. Continuing until pregnancy is confirmed is wrong. The embryo would be exposed in the first weeks."
+],
+"dim": 0.5
+},
+{
+"img": "acne",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Wait 3 years",
+"why": "That is for acitretin",
+"i": 1
+},
+"lines": [
+"Waiting three years is wrong. That rule is for acitretin, a different retinoid stored in fat."
+],
+"dim": 0.5
+},
+{
+"img": "retinoid_harm",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Safe in pregnancy",
+"why": "Highly teratogenic",
+"i": 2
+},
+"lines": [
+"Safe in pregnancy is wrong. It is one of the most teratogenic drugs."
+],
+"dim": 0.5
+},
+{
+"img": "acne",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Isotretinoin",
+"#f59e0b"
+],
+[
+"Acitretin",
+"#ef4444"
+]
+],
+"res": "1 MONTH vs 3 YEARS",
+"note": "pregnancy prevention programme while on treatment"
+},
+"lines": [
+"Rule: after isotretinoin, wait one month before trying to conceive. After acitretin, wait three years."
+],
+"dim": 0.7
+},
+{
+"img": "acne",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 10 · Sickle cell carriers"
+},
+"lines": [
+"Next: question ten."
+],
+"dim": 0.5
+}
+]

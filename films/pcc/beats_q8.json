@@ -1,0 +1,417 @@
+[
+{
+"img": "mech_valve",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 8,
+"topic": "Warfarin and a mechanical valve"
+},
+"lines": [
+"Preconception care. Question eight. Warfarin and a mechanical valve."
+],
+"dim": 0.2,
+"case": 8
+},
+{
+"img": "mech_valve",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "♥",
+"col": "#ef4444",
+"txt": "Mechanical mitral valve · warfarin",
+"l": 0
+},
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "INR stable · well",
+"l": 1
+}
+]
+},
+"lines": [
+"A thirty-two year old woman has a mechanical mitral valve, and takes warfarin.",
+"Her I N R is stable, and she is well."
+],
+"dim": 0
+},
+{
+"img": "couple_plan",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "♥",
+"col": "#ff5d8a",
+"txt": "Wants pregnancy",
+"l": 0
+}
+]
+},
+"lines": [
+"She would like to become pregnant within the next year."
+],
+"dim": 0
+},
+{
+"img": "mech_valve",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate next step?",
+"opts": [
+"Refer for specialist pre-pregnancy planning",
+"Stop warfarin before trying",
+"Switch to a DOAC",
+"Continue warfarin, no review needed"
+]
+},
+"lines": [
+"What is the most appropriate next step?",
+"A. Refer for specialist pre-pregnancy planning.",
+"B. Stop warfarin before trying.",
+"C. Switch to a D O A C.",
+"D. Continue warfarin, no review needed."
+],
+"dim": 0.6
+},
+{
+"img": "mech_valve",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for a <b>next step</b>",
+"sub": "Two dangers: valve clot, and the baby"
+},
+"lines": [
+"They are asking for a next step. Two dangers: clotting on the valve, and harm to the baby."
+],
+"dim": 0.35
+},
+{
+"img": "mech_valve",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“mechanical valve”",
+"Very high risk of valve thrombosis",
+0
+],
+[
+"“warfarin”",
+"Teratogenic in weeks 6 to 12",
+1
+],
+[
+"“wants pregnancy”",
+"Plan before conception",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. mechanical valve. Very high risk of valve thrombosis.",
+"warfarin. Teratogenic in weeks six to twelve.",
+"wants pregnancy. Plan before conception."
+],
+"dim": 0.3
+},
+{
+"img": "mech_valve",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Mechanical valve",
+"sub": "Lifelong anticoagulation"
+},
+"lines": [
+"Past history: Mechanical valve. Lifelong anticoagulation."
+],
+"dim": 0.3
+},
+{
+"img": "warfarin_emb",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does warfarin connect to harm in the baby?",
+"big": "Warfarin crosses the <span style=\"color:#ff8fab\">placenta</span>",
+"sub": "embryopathy in weeks 6–12"
+},
+"lines": [
+"How does warfarin connect to harm in the baby?",
+"Warfarin crosses the placenta. Between six and twelve weeks, it can cause warfarin embryopathy, with nasal and bone defects. Later, it can cause fetal bleeding. But stopping anticoagulation risks a fatal clot on the valve."
+],
+"dim": 0
+},
+{
+"img": "mech_valve",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The mechanical valve, and the embryo",
+"sub": "Key clue: two competing risks"
+},
+"lines": [
+"Think of which organ is involved. Here, the mechanical valve, and the embryo are involved. Two competing risks is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "warfarin_emb",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Vitamin K antagonism",
+"sub": "Warfarin blocks vitamin K, which the fetal bones and cartilage also need."
+},
+"lines": [
+"The underlying mechanism is vitamin K antagonism. Warfarin blocks vitamin K, which the fetal bones and cartilage also need."
+],
+"dim": 0
+},
+{
+"img": "lmwh",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "SPECIALIST PLAN",
+"sub": "often LMWH weeks 6–12 · never stop anticoagulation",
+"acc": true
+},
+"lines": [
+"It leads to specialist pre-pregnancy planning.",
+"A cardiologist and obstetric physician plan her anticoagulation, often switching to dose-adjusted low molecular weight heparin from six to twelve weeks."
+],
+"dim": 0
+},
+{
+"img": "lmwh",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Refer for specialist pre-pregnancy planning",
+"Stop warfarin before trying",
+"Switch to a DOAC",
+"Continue warfarin, no review needed"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Refer for specialist pre-pregnancy planning. Which means, her anticoagulation must be planned before she conceives."
+],
+"dim": 0.6
+},
+{
+"img": "mech_valve",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Stop warfarin",
+"why": "Valve thrombosis can kill",
+"i": 0
+},
+"lines": [
+"Now, the other options. Stopping warfarin is wrong. A clot on a mechanical valve can be fatal."
+],
+"dim": 0.5
+},
+{
+"img": "mech_valve",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Switch to a DOAC",
+"why": "Contraindicated with mechanical valves",
+"i": 1
+},
+"lines": [
+"Switching to a D O A C is wrong. They are contraindicated with mechanical valves, and in pregnancy."
+],
+"dim": 0.5
+},
+{
+"img": "warfarin_emb",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "No review needed",
+"why": "Both risks need a plan",
+"i": 2
+},
+"lines": [
+"No review is wrong. Both risks need a specialist plan."
+],
+"dim": 0.5
+},
+{
+"img": "lmwh",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Mechanical valve",
+"#ef4444"
+],
+[
+"Pregnancy wish",
+"#ff5d8a"
+]
+],
+"res": "PLAN BEFORE CONCEPTION",
+"note": "never stop anticoagulation · no DOACs"
+},
+"lines": [
+"Rule: a woman with a mechanical valve needs specialist planning before conception. Never stop anticoagulation, and never use a D O A C."
+],
+"dim": 0.7
+},
+{
+"img": "lmwh",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 9 · Isotretinoin"
+},
+"lines": [
+"Next: question nine."
+],
+"dim": 0.5
+}
+]

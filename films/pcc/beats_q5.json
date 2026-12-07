@@ -1,0 +1,421 @@
+[
+{
+"img": "bp_woman",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 5,
+"topic": "Hypertension on an ACE inhibitor"
+},
+"lines": [
+"Preconception care. Question five. Hypertension on an A C E inhibitor."
+],
+"dim": 0.2,
+"case": 5
+},
+{
+"img": "bp_woman",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "BP",
+"col": "#ef4444",
+"txt": "Chronic hypertension · planning",
+"l": 0
+},
+{
+"ic": "💊",
+"col": "#f59e0b",
+"txt": "Lisinopril · BP 130/82",
+"l": 1
+}
+]
+},
+"lines": [
+"A thirty-four year old woman with chronic hypertension is planning a pregnancy.",
+"She takes lisinopril. Her blood pressure is one hundred and thirty over eighty-two."
+],
+"dim": 0
+},
+{
+"img": "med_switch",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "Normal kidney function",
+"l": 0
+}
+]
+},
+"lines": [
+"Her kidney function is normal."
+],
+"dim": 0
+},
+{
+"img": "bp_woman",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate change to her treatment?",
+"opts": [
+"Switch to labetalol",
+"Continue lisinopril",
+"Add losartan",
+"Stop all treatment"
+]
+},
+"lines": [
+"What is the most appropriate change to her treatment?",
+"A. Switch to labetalol.",
+"B. Continue lisinopril.",
+"C. Add losartan.",
+"D. Stop all treatment."
+],
+"dim": 0.6
+},
+{
+"img": "bp_woman",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for a <b>treatment change</b>",
+"sub": "Which drug is unsafe in pregnancy?"
+},
+"lines": [
+"They are asking for a treatment change. Which drug is unsafe in pregnancy?"
+],
+"dim": 0.35
+},
+{
+"img": "fetal_kidney",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“lisinopril”",
+"ACE inhibitor: harmful to the fetus",
+0
+],
+[
+"“planning”",
+"Change before conception",
+1
+],
+[
+"“BP 130/82”",
+"Well controlled: keep it that way",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. lisinopril. A C E inhibitor: harmful to the fetus.",
+"planning. Change before conception.",
+"blood pressure one hundred and thirty over eighty-two. Well controlled: keep it that way."
+],
+"dim": 0.3
+},
+{
+"img": "bp_woman",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Chronic hypertension",
+"sub": "Needs ongoing treatment"
+},
+"lines": [
+"Past history: Chronic hypertension. Needs ongoing treatment."
+],
+"dim": 0.3
+},
+{
+"img": "fetal_kidney",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does an ACE inhibitor connect to harm in the baby?",
+"big": "Blocks the <span style=\"color:#ff8fab\">fetal kidneys</span>",
+"sub": "oligohydramnios · renal failure · skull defects"
+},
+"lines": [
+"How does an A C E inhibitor connect to harm in the baby?",
+"The fetal kidneys depend on angiotensin two to keep filtering. A C E inhibitors and angiotensin receptor blockers reduce fetal kidney function, causing low amniotic fluid, skull defects and kidney failure, mainly in the second and third trimesters."
+],
+"dim": 0
+},
+{
+"img": "fetal_kidney",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The fetal kidneys",
+"sub": "Key clue: an ACE inhibitor"
+},
+"lines": [
+"Think of which organ is involved. Here, the fetal kidneys are involved. An A C E inhibitor is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "fetal_kidney",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Renin–angiotensin blockade",
+"sub": "Without angiotensin two, the fetal kidneys stop making urine, so amniotic fluid falls."
+},
+"lines": [
+"The underlying mechanism is renin to angiotensin blockade. Without angiotensin two, the fetal kidneys stop making urine, so amniotic fluid falls."
+],
+"dim": 0
+},
+{
+"img": "med_switch",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "SWITCH TO LABETALOL",
+"sub": "or nifedipine · or methyldopa",
+"acc": true
+},
+"lines": [
+"It leads to a switch to a pregnancy-safe drug.",
+"Labetalol, nifedipine or methyldopa, ideally before conception, or at the latest as soon as pregnancy is confirmed."
+],
+"dim": 0
+},
+{
+"img": "med_switch",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Switch to labetalol",
+"Continue lisinopril",
+"Add losartan",
+"Stop all treatment"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Switch to labetalol. Which means, a safe first-line antihypertensive in pregnancy."
+],
+"dim": 0.6
+},
+{
+"img": "fetal_kidney",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Continue lisinopril",
+"why": "Fetotoxic",
+"i": 0
+},
+"lines": [
+"Now, the other options. Continuing lisinopril is wrong. It harms the fetal kidneys."
+],
+"dim": 0.5
+},
+{
+"img": "fetal_kidney",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Add losartan",
+"why": "Also blocks angiotensin",
+"i": 1
+},
+"lines": [
+"Adding losartan is wrong. Angiotensin receptor blockers cause the same harm."
+],
+"dim": 0.5
+},
+{
+"img": "bp_woman",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Stop all treatment",
+"why": "Uncontrolled BP is dangerous",
+"i": 2
+},
+"lines": [
+"Stopping all treatment is wrong. Uncontrolled hypertension raises the risk of pre-eclampsia and stroke."
+],
+"dim": 0.5
+},
+{
+"img": "med_switch",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"ACE inhibitors",
+"#ef4444"
+],
+[
+"ARBs",
+"#ef4444"
+],
+[
+"Statins",
+"#f59e0b"
+]
+],
+"res": "STOP BEFORE PREGNANCY",
+"note": "switch to labetalol · nifedipine · methyldopa"
+},
+"lines": [
+"Rule: stop A C E inhibitors, angiotensin receptor blockers and statins before pregnancy. Switch to labetalol, nifedipine or methyldopa."
+],
+"dim": 0.7
+},
+{
+"img": "med_switch",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 6 · Rubella non-immune"
+},
+"lines": [
+"Next: question six."
+],
+"dim": 0.5
+}
+]

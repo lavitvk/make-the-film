@@ -1,0 +1,417 @@
+[
+{
+"img": "premarital_test",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 10,
+"topic": "Sickle cell carriers"
+},
+"lines": [
+"Preconception care. Question ten. Sickle cell carriers."
+],
+"dim": 0.2,
+"case": 10
+},
+{
+"img": "premarital_test",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "♥",
+"col": "#ff5d8a",
+"txt": "Premarital screening",
+"l": 0
+},
+{
+"ic": "AS",
+"col": "#ef4444",
+"txt": "Both sickle cell trait",
+"l": 1
+}
+]
+},
+"lines": [
+"A couple attends premarital screening before their wedding.",
+"Both have sickle cell trait. Neither has symptoms."
+],
+"dim": 0
+},
+{
+"img": "carrier_couple",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "?",
+"col": "#f59e0b",
+"txt": "Risk to their children?",
+"l": 0
+}
+]
+},
+"lines": [
+"They ask about the risk for their children."
+],
+"dim": 0
+},
+{
+"img": "carrier_couple",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the chance that each child will have sickle cell disease?",
+"opts": [
+"1 in 4",
+"1 in 2",
+"None",
+"All children"
+]
+},
+"lines": [
+"What is the chance that each child will have sickle cell disease?",
+"A. one in four.",
+"B. one in two.",
+"C. None.",
+"D. All children."
+],
+"dim": 0.6
+},
+{
+"img": "carrier_couple",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for a <b>risk</b>",
+"sub": "Work out the inheritance"
+},
+"lines": [
+"They are asking for a risk. Work out the inheritance pattern."
+],
+"dim": 0.35
+},
+{
+"img": "carrier_couple",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“both trait”",
+"Each parent carries one sickle gene",
+0
+],
+[
+"“no symptoms”",
+"Carriers are healthy",
+1
+],
+[
+"“each child”",
+"The risk is the same in every pregnancy",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. both trait. Each parent carries one sickle gene.",
+"no symptoms. Carriers are healthy.",
+"each child. The risk is the same in every pregnancy."
+],
+"dim": 0.3
+},
+{
+"img": "carrier_couple",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Healthy carriers",
+"sub": "Silent unless both pass the gene"
+},
+"lines": [
+"Past history: Healthy carriers. Silent unless both pass the gene."
+],
+"dim": 0.3
+},
+{
+"img": "inheritance",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How do two carriers connect to an affected child?",
+"big": "Recessive: <span style=\"color:#ff8fab\">two copies</span> needed",
+"sub": "each pregnancy: ¼ affected · ½ carrier · ¼ normal"
+},
+"lines": [
+"How do two carriers connect to an affected child?",
+"Sickle cell disease is autosomal recessive. Each parent passes one gene, normal or sickle, at random. A child is affected only if it receives the sickle gene from both parents."
+],
+"dim": 0
+},
+{
+"img": "sickle_cells",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The red blood cells",
+"sub": "Key clue: both parents carry the gene"
+},
+"lines": [
+"Think of which organ is involved. Here, the red blood cells are involved. Both parents carry the gene is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "sickle_cells",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Autosomal recessive inheritance",
+"sub": "Abnormal haemoglobin S makes red cells sickle when oxygen is low."
+},
+"lines": [
+"The underlying mechanism is autosomal recessive inheritance. Abnormal haemoglobin S makes red cells sickle when oxygen is low."
+],
+"dim": 0
+},
+{
+"img": "inheritance",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "1 IN 4 AFFECTED",
+"sub": "½ carriers · ¼ unaffected · same each pregnancy",
+"acc": true
+},
+"lines": [
+"It leads to a one in four risk in every pregnancy.",
+"Half the children will be carriers, and one in four will be unaffected. Offer genetic counselling, and discuss options such as prenatal diagnosis."
+],
+"dim": 0
+},
+{
+"img": "inheritance",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"1 in 4",
+"1 in 2",
+"None",
+"All children"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: One in four. Which means, each child has a twenty-five percent chance."
+],
+"dim": 0.6
+},
+{
+"img": "inheritance",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "1 in 2",
+"why": "That is the carrier chance",
+"i": 0
+},
+"lines": [
+"Now, the other options. One in two is wrong. That is the chance of a child being a carrier."
+],
+"dim": 0.5
+},
+{
+"img": "carrier_couple",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "None",
+"why": "Both carry the gene",
+"i": 1
+},
+"lines": [
+"None is wrong. Both parents can pass the sickle gene."
+],
+"dim": 0.5
+},
+{
+"img": "sickle_cells",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "All children",
+"why": "Only if both parents had the disease",
+"i": 2
+},
+"lines": [
+"All children is wrong. That happens only if both parents have the disease itself."
+],
+"dim": 0.5
+},
+{
+"img": "carrier_couple",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Carrier × carrier",
+"#f59e0b"
+],
+[
+"Autosomal recessive",
+"#6366f1"
+]
+],
+"res": "1 IN 4 EACH PREGNANCY",
+"note": "genetic counselling · premarital screening"
+},
+"lines": [
+"Rule: when both partners are carriers of a recessive disease, each pregnancy has a one in four chance of an affected child. Offer genetic counselling."
+],
+"dim": 0.7
+},
+{
+"img": "carrier_couple",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Topic complete",
+"acc": "Folate · Control · Switch · Vaccinate · Screen"
+},
+"lines": [
+"That completes preconception care. Remember: folic acid, control disease, switch harmful drugs, vaccinate, and screen."
+],
+"dim": 0.5
+}
+]
