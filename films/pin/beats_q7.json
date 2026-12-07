@@ -1,0 +1,450 @@
+[
+{
+"img": "collapse",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 7,
+"topic": "Puerperal sepsis"
+},
+"lines": [
+"Postpartum infection. Question seven. Puerperal sepsis."
+],
+"dim": 0.2,
+"case": 7
+},
+{
+"img": "collapse",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "2",
+"col": "#ff5d8a",
+"txt": "Day 2 · 39.2 °C · severe abdominal pain",
+"l": 0
+},
+{
+"ic": "!",
+"col": "#ef4444",
+"txt": "Pulse 125 · BP 85/50 · RR 26",
+"l": 1
+}
+]
+},
+"lines": [
+"A twenty-seven year old woman, on day two after a vaginal birth, has a temperature of thirty-nine point two degrees, and severe abdominal pain.",
+"Her pulse is one hundred and twenty-five, blood pressure eighty-five over fifty, and breathing rate twenty-six."
+],
+"dim": 0
+},
+{
+"img": "strep_chains",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "🦠",
+"col": "#8b5cf6",
+"txt": "Child with sore throat",
+"l": 0
+}
+]
+},
+"lines": [
+"Her older child had a sore throat last week."
+],
+"dim": 0
+},
+{
+"img": "collapse",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate immediate management?",
+"opts": [
+"Sepsis Six, with IV antibiotics within 1 hour",
+"Oral antibiotics and review tomorrow",
+"Wait for blood culture results",
+"Paracetamol and observe"
+]
+},
+"lines": [
+"What is the most appropriate immediate management?",
+"A. Sepsis Six, with I V antibiotics within one hour.",
+"B. Oral antibiotics and review tomorrow.",
+"C. Wait for blood culture results.",
+"D. Paracetamol and observe."
+],
+"dim": 0.6
+},
+{
+"img": "collapse",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>immediate management</b>",
+"sub": "Recognise sepsis"
+},
+"lines": [
+"They are asking for immediate management. Recognise sepsis."
+],
+"dim": 0.35
+},
+{
+"img": "collapse",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“BP 85/50”",
+"Septic shock",
+0
+],
+[
+"“pulse 125, RR 26”",
+"Systemic response",
+1
+]
+]
+},
+"lines": [
+"Now focus on the clues. blood pressure eighty-five over fifty. Septic shock.",
+"pulse one hundred and twenty-five, breathing rate twenty-six. Systemic response."
+],
+"dim": 0.3
+},
+{
+"img": "strep_chains",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“child with sore throat”",
+"Group A streptococcus",
+0
+],
+[
+"“severe pain”",
+"Out of proportion: invasive infection",
+1
+]
+]
+},
+"lines": [
+"child with sore throat. Group A streptococcus.",
+"severe pain. Out of proportion: invasive infection."
+],
+"dim": 0.3
+},
+{
+"img": "strep_chains",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Child with a sore throat",
+"sub": "A household source of group A streptococcus"
+},
+"lines": [
+"Past history: Child with a sore throat. A household source of group A streptococcus."
+],
+"dim": 0.3
+},
+{
+"img": "strep_chains",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "How does group A strep connect to rapid collapse?",
+"big": "Group A strep → <span style=\"color:#ff8fab\">shock within hours</span>",
+"sub": "toxins · rapid spread"
+},
+"lines": [
+"How does group A strep connect to rapid collapse?",
+"Group A streptococcus invades quickly, and releases toxins. Within hours it can cause septic shock, and organ failure. Every hour of delay in antibiotics increases deaths."
+],
+"dim": 0
+},
+{
+"img": "collapse",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The whole circulation",
+"sub": "Key clue: low blood pressure from infection"
+},
+"lines": [
+"Think of which organ is involved. Here, the whole circulation is involved. Low blood pressure from infection is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "strep_chains",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Septic shock",
+"sub": "Infection causes vasodilation, and failing perfusion."
+},
+"lines": [
+"The underlying mechanism is septic shock. Infection causes vasodilation, and failing perfusion."
+],
+"dim": 0
+},
+{
+"img": "sepsis_tray",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "SEPSIS SIX IN 1 HOUR",
+"sub": "O₂ · cultures · IV antibiotics · fluids · lactate · urine output",
+"acc": true
+},
+"lines": [
+"It leads to the Sepsis Six.",
+"Within one hour: give oxygen, take blood cultures, give intravenous broad-spectrum antibiotics, give fluids, measure lactate, and monitor urine output. Call senior help, and critical care."
+],
+"dim": 0
+},
+{
+"img": "sepsis_tray",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Sepsis Six, with IV antibiotics within 1 hour",
+"Oral antibiotics and review tomorrow",
+"Wait for blood culture results",
+"Paracetamol and observe"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Sepsis Six, with I V antibiotics within one hour. Which means, she is in septic shock."
+],
+"dim": 0.6
+},
+{
+"img": "pills",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Oral antibiotics",
+"why": "Far too slow",
+"i": 0
+},
+"lines": [
+"Now, the other options. Oral antibiotics are wrong. She is in shock, and needs intravenous treatment now."
+],
+"dim": 0.5
+},
+{
+"img": "swab_plate",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Wait for cultures",
+"why": "Delay kills",
+"i": 1
+},
+"lines": [
+"Waiting for cultures is wrong. Every hour of delay increases deaths."
+],
+"dim": 0.5
+},
+{
+"img": "pp_fever",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Paracetamol and observe",
+"why": "Masks the fever",
+"i": 2
+},
+"lines": [
+"Paracetamol and observation is wrong. It hides the fever, while she deteriorates."
+],
+"dim": 0.5
+},
+{
+"img": "team",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Fever or low temperature",
+"#ef4444"
+],
+[
+"Fast pulse and breathing",
+"#ef4444"
+],
+[
+"Low BP",
+"#ef4444"
+],
+[
+"Sepsis Six in 1 hour",
+"#10b981"
+]
+],
+"res": "SEPSIS → TREAT WITHIN 1 HOUR",
+"note": "think group A strep"
+},
+"lines": [
+"Rule: puerperal sepsis is an emergency. Start the Sepsis Six within one hour, with intravenous broad-spectrum antibiotics."
+],
+"dim": 0.7
+},
+{
+"img": "team",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 8 · Septic pelvic thrombophlebitis"
+},
+"lines": [
+"Next: question eight."
+],
+"dim": 0.5
+}
+]

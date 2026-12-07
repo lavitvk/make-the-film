@@ -1,0 +1,450 @@
+[
+{
+"img": "after_birth",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 6,
+"topic": "Urinary tract infection after birth"
+},
+"lines": [
+"Postpartum infection. Question six. Urinary tract infection after birth."
+],
+"dim": 0.2,
+"case": 6
+},
+{
+"img": "after_birth",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "2",
+"col": "#ff5d8a",
+"txt": "Day 2 · epidural · catheter in labour",
+"l": 0
+},
+{
+"ic": "!",
+"col": "#f59e0b",
+"txt": "Dysuria · frequency",
+"l": 1
+}
+]
+},
+"lines": [
+"A twenty-five year old woman, on day two after a vaginal birth with an epidural, had a urinary catheter during labour.",
+"She now has burning on passing urine, and frequency."
+],
+"dim": 0
+},
+{
+"img": "urine_dip",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "✓",
+"col": "#6366f1",
+"txt": "Afebrile · breastfeeding · nitrites + leucocytes",
+"l": 0
+}
+]
+},
+"lines": [
+"She is afebrile, has no loin pain, and is breastfeeding. Urine dipstick shows nitrites and leucocytes."
+],
+"dim": 0
+},
+{
+"img": "urine_dip",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate management?",
+"opts": [
+"Urine culture and nitrofurantoin",
+"Ciprofloxacin",
+"IV gentamicin and admission",
+"No treatment: it will settle"
+]
+},
+"lines": [
+"What is the most appropriate management?",
+"A. Urine culture and nitrofurantoin.",
+"B. Ciprofloxacin.",
+"C. I V gentamicin and admission.",
+"D. No treatment: it will settle."
+],
+"dim": 0.6
+},
+{
+"img": "urine_dip",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>management</b>",
+"sub": "Severity + breastfeeding"
+},
+"lines": [
+"They are asking for management. Think about severity, and breastfeeding."
+],
+"dim": 0.35
+},
+{
+"img": "urine_culture",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“catheter”",
+"The main risk factor",
+0
+],
+[
+"“nitrites + leucocytes”",
+"Supports infection",
+1
+]
+]
+},
+"lines": [
+"Now focus on the clues. catheter. The main risk factor.",
+"nitrites + leucocytes. Supports infection."
+],
+"dim": 0.3
+},
+{
+"img": "kidney_infection",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“afebrile, no loin pain”",
+"Lower urinary tract only",
+0
+],
+[
+"“breastfeeding”",
+"Choose a compatible drug",
+1
+]
+]
+},
+"lines": [
+"afebrile, no loin pain. Lower urinary tract only.",
+"breastfeeding. Choose a compatible drug."
+],
+"dim": 0.3
+},
+{
+"img": "urine_culture",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Catheter during labour",
+"sub": "Bacteria introduced into the bladder"
+},
+"lines": [
+"Past history: Catheter during labour. Bacteria introduced into the bladder."
+],
+"dim": 0.3
+},
+{
+"img": "kidney_infection",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "How does a catheter connect to infection?",
+"big": "Catheter → <span style=\"color:#ff8fab\">bacteria in the bladder</span>",
+"sub": "poor emptying after birth"
+},
+"lines": [
+"How does a catheter connect to infection?",
+"A catheter carries bacteria from the skin into the bladder. After birth, the bladder may also empty poorly, so bacteria multiply."
+],
+"dim": 0
+},
+{
+"img": "kidney_infection",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The bladder",
+"sub": "Key clue: burning and frequency"
+},
+"lines": [
+"Think of which organ is involved. Here, the bladder is involved. Burning and frequency is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "kidney_infection",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Ascending infection",
+"sub": "Bacteria climb the urethra into the bladder."
+},
+"lines": [
+"The underlying mechanism is ascending infection. Bacteria climb the urethra into the bladder."
+],
+"dim": 0
+},
+{
+"img": "urine_culture",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "CULTURE + NITROFURANTOIN",
+"sub": "culture first · safe while breastfeeding",
+"acc": true
+},
+"lines": [
+"It leads to oral antibiotics.",
+"Send a urine culture first, then start nitrofurantoin, which is suitable while breastfeeding. Adjust it to the culture result."
+],
+"dim": 0
+},
+{
+"img": "urine_culture",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Urine culture and nitrofurantoin",
+"Ciprofloxacin",
+"IV gentamicin and admission",
+"No treatment: it will settle"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Urine culture and nitrofurantoin. Which means, a simple cystitis, treated safely while breastfeeding."
+],
+"dim": 0.6
+},
+{
+"img": "pills",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Ciprofloxacin",
+"why": "Avoided in breastfeeding",
+"i": 0
+},
+"lines": [
+"Now, the other options. Ciprofloxacin is wrong. It is generally avoided while breastfeeding."
+],
+"dim": 0.5
+},
+{
+"img": "pp_iv_antibiotics",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "IV gentamicin",
+"why": "No sign of pyelonephritis",
+"i": 1
+},
+"lines": [
+"Intravenous gentamicin is wrong. There is no sign of kidney infection."
+],
+"dim": 0.5
+},
+{
+"img": "kidney_infection",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "No treatment",
+"why": "Infection can ascend",
+"i": 2
+},
+"lines": [
+"No treatment is wrong. The infection can reach the kidneys."
+],
+"dim": 0.5
+},
+{
+"img": "urine_culture",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Catheter",
+"#f59e0b"
+],
+[
+"Dysuria",
+"#f59e0b"
+],
+[
+"Culture",
+"#6366f1"
+],
+[
+"Nitrofurantoin",
+"#10b981"
+]
+],
+"res": "POSTPARTUM CYSTITIS → CULTURE + TREAT",
+"note": "fever or loin pain = pyelonephritis"
+},
+"lines": [
+"Rule: postpartum cystitis needs a urine culture, then an antibiotic safe in breastfeeding, such as nitrofurantoin."
+],
+"dim": 0.7
+},
+{
+"img": "urine_culture",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 7 · Puerperal sepsis"
+},
+"lines": [
+"Next: question seven."
+],
+"dim": 0.5
+}
+]

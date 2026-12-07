@@ -1,0 +1,425 @@
+[
+{
+"img": "pp_fever",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 2,
+"topic": "Retained products with infection"
+},
+"lines": [
+"Postpartum infection. Question two. Retained products with infection."
+],
+"dim": 0.2,
+"case": 2
+},
+{
+"img": "pp_fever",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "7",
+"col": "#ff5d8a",
+"txt": "Day 7 · heavy offensive bleeding · 38.2 °C",
+"l": 0
+},
+{
+"ic": "!",
+"col": "#f59e0b",
+"txt": "Ragged placenta",
+"l": 1
+}
+]
+},
+"lines": [
+"A twenty-six year old woman, seven days after a vaginal birth, has heavy, offensive bleeding, and a fever of thirty-eight point two degrees.",
+"Her placenta was noted to be ragged at delivery."
+],
+"dim": 0
+},
+{
+"img": "retained_us",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "◉",
+"col": "#ef4444",
+"txt": "Open os · tissue on ultrasound",
+"l": 0
+}
+]
+},
+"lines": [
+"Her cervical os is open, and an ultrasound shows tissue in the uterus."
+],
+"dim": 0
+},
+{
+"img": "retained_us",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate management?",
+"opts": [
+"IV antibiotics and evacuation of retained products",
+"Oral antibiotics only",
+"Oxytocin infusion only",
+"Discharge with iron tablets"
+]
+},
+"lines": [
+"What is the most appropriate management?",
+"A. I V antibiotics and evacuation of retained products.",
+"B. Oral antibiotics only.",
+"C. Oxytocin infusion only.",
+"D. Discharge with iron tablets."
+],
+"dim": 0.6
+},
+{
+"img": "retained_us",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>management</b>",
+"sub": "What keeps it going?"
+},
+"lines": [
+"They are asking for management. What keeps the infection going?"
+],
+"dim": 0.35
+},
+{
+"img": "placenta_dish",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“ragged placenta”",
+"A piece may be left behind",
+0
+],
+[
+"“open os”",
+"Something is still inside",
+1
+],
+[
+"“tissue on ultrasound”",
+"Retained products",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. ragged placenta. A piece may be left behind.",
+"open os. Something is still inside.",
+"tissue on ultrasound. Retained products."
+],
+"dim": 0.3
+},
+{
+"img": "placenta_dish",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Ragged placenta at delivery",
+"sub": "Incomplete delivery"
+},
+"lines": [
+"Past history: Ragged placenta at delivery. Incomplete delivery."
+],
+"dim": 0.3
+},
+{
+"img": "retained_us",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does retained tissue connect to infection?",
+"big": "Retained tissue → <span style=\"color:#ff8fab\">bleeding + infection</span>",
+"sub": "antibiotics alone cannot clear it"
+},
+"lines": [
+"How does retained tissue connect to infection?",
+"Retained placental tissue stops the uterus contracting well, so it keeps bleeding. Dead tissue is also an ideal home for bacteria, so antibiotics alone cannot clear it."
+],
+"dim": 0
+},
+{
+"img": "retained_us",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The uterus",
+"sub": "Key clue: tissue left in its cavity"
+},
+"lines": [
+"Think of which organ is involved. Here, the uterus is involved. Tissue left in its cavity is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "endometritis",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Infected retained products",
+"sub": "Dead tissue harbours bacteria, and stops the uterus contracting."
+},
+"lines": [
+"The underlying mechanism is infected retained products. Dead tissue harbours bacteria, and stops the uterus contracting."
+],
+"dim": 0
+},
+{
+"img": "theatre",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "IV ANTIBIOTICS + EVACUATION",
+"sub": "antibiotics first · senior surgeon · soft uterus",
+"acc": true
+},
+"lines": [
+"It leads to removing the tissue.",
+"Start intravenous antibiotics, then remove the tissue by surgical evacuation, done by an experienced surgeon, because the soft uterus perforates easily."
+],
+"dim": 0
+},
+{
+"img": "theatre",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"IV antibiotics and evacuation of retained products",
+"Oral antibiotics only",
+"Oxytocin infusion only",
+"Discharge with iron tablets"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: I V antibiotics and evacuation of retained products. Which means, treat the infection, and remove its source."
+],
+"dim": 0.6
+},
+{
+"img": "pills",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Oral antibiotics only",
+"why": "The source remains",
+"i": 0
+},
+"lines": [
+"Now, the other options. Oral antibiotics alone are wrong. The source stays inside."
+],
+"dim": 0.5
+},
+{
+"img": "pp_iv_antibiotics",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Oxytocin only",
+"why": "Does not remove tissue or treat infection",
+"i": 1
+},
+"lines": [
+"Oxytocin alone is wrong. It neither removes the tissue, nor treats the infection."
+],
+"dim": 0.5
+},
+{
+"img": "pp_discharge",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Discharge with iron",
+"why": "She is infected and bleeding",
+"i": 2
+},
+"lines": [
+"Discharge is wrong. She is infected, and still bleeding."
+],
+"dim": 0.5
+},
+{
+"img": "retained_us",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Fever + heavy lochia",
+"#ef4444"
+],
+[
+"Open os",
+"#f59e0b"
+],
+[
+"Tissue on scan",
+"#f59e0b"
+],
+[
+"Antibiotics, then evacuate",
+"#10b981"
+]
+],
+"res": "RETAINED + INFECTED → EVACUATE",
+"note": "antibiotics before surgery"
+},
+"lines": [
+"Rule: infected retained products need antibiotics, then surgical evacuation. Removing the source is the cure."
+],
+"dim": 0.7
+},
+{
+"img": "retained_us",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 3 · Caesarean wound infection"
+},
+"lines": [
+"Next: question three."
+],
+"dim": 0.5
+}
+]

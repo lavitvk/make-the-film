@@ -1,0 +1,425 @@
+[
+{
+"img": "pp_iv_antibiotics",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 8,
+"topic": "Septic pelvic thrombophlebitis"
+},
+"lines": [
+"Postpartum infection. Question eight. Septic pelvic thrombophlebitis."
+],
+"dim": 0.2,
+"case": 8
+},
+{
+"img": "pp_iv_antibiotics",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "72h",
+"col": "#ff5d8a",
+"txt": "Endometritis · 72 h of IV antibiotics",
+"l": 0
+}
+]
+},
+"lines": [
+"A thirty-one year old woman has endometritis after a caesarean. She has had intravenous antibiotics for seventy-two hours."
+],
+"dim": 0
+},
+{
+"img": "pp_fever",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "🌡",
+"col": "#f59e0b",
+"txt": "Spiking fevers · well between",
+"l": 0
+},
+{
+"ic": "◉",
+"col": "#ef4444",
+"txt": "No abscess · ovarian vein clot",
+"l": 1
+}
+]
+},
+"lines": [
+"She still has spiking fevers, but looks well between them.",
+"A C T scan shows no abscess, but a clot in the right ovarian vein."
+],
+"dim": 0
+},
+{
+"img": "pp_fever",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate management?",
+"opts": [
+"Add anticoagulation with heparin",
+"Change the antibiotics again",
+"Laparotomy",
+"Stop all antibiotics"
+]
+},
+"lines": [
+"What is the most appropriate management?",
+"A. Add anticoagulation with heparin.",
+"B. Change the antibiotics again.",
+"C. Laparotomy.",
+"D. Stop all antibiotics."
+],
+"dim": 0.6
+},
+{
+"img": "pp_fever",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>management</b>",
+"sub": "Why no response?"
+},
+"lines": [
+"They are asking for management. Why is the fever not settling?"
+],
+"dim": 0.35
+},
+{
+"img": "pp_iv_antibiotics",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“72 h of antibiotics”",
+"Fever despite treatment",
+0
+],
+[
+"“well between fevers”",
+"Typical of thrombophlebitis",
+1
+],
+[
+"“ovarian vein clot”",
+"Septic pelvic thrombophlebitis",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. seventy-two hours of antibiotics. Fever despite treatment.",
+"well between fevers. Typical of thrombophlebitis.",
+"ovarian vein clot. Septic pelvic thrombophlebitis."
+],
+"dim": 0.3
+},
+{
+"img": "theatre",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Caesarean and endometritis",
+"sub": "Infection, plus high clotting tendency"
+},
+"lines": [
+"Past history: Caesarean and endometritis. Infection, plus high clotting tendency."
+],
+"dim": 0.3
+},
+{
+"img": "pelvic_vein_clot",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does infection connect to a clot?",
+"big": "Infected clot → <span style=\"color:#ff8fab\">persistent fever</span>",
+"sub": "antibiotics alone fail"
+},
+"lines": [
+"How does infection connect to a clot?",
+"Infection spreads to the pelvic veins, which are already prone to clot after birth. The infected clot keeps seeding bacteria, so the fever persists despite antibiotics."
+],
+"dim": 0
+},
+{
+"img": "pelvic_vein_clot",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The ovarian vein",
+"sub": "Key clue: an infected clot"
+},
+"lines": [
+"Think of which organ is involved. Here, the ovarian vein is involved. An infected clot is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "pelvic_vein_clot",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Septic thrombophlebitis",
+"sub": "Infection and clotting combine in a pelvic vein."
+},
+"lines": [
+"The underlying mechanism is septic thrombophlebitis. Infection and clotting combine in a pelvic vein."
+],
+"dim": 0
+},
+{
+"img": "lmwh",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "ADD HEPARIN",
+"sub": "continue antibiotics · therapeutic anticoagulation",
+"acc": true
+},
+"lines": [
+"It leads to anticoagulation.",
+"Continue antibiotics, and add therapeutic heparin. The fever usually settles within a few days."
+],
+"dim": 0
+},
+{
+"img": "lmwh",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Add anticoagulation with heparin",
+"Change the antibiotics again",
+"Laparotomy",
+"Stop all antibiotics"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Add anticoagulation with heparin. Which means, it treats the infected clot."
+],
+"dim": 0.6
+},
+{
+"img": "pills",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Change antibiotics",
+"why": "The problem is the clot",
+"i": 0
+},
+"lines": [
+"Now, the other options. Changing antibiotics is wrong. The problem is the clot."
+],
+"dim": 0.5
+},
+{
+"img": "theatre",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Laparotomy",
+"why": "No abscess to drain",
+"i": 1
+},
+"lines": [
+"Laparotomy is wrong. There is no abscess to drain."
+],
+"dim": 0.5
+},
+{
+"img": "pp_iv_antibiotics",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Stop antibiotics",
+"why": "She is still infected",
+"i": 2
+},
+"lines": [
+"Stopping antibiotics is wrong. She is still infected."
+],
+"dim": 0.5
+},
+{
+"img": "pelvic_vein_clot",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Fever on antibiotics",
+"#f59e0b"
+],
+[
+"No abscess",
+"#10b981"
+],
+[
+"Pelvic vein clot",
+"#ef4444"
+],
+[
+"Add heparin",
+"#10b981"
+]
+],
+"res": "FEVER + VEIN CLOT → HEPARIN",
+"note": "a diagnosis of exclusion"
+},
+"lines": [
+"Rule: fever that persists on antibiotics, with no abscess, suggests septic pelvic thrombophlebitis. Add heparin to the antibiotics."
+],
+"dim": 0.7
+},
+{
+"img": "pelvic_vein_clot",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 9 · Perineal wound infection"
+},
+"lines": [
+"Next: question nine."
+],
+"dim": 0.5
+}
+]

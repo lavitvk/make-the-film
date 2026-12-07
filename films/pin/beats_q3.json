@@ -1,0 +1,446 @@
+[
+{
+"img": "post_cs_mum",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 3,
+"topic": "Caesarean wound infection"
+},
+"lines": [
+"Postpartum infection. Question three. Caesarean wound infection."
+],
+"dim": 0.2,
+"case": 3
+},
+{
+"img": "post_cs_mum",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "6",
+"col": "#ff5d8a",
+"txt": "Day 6 after caesarean · BMI 38",
+"l": 0
+}
+]
+},
+"lines": [
+"A thirty-four year old woman, with a body mass index of thirty-eight, is seen six days after a caesarean section."
+],
+"dim": 0
+},
+{
+"img": "cs_wound_red",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "!",
+"col": "#ef4444",
+"txt": "Red, warm wound · small discharge",
+"l": 0
+},
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "No collection · afebrile · well",
+"l": 1
+}
+]
+},
+"lines": [
+"The skin around her wound is red, warm and tender, with a small amount of discharge.",
+"There is no fluctuant collection. She is afebrile, and otherwise well."
+],
+"dim": 0
+},
+{
+"img": "cs_wound_red",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate management?",
+"opts": [
+"Wound swab and oral flucloxacillin",
+"Open the wound in theatre",
+"IV antibiotics and admission",
+"No treatment needed"
+]
+},
+"lines": [
+"What is the most appropriate management?",
+"A. Wound swab and oral flucloxacillin.",
+"B. Open the wound in theatre.",
+"C. I V antibiotics and admission.",
+"D. No treatment needed."
+],
+"dim": 0.6
+},
+{
+"img": "cs_wound_red",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>management</b>",
+"sub": "Cellulitis or collection?"
+},
+"lines": [
+"They are asking for management. Is it simple cellulitis, or a collection?"
+],
+"dim": 0.35
+},
+{
+"img": "post_cs_mum",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“BMI 38”",
+"Obesity: the main risk factor",
+0
+],
+[
+"“red, warm, tender”",
+"Wound cellulitis",
+1
+]
+]
+},
+"lines": [
+"Now focus on the clues. B M I thirty-eight. Obesity: the main risk factor.",
+"red, warm, tender. Wound cellulitis."
+],
+"dim": 0.3
+},
+{
+"img": "cs_wound_red",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“no collection”",
+"Nothing to drain",
+0
+],
+[
+"“afebrile and well”",
+"Oral treatment is enough",
+1
+]
+]
+},
+"lines": [
+"no collection. Nothing to drain.",
+"afebrile and well. Oral treatment is enough."
+],
+"dim": 0.3
+},
+{
+"img": "post_cs_mum",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "High body mass index",
+"sub": "Poor wound healing"
+},
+"lines": [
+"Past history: High body mass index. Poor wound healing."
+],
+"dim": 0.3
+},
+{
+"img": "cs_wound_red",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "How does obesity connect to wound infection?",
+"big": "Fat fold → <span style=\"color:#ff8fab\">moist, poorly perfused wound</span>",
+"sub": "Staphylococcus aureus"
+},
+"lines": [
+"How does obesity connect to wound infection?",
+"A thick fat layer has a poor blood supply, and stays moist under the skin fold. Skin bacteria, mostly Staphylococcus aureus, easily infect the wound."
+],
+"dim": 0
+},
+{
+"img": "cs_wound_red",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The skin and fat",
+"sub": "Key clue: spreading redness around the wound"
+},
+"lines": [
+"Think of which organ is involved. Here, the skin and fat is involved. Spreading redness around the wound is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "swab_plate",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Wound cellulitis",
+"sub": "Skin bacteria infect the edges of the wound."
+},
+"lines": [
+"The underlying mechanism is wound cellulitis. Skin bacteria infect the edges of the wound."
+],
+"dim": 0
+},
+{
+"img": "swab_plate",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "SWAB + FLUCLOXACILLIN",
+"sub": "covers Staphylococcus · review in 48 h",
+"acc": true
+},
+"lines": [
+"It leads to oral antibiotics.",
+"Take a wound swab, then start oral flucloxacillin, covering Staphylococcus. Review in forty-eight hours, and look for a collection if it is not improving."
+],
+"dim": 0
+},
+{
+"img": "swab_plate",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Wound swab and oral flucloxacillin",
+"Open the wound in theatre",
+"IV antibiotics and admission",
+"No treatment needed"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Wound swab and oral flucloxacillin. Which means, simple cellulitis in a well woman."
+],
+"dim": 0.6
+},
+{
+"img": "theatre",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Open the wound",
+"why": "No collection to drain",
+"i": 0
+},
+"lines": [
+"Now, the other options. Opening the wound is wrong. There is no collection to drain."
+],
+"dim": 0.5
+},
+{
+"img": "pp_iv_antibiotics",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "IV antibiotics",
+"why": "She is well",
+"i": 1
+},
+"lines": [
+"Intravenous antibiotics are wrong. She is well, and afebrile."
+],
+"dim": 0.5
+},
+{
+"img": "cs_wound_red",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "No treatment",
+"why": "Cellulitis can spread",
+"i": 2
+},
+"lines": [
+"No treatment is wrong. Cellulitis can spread."
+],
+"dim": 0.5
+},
+{
+"img": "swab_plate",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Redness only",
+"#10b981"
+],
+[
+"Collection",
+"#f59e0b"
+],
+[
+"Systemic illness",
+"#ef4444"
+]
+],
+"res": "CELLULITIS → ORAL; PUS → DRAIN",
+"note": "swab first · Staphylococcus is commonest"
+},
+"lines": [
+"Rule: wound cellulitis in a well woman needs oral flucloxacillin. A collection needs drainage, and systemic illness needs intravenous antibiotics."
+],
+"dim": 0.7
+},
+{
+"img": "swab_plate",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 4 · Mastitis"
+},
+"lines": [
+"Next: question four."
+],
+"dim": 0.5
+}
+]

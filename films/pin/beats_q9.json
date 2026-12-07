@@ -1,0 +1,425 @@
+[
+{
+"img": "repair",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 9,
+"topic": "Perineal wound infection"
+},
+"lines": [
+"Postpartum infection. Question nine. Perineal wound infection."
+],
+"dim": 0.2,
+"case": 9
+},
+{
+"img": "repair",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "2°",
+"col": "#ff5d8a",
+"txt": "Second-degree tear repaired",
+"l": 0
+}
+]
+},
+"lines": [
+"A twenty-four year old woman had a second-degree tear repaired after birth."
+],
+"dim": 0
+},
+{
+"img": "pp_fever",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "!",
+"col": "#ef4444",
+"txt": "Day 6 · pain · redness · discharge",
+"l": 0
+},
+{
+"ic": "~",
+"col": "#f59e0b",
+"txt": "Sutures broken down · 37.9 °C",
+"l": 1
+}
+]
+},
+"lines": [
+"Six days later, she has increasing perineal pain, redness, and an offensive discharge.",
+"Some sutures have broken down. Her temperature is thirty-seven point nine degrees."
+],
+"dim": 0
+},
+{
+"img": "repair",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate management?",
+"opts": [
+"Swab, broad-spectrum antibiotics and wound care",
+"Immediate resuturing",
+"Topical steroid cream",
+"Reassure: it will heal"
+]
+},
+"lines": [
+"What is the most appropriate management?",
+"A. Swab, broad-spectrum antibiotics and wound care.",
+"B. Immediate resuturing.",
+"C. Topical steroid cream.",
+"D. Reassure: it will heal."
+],
+"dim": 0.6
+},
+{
+"img": "repair",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>management</b>",
+"sub": "Treat infection first"
+},
+"lines": [
+"They are asking for management. Infected tissue cannot be stitched."
+],
+"dim": 0.35
+},
+{
+"img": "swab_plate",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“offensive discharge”",
+"Infection",
+0
+],
+[
+"“sutures broken down”",
+"Wound breakdown",
+1
+],
+[
+"“37.9 °C”",
+"Mild systemic response",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. offensive discharge. Infection.",
+"sutures broken down. Wound breakdown.",
+"thirty-seven point nine degrees. Mild systemic response."
+],
+"dim": 0.3
+},
+{
+"img": "repair",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Perineal tear",
+"sub": "A contaminated wound"
+},
+"lines": [
+"Past history: Perineal tear. A contaminated wound."
+],
+"dim": 0.3
+},
+{
+"img": "repair",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does infection connect to wound breakdown?",
+"big": "Infection → <span style=\"color:#ff8fab\">sutures cut through</span>",
+"sub": "bowel flora"
+},
+"lines": [
+"How does infection connect to wound breakdown?",
+"The perineum is close to the bowel, so wounds are easily contaminated. Infection weakens the tissue, and the stitches cut through it."
+],
+"dim": 0
+},
+{
+"img": "repair",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The perineum",
+"sub": "Key clue: infected, broken-down sutures"
+},
+"lines": [
+"Think of which organ is involved. Here, the perineum is involved. Infected, broken-down sutures is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "swab_plate",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Wound infection",
+"sub": "Bowel and skin bacteria infect the repair."
+},
+"lines": [
+"The underlying mechanism is wound infection. Bowel and skin bacteria infect the repair."
+],
+"dim": 0
+},
+{
+"img": "swab_plate",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "SWAB + ANTIBIOTICS + CARE",
+"sub": "cover anaerobes · keep clean · resuture only if clean",
+"acc": true
+},
+"lines": [
+"It leads to treating the infection.",
+"Take a swab, start broad-spectrum antibiotics covering anaerobes, and give pain relief, and hygiene advice. Review closely. Resuturing is only considered once the infection has cleared."
+],
+"dim": 0
+},
+{
+"img": "swab_plate",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Swab, broad-spectrum antibiotics and wound care",
+"Immediate resuturing",
+"Topical steroid cream",
+"Reassure: it will heal"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Swab, broad-spectrum antibiotics and wound care. Which means, the infection must clear first."
+],
+"dim": 0.6
+},
+{
+"img": "repair",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Immediate resuturing",
+"why": "Infected tissue breaks down",
+"i": 0
+},
+"lines": [
+"Now, the other options. Immediate resuturing is wrong. Infected tissue will break down again."
+],
+"dim": 0.5
+},
+{
+"img": "pills",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Steroid cream",
+"why": "Worsens infection",
+"i": 1
+},
+"lines": [
+"Steroid cream is wrong. It can worsen infection."
+],
+"dim": 0.5
+},
+{
+"img": "pp_fever",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Reassure",
+"why": "She needs treatment",
+"i": 2
+},
+"lines": [
+"Reassurance is wrong. She needs treatment."
+],
+"dim": 0.5
+},
+{
+"img": "repair",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Pain + discharge",
+"#ef4444"
+],
+[
+"Swab",
+"#6366f1"
+],
+[
+"Antibiotics",
+"#10b981"
+],
+[
+"Resuture only if clean",
+"#f59e0b"
+]
+],
+"res": "INFECTED PERINEUM → TREAT FIRST",
+"note": "check for a missed sphincter injury"
+},
+"lines": [
+"Rule: an infected perineal wound needs a swab, broad-spectrum antibiotics and wound care. Resuture only once the infection has cleared."
+],
+"dim": 0.7
+},
+{
+"img": "repair",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 10 · Preventing infection at caesarean"
+},
+"lines": [
+"Next: question ten."
+],
+"dim": 0.5
+}
+]

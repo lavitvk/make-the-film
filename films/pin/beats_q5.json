@@ -1,0 +1,425 @@
+[
+{
+"img": "mastitis_mum",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 5,
+"topic": "Breast abscess"
+},
+"lines": [
+"Postpartum infection. Question five. Breast abscess."
+],
+"dim": 0.2,
+"case": 5
+},
+{
+"img": "mastitis_mum",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "5d",
+"col": "#ff5d8a",
+"txt": "5 days of flucloxacillin",
+"l": 0
+}
+]
+},
+"lines": [
+"A twenty-nine year old breastfeeding woman has taken flucloxacillin for mastitis for five days."
+],
+"dim": 0
+},
+{
+"img": "abscess_us",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "!",
+"col": "#ef4444",
+"txt": "Tender fluctuant lump · fever",
+"l": 0
+},
+{
+"ic": "◉",
+"col": "#ef4444",
+"txt": "Collection on ultrasound",
+"l": 1
+}
+]
+},
+"lines": [
+"She now has a tender, fluctuant lump in the breast, with fever.",
+"An ultrasound shows a fluid collection."
+],
+"dim": 0
+},
+{
+"img": "abscess_us",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate management?",
+"opts": [
+"Ultrasound-guided needle aspiration",
+"Continue the same antibiotic only",
+"Stop breastfeeding permanently",
+"Warm compresses and review in 2 weeks"
+]
+},
+"lines": [
+"What is the most appropriate management?",
+"A. Ultrasound-guided needle aspiration.",
+"B. Continue the same antibiotic only.",
+"C. Stop breastfeeding permanently.",
+"D. Warm compresses and review in two weeks."
+],
+"dim": 0.6
+},
+{
+"img": "abscess_us",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>management</b>",
+"sub": "Pus needs drainage"
+},
+"lines": [
+"They are asking for management. Pus needs a route out."
+],
+"dim": 0.35
+},
+{
+"img": "abscess_us",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“fluctuant lump”",
+"An abscess",
+0
+],
+[
+"“5 days of antibiotics”",
+"Not responding to antibiotics",
+1
+],
+[
+"“collection on ultrasound”",
+"Confirms pus",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. fluctuant lump. An abscess.",
+"five days of antibiotics. Not responding to antibiotics.",
+"collection on ultrasound. Confirms pus."
+],
+"dim": 0.3
+},
+{
+"img": "mastitis_mum",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Mastitis",
+"sub": "About 1 in 10 progress to abscess"
+},
+"lines": [
+"Past history: Mastitis. About one in ten progress to abscess."
+],
+"dim": 0.3
+},
+{
+"img": "abscess_us",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does an abscess connect to treatment failure?",
+"big": "Walled-off pus → <span style=\"color:#ff8fab\">antibiotics fail</span>",
+"sub": "drain the pus"
+},
+"lines": [
+"How does an abscess connect to treatment failure?",
+"Pus collects inside a wall, where antibiotics penetrate poorly. The pus must be removed for the infection to clear."
+],
+"dim": 0
+},
+{
+"img": "abscess_us",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The breast",
+"sub": "Key clue: a walled-off collection of pus"
+},
+"lines": [
+"Think of which organ is involved. Here, the breast is involved. A walled-off collection of pus is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "milk_ducts",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Abscess formation",
+"sub": "Untreated infection forms a walled-off pocket of pus."
+},
+"lines": [
+"The underlying mechanism is abscess formation. Untreated infection forms a walled-off pocket of pus."
+],
+"dim": 0
+},
+{
+"img": "abscess_us",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "NEEDLE ASPIRATION",
+"sub": "culture the pus · continue antibiotics · keep breastfeeding",
+"acc": true
+},
+"lines": [
+"It leads to drainage.",
+"Drain it by ultrasound-guided needle aspiration, repeated if needed. Send the pus for culture, and continue antibiotics. She can keep breastfeeding."
+],
+"dim": 0
+},
+{
+"img": "abscess_us",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Ultrasound-guided needle aspiration",
+"Continue the same antibiotic only",
+"Stop breastfeeding permanently",
+"Warm compresses and review in 2 weeks"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Ultrasound-guided needle aspiration. Which means, the pus must be drained."
+],
+"dim": 0.6
+},
+{
+"img": "pills",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Same antibiotic only",
+"why": "Pus stays",
+"i": 0
+},
+"lines": [
+"Now, the other options. Continuing antibiotics alone is wrong. The pus stays."
+],
+"dim": 0.5
+},
+{
+"img": "breastfeed_help",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Stop breastfeeding",
+"why": "Not needed",
+"i": 1
+},
+"lines": [
+"Stopping breastfeeding permanently is wrong. She can keep feeding."
+],
+"dim": 0.5
+},
+{
+"img": "mastitis_mum",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Warm compresses",
+"why": "Delays drainage",
+"i": 2
+},
+"lines": [
+"Warm compresses alone are wrong. They delay drainage."
+],
+"dim": 0.5
+},
+{
+"img": "abscess_us",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Mastitis not settling",
+"#f59e0b"
+],
+[
+"Fluctuant lump",
+"#ef4444"
+],
+[
+"Ultrasound",
+"#6366f1"
+],
+[
+"Needle aspiration",
+"#10b981"
+]
+],
+"res": "ABSCESS → ASPIRATE",
+"note": "incision only if aspiration fails"
+},
+"lines": [
+"Rule: a breast abscess needs drainage, first-line by ultrasound-guided needle aspiration, with antibiotics. She can continue breastfeeding."
+],
+"dim": 0.7
+},
+{
+"img": "abscess_us",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 6 · Urinary tract infection after birth"
+},
+"lines": [
+"Next: question six."
+],
+"dim": 0.5
+}
+]

@@ -1,0 +1,450 @@
+[
+{
+"img": "pp_fever",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 1,
+"topic": "Endometritis after caesarean"
+},
+"lines": [
+"Postpartum infection. Question one. Endometritis after caesarean."
+],
+"dim": 0.2,
+"case": 1
+},
+{
+"img": "pp_fever",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "3",
+"col": "#ff5d8a",
+"txt": "Day 3 after emergency caesarean · 38.5 °C",
+"l": 0
+},
+{
+"ic": "!",
+"col": "#ef4444",
+"txt": "Tender uterus",
+"l": 1
+}
+]
+},
+"lines": [
+"A thirty year old woman, on day three after an emergency caesarean in labour, has a fever of thirty-eight point five degrees.",
+"Her lower abdomen is tender, and her uterus is soft and tender to touch."
+],
+"dim": 0
+},
+{
+"img": "endometritis",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "~",
+"col": "#f59e0b",
+"txt": "Offensive lochia · other sources normal",
+"l": 0
+}
+]
+},
+"lines": [
+"Her lochia is offensive. Her chest, urine and wound are normal."
+],
+"dim": 0
+},
+{
+"img": "pp_fever",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate management?",
+"opts": [
+"IV clindamycin and gentamicin",
+"Oral amoxicillin and review in 1 week",
+"Urgent hysterectomy",
+"Paracetamol and observe"
+]
+},
+"lines": [
+"What is the most appropriate management?",
+"A. I V clindamycin and gentamicin.",
+"B. Oral amoxicillin and review in one week.",
+"C. Urgent hysterectomy.",
+"D. Paracetamol and observe."
+],
+"dim": 0.6
+},
+{
+"img": "pp_fever",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>management</b>",
+"sub": "Where is the source?"
+},
+"lines": [
+"They are asking for management. Find the source first."
+],
+"dim": 0.35
+},
+{
+"img": "theatre",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“caesarean in labour”",
+"The biggest risk factor",
+0
+],
+[
+"“tender uterus”",
+"The uterus is the source",
+1
+]
+]
+},
+"lines": [
+"Now focus on the clues. caesarean in labour. The biggest risk factor.",
+"tender uterus. The uterus is the source."
+],
+"dim": 0.3
+},
+{
+"img": "endometritis",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“offensive lochia”",
+"Infected lining",
+0
+],
+[
+"“other sources normal”",
+"Not chest, urine or wound",
+1
+]
+]
+},
+"lines": [
+"offensive lochia. Infected lining.",
+"other sources normal. Not chest, urine or wound."
+],
+"dim": 0.3
+},
+{
+"img": "theatre",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Emergency caesarean in labour",
+"sub": "Higher infection risk than vaginal birth"
+},
+"lines": [
+"Past history: Emergency caesarean in labour. Higher infection risk than vaginal birth."
+],
+"dim": 0.3
+},
+{
+"img": "ascend",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "How does a caesarean in labour connect to endometritis?",
+"big": "Ascending bacteria → <span style=\"color:#ff8fab\">infected lining</span>",
+"sub": "polymicrobial infection"
+},
+"lines": [
+"How does a caesarean in labour connect to endometritis?",
+"During labour, vaginal bacteria climb into the uterus. Surgery, and examinations, add to this. The lining of the uterus becomes infected, usually with several organisms together."
+],
+"dim": 0
+},
+{
+"img": "endometritis",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The uterus",
+"sub": "Key clue: a soft, tender uterus"
+},
+"lines": [
+"Think of which organ is involved. Here, the uterus is involved. A soft, tender uterus is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "endometritis",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Polymicrobial infection",
+"sub": "Aerobic and anaerobic bacteria infect the lining together."
+},
+"lines": [
+"The underlying mechanism is polymicrobial infection. Aerobic and anaerobic bacteria infect the lining together."
+],
+"dim": 0
+},
+{
+"img": "pp_iv_antibiotics",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "IV CLINDAMYCIN + GENTAMICIN",
+"sub": "cultures first · until fever-free for 24–48 h",
+"acc": true
+},
+"lines": [
+"It leads to intravenous antibiotics.",
+"Take blood cultures and a vaginal swab, then give intravenous clindamycin and gentamicin, covering anaerobes. Continue until she has been fever-free for twenty-four to forty-eight hours."
+],
+"dim": 0
+},
+{
+"img": "pp_iv_antibiotics",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"IV clindamycin and gentamicin",
+"Oral amoxicillin and review in 1 week",
+"Urgent hysterectomy",
+"Paracetamol and observe"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: I V clindamycin and gentamicin. Which means, broad cover, including anaerobes."
+],
+"dim": 0.6
+},
+{
+"img": "pills",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Oral amoxicillin",
+"why": "Too narrow and too weak",
+"i": 0
+},
+"lines": [
+"Now, the other options. Oral amoxicillin is wrong. It is too narrow, and too weak, for endometritis after a caesarean."
+],
+"dim": 0.5
+},
+{
+"img": "theatre",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Hysterectomy",
+"why": "Only if it fails to respond",
+"i": 1
+},
+"lines": [
+"Hysterectomy is wrong. It is a last resort, if severe infection fails to respond."
+],
+"dim": 0.5
+},
+{
+"img": "pp_fever",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Paracetamol and observe",
+"why": "The infection will spread",
+"i": 2
+},
+"lines": [
+"Paracetamol alone is wrong. The infection will spread without antibiotics."
+],
+"dim": 0.5
+},
+{
+"img": "pp_iv_antibiotics",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Fever",
+"#ef4444"
+],
+[
+"Tender uterus",
+"#ef4444"
+],
+[
+"Offensive lochia",
+"#f59e0b"
+],
+[
+"IV antibiotics",
+"#10b981"
+]
+],
+"res": "ENDOMETRITIS → IV ANTIBIOTICS",
+"note": "highest risk after caesarean in labour"
+},
+"lines": [
+"Rule: fever, a tender uterus and offensive lochia mean endometritis. Give intravenous broad-spectrum antibiotics, such as clindamycin and gentamicin."
+],
+"dim": 0.7
+},
+{
+"img": "pp_iv_antibiotics",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 2 · Retained products with infection"
+},
+"lines": [
+"Next: question two."
+],
+"dim": 0.5
+}
+]
