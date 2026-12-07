@@ -1,0 +1,421 @@
+[
+{
+"img": "after_birth",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 8,
+"topic": "Rubella non-immune after birth"
+},
+"lines": [
+"Postpartum care. Question eight. Rubella non-immune after birth."
+],
+"dim": 0.2,
+"case": 8
+},
+{
+"img": "after_birth",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "2",
+"col": "#ff5d8a",
+"txt": "Day 2 · going home",
+"l": 0
+},
+{
+"ic": "✕",
+"col": "#ef4444",
+"txt": "Rubella non-immune",
+"l": 1
+}
+]
+},
+"lines": [
+"A twenty-eight year old woman is ready to go home, two days after a normal birth.",
+"Her booking bloods showed she is not immune to rubella."
+],
+"dim": 0
+},
+{
+"img": "rubella_virus",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "♥",
+"col": "#6366f1",
+"txt": "Breastfeeding · plans another pregnancy",
+"l": 0
+}
+]
+},
+"lines": [
+"She is breastfeeding, and plans another pregnancy in the future."
+],
+"dim": 0
+},
+{
+"img": "after_birth",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate action before discharge?",
+"opts": [
+"Give the MMR vaccine",
+"Give rubella immunoglobulin",
+"Vaccinate after she stops breastfeeding",
+"No action needed"
+]
+},
+"lines": [
+"What is the most appropriate action before discharge?",
+"A. Give the M M R vaccine.",
+"B. Give rubella immunoglobulin.",
+"C. Vaccinate after she stops breastfeeding.",
+"D. No action needed."
+],
+"dim": 0.6
+},
+{
+"img": "after_birth",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>action</b>",
+"sub": "Protect the next pregnancy"
+},
+"lines": [
+"They are asking for an action. Think about protecting her next pregnancy."
+],
+"dim": 0.35
+},
+{
+"img": "rubella_virus",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“not immune”",
+"Unprotected against rubella",
+0
+],
+[
+"“after birth”",
+"The safe time to vaccinate",
+1
+],
+[
+"“breastfeeding”",
+"Not a contraindication",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. not immune. Unprotected against rubella.",
+"after birth. The safe time to vaccinate.",
+"breastfeeding. Not a contraindication."
+],
+"dim": 0.3
+},
+{
+"img": "rubella_virus",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Plans another pregnancy",
+"sub": "Rubella in pregnancy harms the fetus"
+},
+"lines": [
+"Past history: Plans another pregnancy. Rubella in pregnancy harms the fetus."
+],
+"dim": 0.3
+},
+{
+"img": "rubella_virus",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does rubella connect to the next baby?",
+"big": "Live vaccine: <span style=\"color:#ff8fab\">not in pregnancy</span>",
+"sub": "give after birth · avoid pregnancy for 1 month"
+},
+"lines": [
+"How does rubella connect to the next baby?",
+"Rubella early in pregnancy can cause congenital rubella syndrome: deafness, cataracts, and heart defects. The live vaccine cannot be given in pregnancy, so the time to give it is after birth."
+],
+"dim": 0
+},
+{
+"img": "rubella_virus",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The immune system",
+"sub": "Key clue: no antibodies to rubella"
+},
+"lines": [
+"Think of which organ is involved. Here, the immune system is involved. No antibodies to rubella is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "rubella_virus",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Lack of immunity",
+"sub": "Without antibodies, a future infection could cross the placenta."
+},
+"lines": [
+"The underlying mechanism is lack of immunity. Without antibodies, a future infection could cross the placenta."
+],
+"dim": 0
+},
+{
+"img": "mmr_vaccine",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "MMR BEFORE DISCHARGE",
+"sub": "safe with breastfeeding · avoid pregnancy for 1 month · second dose later",
+"acc": true
+},
+"lines": [
+"It leads to M M R vaccination.",
+"Give the M M R vaccine before she goes home. It is safe with breastfeeding. Advise her to avoid pregnancy for one month."
+],
+"dim": 0
+},
+{
+"img": "mmr_vaccine",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Give the MMR vaccine",
+"Give rubella immunoglobulin",
+"Vaccinate after she stops breastfeeding",
+"No action needed"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Give the M M R vaccine. Which means, it protects her future pregnancies."
+],
+"dim": 0.6
+},
+{
+"img": "mmr_vaccine",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Rubella immunoglobulin",
+"why": "No lasting immunity",
+"i": 0
+},
+"lines": [
+"Now, the other options. Immunoglobulin is wrong. It gives no lasting immunity."
+],
+"dim": 0.5
+},
+{
+"img": "breastfeed_help",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Wait until feeding stops",
+"why": "Safe with breastfeeding",
+"i": 1
+},
+"lines": [
+"Waiting is wrong. M M R is safe with breastfeeding."
+],
+"dim": 0.5
+},
+{
+"img": "rubella_virus",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "No action",
+"why": "The next pregnancy stays at risk",
+"i": 2
+},
+"lines": [
+"No action is wrong. Her next pregnancy would be at risk."
+],
+"dim": 0.5
+},
+{
+"img": "mmr_vaccine",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Rubella non-immune",
+"#ef4444"
+],
+[
+"MMR after birth",
+"#10b981"
+],
+[
+"Avoid pregnancy 1 month",
+"#f59e0b"
+]
+],
+"res": "VACCINATE AFTER BIRTH",
+"note": "safe with breastfeeding"
+},
+"lines": [
+"Rule: offer the M M R vaccine after birth to every woman who is not immune to rubella, and advise her to avoid pregnancy for one month."
+],
+"dim": 0.7
+},
+{
+"img": "mmr_vaccine",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 9 · Anti-D after birth"
+},
+"lines": [
+"Next: question nine."
+],
+"dim": 0.5
+}
+]

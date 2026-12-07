@@ -1,0 +1,421 @@
+[
+{
+"img": "six_week_check",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 10,
+"topic": "After gestational diabetes"
+},
+"lines": [
+"Postpartum care. Question ten. After gestational diabetes."
+],
+"dim": 0.2,
+"case": 10
+},
+{
+"img": "six_week_check",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "GDM",
+"col": "#f59e0b",
+"txt": "Gestational diabetes · metformin",
+"l": 0
+},
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "Metformin stopped · glucose normal",
+"l": 1
+}
+]
+},
+"lines": [
+"A thirty-three year old woman had gestational diabetes, treated with metformin.",
+"Metformin was stopped at birth, and her glucose levels before discharge were normal."
+],
+"dim": 0
+},
+{
+"img": "blood_test_preg",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "?",
+"col": "#6366f1",
+"txt": "Asks about follow-up",
+"l": 0
+}
+]
+},
+"lines": [
+"She asks about follow-up."
+],
+"dim": 0
+},
+{
+"img": "six_week_check",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate follow-up?",
+"opts": [
+"Fasting glucose at 6–13 weeks, then yearly HbA1c",
+"No follow-up: the diabetes has resolved",
+"Restart metformin for life",
+"Test glucose only if she has symptoms"
+]
+},
+"lines": [
+"What is the most appropriate follow-up?",
+"A. Fasting glucose at six to thirteen weeks, then yearly H b A one C.",
+"B. No follow-up: the diabetes has resolved.",
+"C. Restart metformin for life.",
+"D. Test glucose only if she has symptoms."
+],
+"dim": 0.6
+},
+{
+"img": "six_week_check",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>follow-up</b>",
+"sub": "Her lifelong risk"
+},
+"lines": [
+"They are asking for follow-up. Think about her lifelong risk."
+],
+"dim": 0.35
+},
+{
+"img": "insulin_lock",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“gestational diabetes”",
+"High lifelong risk of type 2 diabetes",
+0
+],
+[
+"“glucose normal”",
+"Stop treatment, but keep testing",
+1
+],
+[
+"“metformin stopped”",
+"Correct after birth",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. gestational diabetes. High lifelong risk of type two diabetes.",
+"glucose normal. Stop treatment, but keep testing.",
+"metformin stopped. Correct after birth."
+],
+"dim": 0.3
+},
+{
+"img": "insulin_lock",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Gestational diabetes",
+"sub": "A marker of insulin resistance"
+},
+"lines": [
+"Past history: Gestational diabetes. A marker of insulin resistance."
+],
+"dim": 0.3
+},
+{
+"img": "insulin_lock",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does gestational diabetes connect to type 2 diabetes?",
+"big": "Pregnancy <span style=\"color:#ff8fab\">unmasks insulin resistance</span>",
+"sub": "high risk of type 2 diabetes later"
+},
+"lines": [
+"How does gestational diabetes connect to type two diabetes?",
+"Pregnancy unmasks insulin resistance. After birth, glucose usually returns to normal, but many women develop type two diabetes in later years."
+],
+"dim": 0
+},
+{
+"img": "insulin_lock",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The pancreas",
+"sub": "Key clue: struggling against insulin resistance"
+},
+"lines": [
+"Think of which organ is involved. Here, the pancreas is involved. Struggling against insulin resistance is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "insulin_lock",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Insulin resistance",
+"sub": "Pregnancy unmasked a weakness that persists after birth."
+},
+"lines": [
+"The underlying mechanism is insulin resistance. Pregnancy unmasked a weakness that persists after birth."
+],
+"dim": 0
+},
+{
+"img": "blood_test_preg",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "FASTING GLUCOSE AT 6–13 WEEKS",
+"sub": "then yearly HbA1c · lifestyle advice · early test next pregnancy",
+"acc": true
+},
+"lines": [
+"It leads to long-term screening.",
+"Check a fasting plasma glucose at six to thirteen weeks after birth, then an H b A one C every year. Advise on weight, diet and exercise."
+],
+"dim": 0
+},
+{
+"img": "blood_test_preg",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Fasting glucose at 6–13 weeks, then yearly HbA1c",
+"No follow-up: the diabetes has resolved",
+"Restart metformin for life",
+"Test glucose only if she has symptoms"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Fasting glucose at six to thirteen weeks, then yearly H b A one C. Which means, her risk of type two diabetes is high."
+],
+"dim": 0.6
+},
+{
+"img": "insulin_lock",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "No follow-up",
+"why": "The risk is lifelong",
+"i": 0
+},
+"lines": [
+"Now, the other options. No follow-up is wrong. Her risk of type two diabetes is lifelong."
+],
+"dim": 0.5
+},
+{
+"img": "pills",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Metformin for life",
+"why": "Her glucose is normal",
+"i": 1
+},
+"lines": [
+"Lifelong metformin is wrong. Her glucose is now normal."
+],
+"dim": 0.5
+},
+{
+"img": "blood_test_preg",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Test only with symptoms",
+"why": "Type 2 diabetes is often silent",
+"i": 2
+},
+"lines": [
+"Testing only with symptoms is wrong. Type two diabetes is often silent."
+],
+"dim": 0.5
+},
+{
+"img": "six_week_check",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Stop treatment at birth",
+"#64748b"
+],
+[
+"Fasting glucose 6–13 weeks",
+"#6366f1"
+],
+[
+"Yearly HbA1c",
+"#10b981"
+]
+],
+"res": "SCREEN FOR LIFE",
+"note": "lifestyle advice · early screening next pregnancy"
+},
+"lines": [
+"Rule: after gestational diabetes, stop treatment at birth, check fasting glucose at six to thirteen weeks, then H b A one C every year."
+],
+"dim": 0.7
+},
+{
+"img": "six_week_check",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Topic complete",
+"acc": "Mood · Contraception · Clots · Feeding · Follow-up"
+},
+"lines": [
+"That completes postpartum care. Remember: watch her mood, plan contraception, prevent clots, support feeding, and follow up."
+],
+"dim": 0.5
+}
+]

@@ -1,0 +1,421 @@
+[
+{
+"img": "post_cs_mum",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 6,
+"topic": "Preventing clots after birth"
+},
+"lines": [
+"Postpartum care. Question six. Preventing clots after birth."
+],
+"dim": 0.2,
+"case": 6
+},
+{
+"img": "post_cs_mum",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "CS",
+"col": "#ef4444",
+"txt": "Emergency caesarean in labour",
+"l": 0
+},
+{
+"ic": "28",
+"col": "#f59e0b",
+"txt": "BMI 28 · no previous VTE",
+"l": 1
+}
+]
+},
+"lines": [
+"A thirty-four year old woman had an emergency caesarean section in labour, yesterday.",
+"She is mobilising slowly. Her B M I is twenty-eight, and she has never had a clot."
+],
+"dim": 0
+},
+{
+"img": "leg_vein",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "?",
+"col": "#6366f1",
+"txt": "Asks about clot prevention",
+"l": 0
+}
+]
+},
+"lines": [
+"She asks whether she needs anything to prevent clots."
+],
+"dim": 0
+},
+{
+"img": "post_cs_mum",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate thromboprophylaxis?",
+"opts": [
+"LMWH for 10 days",
+"Early mobilisation only",
+"Aspirin for 6 weeks",
+"Warfarin for 3 months"
+]
+},
+"lines": [
+"What is the most appropriate thromboprophylaxis?",
+"A. low molecular weight heparin for ten days.",
+"B. Early mobilisation only.",
+"C. Aspirin for six weeks.",
+"D. Warfarin for three months."
+],
+"dim": 0.6
+},
+{
+"img": "post_cs_mum",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>clot prevention</b>",
+"sub": "How high is her risk?"
+},
+"lines": [
+"They are asking for clot prevention. Think about her risk after this birth."
+],
+"dim": 0.35
+},
+{
+"img": "post_cs_mum",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“emergency caesarean”",
+"Raises the clot risk",
+0
+],
+[
+"“in labour”",
+"A higher-risk caesarean",
+1
+],
+[
+"“never had a clot”",
+"Not the highest-risk group",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. emergency caesarean. Raises the clot risk.",
+"in labour. A higher-risk caesarean.",
+"never had a clot. Not the highest-risk group."
+],
+"dim": 0.3
+},
+{
+"img": "leg_vein",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "No previous clots",
+"sub": "Intermediate, not high, risk"
+},
+"lines": [
+"Past history: No previous clots. Intermediate, not high, risk."
+],
+"dim": 0.3
+},
+{
+"img": "clot_mesh",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does birth connect to clots?",
+"big": "<span style=\"color:#ff8fab\">Virchow’s triad</span>",
+"sub": "hypercoagulable · vessel injury · stasis"
+},
+"lines": [
+"How does birth connect to clots?",
+"Pregnancy leaves the blood hypercoagulable for weeks. Surgery adds vessel injury, and reduced mobility slows blood flow. Together, these complete Virchow’s triad."
+],
+"dim": 0
+},
+{
+"img": "leg_vein",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The deep leg veins",
+"sub": "Key clue: sluggish flow after surgery"
+},
+"lines": [
+"Think of which organ is involved. Here, the deep leg veins are involved. Sluggish flow after surgery is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "clot_mesh",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Venous thromboembolism",
+"sub": "Clots form in the deep veins, and can travel to the lungs."
+},
+"lines": [
+"The underlying mechanism is venous thromboembolism. Clots form in the deep veins, and can travel to the lungs."
+],
+"dim": 0
+},
+{
+"img": "lmwh",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "LMWH FOR 10 DAYS",
+"sub": "6 weeks if previous VTE · plus mobilisation and hydration",
+"acc": true
+},
+"lines": [
+"It leads to low molecular weight heparin.",
+"Give prophylactic low molecular weight heparin for ten days after a caesarean in labour. Extend it to six weeks if she has had a clot before, or has other high-risk factors."
+],
+"dim": 0
+},
+{
+"img": "lmwh",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"LMWH for 10 days",
+"Early mobilisation only",
+"Aspirin for 6 weeks",
+"Warfarin for 3 months"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: low molecular weight heparin for ten days. Which means, the recommended prophylaxis after a caesarean in labour."
+],
+"dim": 0.6
+},
+{
+"img": "post_cs_mum",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Mobilisation only",
+"why": "Not enough after this caesarean",
+"i": 0
+},
+"lines": [
+"Now, the other options. Mobilisation alone is wrong. It is not enough after a caesarean in labour."
+],
+"dim": 0.5
+},
+{
+"img": "pills",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Aspirin",
+"why": "Not used for clot prevention here",
+"i": 1
+},
+"lines": [
+"Aspirin is wrong. It is not recommended for clot prevention after birth."
+],
+"dim": 0.5
+},
+{
+"img": "clot_mesh",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Warfarin for 3 months",
+"why": "Treatment, not prevention",
+"i": 2
+},
+"lines": [
+"Warfarin for three months is wrong. That is treatment, not prevention."
+],
+"dim": 0.5
+},
+{
+"img": "lmwh",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Caesarean in labour",
+"#f59e0b"
+],
+[
+"LMWH 10 days",
+"#6366f1"
+],
+[
+"Previous VTE: 6 weeks",
+"#ef4444"
+]
+],
+"res": "ASSESS CLOT RISK AFTER EVERY BIRTH",
+"note": "mobilise early · stay hydrated"
+},
+"lines": [
+"Rule: assess every woman’s clot risk after birth. After a caesarean in labour, give low molecular weight heparin for ten days, or for six weeks if she is high risk."
+],
+"dim": 0.7
+},
+{
+"img": "lmwh",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 7 · Sore nipples"
+},
+"lines": [
+"Next: question seven."
+],
+"dim": 0.5
+}
+]

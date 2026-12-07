@@ -1,0 +1,425 @@
+[
+{
+"img": "after_birth",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 9,
+"topic": "Anti-D after birth"
+},
+"lines": [
+"Postpartum care. Question nine. Anti-D after birth."
+],
+"dim": 0.2,
+"case": 9
+},
+{
+"img": "after_birth",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "Rh",
+"col": "#ef4444",
+"txt": "Rh-negative mother",
+"l": 0
+},
+{
+"ic": "+",
+"col": "#ef4444",
+"txt": "Baby Rh-positive",
+"l": 1
+}
+]
+},
+"lines": [
+"A thirty year old rhesus negative woman has just had a normal birth.",
+"Cord blood shows the baby is rhesus positive."
+],
+"dim": 0
+},
+{
+"img": "rh_cells",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "Not sensitised · routine anti-D at 28 weeks",
+"l": 0
+}
+]
+},
+"lines": [
+"She is not sensitised, and had routine anti-D at twenty-eight weeks."
+],
+"dim": 0
+},
+{
+"img": "after_birth",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate management?",
+"opts": [
+"Kleihauer test and anti-D within 72 hours",
+"No action: she had anti-D at 28 weeks",
+"Anti-D in the next pregnancy only",
+"Repeat the antibody screen in 6 weeks"
+]
+},
+"lines": [
+"What is the most appropriate management?",
+"A. Kleihauer test and anti-D within seventy-two hours.",
+"B. No action: she had anti-D at twenty-eight weeks.",
+"C. Anti-D in the next pregnancy only.",
+"D. Repeat the antibody screen in six weeks."
+],
+"dim": 0.6
+},
+{
+"img": "after_birth",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>management</b>",
+"sub": "The bleed at birth"
+},
+"lines": [
+"They are asking for management. Think about the bleed at birth."
+],
+"dim": 0.35
+},
+{
+"img": "rh_cells",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“baby rhesus positive”",
+"Risk of sensitisation",
+0
+],
+[
+"“just given birth”",
+"The biggest fetal bleed happens now",
+1
+],
+[
+"“not sensitised”",
+"Still preventable",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. baby rhesus positive. Risk of sensitisation.",
+"just given birth. The biggest fetal bleed happens now.",
+"not sensitised. Still preventable."
+],
+"dim": 0.3
+},
+{
+"img": "anti_d_inj",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Anti-D at 28 weeks",
+"sub": "It does not cover the birth"
+},
+"lines": [
+"Past history: Anti-D at twenty-eight weeks. It does not cover the birth."
+],
+"dim": 0.3
+},
+{
+"img": "rh_cells",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does the birth connect to sensitisation?",
+"big": "Kleihauer test → <span style=\"color:#ff8fab\">size of the bleed</span>",
+"sub": "sets the anti-D dose"
+},
+"lines": [
+"How does the birth connect to sensitisation?",
+"Delivery causes the largest mixing of fetal blood into the mother. The Kleihauer test measures how much has crossed, so that enough anti-D is given to clear it."
+],
+"dim": 0
+},
+{
+"img": "rh_cells",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The maternal circulation",
+"sub": "Key clue: fetal red cells crossing at birth"
+},
+"lines": [
+"Think of which organ is involved. Here, the maternal circulation is involved. Fetal red cells crossing at birth is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "rh_cells",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Feto-maternal haemorrhage",
+"sub": "Fetal red cells enter the mother’s blood at delivery."
+},
+"lines": [
+"The underlying mechanism is feto-maternal haemorrhage. Fetal red cells enter the mother’s blood at delivery."
+],
+"dim": 0
+},
+{
+"img": "anti_d_inj",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "KLEIHAUER + ANTI-D ≤ 72 H",
+"sub": "≥ 500 IU · extra dose if the Kleihauer shows a large bleed",
+"acc": true
+},
+"lines": [
+"It leads to postnatal anti-D.",
+"Give at least five hundred units of anti-D within seventy-two hours of birth, with more if the Kleihauer test shows a large bleed."
+],
+"dim": 0
+},
+{
+"img": "anti_d_inj",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Kleihauer test and anti-D within 72 hours",
+"No action: she had anti-D at 28 weeks",
+"Anti-D in the next pregnancy only",
+"Repeat the antibody screen in 6 weeks"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Kleihauer test and anti-D within seventy-two hours. Which means, it prevents sensitisation from the bleed at birth."
+],
+"dim": 0.6
+},
+{
+"img": "rh_cells",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "No action",
+"why": "The 28-week dose does not cover birth",
+"i": 0
+},
+"lines": [
+"Now, the other options. No action is wrong. The twenty-eight week dose does not cover the bleed at birth."
+],
+"dim": 0.5
+},
+{
+"img": "anti_d_inj",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Next pregnancy only",
+"why": "Too late: sensitisation is permanent",
+"i": 1
+},
+"lines": [
+"Waiting until the next pregnancy is wrong. Once she is sensitised, it is too late."
+],
+"dim": 0.5
+},
+{
+"img": "lab_review",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Repeat screen only",
+"why": "Detects, but does not prevent",
+"i": 2
+},
+"lines": [
+"Repeating the screen is wrong. It detects sensitisation, but does not prevent it."
+],
+"dim": 0.5
+},
+{
+"img": "anti_d_inj",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Rh-negative mother",
+"#ef4444"
+],
+[
+"Rh-positive baby",
+"#ef4444"
+],
+[
+"Kleihauer",
+"#6366f1"
+],
+[
+"Anti-D ≤ 72 h",
+"#10b981"
+]
+],
+"res": "ANTI-D WITHIN 72 HOURS",
+"note": "dose guided by the Kleihauer test"
+},
+"lines": [
+"Rule: if a rhesus negative mother has a rhesus positive baby, do a Kleihauer test, and give anti-D within seventy-two hours of birth."
+],
+"dim": 0.7
+},
+{
+"img": "anti_d_inj",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 10 · After gestational diabetes"
+},
+"lines": [
+"Next: question ten."
+],
+"dim": 0.5
+}
+]

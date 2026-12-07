@@ -1,0 +1,421 @@
+[
+{
+"img": "breastfeed_help",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 5,
+"topic": "Lactational amenorrhoea"
+},
+"lines": [
+"Postpartum care. Question five. Lactational amenorrhoea."
+],
+"dim": 0.2,
+"case": 5
+},
+{
+"img": "breastfeed_help",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "8w",
+"col": "#ff5d8a",
+"txt": "8 weeks · exclusive breastfeeding",
+"l": 0
+},
+{
+"ic": "–",
+"col": "#64748b",
+"txt": "No periods yet",
+"l": 1
+}
+]
+},
+"lines": [
+"A twenty-six year old woman, eight weeks after birth, is exclusively breastfeeding, day and night.",
+"Her periods have not returned."
+],
+"dim": 0
+},
+{
+"img": "contraception",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "?",
+"col": "#6366f1",
+"txt": "Does she need contraception?",
+"l": 0
+}
+]
+},
+"lines": [
+"She asks whether she needs contraception now."
+],
+"dim": 0
+},
+{
+"img": "breastfeed_help",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate advice?",
+"opts": [
+"Breastfeeding is reliable contraception for now",
+"She cannot conceive while breastfeeding",
+"She must start the combined pill now",
+"Contraception is only needed after 1 year"
+]
+},
+"lines": [
+"What is the most appropriate advice?",
+"A. Breastfeeding is reliable contraception for now.",
+"B. She cannot conceive while breastfeeding.",
+"C. She must start the combined pill now.",
+"D. Contraception is only needed after one year."
+],
+"dim": 0.6
+},
+{
+"img": "breastfeed_help",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>advice</b>",
+"sub": "Three conditions"
+},
+"lines": [
+"They are asking for advice. Check the three conditions of lactational amenorrhoea."
+],
+"dim": 0.35
+},
+{
+"img": "breastfeed_help",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“exclusively breastfeeding”",
+"Condition 1 is met",
+0
+],
+[
+"“no periods”",
+"Condition 2 is met",
+1
+],
+[
+"“8 weeks”",
+"Under 6 months: condition 3 is met",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. exclusively breastfeeding. Condition one is met.",
+"no periods. Condition two is met.",
+"eight weeks. Under six months: condition three is met."
+],
+"dim": 0.3
+},
+{
+"img": "breastfeed_help",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Exclusive breastfeeding",
+"sub": "It suppresses ovulation"
+},
+"lines": [
+"Past history: Exclusive breastfeeding. It suppresses ovulation."
+],
+"dim": 0.3
+},
+{
+"img": "breastfeed_help",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does breastfeeding connect to contraception?",
+"big": "Suckling → <span style=\"color:#ff8fab\">prolactin ↑</span>",
+"sub": "GnRH suppressed · no ovulation"
+},
+"lines": [
+"How does breastfeeding connect to contraception?",
+"Frequent suckling raises prolactin, which suppresses the hormone pulses that trigger ovulation. This only works while feeding is frequent, and exclusive."
+],
+"dim": 0
+},
+{
+"img": "breastfeed_help",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The pituitary gland",
+"sub": "Key clue: high prolactin from suckling"
+},
+"lines": [
+"Think of which organ is involved. Here, the pituitary gland is involved. High prolactin from suckling is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "breastfeed_help",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Lactational amenorrhoea",
+"sub": "Prolactin suppresses ovulation while feeding is frequent and exclusive."
+},
+"lines": [
+"The underlying mechanism is lactational amenorrhoea. Prolactin suppresses ovulation while feeding is frequent and exclusive."
+],
+"dim": 0
+},
+{
+"img": "calendar",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "LAM: 3 CONDITIONS",
+"sub": "fully breastfeeding · no periods · < 6 months → ~98% effective",
+"acc": true
+},
+"lines": [
+"It leads to the lactational amenorrhoea method.",
+"It is about ninety-eight percent effective, if she is fully breastfeeding, has no periods, and is less than six months after birth. If any one changes, she needs another method."
+],
+"dim": 0
+},
+{
+"img": "breastfeed_help",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Breastfeeding is reliable contraception for now",
+"She cannot conceive while breastfeeding",
+"She must start the combined pill now",
+"Contraception is only needed after 1 year"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Breastfeeding is reliable contraception for now. Which means, she meets all three conditions."
+],
+"dim": 0.6
+},
+{
+"img": "calendar",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Cannot conceive",
+"why": "Only while all conditions hold",
+"i": 0
+},
+"lines": [
+"Now, the other options. Saying she cannot conceive is wrong. Protection ends if any condition changes."
+],
+"dim": 0.5
+},
+{
+"img": "contraception",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Combined pill now",
+"why": "Not needed, and reduces milk",
+"i": 1
+},
+"lines": [
+"Starting the combined pill is wrong. It is not needed, and can reduce milk supply."
+],
+"dim": 0.5
+},
+{
+"img": "calendar",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Not needed for 1 year",
+"why": "Protection ends by 6 months",
+"i": 2
+},
+"lines": [
+"Waiting a year is wrong. Protection ends by six months, or sooner if her periods return."
+],
+"dim": 0.5
+},
+{
+"img": "breastfeed_help",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Fully breastfeeding",
+"#10b981"
+],
+[
+"No periods",
+"#10b981"
+],
+[
+"< 6 months",
+"#10b981"
+]
+],
+"res": "LAM ≈ 98% EFFECTIVE",
+"note": "if any condition fails → use another method"
+},
+"lines": [
+"Rule: lactational amenorrhoea is about ninety-eight percent effective, only while she is fully breastfeeding, has no periods, and is under six months after birth."
+],
+"dim": 0.7
+},
+{
+"img": "breastfeed_help",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 6 · Preventing clots after birth"
+},
+"lines": [
+"Next: question six."
+],
+"dim": 0.5
+}
+]

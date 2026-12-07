@@ -1,0 +1,425 @@
+[
+{
+"img": "breastfeed_help",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 7,
+"topic": "Sore nipples"
+},
+"lines": [
+"Postpartum care. Question seven. Sore nipples."
+],
+"dim": 0.2,
+"case": 7
+},
+{
+"img": "breastfeed_help",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "5",
+"col": "#ff5d8a",
+"txt": "Day 5 · first baby",
+"l": 0
+},
+{
+"ic": "!",
+"col": "#ef4444",
+"txt": "Sore, cracked nipples",
+"l": 1
+}
+]
+},
+"lines": [
+"A twenty-two year old woman, on day five after birth, is breastfeeding her first baby.",
+"Her nipples are sore and cracked, and feeds are painful."
+],
+"dim": 0
+},
+{
+"img": "nipple_cream",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "No fever · no redness · baby slips off",
+"l": 0
+}
+]
+},
+"lines": [
+"She has no fever, and no breast redness or lumps. The baby feeds often, but keeps slipping off the breast."
+],
+"dim": 0
+},
+{
+"img": "breastfeed_help",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate management?",
+"opts": [
+"Correct positioning and attachment",
+"Stop breastfeeding, switch to formula",
+"Oral antibiotics",
+"Rest the breasts for 48 hours"
+]
+},
+"lines": [
+"What is the most appropriate management?",
+"A. Correct positioning and attachment.",
+"B. Stop breastfeeding, switch to formula.",
+"C. Oral antibiotics.",
+"D. Rest the breasts for forty-eight hours."
+],
+"dim": 0.6
+},
+{
+"img": "breastfeed_help",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>management</b>",
+"sub": "Find the cause"
+},
+"lines": [
+"They are asking for management. Look for the cause of the pain."
+],
+"dim": 0.35
+},
+{
+"img": "nipple_cream",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“cracked nipples”",
+"Usually from a poor latch",
+0
+],
+[
+"“slipping off”",
+"Shallow attachment",
+1
+],
+[
+"“no fever, no redness”",
+"No mastitis",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. cracked nipples. Usually from a poor latch.",
+"slipping off. Shallow attachment.",
+"no fever, no redness. No mastitis."
+],
+"dim": 0.3
+},
+{
+"img": "breastfeed_help",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "First baby",
+"sub": "Feeding skills are still developing"
+},
+"lines": [
+"Past history: First baby. Feeding skills are still developing."
+],
+"dim": 0.3
+},
+{
+"img": "breastfeed_help",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does a poor latch connect to sore nipples?",
+"big": "Shallow latch → <span style=\"color:#ff8fab\">nipple trauma</span>",
+"sub": "wide mouth · chin to breast · plenty of areola"
+},
+"lines": [
+"How does a poor latch connect to sore nipples?",
+"If the baby takes only the nipple, and not a large mouthful of breast, the nipple is squeezed against the hard palate. This causes pain and cracks, and the baby gets less milk."
+],
+"dim": 0
+},
+{
+"img": "nipple_cream",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The nipple",
+"sub": "Key clue: damage from a shallow latch"
+},
+"lines": [
+"Think of which organ is involved. Here, the nipple is involved. Damage from a shallow latch is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "breastfeed_help",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Poor attachment",
+"sub": "A shallow latch compresses the nipple during each feed."
+},
+"lines": [
+"The underlying mechanism is poor attachment. A shallow latch compresses the nipple during each feed."
+],
+"dim": 0
+},
+{
+"img": "breastfeed_help",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "FIX THE LATCH",
+"sub": "watch a feed · baby close, nose to nipple · wide mouth · keep feeding",
+"acc": true
+},
+"lines": [
+"It leads to breastfeeding support.",
+"A midwife or lactation consultant watches a feed, and corrects positioning and attachment. Breast milk or lanolin can soothe the nipples. Keep breastfeeding."
+],
+"dim": 0
+},
+{
+"img": "breastfeed_help",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Correct positioning and attachment",
+"Stop breastfeeding, switch to formula",
+"Oral antibiotics",
+"Rest the breasts for 48 hours"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Correct positioning and attachment. Which means, it treats the cause."
+],
+"dim": 0.6
+},
+{
+"img": "newborn",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Switch to formula",
+"why": "Loses the benefits of breastfeeding",
+"i": 0
+},
+"lines": [
+"Now, the other options. Stopping breastfeeding is wrong. The latch can be fixed, and breastfeeding has major benefits."
+],
+"dim": 0.5
+},
+{
+"img": "pills",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Oral antibiotics",
+"why": "No infection",
+"i": 1
+},
+"lines": [
+"Antibiotics are wrong. There are no signs of infection."
+],
+"dim": 0.5
+},
+{
+"img": "nipple_cream",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Rest the breasts",
+"why": "Risks engorgement and mastitis",
+"i": 2
+},
+"lines": [
+"Resting the breasts is wrong. Missed feeds risk engorgement and mastitis."
+],
+"dim": 0.5
+},
+{
+"img": "breastfeed_help",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Sore nipples",
+"#f59e0b"
+],
+[
+"Watch a feed",
+"#6366f1"
+],
+[
+"Fix the latch",
+"#10b981"
+],
+[
+"Keep breastfeeding",
+"#10b981"
+]
+],
+"res": "SORE NIPPLES → FIX THE LATCH",
+"note": "fever or a red, painful area → think mastitis"
+},
+"lines": [
+"Rule: sore, cracked nipples usually mean poor attachment. Watch a feed, correct the latch, and keep breastfeeding."
+],
+"dim": 0.7
+},
+{
+"img": "breastfeed_help",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 8 · Rubella non-immune after birth"
+},
+"lines": [
+"Next: question eight."
+],
+"dim": 0.5
+}
+]

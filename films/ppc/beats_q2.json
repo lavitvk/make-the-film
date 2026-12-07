@@ -1,0 +1,450 @@
+[
+{
+"img": "mum_low_mood",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 2,
+"topic": "Postnatal depression"
+},
+"lines": [
+"Postpartum care. Question two. Postnatal depression."
+],
+"dim": 0.2,
+"case": 2
+},
+{
+"img": "mum_low_mood",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "6w",
+"col": "#ff5d8a",
+"txt": "6 weeks after birth",
+"l": 0
+},
+{
+"ic": "↓",
+"col": "#ef4444",
+"txt": "Low mood · loss of interest · guilt · 1 month",
+"l": 1
+}
+]
+},
+"lines": [
+"A thirty year old woman is seen six weeks after birth.",
+"For the past month she has felt low, lost interest in things, and feels like a bad mother. She is struggling with daily tasks."
+],
+"dim": 0
+},
+{
+"img": "gp_consult_mum",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "✓",
+"col": "#6366f1",
+"txt": "Breastfeeding · no psychosis · no self-harm plans",
+"l": 0
+}
+]
+},
+"lines": [
+"She is breastfeeding. She has no psychotic features, and no plans to harm herself or the baby."
+],
+"dim": 0
+},
+{
+"img": "mum_low_mood",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate management?",
+"opts": [
+"Sertraline with psychological therapy",
+"Reassure: it will pass",
+"Stop breastfeeding to start treatment",
+"Urgent psychiatric admission"
+]
+},
+"lines": [
+"What is the most appropriate management?",
+"A. Sertraline with psychological therapy.",
+"B. Reassure: it will pass.",
+"C. Stop breastfeeding to start treatment.",
+"D. Urgent psychiatric admission."
+],
+"dim": 0.6
+},
+{
+"img": "mum_low_mood",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>management</b>",
+"sub": "Severity, and breastfeeding"
+},
+"lines": [
+"They are asking for management. Think about severity, and breastfeeding."
+],
+"dim": 0.35
+},
+{
+"img": "mum_low_mood",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“1 month”",
+"More than 2 weeks: not the blues",
+0
+],
+[
+"“lost interest”",
+"A core symptom of depression",
+1
+]
+]
+},
+"lines": [
+"Now focus on the clues. one month. More than two weeks: not the blues.",
+"lost interest. A core symptom of depression."
+],
+"dim": 0.3
+},
+{
+"img": "sertraline_tabs",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“breastfeeding”",
+"Choose a compatible drug",
+0
+],
+[
+"“no self-harm plans”",
+"Can be treated in the community",
+1
+]
+]
+},
+"lines": [
+"breastfeeding. Choose a compatible drug.",
+"no self-harm plans. Can be treated in the community."
+],
+"dim": 0.3
+},
+{
+"img": "mum_low_mood",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "New mother",
+"sub": "Postnatal depression is common"
+},
+"lines": [
+"Past history: New mother. Postnatal depression is common."
+],
+"dim": 0.3
+},
+{
+"img": "mum_low_mood",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "How does depression connect to the baby?",
+"big": "About <span style=\"color:#ff8fab\">1 in 10</span> mothers",
+"sub": "affects bonding and child development"
+},
+"lines": [
+"How does depression connect to the baby?",
+"Postnatal depression affects about one in ten mothers. Untreated, it can harm bonding, feeding, and the baby’s development, so it needs active treatment."
+],
+"dim": 0
+},
+{
+"img": "mum_low_mood",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The brain",
+"sub": "Key clue: low mood with loss of interest"
+},
+"lines": [
+"Think of which organ is involved. Here, the brain is involved. Low mood with loss of interest is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "mum_low_mood",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Postnatal depression",
+"sub": "A depressive episode starting within a year of birth."
+},
+"lines": [
+"The underlying mechanism is postnatal depression. A depressive episode starting within a year of birth."
+],
+"dim": 0
+},
+{
+"img": "sertraline_tabs",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "SERTRALINE + THERAPY",
+"sub": "CBT · sertraline is safe with breastfeeding · ask about self-harm",
+"acc": true
+},
+"lines": [
+"It leads to combined treatment.",
+"Offer psychological therapy, such as C B T. For moderate or severe depression, add an antidepressant. Sertraline is preferred, because little passes into breast milk."
+],
+"dim": 0
+},
+{
+"img": "sertraline_tabs",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Sertraline with psychological therapy",
+"Reassure: it will pass",
+"Stop breastfeeding to start treatment",
+"Urgent psychiatric admission"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Sertraline with psychological therapy. Which means, effective treatment that is safe with breastfeeding."
+],
+"dim": 0.6
+},
+{
+"img": "mum_low_mood",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Reassure",
+"why": "Depression needs treatment",
+"i": 0
+},
+"lines": [
+"Now, the other options. Reassurance is wrong. This is depression, not the blues, and it needs treatment."
+],
+"dim": 0.5
+},
+{
+"img": "breastfeed_help",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Stop breastfeeding",
+"why": "Sertraline is compatible",
+"i": 1
+},
+"lines": [
+"Stopping breastfeeding is wrong. Sertraline is compatible with breastfeeding."
+],
+"dim": 0.5
+},
+{
+"img": "mother_baby_unit",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Urgent admission",
+"why": "No psychosis, no plans to harm",
+"i": 2
+},
+"lines": [
+"Urgent admission is wrong. She has no psychosis, and no plans to harm herself or the baby."
+],
+"dim": 0.5
+},
+{
+"img": "gp_consult_mum",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"≥ 2 weeks",
+"#f59e0b"
+],
+[
+"Low mood or no pleasure",
+"#ef4444"
+],
+[
+"Psychological therapy",
+"#6366f1"
+],
+[
+"Sertraline",
+"#10b981"
+]
+],
+"res": "TREAT, KEEP BREASTFEEDING",
+"note": "ask about self-harm at every contact"
+},
+"lines": [
+"Rule: postnatal depression needs psychological therapy, plus sertraline if it is moderate or severe. She can keep breastfeeding."
+],
+"dim": 0.7
+},
+{
+"img": "gp_consult_mum",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 3 · Postpartum psychosis"
+},
+"lines": [
+"Next: question three."
+],
+"dim": 0.5
+}
+]

@@ -1,0 +1,450 @@
+[
+{
+"img": "psychosis_mum",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 3,
+"topic": "Postpartum psychosis"
+},
+"lines": [
+"Postpartum care. Question three. Postpartum psychosis."
+],
+"dim": 0.2,
+"case": 3
+},
+{
+"img": "psychosis_mum",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "6",
+"col": "#ff5d8a",
+"txt": "Day 6 after birth",
+"l": 0
+},
+{
+"ic": "!",
+"col": "#ef4444",
+"txt": "No sleep · confused · hears voices",
+"l": 1
+}
+]
+},
+"lines": [
+"A twenty-five year old woman, on day six after birth, is brought in by her husband.",
+"She has not slept for two days, is confused, and hears voices saying the baby is evil."
+],
+"dim": 0
+},
+{
+"img": "newborn",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "🧬",
+"col": "#8b5cf6",
+"txt": "Family history: bipolar disorder",
+"l": 0
+}
+]
+},
+"lines": [
+"Her sister has bipolar disorder."
+],
+"dim": 0
+},
+{
+"img": "psychosis_mum",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate management?",
+"opts": [
+"Urgent admission to a mother and baby unit",
+"Start sertraline, review in 2 weeks",
+"Reassure: baby blues",
+"Outpatient psychology referral"
+]
+},
+"lines": [
+"What is the most appropriate management?",
+"A. Urgent admission to a mother and baby unit.",
+"B. Start sertraline, review in two weeks.",
+"C. Reassure: baby blues.",
+"D. Outpatient psychology referral."
+],
+"dim": 0.6
+},
+{
+"img": "psychosis_mum",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>management</b>",
+"sub": "Recognise the emergency"
+},
+"lines": [
+"They are asking for management. Recognise the emergency."
+],
+"dim": 0.35
+},
+{
+"img": "psychosis_mum",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“hears voices”",
+"Psychotic features",
+0
+],
+[
+"“confused”",
+"Typical of postpartum psychosis",
+1
+]
+]
+},
+"lines": [
+"Now focus on the clues. hears voices. Psychotic features.",
+"confused. Typical of postpartum psychosis."
+],
+"dim": 0.3
+},
+{
+"img": "psychosis_mum",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“day 6”",
+"Onset is usually in the first 2 weeks",
+0
+],
+[
+"“family history of bipolar”",
+"A major risk factor",
+1
+]
+]
+},
+"lines": [
+"day six. Onset is usually in the first two weeks.",
+"family history of bipolar. A major risk factor."
+],
+"dim": 0.3
+},
+{
+"img": "psychosis_mum",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Family history of bipolar disorder",
+"sub": "It raises her risk"
+},
+"lines": [
+"Past history: Family history of bipolar disorder. It raises her risk."
+],
+"dim": 0.3
+},
+{
+"img": "psychosis_mum",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "How does postpartum psychosis connect to risk to the baby?",
+"big": "Delusions about the baby → <span style=\"color:#ff8fab\">risk to both</span>",
+"sub": "a psychiatric emergency"
+},
+"lines": [
+"How does postpartum psychosis connect to risk to the baby?",
+"Postpartum psychosis comes on suddenly, often within two weeks of birth. Delusions about the baby, with confusion and agitation, put both mother and baby at risk of harm."
+],
+"dim": 0
+},
+{
+"img": "psychosis_mum",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The brain",
+"sub": "Key clue: delusions about the baby"
+},
+"lines": [
+"Think of which organ is involved. Here, the brain is involved. Delusions about the baby is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "psychosis_mum",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Postpartum psychosis",
+"sub": "An acute psychotic illness, closely linked to bipolar disorder."
+},
+"lines": [
+"The underlying mechanism is postpartum psychosis. An acute psychotic illness, closely linked to bipolar disorder."
+],
+"dim": 0
+},
+{
+"img": "mother_baby_unit",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "MOTHER AND BABY UNIT",
+"sub": "same-day psychiatry · antipsychotics · baby stays with her safely",
+"acc": true
+},
+"lines": [
+"It leads to urgent admission.",
+"Arrange same-day psychiatric assessment, and admission to a specialist mother and baby unit, where she can be treated, and stay with her baby safely."
+],
+"dim": 0
+},
+{
+"img": "mother_baby_unit",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Urgent admission to a mother and baby unit",
+"Start sertraline, review in 2 weeks",
+"Reassure: baby blues",
+"Outpatient psychology referral"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Urgent admission to a mother and baby unit. Which means, postpartum psychosis is a psychiatric emergency."
+],
+"dim": 0.6
+},
+{
+"img": "sertraline_tabs",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Sertraline, review later",
+"why": "Too slow for psychosis",
+"i": 0
+},
+"lines": [
+"Now, the other options. Sertraline with later review is wrong. Psychosis needs same-day specialist care."
+],
+"dim": 0.5
+},
+{
+"img": "new_mum_tearful",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Baby blues",
+"why": "The blues never cause hallucinations",
+"i": 1
+},
+"lines": [
+"Baby blues is wrong. The blues never cause hallucinations or confusion."
+],
+"dim": 0.5
+},
+{
+"img": "gp_consult_mum",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Outpatient psychology",
+"why": "Not safe",
+"i": 2
+},
+"lines": [
+"Outpatient referral is wrong. It is not safe for the mother or the baby."
+],
+"dim": 0.5
+},
+{
+"img": "mother_baby_unit",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Sudden onset",
+"#ef4444"
+],
+[
+"Confusion · hallucinations",
+"#ef4444"
+],
+[
+"Same-day psychiatry",
+"#6366f1"
+],
+[
+"Mother and baby unit",
+"#10b981"
+]
+],
+"res": "PSYCHOSIS = EMERGENCY",
+"note": "high risk with bipolar disorder"
+},
+"lines": [
+"Rule: postpartum psychosis is a psychiatric emergency. Arrange same-day assessment, and admission to a mother and baby unit."
+],
+"dim": 0.7
+},
+{
+"img": "mother_baby_unit",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 4 · Contraception while breastfeeding"
+},
+"lines": [
+"Next: question four."
+],
+"dim": 0.5
+}
+]

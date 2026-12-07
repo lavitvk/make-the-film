@@ -1,0 +1,421 @@
+[
+{
+"img": "breastfeed_help",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 4,
+"topic": "Contraception while breastfeeding"
+},
+"lines": [
+"Postpartum care. Question four. Contraception while breastfeeding."
+],
+"dim": 0.2,
+"case": 4
+},
+{
+"img": "breastfeed_help",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "3w",
+"col": "#ff5d8a",
+"txt": "3 weeks after birth · fully breastfeeding",
+"l": 0
+},
+{
+"ic": "?",
+"col": "#6366f1",
+"txt": "Wants a pill now",
+"l": 1
+}
+]
+},
+"lines": [
+"A twenty-nine year old woman, three weeks after birth, is fully breastfeeding.",
+"She asks for a contraceptive pill, starting now."
+],
+"dim": 0
+},
+{
+"img": "contraception",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "Healthy",
+"l": 0
+}
+]
+},
+"lines": [
+"She has no medical problems."
+],
+"dim": 0
+},
+{
+"img": "breastfeed_help",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Which contraceptive is most appropriate now?",
+"opts": [
+"Progestogen-only pill",
+"Combined oral contraceptive pill",
+"Copper IUD fitted today",
+"Wait until the 6-week check"
+]
+},
+"lines": [
+"Which contraceptive is most appropriate now?",
+"A. Progestogen-only pill.",
+"B. Combined oral contraceptive pill.",
+"C. Copper I U D fitted today.",
+"D. Wait until the six-week check."
+],
+"dim": 0.6
+},
+{
+"img": "breastfeed_help",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>contraception</b>",
+"sub": "Breastfeeding + clot risk"
+},
+"lines": [
+"They are asking for contraception. Think about breastfeeding, and the clot risk after birth."
+],
+"dim": 0.35
+},
+{
+"img": "leg_vein",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“3 weeks”",
+"The clot risk is still high",
+0
+],
+[
+"“fully breastfeeding”",
+"Oestrogen can reduce milk",
+1
+],
+[
+"“wants a pill now”",
+"Progestogen-only can start any time",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. three weeks. The clot risk is still high.",
+"fully breastfeeding. Oestrogen can reduce milk.",
+"wants a pill now. Progestogen-only can start any time."
+],
+"dim": 0.3
+},
+{
+"img": "contraception",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Healthy",
+"sub": "No other contraindications"
+},
+"lines": [
+"Past history: Healthy. No other contraindications."
+],
+"dim": 0.3
+},
+{
+"img": "leg_vein",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does oestrogen connect to the risk after birth?",
+"big": "Oestrogen → <span style=\"color:#ff8fab\">more clots, less milk</span>",
+"sub": "progestogen-only: safe any time"
+},
+"lines": [
+"How does oestrogen connect to the risk after birth?",
+"After birth, clotting factors stay high for weeks, and oestrogen raises the clot risk further. Oestrogen can also reduce milk supply. Progestogen-only methods avoid both problems."
+],
+"dim": 0
+},
+{
+"img": "clot_mesh",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The blood",
+"sub": "Key clue: a high clotting tendency after birth"
+},
+"lines": [
+"Think of which organ is involved. Here, the blood is involved. A high clotting tendency after birth is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "clot_mesh",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Postpartum hypercoagulability",
+"sub": "Clotting factors stay raised for weeks after birth."
+},
+"lines": [
+"The underlying mechanism is postpartum hypercoagulability. Clotting factors stay raised for weeks after birth."
+],
+"dim": 0
+},
+{
+"img": "pop_pills",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "PROGESTOGEN-ONLY PILL",
+"sub": "start any time · safe with breastfeeding · no combined pill < 6 weeks",
+"acc": true
+},
+"lines": [
+"It leads to the progestogen-only pill.",
+"It can be started at any time after birth, and is safe with breastfeeding. Combined methods are avoided for at least six weeks in breastfeeding women."
+],
+"dim": 0
+},
+{
+"img": "pop_pills",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Progestogen-only pill",
+"Combined oral contraceptive pill",
+"Copper IUD fitted today",
+"Wait until the 6-week check"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Progestogen-only pill. Which means, safe now, and with breastfeeding."
+],
+"dim": 0.6
+},
+{
+"img": "leg_vein",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Combined pill",
+"why": "Not before 6 weeks if breastfeeding",
+"i": 0
+},
+"lines": [
+"Now, the other options. The combined pill is wrong. It is avoided before six weeks in breastfeeding women."
+],
+"dim": 0.5
+},
+{
+"img": "iud_device",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Copper IUD today",
+"why": "Not between 48 h and 4 weeks",
+"i": 1
+},
+"lines": [
+"A copper coil today is wrong. It should not be fitted between forty-eight hours and four weeks after birth."
+],
+"dim": 0.5
+},
+{
+"img": "calendar",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Wait until 6 weeks",
+"why": "Unnecessary delay",
+"i": 2
+},
+"lines": [
+"Waiting is wrong. She asked for contraception, and a safe method can start now."
+],
+"dim": 0.5
+},
+{
+"img": "pop_pills",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"POP: any time",
+"#10b981"
+],
+[
+"Coil: < 48 h or ≥ 4 weeks",
+"#6366f1"
+],
+[
+"Combined: not < 6 weeks if breastfeeding",
+"#ef4444"
+]
+],
+"res": "PROGESTOGEN-ONLY IS SAFE",
+"note": "plan contraception before discharge"
+},
+"lines": [
+"Rule: after birth, progestogen-only methods are safe at any time. Fit a coil within forty-eight hours, or from four weeks. Avoid combined methods for six weeks if breastfeeding."
+],
+"dim": 0.7
+},
+{
+"img": "pop_pills",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 5 · Lactational amenorrhoea"
+},
+"lines": [
+"Next: question five."
+],
+"dim": 0.5
+}
+]
