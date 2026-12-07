@@ -1,0 +1,450 @@
+[
+{
+"img": "pushing",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 4,
+"topic": "Shoulder dystocia"
+},
+"lines": [
+"Intrapartum care. Question four. Shoulder dystocia."
+],
+"dim": 0.2,
+"case": 4
+},
+{
+"img": "pushing",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "4.3",
+"col": "#f59e0b",
+"txt": "GDM · estimated weight 4.3 kg",
+"l": 0
+},
+{
+"ic": "!",
+"col": "#ef4444",
+"txt": "Head delivers, then retracts: turtle sign",
+"l": 1
+}
+]
+},
+"lines": [
+"A thirty-two year old woman with gestational diabetes is giving birth. The estimated fetal weight was four point three kilograms.",
+"The head delivers, then pulls back tightly against the perineum."
+],
+"dim": 0
+},
+{
+"img": "pelvis_model",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "✕",
+"col": "#ef4444",
+"txt": "Routine traction fails",
+"l": 0
+}
+]
+},
+"lines": [
+"Gentle downward traction does not deliver the shoulders."
+],
+"dim": 0
+},
+{
+"img": "pushing",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate first manoeuvre?",
+"opts": [
+"McRoberts position with suprapubic pressure",
+"Fundal pressure",
+"Strong traction on the head",
+"Immediate caesarean section"
+]
+},
+"lines": [
+"What is the most appropriate first manoeuvre?",
+"A. McRoberts position with suprapubic pressure.",
+"B. Fundal pressure.",
+"C. Strong traction on the head.",
+"D. Immediate caesarean section."
+],
+"dim": 0.6
+},
+{
+"img": "pushing",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>first manoeuvre</b>",
+"sub": "Free the stuck shoulder"
+},
+"lines": [
+"They are asking for the first manoeuvre. Think about freeing the stuck shoulder."
+],
+"dim": 0.35
+},
+{
+"img": "pelvis_model",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“turtle sign”",
+"Classic sign of shoulder dystocia",
+0
+],
+[
+"“traction fails”",
+"The shoulders are stuck",
+1
+]
+]
+},
+"lines": [
+"Now focus on the clues. turtle sign. Classic sign of shoulder dystocia.",
+"traction fails. The shoulders are stuck."
+],
+"dim": 0.3
+},
+{
+"img": "big_baby",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“4.3 kg”",
+"A big baby raises the risk",
+0
+],
+[
+"“gestational diabetes”",
+"Wider fetal shoulders",
+1
+]
+]
+},
+"lines": [
+"four point three kilograms. A big baby raises the risk.",
+"gestational diabetes. Wider fetal shoulders."
+],
+"dim": 0.3
+},
+{
+"img": "big_baby",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Gestational diabetes",
+"sub": "A major risk factor"
+},
+"lines": [
+"Past history: Gestational diabetes. A major risk factor."
+],
+"dim": 0.3
+},
+{
+"img": "pelvis_model",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "How does the pelvis connect to the stuck shoulder?",
+"big": "Front shoulder <span style=\"color:#ff8fab\">behind the pubic bone</span>",
+"sub": "McRoberts + suprapubic pressure free it"
+},
+"lines": [
+"How does the pelvis connect to the stuck shoulder?",
+"The baby’s front shoulder catches behind the mother’s pubic bone. McRoberts flattens the sacrum and rotates the pelvis upward, and suprapubic pressure pushes the shoulder down and under the bone."
+],
+"dim": 0
+},
+{
+"img": "pelvis_model",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The maternal pelvis",
+"sub": "Key clue: a shoulder stuck behind the pubic bone"
+},
+"lines": [
+"Think of which organ is involved. Here, the maternal pelvis is involved. A shoulder stuck behind the pubic bone is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "pelvis_model",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Shoulder dystocia",
+"sub": "The front shoulder impacts behind the pubic symphysis."
+},
+"lines": [
+"The underlying mechanism is shoulder dystocia. The front shoulder impacts behind the pubic symphysis."
+],
+"dim": 0
+},
+{
+"img": "mcroberts",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "MCROBERTS + SUPRAPUBIC PRESSURE",
+"sub": "call for help · then internal manoeuvres · posterior arm",
+"acc": true
+},
+"lines": [
+"It leads to McRoberts with suprapubic pressure.",
+"Call for help. Flex her hips sharply onto her abdomen, and press just above the pubic bone, behind the shoulder. If this fails, try internal manoeuvres, or deliver the posterior arm."
+],
+"dim": 0
+},
+{
+"img": "mcroberts",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"McRoberts position with suprapubic pressure",
+"Fundal pressure",
+"Strong traction on the head",
+"Immediate caesarean section"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: McRoberts position with suprapubic pressure. Which means, the first manoeuvre, which frees most stuck shoulders."
+],
+"dim": 0.6
+},
+{
+"img": "pelvis_model",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Fundal pressure",
+"why": "Impacts the shoulder further",
+"i": 0
+},
+"lines": [
+"Now, the other options. Fundal pressure is wrong. It drives the shoulder harder against the bone, and can rupture the uterus."
+],
+"dim": 0.5
+},
+{
+"img": "newborn",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Strong traction",
+"why": "Brachial plexus injury",
+"i": 1
+},
+"lines": [
+"Strong traction is wrong. It can tear the baby’s brachial plexus."
+],
+"dim": 0.5
+},
+{
+"img": "theatre",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Immediate caesarean",
+"why": "Not a first step",
+"i": 2
+},
+"lines": [
+"Immediate caesarean is wrong. The head is already delivered, so simple manoeuvres come first."
+],
+"dim": 0.5
+},
+{
+"img": "mcroberts",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Call for help",
+"#ef4444"
+],
+[
+"McRoberts",
+"#6366f1"
+],
+[
+"Suprapubic pressure",
+"#6366f1"
+],
+[
+"No fundal pressure",
+"#ef4444"
+]
+],
+"res": "MCROBERTS FIRST",
+"note": "then internal manoeuvres · posterior arm"
+},
+"lines": [
+"Rule: in shoulder dystocia, call for help, then use McRoberts with suprapubic pressure. Never apply fundal pressure, and avoid strong traction."
+],
+"dim": 0.7
+},
+{
+"img": "mcroberts",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 5 · Cord prolapse"
+},
+"lines": [
+"Next: question five."
+],
+"dim": 0.5
+}
+]

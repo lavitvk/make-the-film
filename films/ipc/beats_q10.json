@@ -1,0 +1,450 @@
+[
+{
+"img": "vbac_labour",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 10,
+"topic": "Uterine rupture"
+},
+"lines": [
+"Intrapartum care. Question ten. Uterine rupture."
+],
+"dim": 0.2,
+"case": 10
+},
+{
+"img": "vbac_labour",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "1",
+"col": "#6366f1",
+"txt": "Previous caesarean · trial of labour",
+"l": 0
+},
+{
+"ic": "!",
+"col": "#ef4444",
+"txt": "Sudden constant pain · bleeding",
+"l": 1
+}
+]
+},
+"lines": [
+"A thirty-one year old woman, with one previous caesarean section, is in labour, hoping for a vaginal birth.",
+"She suddenly develops severe, constant abdominal pain, and vaginal bleeding."
+],
+"dim": 0
+},
+{
+"img": "ctg_brady",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "↓",
+"col": "#ef4444",
+"txt": "Pulse 120 · fetal bradycardia · loss of station",
+"l": 0
+}
+]
+},
+"lines": [
+"Her pulse rises to one hundred and twenty, the baby’s heart rate falls, and the head is no longer felt in the pelvis."
+],
+"dim": 0
+},
+{
+"img": "vbac_labour",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate management?",
+"opts": [
+"Emergency laparotomy and delivery",
+"Increase the oxytocin",
+"Epidural for the pain",
+"Assisted vaginal birth"
+]
+},
+"lines": [
+"What is the most appropriate management?",
+"A. Emergency laparotomy and delivery.",
+"B. Increase the oxytocin.",
+"C. Epidural for the pain.",
+"D. Assisted vaginal birth."
+],
+"dim": 0.6
+},
+{
+"img": "vbac_labour",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>management</b>",
+"sub": "Scar + pain + fetal distress"
+},
+"lines": [
+"They are asking for management. Put the scar, the pain, and the baby together."
+],
+"dim": 0.35
+},
+{
+"img": "scar_rupture",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“previous caesarean”",
+"A scar that can rupture",
+0
+],
+[
+"“sudden constant pain”",
+"Not a contraction",
+1
+]
+]
+},
+"lines": [
+"Now focus on the clues. previous caesarean. A scar that can rupture.",
+"sudden constant pain. Not a contraction."
+],
+"dim": 0.3
+},
+{
+"img": "scar_rupture",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“loss of station”",
+"The baby has moved out of the pelvis",
+0
+],
+[
+"“fetal bradycardia”",
+"The baby is hypoxic",
+1
+]
+]
+},
+"lines": [
+"loss of station. The baby has moved out of the pelvis.",
+"fetal bradycardia. The baby is hypoxic."
+],
+"dim": 0.3
+},
+{
+"img": "scar_rupture",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Previous caesarean",
+"sub": "The key risk factor"
+},
+"lines": [
+"Past history: Previous caesarean. The key risk factor."
+],
+"dim": 0.3
+},
+{
+"img": "scar_rupture",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "How does the old scar connect to this emergency?",
+"big": "Scar splits → <span style=\"color:#ff8fab\">bleeding + fetal hypoxia</span>",
+"sub": "maternal shock · fetal distress"
+},
+"lines": [
+"How does the old scar connect to this emergency?",
+"The scar is the weakest part of the uterine wall. Under labour contractions it can split open, causing heavy bleeding, and cutting off the baby’s oxygen."
+],
+"dim": 0
+},
+{
+"img": "scar_rupture",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The uterus",
+"sub": "Key clue: a ruptured caesarean scar"
+},
+"lines": [
+"Think of which organ is involved. Here, the uterus is involved. A ruptured caesarean scar is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "scar_rupture",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Uterine rupture",
+"sub": "The old scar tears under the force of contractions."
+},
+"lines": [
+"The underlying mechanism is uterine rupture. The old scar tears under the force of contractions."
+],
+"dim": 0
+},
+{
+"img": "theatre",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "EMERGENCY LAPAROTOMY",
+"sub": "resuscitate · deliver · repair, or hysterectomy",
+"acc": true
+},
+"lines": [
+"It leads to emergency laparotomy.",
+"Call for help, resuscitate, and take her straight to theatre. Deliver the baby, then repair the uterus, or remove it if it cannot be repaired."
+],
+"dim": 0
+},
+{
+"img": "theatre",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Emergency laparotomy and delivery",
+"Increase the oxytocin",
+"Epidural for the pain",
+"Assisted vaginal birth"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Emergency laparotomy and delivery. Which means, uterine rupture threatens both lives."
+],
+"dim": 0.6
+},
+{
+"img": "oxytocin",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Increase oxytocin",
+"why": "Worsens the rupture",
+"i": 0
+},
+"lines": [
+"Now, the other options. Increasing the oxytocin is wrong. It makes the rupture worse."
+],
+"dim": 0.5
+},
+{
+"img": "epidural",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Epidural",
+"why": "Delays delivery",
+"i": 1
+},
+"lines": [
+"An epidural is wrong. It delays the delivery she urgently needs."
+],
+"dim": 0.5
+},
+{
+"img": "vbac_labour",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Assisted vaginal birth",
+"why": "The head has gone up",
+"i": 2
+},
+"lines": [
+"Assisted vaginal birth is wrong. The head has left the pelvis."
+],
+"dim": 0.5
+},
+{
+"img": "theatre",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Previous caesarean",
+"#6366f1"
+],
+[
+"Sudden pain",
+"#ef4444"
+],
+[
+"Fetal distress",
+"#ef4444"
+],
+[
+"Loss of station",
+"#ef4444"
+]
+],
+"res": "SUSPECT RUPTURE → THEATRE",
+"note": "resuscitate · deliver · repair"
+},
+"lines": [
+"Rule: in labour after a caesarean, sudden pain, bleeding, fetal distress or loss of station means uterine rupture until proven otherwise. Go straight to theatre."
+],
+"dim": 0.7
+},
+{
+"img": "theatre",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Topic complete",
+"acc": "Confirm · Progress · Relieve · Rescue · Repair"
+},
+"lines": [
+"That completes intrapartum care. Remember: confirm labour, correct delay, relieve pain, act fast in emergencies, and repair well."
+],
+"dim": 0.5
+}
+]

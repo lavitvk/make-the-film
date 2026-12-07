@@ -1,0 +1,421 @@
+[
+{
+"img": "labour_early",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 1,
+"topic": "Latent phase of labour"
+},
+"lines": [
+"Intrapartum care. Question one. Latent phase of labour."
+],
+"dim": 0.2,
+"case": 1
+},
+{
+"img": "labour_early",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "39",
+"col": "#ff5d8a",
+"txt": "First pregnancy · 39 weeks",
+"l": 0
+},
+{
+"ic": "⏱",
+"col": "#f59e0b",
+"txt": "Every 8–10 min · irregular",
+"l": 1
+}
+]
+},
+"lines": [
+"A twenty-four year old woman, in her first pregnancy, at thirty-nine weeks, calls the unit with painful contractions.",
+"They come every eight to ten minutes, and are irregular."
+],
+"dim": 0
+},
+{
+"img": "cervix_dilate",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "2",
+"col": "#6366f1",
+"txt": "Cervix 2 cm · membranes intact · fetal heart normal",
+"l": 0
+}
+]
+},
+"lines": [
+"On examination, her cervix is two centimetres dilated. Her membranes are intact, and the baby’s heart rate is normal."
+],
+"dim": 0
+},
+{
+"img": "labour_early",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate management?",
+"opts": [
+"Reassure: latent phase, home with analgesia",
+"Admit to the labour ward",
+"Amniotomy to speed up labour",
+"Start an oxytocin infusion"
+]
+},
+"lines": [
+"What is the most appropriate management?",
+"A. Reassure: latent phase, home with analgesia.",
+"B. Admit to the labour ward.",
+"C. Amniotomy to speed up labour.",
+"D. Start an oxytocin infusion."
+],
+"dim": 0.6
+},
+{
+"img": "labour_early",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>management</b>",
+"sub": "Latent or established labour?"
+},
+"lines": [
+"They are asking for management. First decide: is she in established labour?"
+],
+"dim": 0.35
+},
+{
+"img": "cervix_dilate",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“2 cm”",
+"Below 4 cm: not yet established",
+0
+],
+[
+"“irregular contractions”",
+"Typical of the latent phase",
+1
+],
+[
+"“normal fetal heart”",
+"The baby is well",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. two centimetres. Below four centimetres: not yet established.",
+"irregular contractions. Typical of the latent phase.",
+"normal fetal heart. The baby is well."
+],
+"dim": 0.3
+},
+{
+"img": "birth_ball",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "First pregnancy",
+"sub": "The latent phase can last many hours"
+},
+"lines": [
+"Past history: First pregnancy. The latent phase can last many hours."
+],
+"dim": 0.3
+},
+{
+"img": "cervix_dilate",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does the cervix connect to the stage of labour?",
+"big": "Established labour: <span style=\"color:#ff8fab\">≥ 4 cm</span>",
+"sub": "regular painful contractions · progressive dilatation"
+},
+"lines": [
+"How does the cervix connect to the stage of labour?",
+"In the latent phase, contractions soften and thin the cervix, and it opens slowly up to four centimetres. Established labour starts when contractions are regular and painful, and the cervix keeps opening from four centimetres."
+],
+"dim": 0
+},
+{
+"img": "cervix_dilate",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The cervix",
+"sub": "Key clue: a cervix only 2 cm dilated"
+},
+"lines": [
+"Think of which organ is involved. Here, the cervix is involved. A cervix only two centimetres dilated is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "cervix_dilate",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Cervical ripening",
+"sub": "Early contractions soften, thin and slowly open the cervix."
+},
+"lines": [
+"The underlying mechanism is cervical ripening. Early contractions soften, thin and slowly open the cervix."
+],
+"dim": 0
+},
+{
+"img": "birth_ball",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "LATENT PHASE: SUPPORT AT HOME",
+"sub": "paracetamol · warm bath · return if regular contractions, waters break, bleeding or ↓ movements",
+"acc": true
+},
+"lines": [
+"It leads to the latent phase.",
+"Reassure her, give simple analgesia such as paracetamol, and advise her to return when contractions are regular and painful, or if her waters break, she bleeds, or the baby moves less."
+],
+"dim": 0
+},
+{
+"img": "birth_ball",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Reassure: latent phase, home with analgesia",
+"Admit to the labour ward",
+"Amniotomy to speed up labour",
+"Start an oxytocin infusion"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Reassure: latent phase, home with analgesia. Which means, she is not yet in established labour."
+],
+"dim": 0.6
+},
+{
+"img": "labour_ward",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Admit to labour ward",
+"why": "Early admission brings more interventions",
+"i": 0
+},
+"lines": [
+"Now, the other options. Admission to the labour ward is wrong. Admitting in the latent phase leads to more interventions."
+],
+"dim": 0.5
+},
+{
+"img": "amnihook",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Amniotomy",
+"why": "Not for the latent phase",
+"i": 1
+},
+"lines": [
+"Amniotomy is wrong. It is not used to speed up the latent phase."
+],
+"dim": 0.5
+},
+{
+"img": "oxytocin",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Oxytocin infusion",
+"why": "No delay to treat",
+"i": 2
+},
+"lines": [
+"An oxytocin infusion is wrong. There is no delay in established labour to treat."
+],
+"dim": 0.5
+},
+{
+"img": "labour_ward",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Latent: < 4 cm",
+"#f59e0b"
+],
+[
+"Established: ≥ 4 cm",
+"#10b981"
+],
+[
+"Regular, painful contractions",
+"#6366f1"
+]
+],
+"res": "LATENT → SUPPORT AT HOME",
+"note": "admit when labour is established"
+},
+"lines": [
+"Rule: established labour means regular painful contractions, with progressive cervical dilatation from four centimetres. In the latent phase, support her at home."
+],
+"dim": 0.7
+},
+{
+"img": "labour_ward",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 2 · Slow progress in the first stage"
+},
+"lines": [
+"Next: question two."
+],
+"dim": 0.5
+}
+]

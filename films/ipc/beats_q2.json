@@ -1,0 +1,425 @@
+[
+{
+"img": "labour_ward",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 2,
+"topic": "Slow progress in the first stage"
+},
+"lines": [
+"Intrapartum care. Question two. Slow progress in the first stage."
+],
+"dim": 0.2,
+"case": 2
+},
+{
+"img": "labour_ward",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "40",
+"col": "#ff5d8a",
+"txt": "First pregnancy · 40 weeks · established labour",
+"l": 0
+},
+{
+"ic": "↗",
+"col": "#f59e0b",
+"txt": "4 cm → 5 cm in 4 hours",
+"l": 1
+}
+]
+},
+"lines": [
+"A twenty-eight year old woman, in her first pregnancy, is in established labour at forty weeks.",
+"Four hours ago, her cervix was four centimetres. Now it is five centimetres."
+],
+"dim": 0
+},
+{
+"img": "partogram",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "Membranes intact · mother and baby well",
+"l": 0
+}
+]
+},
+"lines": [
+"Her membranes are intact. She and the baby are well."
+],
+"dim": 0
+},
+{
+"img": "labour_ward",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate next step?",
+"opts": [
+"Amniotomy, then reassess in 2 hours",
+"Caesarean section",
+"Oxytocin infusion straight away",
+"Wait, and reassess in 4 hours"
+]
+},
+"lines": [
+"What is the most appropriate next step?",
+"A. Amniotomy, then reassess in two hours.",
+"B. Caesarean section.",
+"C. Oxytocin infusion straight away.",
+"D. Wait, and reassess in four hours."
+],
+"dim": 0.6
+},
+{
+"img": "labour_ward",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>next step</b>",
+"sub": "Is progress too slow?"
+},
+"lines": [
+"They are asking for the next step. Measure her progress against the expected rate."
+],
+"dim": 0.35
+},
+{
+"img": "partogram",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“1 cm in 4 hours”",
+"Less than 2 cm in 4 hours: suspected delay",
+0
+],
+[
+"“membranes intact”",
+"Amniotomy is possible",
+1
+],
+[
+"“mother and baby well”",
+"No emergency",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. one centimetre in four hours. Less than two centimetres in four hours: suspected delay.",
+"membranes intact. Amniotomy is possible.",
+"mother and baby well. No emergency."
+],
+"dim": 0.3
+},
+{
+"img": "partogram",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "First pregnancy",
+"sub": "First labours are slower"
+},
+"lines": [
+"Past history: First pregnancy. First labours are slower."
+],
+"dim": 0.3
+},
+{
+"img": "amnihook",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does amniotomy connect to faster labour?",
+"big": "Head on cervix + <span style=\"color:#ff8fab\">prostaglandins</span>",
+"sub": "stronger contractions · faster dilatation"
+},
+"lines": [
+"How does amniotomy connect to faster labour?",
+"Breaking the waters lets the baby’s head press directly on the cervix, and releases prostaglandins. Together, these strengthen contractions, and can shorten labour."
+],
+"dim": 0
+},
+{
+"img": "partogram",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The uterus",
+"sub": "Key clue: contractions too weak to open the cervix"
+},
+"lines": [
+"Think of which organ is involved. Here, the uterus is involved. Contractions too weak to open the cervix is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "partogram",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Suspected delay in the first stage",
+"sub": "Contractions are not opening the cervix fast enough."
+},
+"lines": [
+"The underlying mechanism is suspected delay in the first stage. Contractions are not opening the cervix fast enough."
+],
+"dim": 0
+},
+{
+"img": "amnihook",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "AMNIOTOMY",
+"sub": "reassess in 2 h · < 1 cm → delay confirmed → obstetric review",
+"acc": true
+},
+"lines": [
+"It leads to amniotomy.",
+"Offer amniotomy, then reassess two hours later. If progress is still less than one centimetre, delay is confirmed: get an obstetric review, and consider oxytocin."
+],
+"dim": 0
+},
+{
+"img": "amnihook",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Amniotomy, then reassess in 2 hours",
+"Caesarean section",
+"Oxytocin infusion straight away",
+"Wait, and reassess in 4 hours"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Amniotomy, then reassess in two hours. Which means, the first step for suspected delay with intact membranes."
+],
+"dim": 0.6
+},
+{
+"img": "theatre",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Caesarean section",
+"why": "Too early: delay not confirmed",
+"i": 0
+},
+"lines": [
+"Now, the other options. Caesarean section is wrong. Delay is only suspected, and simple steps come first."
+],
+"dim": 0.5
+},
+{
+"img": "oxytocin",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Oxytocin straight away",
+"why": "Comes after amniotomy",
+"i": 1
+},
+"lines": [
+"Oxytocin straight away is wrong. It comes after amniotomy, once delay is confirmed."
+],
+"dim": 0.5
+},
+{
+"img": "partogram",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Wait 4 more hours",
+"why": "Delay is already suspected",
+"i": 2
+},
+"lines": [
+"Waiting four more hours is wrong. Delay is already suspected, so act now."
+],
+"dim": 0.5
+},
+{
+"img": "partogram",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"< 2 cm in 4 h",
+"#f59e0b"
+],
+[
+"Amniotomy",
+"#6366f1"
+],
+[
+"Reassess in 2 h",
+"#64748b"
+],
+[
+"< 1 cm → oxytocin",
+"#ef4444"
+]
+],
+"res": "SUSPECTED DELAY → AMNIOTOMY",
+"note": "confirmed delay → obstetric review + oxytocin"
+},
+"lines": [
+"Rule: less than two centimetres in four hours is suspected delay. Offer amniotomy, and reassess in two hours. If delay is confirmed, get an obstetric review, and consider oxytocin."
+],
+"dim": 0.7
+},
+{
+"img": "partogram",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 3 · Pain relief in labour"
+},
+"lines": [
+"Next: question three."
+],
+"dim": 0.5
+}
+]

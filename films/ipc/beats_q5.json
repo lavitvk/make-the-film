@@ -1,0 +1,425 @@
+[
+{
+"img": "labour_ward",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 5,
+"topic": "Cord prolapse"
+},
+"lines": [
+"Intrapartum care. Question five. Cord prolapse."
+],
+"dim": 0.2,
+"case": 5
+},
+{
+"img": "labour_ward",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "38",
+"col": "#ff5d8a",
+"txt": "38 weeks · head high, not engaged",
+"l": 0
+},
+{
+"ic": "↓",
+"col": "#ef4444",
+"txt": "Waters break · sudden bradycardia",
+"l": 1
+}
+]
+},
+"lines": [
+"A twenty-nine year old woman, at thirty-eight weeks, is in labour. The baby’s head is high, and not engaged.",
+"Her waters break, and the baby’s heart rate suddenly drops."
+],
+"dim": 0
+},
+{
+"img": "cord_prolapse_diag",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "!",
+"col": "#ef4444",
+"txt": "Cord felt in the vagina",
+"l": 0
+}
+]
+},
+"lines": [
+"On examination, a loop of umbilical cord is felt in the vagina."
+],
+"dim": 0
+},
+{
+"img": "labour_ward",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate immediate action?",
+"opts": [
+"Elevate the presenting part; urgent caesarean",
+"Push the cord back into the uterus",
+"Start oxytocin to speed up delivery",
+"Continuous CTG and wait"
+]
+},
+"lines": [
+"What is the most appropriate immediate action?",
+"A. Elevate the presenting part; urgent caesarean.",
+"B. Push the cord back into the uterus.",
+"C. Start oxytocin to speed up delivery.",
+"D. Continuous C T G and wait."
+],
+"dim": 0.6
+},
+{
+"img": "labour_ward",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>immediate action</b>",
+"sub": "Relieve cord compression"
+},
+"lines": [
+"They are asking for the immediate action. Take the pressure off the cord."
+],
+"dim": 0.35
+},
+{
+"img": "cord_prolapse_diag",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“cord felt”",
+"Cord prolapse",
+0
+],
+[
+"“sudden bradycardia”",
+"The cord is being compressed",
+1
+],
+[
+"“head high”",
+"Space for the cord to slip past",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. cord felt. Cord prolapse.",
+"sudden bradycardia. The cord is being compressed.",
+"head high. Space for the cord to slip past."
+],
+"dim": 0.3
+},
+{
+"img": "cord_prolapse_diag",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Unengaged head",
+"sub": "A key risk factor"
+},
+"lines": [
+"Past history: Unengaged head. A key risk factor."
+],
+"dim": 0.3
+},
+{
+"img": "cord",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does a prolapsed cord connect to the slow heart rate?",
+"big": "Compression + <span style=\"color:#ff8fab\">vasospasm</span>",
+"sub": "fetal hypoxia within minutes"
+},
+"lines": [
+"How does a prolapsed cord connect to the slow heart rate?",
+"When the cord slips below the baby’s head, the head presses it against the pelvis. Blood flow stops, and the cord vessels go into spasm when handled or exposed. The baby quickly becomes hypoxic."
+],
+"dim": 0
+},
+{
+"img": "cord",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The umbilical cord",
+"sub": "Key clue: a cord compressed below the head"
+},
+"lines": [
+"Think of which organ is involved. Here, the umbilical cord is involved. A cord compressed below the head is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "cord",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Cord compression",
+"sub": "The presenting part squeezes the cord, and cuts off the baby’s oxygen."
+},
+"lines": [
+"The underlying mechanism is cord compression. The presenting part squeezes the cord, and cuts off the baby’s oxygen."
+],
+"dim": 0
+},
+{
+"img": "call_help",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "ELEVATE + CATEGORY 1 CAESAREAN",
+"sub": "knee–chest or head-down left lateral · fill the bladder · minimal cord handling",
+"acc": true
+},
+"lines": [
+"It leads to emergency relief and delivery.",
+"Call for help. Push the presenting part up, by hand or by filling the bladder, and place her in the knee to chest or head-down left lateral position. Then deliver by category one caesarean, unless vaginal birth is imminent."
+],
+"dim": 0
+},
+{
+"img": "call_help",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Elevate the presenting part; urgent caesarean",
+"Push the cord back into the uterus",
+"Start oxytocin to speed up delivery",
+"Continuous CTG and wait"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Elevate the presenting part, then urgent caesarean. Which means, it relieves the compression until delivery."
+],
+"dim": 0.6
+},
+{
+"img": "cord",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Push the cord back",
+"why": "Causes vasospasm",
+"i": 0
+},
+"lines": [
+"Now, the other options. Pushing the cord back is wrong. Handling it makes the vessels go into spasm."
+],
+"dim": 0.5
+},
+{
+"img": "oxytocin",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Oxytocin",
+"why": "Worsens compression",
+"i": 1
+},
+"lines": [
+"Oxytocin is wrong. Stronger contractions squeeze the cord harder."
+],
+"dim": 0.5
+},
+{
+"img": "ctg_brady",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "CTG and wait",
+"why": "The baby is hypoxic now",
+"i": 2
+},
+"lines": [
+"Waiting is wrong. The baby is hypoxic, and needs delivery now."
+],
+"dim": 0.5
+},
+{
+"img": "theatre",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Call for help",
+"#ef4444"
+],
+[
+"Elevate presenting part",
+"#6366f1"
+],
+[
+"Knee–chest",
+"#6366f1"
+],
+[
+"Cat 1 caesarean",
+"#ef4444"
+]
+],
+"res": "ELEVATE · POSITION · DELIVER",
+"note": "do not handle or replace the cord"
+},
+"lines": [
+"Rule: in cord prolapse, call for help, elevate the presenting part, position her knee to chest, and deliver by category one caesarean, unless vaginal birth is imminent."
+],
+"dim": 0.7
+},
+{
+"img": "theatre",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 6 · Group B streptococcus in labour"
+},
+"lines": [
+"Next: question six."
+],
+"dim": 0.5
+}
+]

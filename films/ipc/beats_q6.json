@@ -1,0 +1,421 @@
+[
+{
+"img": "labour_ward",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 6,
+"topic": "Group B streptococcus in labour"
+},
+"lines": [
+"Intrapartum care. Question six. Group B streptococcus in labour."
+],
+"dim": 0.2,
+"case": 6
+},
+{
+"img": "labour_ward",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "39",
+"col": "#ff5d8a",
+"txt": "39 weeks · in labour",
+"l": 0
+},
+{
+"ic": "GBS",
+"col": "#ef4444",
+"txt": "GBS on swab at 36 weeks",
+"l": 1
+}
+]
+},
+"lines": [
+"A twenty-five year old woman, at thirty-nine weeks, arrives in labour.",
+"A vaginal swab at thirty-six weeks grew group B streptococcus."
+],
+"dim": 0
+},
+{
+"img": "swab_plate",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "No allergy · no fever",
+"l": 0
+}
+]
+},
+"lines": [
+"She has no penicillin allergy, and no fever."
+],
+"dim": 0
+},
+{
+"img": "labour_ward",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate management?",
+"opts": [
+"IV benzylpenicillin through labour",
+"No treatment: she is well",
+"Oral amoxicillin",
+"Caesarean section"
+]
+},
+"lines": [
+"What is the most appropriate management?",
+"A. I V benzylpenicillin through labour.",
+"B. No treatment: she is well.",
+"C. Oral amoxicillin.",
+"D. Caesarean section."
+],
+"dim": 0.6
+},
+{
+"img": "labour_ward",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>management</b>",
+"sub": "Protect the baby at birth"
+},
+"lines": [
+"They are asking for management. Think about protecting the baby during birth."
+],
+"dim": 0.35
+},
+{
+"img": "gbs_bacteria",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“GBS on swab”",
+"Colonised: a risk to the baby",
+0
+],
+[
+"“in labour”",
+"Time to give antibiotics",
+1
+],
+[
+"“no allergy”",
+"Penicillin is safe",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. G B S on swab. Colonised: a risk to the baby.",
+"in labour. Time to give antibiotics.",
+"no allergy. Penicillin is safe."
+],
+"dim": 0.3
+},
+{
+"img": "swab_plate",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Colonised at 36 weeks",
+"sub": "Offer antibiotics in labour"
+},
+"lines": [
+"Past history: Colonised at thirty-six weeks. Offer antibiotics in labour."
+],
+"dim": 0.3
+},
+{
+"img": "gbs_bacteria",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does maternal GBS connect to infection in the baby?",
+"big": "Passes to the baby <span style=\"color:#ff8fab\">during birth</span>",
+"sub": "early-onset sepsis · pneumonia · meningitis"
+},
+"lines": [
+"How does maternal G B S connect to infection in the baby?",
+"Group B streptococcus lives harmlessly in the vagina. During labour, the baby can swallow or breathe it in, causing early-onset sepsis, pneumonia, or meningitis."
+],
+"dim": 0
+},
+{
+"img": "newborn",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The newborn",
+"sub": "Key clue: exposure during birth"
+},
+"lines": [
+"Think of which organ is involved. Here, the newborn is involved. Exposure during birth is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "gbs_bacteria",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Vertical transmission",
+"sub": "Bacteria pass from mother to baby during labour."
+},
+"lines": [
+"The underlying mechanism is vertical transmission. Bacteria pass from mother to baby during labour."
+],
+"dim": 0
+},
+{
+"img": "iv_penicillin",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "IV BENZYLPENICILLIN",
+"sub": "3 g, then 1.8 g every 4 h · until birth · allergy: clindamycin",
+"acc": true
+},
+"lines": [
+"It leads to antibiotics in labour.",
+"Give intravenous benzylpenicillin as soon as labour starts, and continue until birth. Clindamycin is used if she is allergic to penicillin."
+],
+"dim": 0
+},
+{
+"img": "iv_penicillin",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"IV benzylpenicillin through labour",
+"No treatment: she is well",
+"Oral amoxicillin",
+"Caesarean section"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Intravenous benzylpenicillin through labour. Which means, it prevents early-onset G B S disease."
+],
+"dim": 0.6
+},
+{
+"img": "newborn",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "No treatment",
+"why": "The baby is still at risk",
+"i": 0
+},
+"lines": [
+"Now, the other options. No treatment is wrong. Her being well does not protect the baby."
+],
+"dim": 0.5
+},
+{
+"img": "pills",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Oral amoxicillin",
+"why": "Must be intravenous",
+"i": 1
+},
+"lines": [
+"Oral amoxicillin is wrong. Antibiotics in labour must be intravenous."
+],
+"dim": 0.5
+},
+{
+"img": "theatre",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Caesarean section",
+"why": "Not indicated for GBS",
+"i": 2
+},
+"lines": [
+"Caesarean section is wrong. G B S is not a reason for caesarean."
+],
+"dim": 0.5
+},
+{
+"img": "iv_penicillin",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"GBS this pregnancy",
+"#ef4444"
+],
+[
+"In labour",
+"#6366f1"
+],
+[
+"IV penicillin until birth",
+"#10b981"
+]
+],
+"res": "IV PENICILLIN IN LABOUR",
+"note": "penicillin allergy: clindamycin"
+},
+"lines": [
+"Rule: if group B streptococcus is found in this pregnancy, give intravenous benzylpenicillin from the start of labour until birth."
+],
+"dim": 0.7
+},
+{
+"img": "iv_penicillin",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 7 · Prolonged rupture of membranes at term"
+},
+"lines": [
+"Next: question seven."
+],
+"dim": 0.5
+}
+]

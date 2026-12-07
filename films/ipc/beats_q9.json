@@ -1,0 +1,425 @@
+[
+{
+"img": "after_birth",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 9,
+"topic": "Perineal tear"
+},
+"lines": [
+"Intrapartum care. Question nine. Perineal tear."
+],
+"dim": 0.2,
+"case": 9
+},
+{
+"img": "after_birth",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "4",
+"col": "#f59e0b",
+"txt": "Forceps delivery · 4 kg baby",
+"l": 0
+},
+{
+"ic": "!",
+"col": "#ef4444",
+"txt": "Tear into the anal sphincter",
+"l": 1
+}
+]
+},
+"lines": [
+"A twenty-eight year old woman has just had a forceps delivery of a four kilogram baby.",
+"Examination shows a tear through the perineal muscles, into the external anal sphincter."
+],
+"dim": 0
+},
+{
+"img": "sphincter_rings",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "3b",
+"col": "#ef4444",
+"txt": "> 50% of external sphincter · internal intact",
+"l": 0
+}
+]
+},
+"lines": [
+"More than half of the external sphincter is torn. The internal sphincter and the anal lining are intact."
+],
+"dim": 0
+},
+{
+"img": "after_birth",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate management?",
+"opts": [
+"Repair in theatre by an experienced clinician",
+"Repair on the delivery bed by the midwife",
+"Leave it to heal on its own",
+"Repair at the 6-week check"
+]
+},
+"lines": [
+"What is the most appropriate management?",
+"A. Repair in theatre by an experienced clinician.",
+"B. Repair on the delivery bed by the midwife.",
+"C. Leave it to heal on its own.",
+"D. Repair at the six-week check."
+],
+"dim": 0.6
+},
+{
+"img": "after_birth",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>management</b>",
+"sub": "Grade the tear first"
+},
+"lines": [
+"They are asking for management. First, grade the tear."
+],
+"dim": 0.35
+},
+{
+"img": "sphincter_rings",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“external anal sphincter”",
+"At least a third-degree tear",
+0
+],
+[
+"“more than half”",
+"Grade 3b",
+1
+],
+[
+"“forceps, 4 kg”",
+"Classic risk factors",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. external anal sphincter. At least a third-degree tear.",
+"more than half. Grade three B.",
+"forceps, four kilograms. Classic risk factors."
+],
+"dim": 0.3
+},
+{
+"img": "forceps",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Instrumental birth",
+"sub": "It raises the risk of sphincter injury"
+},
+"lines": [
+"Past history: Instrumental birth. It raises the risk of sphincter injury."
+],
+"dim": 0.3
+},
+{
+"img": "sphincter_rings",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does a sphincter tear connect to later problems?",
+"big": "Missed or poor repair → <span style=\"color:#ff8fab\">incontinence</span>",
+"sub": "faecal and flatus incontinence"
+},
+"lines": [
+"How does a sphincter tear connect to later problems?",
+"The anal sphincter keeps stool and wind in. If a torn sphincter is missed, or poorly repaired, she can be left with lasting faecal incontinence."
+],
+"dim": 0
+},
+{
+"img": "sphincter_rings",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The anal sphincter",
+"sub": "Key clue: a tear through more than half of it"
+},
+"lines": [
+"Think of which organ is involved. Here, the anal sphincter is involved. A tear through more than half of it is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "sphincter_rings",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Obstetric anal sphincter injury",
+"sub": "The baby stretches and tears the perineum into the sphincter."
+},
+"lines": [
+"The underlying mechanism is obstetric anal sphincter injury. The baby stretches and tears the perineum into the sphincter."
+],
+"dim": 0
+},
+{
+"img": "theatre",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "REPAIR IN THEATRE",
+"sub": "experienced clinician · regional anaesthesia · antibiotics · laxatives · physio",
+"acc": true
+},
+"lines": [
+"It leads to repair in theatre.",
+"An experienced clinician repairs it in theatre, with good light and regional anaesthesia. Give broad-spectrum antibiotics, laxatives, and pelvic floor physiotherapy, with follow-up."
+],
+"dim": 0
+},
+{
+"img": "theatre",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Repair in theatre by an experienced clinician",
+"Repair on the delivery bed by the midwife",
+"Leave it to heal on its own",
+"Repair at the 6-week check"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Repair in theatre by an experienced clinician. Which means, this protects her continence."
+],
+"dim": 0.6
+},
+{
+"img": "after_birth",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Repair on the bed",
+"why": "Needs theatre and an experienced clinician",
+"i": 0
+},
+"lines": [
+"Now, the other options. Repair on the delivery bed is wrong. A sphincter tear needs theatre, and an experienced clinician."
+],
+"dim": 0.5
+},
+{
+"img": "sphincter_rings",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Leave to heal",
+"why": "Risk of incontinence",
+"i": 1
+},
+"lines": [
+"Leaving it to heal is wrong. An unrepaired sphincter causes incontinence."
+],
+"dim": 0.5
+},
+{
+"img": "laxative_abx",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Repair at 6 weeks",
+"why": "Primary repair should be prompt",
+"i": 2
+},
+"lines": [
+"Delaying the repair is wrong. Primary repair should be done promptly."
+],
+"dim": 0.5
+},
+{
+"img": "laxative_abx",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"1st: skin",
+"#64748b"
+],
+[
+"2nd: perineal muscle",
+"#64748b"
+],
+[
+"3rd: anal sphincter",
+"#f59e0b"
+],
+[
+"4th: anal lining",
+"#ef4444"
+]
+],
+"res": "3RD/4TH DEGREE → THEATRE",
+"note": "3a < 50% EAS · 3b > 50% EAS · 3c internal sphincter"
+},
+"lines": [
+"Rule: third and fourth degree tears involve the anal sphincter. Repair them in theatre, by an experienced clinician, then give antibiotics and laxatives."
+],
+"dim": 0.7
+},
+{
+"img": "laxative_abx",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 10 · Uterine rupture"
+},
+"lines": [
+"Next: question ten."
+],
+"dim": 0.5
+}
+]

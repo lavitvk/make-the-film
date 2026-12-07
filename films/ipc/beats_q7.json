@@ -1,0 +1,450 @@
+[
+{
+"img": "gush",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 7,
+"topic": "Prolonged rupture of membranes at term"
+},
+"lines": [
+"Intrapartum care. Question seven. Prolonged rupture of membranes at term."
+],
+"dim": 0.2,
+"case": 7
+},
+{
+"img": "gush",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "26h",
+"col": "#f59e0b",
+"txt": "39 weeks · waters broke 26 hours ago",
+"l": 0
+},
+{
+"ic": "–",
+"col": "#64748b",
+"txt": "No contractions",
+"l": 1
+}
+]
+},
+"lines": [
+"A twenty-seven year old woman, at thirty-nine weeks, had her waters break twenty-six hours ago.",
+"She has had no contractions since."
+],
+"dim": 0
+},
+{
+"img": "term_patient",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "No fever · clear liquor · normal fetal heart",
+"l": 0
+}
+]
+},
+"lines": [
+"She has no fever, the fluid is clear, and the baby’s heart rate is normal."
+],
+"dim": 0
+},
+{
+"img": "gush",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate management?",
+"opts": [
+"Induce labour now",
+"Wait another 24 hours",
+"Antibiotics and discharge home",
+"Caesarean section"
+]
+},
+"lines": [
+"What is the most appropriate management?",
+"A. Induce labour now.",
+"B. Wait another twenty-four hours.",
+"C. Antibiotics and discharge home.",
+"D. Caesarean section."
+],
+"dim": 0.6
+},
+{
+"img": "gush",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>management</b>",
+"sub": "How long since the waters broke?"
+},
+"lines": [
+"They are asking for management. Think about how long the membranes have been ruptured."
+],
+"dim": 0.35
+},
+{
+"img": "gush",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“26 hours”",
+"More than 24 hours: induce",
+0
+],
+[
+"“no contractions”",
+"Labour has not started",
+1
+]
+]
+},
+"lines": [
+"Now focus on the clues. twenty-six hours. More than twenty-four hours: induce.",
+"no contractions. Labour has not started."
+],
+"dim": 0.3
+},
+{
+"img": "term_patient",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“clear fluid”",
+"No meconium",
+0
+],
+[
+"“no fever”",
+"No sign of infection yet",
+1
+]
+]
+},
+"lines": [
+"clear fluid. No meconium.",
+"no fever. No sign of infection yet."
+],
+"dim": 0.3
+},
+{
+"img": "term_patient",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Term pregnancy",
+"sub": "Induction is safe now"
+},
+"lines": [
+"Past history: Term pregnancy. Induction is safe now."
+],
+"dim": 0.3
+},
+{
+"img": "ascend",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "How does prolonged rupture connect to infection?",
+"big": "Longer rupture → <span style=\"color:#ff8fab\">ascending infection</span>",
+"sub": "chorioamnionitis · neonatal sepsis"
+},
+"lines": [
+"How does prolonged rupture connect to infection?",
+"Once the membranes break, bacteria can climb from the vagina into the uterus. The longer the gap before birth, the higher the risk of infection in the mother and the baby."
+],
+"dim": 0
+},
+{
+"img": "ascend",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The uterus",
+"sub": "Key clue: an open path for bacteria"
+},
+"lines": [
+"Think of which organ is involved. Here, the uterus is involved. An open path for bacteria is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "ascend",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Ascending infection",
+"sub": "Vaginal bacteria pass up through the ruptured membranes."
+},
+"lines": [
+"The underlying mechanism is ascending infection. Vaginal bacteria pass up through the ruptured membranes."
+],
+"dim": 0
+},
+{
+"img": "oxytocin",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "INDUCE LABOUR",
+"sub": "term PROM > 24 h · signs of infection → antibiotics + delivery",
+"acc": true
+},
+"lines": [
+"It leads to induction of labour.",
+"Most women labour within twenty-four hours. If she has not, induce labour now. If she shows signs of infection, give antibiotics, and deliver."
+],
+"dim": 0
+},
+{
+"img": "oxytocin",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Induce labour now",
+"Wait another 24 hours",
+"Antibiotics and discharge home",
+"Caesarean section"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Induce labour now. Which means, it limits the risk of infection."
+],
+"dim": 0.6
+},
+{
+"img": "ascend",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Wait 24 more hours",
+"why": "Infection risk keeps rising",
+"i": 0
+},
+"lines": [
+"Now, the other options. Waiting another day is wrong. The risk of infection keeps rising."
+],
+"dim": 0.5
+},
+{
+"img": "pills",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Antibiotics, then home",
+"why": "Does not deliver the baby",
+"i": 1
+},
+"lines": [
+"Antibiotics and home is wrong. She needs delivery, not discharge."
+],
+"dim": 0.5
+},
+{
+"img": "theatre",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Caesarean section",
+"why": "No indication",
+"i": 2
+},
+"lines": [
+"Caesarean section is wrong. There is no indication, and she can labour."
+],
+"dim": 0.5
+},
+{
+"img": "oxytocin",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Term PROM",
+"#6366f1"
+],
+[
+"Wait up to 24 h",
+"#64748b"
+],
+[
+"Then induce",
+"#10b981"
+],
+[
+"Infection → deliver",
+"#ef4444"
+]
+],
+"res": "INDUCE BY 24 HOURS",
+"note": "or straight away, if she prefers"
+},
+"lines": [
+"Rule: after the waters break at term, offer induction straight away, or wait up to twenty-four hours. If labour has not started by then, induce."
+],
+"dim": 0.7
+},
+{
+"img": "oxytocin",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 8 · Delay in the second stage"
+},
+"lines": [
+"Next: question eight."
+],
+"dim": 0.5
+}
+]

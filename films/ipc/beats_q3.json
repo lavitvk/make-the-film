@@ -1,0 +1,425 @@
+[
+{
+"img": "labour_ward",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 3,
+"topic": "Pain relief in labour"
+},
+"lines": [
+"Intrapartum care. Question three. Pain relief in labour."
+],
+"dim": 0.2,
+"case": 3
+},
+{
+"img": "labour_ward",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "5",
+"col": "#ff5d8a",
+"txt": "Established labour · 5 cm",
+"l": 0
+},
+{
+"ic": "!",
+"col": "#ef4444",
+"txt": "Severe pain · wants the best relief",
+"l": 1
+}
+]
+},
+"lines": [
+"A thirty year old woman is in established labour, five centimetres dilated.",
+"She is in severe pain, and asks for the most effective pain relief."
+],
+"dim": 0
+},
+{
+"img": "epidural",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "No bleeding disorder · platelets normal",
+"l": 0
+}
+]
+},
+"lines": [
+"She has no bleeding disorder, and her platelet count is normal."
+],
+"dim": 0
+},
+{
+"img": "labour_ward",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Which analgesia is most effective?",
+"opts": [
+"Epidural analgesia",
+"Intramuscular pethidine",
+"Entonox (gas and air)",
+"TENS"
+]
+},
+"lines": [
+"Which analgesia is most effective?",
+"A. Epidural analgesia.",
+"B. Intramuscular pethidine.",
+"C. Entonox (gas and air).",
+"D. TENS."
+],
+"dim": 0.6
+},
+{
+"img": "labour_ward",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>analgesia</b>",
+"sub": "Which works best?"
+},
+"lines": [
+"They are asking for the most effective analgesia. Think about blocking the pain nerves directly."
+],
+"dim": 0.35
+},
+{
+"img": "epidural",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“most effective”",
+"Epidural gives the best relief",
+0
+],
+[
+"“platelets normal”",
+"No contraindication",
+1
+],
+[
+"“established labour”",
+"An epidural can be given now",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. most effective. Epidural gives the best relief.",
+"platelets normal. No contraindication.",
+"established labour. An epidural can be given now."
+],
+"dim": 0.3
+},
+{
+"img": "epidural",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "No bleeding disorder",
+"sub": "Safe for a needle in the back"
+},
+"lines": [
+"Past history: No bleeding disorder. Safe for a needle in the back."
+],
+"dim": 0.3
+},
+{
+"img": "epidural",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does an epidural connect to pain relief?",
+"big": "Blocks <span style=\"color:#ff8fab\">T10–L1</span> pain fibres",
+"sub": "plus S2–S4 for the second stage"
+},
+"lines": [
+"How does an epidural connect to pain relief?",
+"Local anaesthetic, often with an opioid, is given into the epidural space. It blocks the nerves carrying pain from the uterus and cervix, which enter the spinal cord from T ten to L one, and lower down for the second stage."
+],
+"dim": 0
+},
+{
+"img": "epidural",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The spinal nerves",
+"sub": "Key clue: pain signals from the uterus and cervix"
+},
+"lines": [
+"Think of which organ is involved. Here, the spinal nerves are involved. Pain signals from the uterus and cervix is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "epidural",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "A neuraxial nerve block",
+"sub": "Local anaesthetic stops pain signals before they reach the spinal cord."
+},
+"lines": [
+"The underlying mechanism is a neuraxial nerve block. Local anaesthetic stops pain signals before they reach the spinal cord."
+],
+"dim": 0
+},
+{
+"img": "epidural",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "EPIDURAL",
+"sub": "most effective · longer 2nd stage · more assisted births · no ↑ in caesarean",
+"acc": true
+},
+"lines": [
+"It leads to epidural analgesia.",
+"It gives the most effective relief. It may lengthen the second stage, and raise the chance of an assisted birth, but it does not raise the caesarean rate."
+],
+"dim": 0
+},
+{
+"img": "epidural",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Epidural analgesia",
+"Intramuscular pethidine",
+"Entonox (gas and air)",
+"TENS"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Epidural analgesia. Which means, the most effective pain relief in labour."
+],
+"dim": 0.6
+},
+{
+"img": "sleepy_newborn",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Pethidine",
+"why": "Less effective · depresses newborn breathing",
+"i": 0
+},
+"lines": [
+"Now, the other options. Pethidine is wrong. It is less effective, causes nausea, and can depress the baby’s breathing."
+],
+"dim": 0.5
+},
+{
+"img": "gas_air",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Entonox",
+"why": "Only modest relief",
+"i": 1
+},
+"lines": [
+"Entonox is wrong. Gas and air gives only modest relief."
+],
+"dim": 0.5
+},
+{
+"img": "labour_ward",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "TENS",
+"why": "Not for established labour",
+"i": 2
+},
+"lines": [
+"TENS is wrong. It is not recommended in established labour."
+],
+"dim": 0.5
+},
+{
+"img": "epidural",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Epidural: best",
+"#10b981"
+],
+[
+"Opioids: modest",
+"#f59e0b"
+],
+[
+"Entonox: modest",
+"#f59e0b"
+],
+[
+"TENS: not in established labour",
+"#ef4444"
+]
+],
+"res": "EPIDURAL = MOST EFFECTIVE",
+"note": "check platelets and clotting first"
+},
+"lines": [
+"Rule: epidural is the most effective analgesia in labour. Opioids and Entonox give only modest relief, and TENS is not recommended in established labour."
+],
+"dim": 0.7
+},
+{
+"img": "epidural",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 4 · Shoulder dystocia"
+},
+"lines": [
+"Next: question four."
+],
+"dim": 0.5
+}
+]
