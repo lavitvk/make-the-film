@@ -1,0 +1,449 @@
+[
+{
+"img": "bp_cuff",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 3,
+"topic": "Blood pressure in mid-pregnancy"
+},
+"lines": [
+"Maternal-fetal physiology. Question three. Blood pressure in mid-pregnancy."
+],
+"dim": 0.2,
+"case": 3
+},
+{
+"img": "bp_cuff",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "20",
+"col": "#ff5d8a",
+"txt": "20 weeks · first pregnancy",
+"l": 0
+},
+{
+"ic": "BP",
+"col": "#6366f1",
+"txt": "BP 120/80 at 10 weeks",
+"l": 1
+},
+{
+"ic": "BP",
+"col": "#10b981",
+"txt": "BP 105/65 today · feels well",
+"l": 2
+}
+]
+},
+"lines": [
+"A twenty-eight year old woman, in her first pregnancy, is twenty weeks pregnant.",
+"At booking, at ten weeks, her blood pressure was one hundred and twenty over eighty.",
+"Today it is one hundred and five over sixty-five. She feels well."
+],
+"dim": 0
+},
+{
+"img": "tired_preg",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "♥",
+"col": "#f59e0b",
+"txt": "Pulse 88 · no bleeding, fever or vomiting",
+"l": 0
+}
+]
+},
+"lines": [
+"Her pulse is eighty-eight. There is no bleeding, fever or vomiting."
+],
+"dim": 0
+},
+{
+"img": "bp_cuff",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most likely explanation for the change in blood pressure?",
+"opts": [
+"Normal fall in vascular resistance",
+"Hidden haemorrhage",
+"Early sepsis",
+"Adrenal insufficiency"
+]
+},
+"lines": [
+"What is the most likely explanation for the change in blood pressure?",
+"A. Normal fall in vascular resistance.",
+"B. Hidden haemorrhage.",
+"C. Early sepsis.",
+"D. Adrenal insufficiency."
+],
+"dim": 0.6
+},
+{
+"img": "bp_cuff",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for an <b>explanation</b>",
+"sub": "She is well, with no warning signs"
+},
+"lines": [
+"They are asking for an explanation. She is well, with no warning signs."
+],
+"dim": 0.35
+},
+{
+"img": "bp_cuff",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“20 weeks”",
+"Near the lowest point of blood pressure in pregnancy",
+0
+],
+[
+"“feels well”",
+"No disease picture",
+1
+]
+]
+},
+"lines": [
+"Now focus on the clues. twenty weeks. Near the lowest point of blood pressure in pregnancy.",
+"feels well. No disease picture."
+],
+"dim": 0.3
+},
+{
+"img": "heart_output",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“pulse 88”",
+"A normal rise of 10 to 20 beats",
+0
+],
+[
+"“no bleeding, fever or vomiting”",
+"No cause for shock",
+1
+]
+]
+},
+"lines": [
+"pulse eighty-eight. A normal rise of ten to twenty beats.",
+"no bleeding, fever or vomiting. No cause for shock."
+],
+"dim": 0.3
+},
+{
+"img": "bp_cuff",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Normal BP at booking",
+"sub": "Her baseline"
+},
+"lines": [
+"Past history: Normal blood pressure at booking. Her baseline."
+],
+"dim": 0.3
+},
+{
+"img": "vessels_dilate",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "How does pregnancy connect to a lower blood pressure?",
+"big": "Relaxed arteries → <span style=\"color:#6ee7b7\">lower resistance</span>",
+"sub": "lowest in the second trimester"
+},
+"lines": [
+"How does pregnancy connect to a lower blood pressure?",
+"Progesterone and nitric oxide relax the walls of the arteries, and the placenta adds a low-resistance circuit. Systemic vascular resistance falls, so blood pressure dips, lowest in the second trimester."
+],
+"dim": 0
+},
+{
+"img": "vessels_dilate",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The arteries",
+"sub": "Key clue: a well woman with a normal pulse"
+},
+"lines": [
+"Think of which organ is involved. Here, the arteries is involved. A well woman with a normal pulse is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "vessels_dilate",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Vasodilatation",
+"sub": "Systemic vascular resistance falls by about a third, so diastolic pressure drops the most."
+},
+"lines": [
+"The underlying mechanism is vasodilatation. Systemic vascular resistance falls by about a third, so diastolic pressure drops the most."
+],
+"dim": 0
+},
+{
+"img": "vessels_dilate",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "NORMAL BP DIP",
+"sub": "lowest mid-pregnancy · back to baseline by term",
+"acc": true
+},
+"lines": [
+"It leads to the normal mid-pregnancy dip in blood pressure.",
+"Blood pressure returns to its pre-pregnancy level by term."
+],
+"dim": 0
+},
+{
+"img": "vessels_dilate",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Normal fall in vascular resistance",
+"Hidden haemorrhage",
+"Early sepsis",
+"Adrenal insufficiency"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Normal fall in vascular resistance. Which means, pregnancy hormones relax the arteries."
+],
+"dim": 0.6
+},
+{
+"img": "tired_preg",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Hidden haemorrhage",
+"why": "No pain, normal pulse",
+"i": 0
+},
+"lines": [
+"Now, the other options. Hidden haemorrhage is wrong. She has no pain, no bleeding, and her pulse is not high."
+],
+"dim": 0.5
+},
+{
+"img": "tired_preg",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Early sepsis",
+"why": "No fever",
+"i": 1
+},
+"lines": [
+"Early sepsis is wrong. She has no fever and feels well."
+],
+"dim": 0.5
+},
+{
+"img": "tired_preg",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Adrenal insufficiency",
+"why": "No symptoms",
+"i": 2
+},
+"lines": [
+"Adrenal insufficiency is wrong. She has no vomiting, weakness or other symptoms."
+],
+"dim": 0.5
+},
+{
+"img": "bp_cuff",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"BP falls mid-pregnancy",
+"#6366f1"
+],
+[
+"High BP before 20 weeks",
+"#ef4444"
+]
+],
+"res": "CHRONIC HYPERTENSION",
+"note": "the dip can hide it · compare with booking BP"
+},
+"lines": [
+"Rule: blood pressure falls in mid-pregnancy. So high blood pressure before twenty weeks means chronic hypertension, and the dip can hide it. Always compare with the booking reading."
+],
+"dim": 0.7
+},
+{
+"img": "bp_cuff",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 4 · Breathless with a normal chest"
+},
+"lines": [
+"Next: question four."
+],
+"dim": 0.5
+}
+]

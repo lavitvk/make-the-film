@@ -1,0 +1,449 @@
+[
+{
+"img": "tired_preg",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 8,
+"topic": "Thyroid tests at booking"
+},
+"lines": [
+"Maternal-fetal physiology. Question eight. Thyroid tests at booking."
+],
+"dim": 0.2,
+"case": 8
+},
+{
+"img": "tired_preg",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "12",
+"col": "#ff5d8a",
+"txt": "12 weeks · booking bloods",
+"l": 0
+},
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "No symptoms · no goitre",
+"l": 1
+}
+]
+},
+"lines": [
+"A twenty-seven year old woman, twelve weeks pregnant, has thyroid tests at booking.",
+"She has no palpitations, tremor or weight loss, and no goitre."
+],
+"dim": 0
+},
+{
+"img": "lab_review",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "T4",
+"col": "#f59e0b",
+"txt": "Total T4 high · free T4 normal",
+"l": 0
+},
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "TSH 1.2 · normal",
+"l": 1
+}
+]
+},
+"lines": [
+"Her total T four is raised. Her free T four is normal.",
+"Her T S H is one point two, within the first-trimester range."
+],
+"dim": 0
+},
+{
+"img": "lab_review",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most likely explanation for these results?",
+"opts": [
+"Raised thyroid-binding globulin",
+"Graves’ disease",
+"Subclinical hyperthyroidism",
+"Gestational transient thyrotoxicosis"
+]
+},
+"lines": [
+"What is the most likely explanation for these results?",
+"A. Raised thyroid-binding globulin.",
+"B. Graves' disease.",
+"C. Subclinical hyperthyroidism.",
+"D. Gestational transient thyrotoxicosis."
+],
+"dim": 0.6
+},
+{
+"img": "lab_review",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for an <b>explanation</b>",
+"sub": "Look at the free hormone, not the total"
+},
+"lines": [
+"They are asking for an explanation. Look at the free hormone, not the total."
+],
+"dim": 0.35
+},
+{
+"img": "thyroid",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“total T4 high”",
+"More hormone bound to carrier protein",
+0
+],
+[
+"“free T4 normal”",
+"The active hormone is normal",
+1
+]
+]
+},
+"lines": [
+"Now focus on the clues. total T four high. More hormone bound to carrier protein.",
+"free T four normal. The active hormone is normal."
+],
+"dim": 0.3
+},
+{
+"img": "lab_review",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“TSH normal”",
+"The pituitary sees a normal thyroid",
+0
+],
+[
+"“no symptoms · no goitre”",
+"No disease",
+1
+]
+]
+},
+"lines": [
+"T S H normal. The pituitary sees a normal thyroid.",
+"no symptoms , no goitre. No disease."
+],
+"dim": 0.3
+},
+{
+"img": "tired_preg",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "No thyroid disease",
+"sub": "A normal woman"
+},
+"lines": [
+"Past history: No thyroid disease. A normal woman."
+],
+"dim": 0.3
+},
+{
+"img": "thyroid",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "How does pregnancy connect to a high total T four?",
+"big": "Oestrogen → <span style=\"color:#ff8fab\">more carrier protein</span>",
+"sub": "total ↑ · free unchanged"
+},
+"lines": [
+"How does pregnancy connect to a high total T four?",
+"Oestrogen makes the liver produce more thyroid-binding globulin. More hormone is carried bound to it, so the total level rises. The free, active hormone stays normal."
+],
+"dim": 0
+},
+{
+"img": "thyroid",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The thyroid axis and the liver",
+"sub": "Key clue: a normal free T four and T S H"
+},
+"lines": [
+"Think of which organ is involved. Here, the thyroid axis and the liver is involved. A normal free T four and T S H is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "thyroid",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Oestrogen raises thyroid-binding globulin",
+"sub": "Bound hormone rises, while free hormone and T S H stay normal."
+},
+"lines": [
+"The underlying mechanism is oestrogen raises thyroid-binding globulin. Bound hormone rises, while free hormone and T S H stay normal."
+],
+"dim": 0
+},
+{
+"img": "thyroid",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "NORMAL · ↑ TBG",
+"sub": "total T4 ↑ · free T4 normal · TSH may dip in first trimester",
+"acc": true
+},
+"lines": [
+"It leads to a normal pregnancy thyroid picture.",
+"No treatment is needed. In the first trimester, hours C G also stimulates the thyroid a little, so T S H can be slightly low."
+],
+"dim": 0
+},
+{
+"img": "thyroid",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Raised thyroid-binding globulin",
+"Graves’ disease",
+"Subclinical hyperthyroidism",
+"Gestational transient thyrotoxicosis"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Raised thyroid-binding globulin. Which means, oestrogen increases the carrier protein, so total T four rises."
+],
+"dim": 0.6
+},
+{
+"img": "thyroid",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Graves’ disease",
+"why": "Free T4 would be high, TSH suppressed",
+"i": 0
+},
+"lines": [
+"Now, the other options. Graves' disease is wrong. The free T four would be high, the T S H suppressed, with symptoms or a goitre."
+],
+"dim": 0.5
+},
+{
+"img": "lab_review",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Subclinical hyperthyroidism",
+"why": "TSH would be low",
+"i": 1
+},
+"lines": [
+"Subclinical hyperthyroidism is wrong. The T S H would be low. Here it is normal."
+],
+"dim": 0.5
+},
+{
+"img": "thyroid",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Gestational transient thyrotoxicosis",
+"why": "Free T4 high, often with hyperemesis",
+"i": 2
+},
+"lines": [
+"Gestational transient thyrotoxicosis is wrong. It has a high free T four and low T S H, often with severe vomiting."
+],
+"dim": 0.5
+},
+{
+"img": "thyroid",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Use free T4",
+"#10b981"
+],
+[
+"Trimester TSH range",
+"#6366f1"
+]
+],
+"res": "NEVER TOTAL T4",
+"note": "total T4 always rises in pregnancy"
+},
+"lines": [
+"Rule: in pregnancy, judge the thyroid by free T four and trimester-specific T S H. Total T four always rises, because of thyroid-binding globulin."
+],
+"dim": 0.7
+},
+{
+"img": "thyroid",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 9 · Clotting changes"
+},
+"lines": [
+"Next: question nine."
+],
+"dim": 0.5
+}
+]

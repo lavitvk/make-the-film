@@ -1,0 +1,449 @@
+[
+{
+"img": "tired_preg",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 9,
+"topic": "Clotting changes"
+},
+"lines": [
+"Maternal-fetal physiology. Question nine. Clotting changes."
+],
+"dim": 0.2,
+"case": 9
+},
+{
+"img": "tired_preg",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "36",
+"col": "#ff5d8a",
+"txt": "36 weeks · routine bloods",
+"l": 0
+},
+{
+"ic": "Fg",
+"col": "#f59e0b",
+"txt": "Fibrinogen 5.5 g/L · D-dimer ↑",
+"l": 1
+}
+]
+},
+"lines": [
+"A thirty year old woman, thirty-six weeks pregnant, has routine blood tests.",
+"Her fibrinogen is five point five grams per litre. Her D-dimer is raised."
+],
+"dim": 0
+},
+{
+"img": "lab_review",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "No leg swelling · no chest pain",
+"l": 0
+},
+{
+"ic": "i",
+"col": "#6366f1",
+"txt": "Normal pregnancy changes",
+"l": 1
+}
+]
+},
+"lines": [
+"She has no leg swelling, chest pain or breathlessness.",
+"Her doctor explains that these changes are normal in pregnancy."
+],
+"dim": 0
+},
+{
+"img": "lab_review",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "These normal changes put her at higher risk of which condition?",
+"opts": [
+"Venous thromboembolism",
+"Bleeding disorder",
+"Aplastic anaemia",
+"Liver failure"
+]
+},
+"lines": [
+"These normal changes put her at higher risk of which condition?",
+"A. Venous thromboembolism.",
+"B. Bleeding disorder.",
+"C. Aplastic anaemia.",
+"D. Liver failure."
+],
+"dim": 0.6
+},
+{
+"img": "lab_review",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for a <b>risk</b>",
+"sub": "What does more clotting protein do?"
+},
+"lines": [
+"They are asking for a risk. Think what more clotting protein does."
+],
+"dim": 0.35
+},
+{
+"img": "clot_mesh",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“fibrinogen 5.5”",
+"Above the non-pregnant range of 2 to 4",
+0
+],
+[
+"“D-dimer raised”",
+"Normal in pregnancy: unreliable for diagnosis",
+1
+]
+]
+},
+"lines": [
+"Now focus on the clues. fibrinogen five point five. Above the non-pregnant range of two to four.",
+"D-dimer raised. Normal in pregnancy: unreliable for diagnosis."
+],
+"dim": 0.3
+},
+{
+"img": "leg_vein",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“36 weeks”",
+"Large uterus slows leg veins",
+0
+],
+[
+"“no symptoms”",
+"No clot now",
+1
+]
+]
+},
+"lines": [
+"thirty-six weeks. Large uterus slows leg veins.",
+"no symptoms. No clot now."
+],
+"dim": 0.3
+},
+{
+"img": "tired_preg",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "No previous clot",
+"sub": "No personal history"
+},
+"lines": [
+"Past history: No previous clot. No personal history."
+],
+"dim": 0.3
+},
+{
+"img": "clot_mesh",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "How does pregnancy connect to clotting?",
+"big": "More clotting · less clot breakdown",
+"sub": "fibrinogen ↑ · VII, VIII, X ↑ · protein S ↓"
+},
+"lines": [
+"How does pregnancy connect to clotting?",
+"Pregnancy raises fibrinogen and factors seven, eight and ten, lowers protein S, and slows the breakdown of clots. With venous stasis from the uterus, and vessel injury at delivery, all three parts of Virchow’s triad are present."
+],
+"dim": 0
+},
+{
+"img": "leg_vein",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The blood and the leg veins",
+"sub": "Key clue: a high fibrinogen"
+},
+"lines": [
+"Think of which organ is involved. Here, the blood and the leg veins is involved. A high fibrinogen is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "clot_mesh",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "A hypercoagulable state",
+"sub": "Nature’s protection against bleeding at delivery, at the price of thrombosis."
+},
+"lines": [
+"The underlying mechanism is a hypercoagulable state. Nature’s protection against bleeding at delivery, at the price of thrombosis."
+],
+"dim": 0
+},
+{
+"img": "leg_vein",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "VTE RISK ↑",
+"sub": "4–5 × higher · highest postpartum",
+"acc": true
+},
+"lines": [
+"It leads to a raised risk of venous thromboembolism.",
+"The risk is about four to five times higher in pregnancy, and highest in the six weeks after delivery."
+],
+"dim": 0
+},
+{
+"img": "leg_vein",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Venous thromboembolism",
+"Bleeding disorder",
+"Aplastic anaemia",
+"Liver failure"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Venous thromboembolism. Which means, pregnancy is a hypercoagulable state."
+],
+"dim": 0.6
+},
+{
+"img": "clot_mesh",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Bleeding disorder",
+"why": "Clotting goes up, not down",
+"i": 0
+},
+"lines": [
+"Now, the other options. Bleeding disorder is wrong. Clotting factors rise in pregnancy, not fall."
+],
+"dim": 0.5
+},
+{
+"img": "lab_review",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Aplastic anaemia",
+"why": "Unrelated to clotting factors",
+"i": 1
+},
+"lines": [
+"Aplastic anaemia is wrong. It is bone-marrow failure, unrelated to these changes."
+],
+"dim": 0.5
+},
+{
+"img": "lab_review",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Liver failure",
+"why": "Fibrinogen would fall",
+"i": 2
+},
+"lines": [
+"Liver failure is wrong. In liver failure, fibrinogen falls, it does not rise."
+],
+"dim": 0.5
+},
+{
+"img": "leg_vein",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Pregnancy",
+"#ff5d8a"
+],
+[
+"Postpartum 6 weeks",
+"#ef4444"
+]
+],
+"res": "HIGHEST VTE RISK",
+"note": "D-dimer rises normally · image to diagnose"
+},
+"lines": [
+"Rule: pregnancy raises the risk of venous thromboembolism, and it is highest after delivery. D-dimer rises normally, so diagnose a clot by imaging."
+],
+"dim": 0.7
+},
+{
+"img": "leg_vein",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 10 · Insulin resistance"
+},
+"lines": [
+"Next: question ten."
+],
+"dim": 0.5
+}
+]

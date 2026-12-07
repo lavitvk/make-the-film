@@ -1,0 +1,453 @@
+[
+{
+"img": "tired_preg",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 1,
+"topic": "Anaemia of pregnancy"
+},
+"lines": [
+"Maternal-fetal physiology. Question one. Anaemia of pregnancy."
+],
+"dim": 0.2,
+"case": 1
+},
+{
+"img": "tired_preg",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "24",
+"col": "#ff5d8a",
+"txt": "24 weeks · second pregnancy",
+"l": 0
+},
+{
+"ic": "!",
+"col": "#f59e0b",
+"txt": "Mild tiredness · no bleeding",
+"l": 1
+}
+]
+},
+"lines": [
+"A twenty-six year old woman, in her second pregnancy, is twenty-four weeks pregnant.",
+"She feels a little more tired than usual. She has no bleeding and no other symptoms."
+],
+"dim": 0
+},
+{
+"img": "lab_review",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "Hb",
+"col": "#ef4444",
+"txt": "Hb 10.8 g/dL (12.6 at booking)",
+"l": 0
+},
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "MCV 88 · ferritin 60",
+"l": 1
+}
+]
+},
+"lines": [
+"Her haemoglobin is ten point eight grams per decilitre. It was twelve point six at booking.",
+"Her M C V is eighty-eight, and her ferritin is sixty."
+],
+"dim": 0
+},
+{
+"img": "lab_review",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most likely explanation for the fall in haemoglobin?",
+"opts": [
+"Physiological haemodilution",
+"Iron deficiency anaemia",
+"Thalassaemia trait",
+"Folate deficiency"
+]
+},
+"lines": [
+"What is the most likely explanation for the fall in haemoglobin?",
+"A. Physiological haemodilution.",
+"B. Iron deficiency anaemia.",
+"C. Thalassaemia trait.",
+"D. Folate deficiency."
+],
+"dim": 0.6
+},
+{
+"img": "lab_review",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for an <b>explanation</b>",
+"sub": "Disease, or normal pregnancy?"
+},
+"lines": [
+"They are asking for an explanation. Ask yourself: is this a disease, or normal pregnancy?"
+],
+"dim": 0.35
+},
+{
+"img": "tired_preg",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“24 weeks”",
+"Second trimester: dilution is at its peak",
+0
+],
+[
+"“Hb 10.8”",
+"Above the second-trimester cut-off of 10.5",
+1
+]
+]
+},
+"lines": [
+"Now focus on the clues. twenty-four weeks. Second trimester: dilution is at its peak.",
+"haemoglobin ten point eight. Above the second-trimester cut-off of ten point five."
+],
+"dim": 0.3
+},
+{
+"img": "lab_review",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“MCV 88”",
+"Normal-sized red cells: not iron deficiency or thalassaemia",
+0
+],
+[
+"“ferritin 60”",
+"Iron stores are full",
+1
+]
+]
+},
+"lines": [
+"M C V eighty-eight. Normal-sized red cells: not iron deficiency or thalassaemia.",
+"ferritin sixty. Iron stores are full."
+],
+"dim": 0.3
+},
+{
+"img": "tired_preg",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Hb 12.6 at booking",
+"sub": "Normal before the plasma volume rose"
+},
+"lines": [
+"Past history: haemoglobin twelve point six at booking. Normal before the plasma volume rose."
+],
+"dim": 0.3
+},
+{
+"img": "blood_dilution",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "How does pregnancy connect to a lower haemoglobin?",
+"big": "More plasma than <span style=\"color:#ff8fab\">red cells</span>",
+"sub": "plasma ↑ 45% · red cells ↑ 20–30%"
+},
+"lines": [
+"How does pregnancy connect to a lower haemoglobin?",
+"Plasma volume rises by about forty-five percent, but the red cell mass rises by only about twenty to thirty percent. The same red cells are spread through more fluid, so the concentration falls."
+],
+"dim": 0
+},
+{
+"img": "blood_dilution",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The blood",
+"sub": "Key clue: a normal M C V and full iron stores"
+},
+"lines": [
+"Think of which organ is involved. Here, the blood is involved. A normal M C V and full iron stores is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "blood_dilution",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Haemodilution",
+"sub": "Plasma expands faster than red cells. This lowers blood viscosity and helps flow to the placenta."
+},
+"lines": [
+"The underlying mechanism is haemodilution. Plasma expands faster than red cells. This lowers blood viscosity and helps flow to the placenta."
+],
+"dim": 0
+},
+{
+"img": "blood_dilution",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "PHYSIOLOGICAL ANAEMIA",
+"sub": "normal indices · normal ferritin · no treatment",
+"acc": true
+},
+"lines": [
+"It leads to physiological anaemia of pregnancy.",
+"It is a normal change, not a disease. Iron, folate and red cell indices stay normal, and no treatment is needed."
+],
+"dim": 0
+},
+{
+"img": "blood_dilution",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Physiological haemodilution",
+"Iron deficiency anaemia",
+"Thalassaemia trait",
+"Folate deficiency"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Physiological haemodilution. Which means, plasma volume rises more than the red cell mass."
+],
+"dim": 0.6
+},
+{
+"img": "iron_stores",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Iron deficiency anaemia",
+"why": "MCV and ferritin are normal",
+"i": 0
+},
+"lines": [
+"Now, the other options. Iron deficiency anaemia is wrong. The M C V would be low, and the ferritin low. Here both are normal."
+],
+"dim": 0.5
+},
+{
+"img": "lab_review",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Thalassaemia trait",
+"why": "MCV would be very low",
+"i": 1
+},
+"lines": [
+"Thalassaemia trait is wrong. It gives small red cells, with a very low M C V, from before pregnancy."
+],
+"dim": 0.5
+},
+{
+"img": "lab_review",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Folate deficiency",
+"why": "MCV would be high",
+"i": 2
+},
+"lines": [
+"Folate deficiency is wrong. It gives large red cells, with a high M C V."
+],
+"dim": 0.5
+},
+{
+"img": "blood_dilution",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Hb < 11 · first trimester",
+"#ef4444"
+],
+[
+"Hb < 10.5 · second trimester",
+"#f59e0b"
+],
+[
+"Hb < 11 · third trimester",
+"#8b5cf6"
+]
+],
+"res": "ANAEMIA CUT-OFFS",
+"note": "above these = physiological dilution"
+},
+"lines": [
+"Rule: in pregnancy, anaemia means haemoglobin below eleven in the first trimester, below ten point five in the second, and below eleven in the third. Above these, a lower haemoglobin is normal dilution."
+],
+"dim": 0.7
+},
+{
+"img": "blood_dilution",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 2 · Dizzy when lying flat"
+},
+"lines": [
+"Next: question two."
+],
+"dim": 0.5
+}
+]

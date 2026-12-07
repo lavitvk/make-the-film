@@ -1,0 +1,459 @@
+[
+{
+"img": "stethoscope",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 5,
+"topic": "A soft heart murmur"
+},
+"lines": [
+"Maternal-fetal physiology. Question five. A soft heart murmur."
+],
+"dim": 0.2,
+"case": 5
+},
+{
+"img": "stethoscope",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "34",
+"col": "#ff5d8a",
+"txt": "34 weeks · routine visit",
+"l": 0
+},
+{
+"ic": "♥",
+"col": "#f59e0b",
+"txt": "Soft ejection systolic murmur · 2/6",
+"l": 1
+}
+]
+},
+"lines": [
+"A twenty-nine year old woman, thirty-four weeks pregnant, attends a routine antenatal visit.",
+"The doctor hears a soft ejection systolic murmur, grade two out of six, at the left sternal edge."
+],
+"dim": 0
+},
+{
+"img": "tired_preg",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "No symptoms · no diastolic murmur",
+"l": 0
+},
+{
+"ic": "♥",
+"col": "#6366f1",
+"txt": "Pulse 90 · BP 110/70",
+"l": 1
+}
+]
+},
+"lines": [
+"She has no breathlessness, chest pain or palpitations. There is no diastolic murmur.",
+"Her pulse is ninety, and her blood pressure is one hundred and ten over seventy."
+],
+"dim": 0
+},
+{
+"img": "stethoscope",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most likely cause of the murmur?",
+"opts": [
+"Physiological flow murmur",
+"Aortic stenosis",
+"Mitral regurgitation",
+"Ventricular septal defect"
+]
+},
+"lines": [
+"What is the most likely cause of the murmur?",
+"A. Physiological flow murmur.",
+"B. Aortic stenosis.",
+"C. Mitral regurgitation.",
+"D. Ventricular septal defect."
+],
+"dim": 0.6
+},
+{
+"img": "stethoscope",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for a <b>cause</b>",
+"sub": "Look at the type, the grade, and her symptoms"
+},
+"lines": [
+"They are asking for a cause. Look at the type, the grade, and her symptoms."
+],
+"dim": 0.35
+},
+{
+"img": "stethoscope",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“soft ejection systolic”",
+"Typical of increased flow",
+0
+],
+[
+"“grade 2 of 6”",
+"Quiet",
+1
+],
+[
+"“no symptoms”",
+"The heart is coping",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. soft ejection systolic. Typical of increased flow.",
+"grade two of six. Quiet.",
+"no symptoms. The heart is coping."
+],
+"dim": 0.3
+},
+{
+"img": "stethoscope",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“no diastolic murmur”",
+"Diastolic murmurs are always abnormal",
+0
+],
+[
+"“pulse 90”",
+"Heart rate rises 10 to 20 beats in pregnancy",
+1
+]
+]
+},
+"lines": [
+"no diastolic murmur. Diastolic murmurs are always abnormal.",
+"pulse ninety. Heart rate rises ten to twenty beats in pregnancy."
+],
+"dim": 0.3
+},
+{
+"img": "tired_preg",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "No heart disease",
+"sub": "No known lesion"
+},
+"lines": [
+"Past history: No heart disease. No known lesion."
+],
+"dim": 0.3
+},
+{
+"img": "heart_output",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "How does pregnancy connect to a new murmur?",
+"big": "More blood through <span style=\"color:#ff8fab\">normal valves</span>",
+"sub": "cardiac output ↑ 30–50%"
+},
+"lines": [
+"How does pregnancy connect to a new murmur?",
+"Cardiac output rises by thirty to fifty percent, from a larger stroke volume and a faster heart rate. More blood rushing through normal valves makes a soft flow murmur."
+],
+"dim": 0
+},
+{
+"img": "heart_output",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The heart",
+"sub": "Key clue: a soft systolic murmur with no symptoms"
+},
+"lines": [
+"Think of which organ is involved. Here, the heart is involved. A soft systolic murmur with no symptoms is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "heart_output",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Increased cardiac output",
+"sub": "Blood volume and stroke volume rise, so flow across the pulmonary and aortic valves is faster."
+},
+"lines": [
+"The underlying mechanism is increased cardiac output. Blood volume and stroke volume rise, so flow across the pulmonary and aortic valves is faster."
+],
+"dim": 0
+},
+{
+"img": "heart_output",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "FLOW MURMUR",
+"sub": "soft · systolic · no symptoms · no tests needed",
+"acc": true
+},
+"lines": [
+"It leads to a physiological flow murmur.",
+"It is heard in most pregnant women. It needs no tests, and it goes after delivery."
+],
+"dim": 0
+},
+{
+"img": "heart_output",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Physiological flow murmur",
+"Aortic stenosis",
+"Mitral regurgitation",
+"Ventricular septal defect"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Physiological flow murmur. Which means, normal valves carrying a larger volume of blood."
+],
+"dim": 0.6
+},
+{
+"img": "stethoscope",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Aortic stenosis",
+"why": "Would be harsher, with symptoms",
+"i": 0
+},
+"lines": [
+"Now, the other options. Aortic stenosis is wrong. It gives a harsher murmur radiating to the carotids, often with breathlessness or chest pain."
+],
+"dim": 0.5
+},
+{
+"img": "stethoscope",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Mitral regurgitation",
+"why": "Pansystolic at the apex",
+"i": 1
+},
+"lines": [
+"Mitral regurgitation is wrong. It is pansystolic, heard at the apex, not an ejection murmur at the left sternal edge."
+],
+"dim": 0.5
+},
+{
+"img": "stethoscope",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Ventricular septal defect",
+"why": "Loud, harsh, pansystolic",
+"i": 2
+},
+"lines": [
+"Ventricular septal defect is wrong. It is usually loud, harsh and pansystolic, and known from childhood."
+],
+"dim": 0.5
+},
+{
+"img": "heart_output",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Diastolic murmur",
+"#ef4444"
+],
+[
+"Grade 3/6 or louder",
+"#f59e0b"
+],
+[
+"Symptoms",
+"#8b5cf6"
+]
+],
+"res": "ECHOCARDIOGRAM",
+"note": "any of these is never physiological"
+},
+"lines": [
+"Rule: a soft systolic murmur with no symptoms is normal in pregnancy. A diastolic murmur, a loud murmur, or symptoms are never normal. Get an echocardiogram."
+],
+"dim": 0.7
+},
+{
+"img": "heart_output",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 6 · Glucose in the urine"
+},
+"lines": [
+"Next: question six."
+],
+"dim": 0.5
+}
+]

@@ -1,0 +1,453 @@
+[
+{
+"img": "glucose_drink",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 10,
+"topic": "Insulin resistance"
+},
+"lines": [
+"Maternal-fetal physiology. Question ten. Insulin resistance."
+],
+"dim": 0.2,
+"case": 10
+},
+{
+"img": "glucose_drink",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "26",
+"col": "#ff5d8a",
+"txt": "26 weeks · 75 g OGTT",
+"l": 0
+},
+{
+"ic": "!",
+"col": "#f59e0b",
+"txt": "BMI 32 · mother has diabetes",
+"l": 1
+}
+]
+},
+"lines": [
+"A twenty-nine year old woman, twenty-six weeks pregnant, has a seventy-five gram glucose tolerance test.",
+"Her body mass index is thirty-two, and her mother has diabetes."
+],
+"dim": 0
+},
+{
+"img": "lab_review",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "G",
+"col": "#ef4444",
+"txt": "Fasting 4.8 · 1 h 10.4 · 2 h 8.9",
+"l": 0
+},
+{
+"ic": "✓",
+"col": "#6366f1",
+"txt": "Gestational diabetes",
+"l": 1
+}
+]
+},
+"lines": [
+"Fasting glucose is four point eight. At one hour it is ten point four, and at two hours eight point nine millimoles per litre.",
+"She is diagnosed with gestational diabetes."
+],
+"dim": 0
+},
+{
+"img": "glucose_drink",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Which hormone is mainly responsible for the insulin resistance?",
+"opts": [
+"Human placental lactogen",
+"Human chorionic gonadotrophin",
+"Oxytocin",
+"Relaxin"
+]
+},
+"lines": [
+"Which hormone is mainly responsible for the insulin resistance?",
+"A. Human placental lactogen.",
+"B. Human chorionic gonadotrophin.",
+"C. Oxytocin.",
+"D. Relaxin."
+],
+"dim": 0.6
+},
+{
+"img": "glucose_drink",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for a <b>hormone</b>",
+"sub": "Which rises as the placenta grows?"
+},
+"lines": [
+"They are asking for a hormone. Think of which hormone rises as the placenta grows."
+],
+"dim": 0.35
+},
+{
+"img": "placenta_hormone",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“26 weeks”",
+"Insulin resistance rises with placental growth",
+0
+],
+[
+"“1 h 10.4 · 2 h 8.9”",
+"Above the cut-offs of 10.0 and 8.5",
+1
+]
+]
+},
+"lines": [
+"Now focus on the clues. twenty-six weeks. Insulin resistance rises with placental growth.",
+"one hour ten point four , two hour eight point nine. Above the cut-offs of ten point zero and eight point five."
+],
+"dim": 0.3
+},
+{
+"img": "lab_review",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“fasting 4.8”",
+"Below 5.1: the after-meal values carry it",
+0
+],
+[
+"“BMI 32 · mother diabetic”",
+"Risk factors",
+1
+]
+]
+},
+"lines": [
+"fasting four point eight. Below five point one: the after-meal values carry it.",
+"B M I thirty-two , mother diabetic. Risk factors."
+],
+"dim": 0.3
+},
+{
+"img": "glucose_drink",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Obesity · family history",
+"sub": "Less reserve to raise insulin"
+},
+"lines": [
+"Past history: Obesity , family history. Less reserve to raise insulin."
+],
+"dim": 0.3
+},
+{
+"img": "insulin_lock",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "How does the placenta connect to high blood glucose?",
+"big": "Placental hormones block <span style=\"color:#ff8fab\">insulin’s key</span>",
+"sub": "more glucose kept for the fetus"
+},
+"lines": [
+"How does the placenta connect to high blood glucose?",
+"Human placental lactogen, with progesterone, cortisol and placental growth hormone, makes maternal cells resist insulin. This keeps more glucose in the blood for the baby. If the pancreas cannot raise insulin enough, glucose rises."
+],
+"dim": 0
+},
+{
+"img": "placenta_hormone",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The placenta and the pancreas",
+"sub": "Key clue: glucose high after a load"
+},
+"lines": [
+"Think of which organ is involved. Here, the placenta and the pancreas is involved. Glucose high after a load is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "insulin_lock",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Placental hormone-induced insulin resistance",
+"sub": "It rises through the second and third trimesters, and vanishes once the placenta is delivered."
+},
+"lines": [
+"The underlying mechanism is placental hormone-induced insulin resistance. It rises through the second and third trimesters, and vanishes once the placenta is delivered."
+],
+"dim": 0
+},
+{
+"img": "placenta_hormone",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "INSULIN RESISTANCE",
+"sub": "hPL ↑ with placental growth · screen at 24–28 weeks",
+"acc": true
+},
+"lines": [
+"It leads to gestational diabetes in women who cannot compensate.",
+"That is why screening is done at twenty-four to twenty-eight weeks."
+],
+"dim": 0
+},
+{
+"img": "placenta_hormone",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Human placental lactogen",
+"Human chorionic gonadotrophin",
+"Oxytocin",
+"Relaxin"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Human placental lactogen. Which means, the main placental hormone that opposes insulin."
+],
+"dim": 0.6
+},
+{
+"img": "placenta_hormone",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Human chorionic gonadotrophin",
+"why": "Peaks in the first trimester",
+"i": 0
+},
+"lines": [
+"Now, the other options. Human chorionic gonadotrophin is wrong. It peaks at ten weeks and supports the corpus luteum. It is not the main cause of insulin resistance."
+],
+"dim": 0.5
+},
+{
+"img": "placenta_hormone",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Oxytocin",
+"why": "Contracts the uterus",
+"i": 1
+},
+"lines": [
+"Oxytocin is wrong. It contracts the uterus and lets milk flow."
+],
+"dim": 0.5
+},
+{
+"img": "placenta_hormone",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Relaxin",
+"why": "Softens ligaments",
+"i": 2
+},
+"lines": [
+"Relaxin is wrong. It softens ligaments and the cervix."
+],
+"dim": 0.5
+},
+{
+"img": "body_changes",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Fasting ≥ 5.1",
+"#ef4444"
+],
+[
+"1 h ≥ 10.0",
+"#f59e0b"
+],
+[
+"2 h ≥ 8.5",
+"#8b5cf6"
+]
+],
+"res": "GESTATIONAL DIABETES",
+"note": "any one value · 75 g OGTT at 24–28 weeks"
+},
+"lines": [
+"Rule: with a seventy-five gram test at twenty-four to twenty-eight weeks, gestational diabetes is any one of: fasting at least five point one, one hour at least ten, or two hours at least eight point five."
+],
+"dim": 0.7
+},
+{
+"img": "body_changes",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Topic complete",
+"acc": "Blood · Breath · Kidney · Clot · Glucose"
+},
+"lines": [
+"That completes maternal-fetal physiology. Remember: more blood, deeper breaths, more filtering, more clotting, and more insulin resistance."
+],
+"dim": 0.5
+}
+]

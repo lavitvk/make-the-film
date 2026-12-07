@@ -1,0 +1,449 @@
+[
+{
+"img": "urine_dip",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 6,
+"topic": "Glucose in the urine"
+},
+"lines": [
+"Maternal-fetal physiology. Question six. Glucose in the urine."
+],
+"dim": 0.2,
+"case": 6
+},
+{
+"img": "urine_dip",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "+1",
+"col": "#f59e0b",
+"txt": "Urine glucose +1",
+"l": 0
+},
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "No symptoms",
+"l": 1
+}
+]
+},
+"lines": [
+"A twenty-five year old woman, twenty-four weeks pregnant, has glucose plus one on a routine urine dipstick.",
+"She has no thirst, no frequent urination, and no burning."
+],
+"dim": 0
+},
+{
+"img": "lab_review",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "Fasting glucose 4.5 mmol/L",
+"l": 0
+},
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "BMI 23 · no family history",
+"l": 1
+}
+]
+},
+"lines": [
+"Her fasting blood glucose is four point five millimoles per litre.",
+"Her body mass index is twenty-three, and there is no family history of diabetes."
+],
+"dim": 0
+},
+{
+"img": "urine_dip",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most likely explanation for the urine result?",
+"opts": [
+"Physiological glycosuria",
+"Gestational diabetes",
+"Type 2 diabetes",
+"Urinary tract infection"
+]
+},
+"lines": [
+"What is the most likely explanation for the urine result?",
+"A. Physiological glycosuria.",
+"B. Gestational diabetes.",
+"C. Type two diabetes.",
+"D. Urinary tract infection."
+],
+"dim": 0.6
+},
+{
+"img": "urine_dip",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for an <b>explanation</b>",
+"sub": "Compare the urine with the blood"
+},
+"lines": [
+"They are asking for an explanation. Compare the urine with the blood."
+],
+"dim": 0.35
+},
+{
+"img": "urine_dip",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“glucose +1 in urine”",
+"Glucose spills into the urine",
+0
+],
+[
+"“fasting glucose 4.5”",
+"Blood glucose is normal",
+1
+]
+]
+},
+"lines": [
+"Now focus on the clues. glucose plus one in urine. Glucose spills into the urine.",
+"fasting glucose four point five. Blood glucose is normal."
+],
+"dim": 0.3
+},
+{
+"img": "urine_dip",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“no symptoms”",
+"No thirst, no frequency, no burning",
+0
+],
+[
+"“BMI 23 · no family history”",
+"Low risk for diabetes",
+1
+]
+]
+},
+"lines": [
+"no symptoms. No thirst, no frequency, no burning.",
+"B M I twenty-three , no family history. Low risk for diabetes."
+],
+"dim": 0.3
+},
+{
+"img": "lab_review",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Low risk",
+"sub": "No risk factors for diabetes"
+},
+"lines": [
+"Past history: Low risk. No risk factors for diabetes."
+],
+"dim": 0.3
+},
+{
+"img": "kidney_filter",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "How does pregnancy connect to glucose in the urine?",
+"big": "Filtration ↑ 50% → <span style=\"color:#ff8fab\">glucose spills</span>",
+"sub": "GFR ↑ ~50% · tubules overwhelmed"
+},
+"lines": [
+"How does pregnancy connect to glucose in the urine?",
+"Renal blood flow and the glomerular filtration rate rise by about fifty percent. Much more glucose is filtered than the tubules can take back, so some spills into the urine, even with normal blood glucose."
+],
+"dim": 0
+},
+{
+"img": "kidney_filter",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The kidneys",
+"sub": "Key clue: glucose in the urine with normal blood glucose"
+},
+"lines": [
+"Think of which organ is involved. Here, the kidneys is involved. Glucose in the urine with normal blood glucose is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "kidney_filter",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Increased glomerular filtration",
+"sub": "The filtered glucose load exceeds what the proximal tubule can reabsorb."
+},
+"lines": [
+"The underlying mechanism is increased glomerular filtration. The filtered glucose load exceeds what the proximal tubule can reabsorb."
+],
+"dim": 0
+},
+{
+"img": "kidney_filter",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "PHYSIOLOGICAL GLYCOSURIA",
+"sub": "normal blood glucose · common · harmless",
+"acc": true
+},
+"lines": [
+"It leads to physiological glycosuria of pregnancy.",
+"It is common and harmless. Urine glucose is not a test for diabetes in pregnancy."
+],
+"dim": 0
+},
+{
+"img": "kidney_filter",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Physiological glycosuria",
+"Gestational diabetes",
+"Type 2 diabetes",
+"Urinary tract infection"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Physiological glycosuria. Which means, the kidneys filter more glucose than they can reabsorb."
+],
+"dim": 0.6
+},
+{
+"img": "glucose_drink",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Gestational diabetes",
+"why": "Fasting glucose is normal",
+"i": 0
+},
+"lines": [
+"Now, the other options. Gestational diabetes is wrong. Her fasting glucose is normal. It is diagnosed by a glucose tolerance test, not by the urine."
+],
+"dim": 0.5
+},
+{
+"img": "lab_review",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Type 2 diabetes",
+"why": "No risk factors, normal glucose",
+"i": 1
+},
+"lines": [
+"Type two diabetes is wrong. Her blood glucose is normal, and she has no risk factors."
+],
+"dim": 0.5
+},
+{
+"img": "urine_dip",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Urinary tract infection",
+"why": "Infection does not cause glycosuria",
+"i": 2
+},
+"lines": [
+"Urinary tract infection is wrong. Infection does not cause glucose in the urine, and she has no symptoms."
+],
+"dim": 0.5
+},
+{
+"img": "glucose_drink",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Glycosuria",
+"#f59e0b"
+],
+[
+"Normal blood glucose",
+"#10b981"
+]
+],
+"res": "NORMAL IN PREGNANCY",
+"note": "screen for GDM with a 75 g OGTT at 24–28 weeks"
+},
+"lines": [
+"Rule: glucose in the urine with normal blood glucose is normal in pregnancy. Screen for gestational diabetes with a seventy-five gram glucose tolerance test at twenty-four to twenty-eight weeks."
+],
+"dim": 0.7
+},
+{
+"img": "glucose_drink",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 7 · A normal-looking creatinine"
+},
+"lines": [
+"Next: question seven."
+],
+"dim": 0.5
+}
+]

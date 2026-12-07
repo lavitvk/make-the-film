@@ -1,0 +1,455 @@
+[
+{
+"img": "breathless_preg",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 4,
+"topic": "Breathless with a normal chest"
+},
+"lines": [
+"Maternal-fetal physiology. Question four. Breathless with a normal chest."
+],
+"dim": 0.2,
+"case": 4
+},
+{
+"img": "breathless_preg",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "30",
+"col": "#ff5d8a",
+"txt": "30 weeks · breathless at rest",
+"l": 0
+},
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "SpO₂ 99% · chest clear",
+"l": 1
+},
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "Legs normal · pulse 86",
+"l": 2
+}
+]
+},
+"lines": [
+"A thirty-one year old woman, thirty weeks pregnant, feels short of breath at rest.",
+"She talks in full sentences. Her oxygen saturation is ninety-nine percent, and her chest is clear.",
+"Her legs are not swollen, and her pulse is eighty-six."
+],
+"dim": 0
+},
+{
+"img": "abg",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "ABG",
+"col": "#6366f1",
+"txt": "pH 7.44 · PaCO₂ 30 · HCO₃ 20",
+"l": 0
+}
+]
+},
+"lines": [
+"An arterial blood gas shows pH seven point four four, P a C O two thirty millimetres of mercury, and bicarbonate twenty."
+],
+"dim": 0
+},
+{
+"img": "abg",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the best interpretation of her blood gas?",
+"opts": [
+"Normal compensated respiratory alkalosis",
+"Pulmonary embolism",
+"Metabolic acidosis",
+"Acute asthma"
+]
+},
+"lines": [
+"What is the best interpretation of her blood gas?",
+"A. Normal compensated respiratory alkalosis.",
+"B. Pulmonary embolism.",
+"C. Metabolic acidosis.",
+"D. Acute asthma."
+],
+"dim": 0.6
+},
+{
+"img": "abg",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for an <b>interpretation</b>",
+"sub": "Compare with normal pregnancy"
+},
+"lines": [
+"They are asking for an interpretation. Compare these numbers with normal pregnancy, not with a non-pregnant adult."
+],
+"dim": 0.35
+},
+{
+"img": "breathless_preg",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“SpO₂ 99% · chest clear”",
+"No lung disease",
+0
+],
+[
+"“legs normal · pulse 86”",
+"Against pulmonary embolism",
+1
+],
+[
+"“PaCO₂ 30”",
+"Low carbon dioxide: she breathes more deeply",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. oxygen saturation ninety-nine percent , chest clear. No lung disease.",
+"legs normal , pulse eighty-six. Against pulmonary embolism.",
+"P a C O two thirty. Low carbon dioxide: she breathes more deeply."
+],
+"dim": 0.3
+},
+{
+"img": "kidney_filter",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“HCO₃ 20”",
+"Kidneys lose bicarbonate to compensate",
+0
+],
+[
+"“pH 7.44”",
+"Only slightly alkaline",
+1
+]
+]
+},
+"lines": [
+"bicarbonate twenty. Kidneys lose bicarbonate to compensate.",
+"pH seven point fourfour. Only slightly alkaline."
+],
+"dim": 0.3
+},
+{
+"img": "breathless_preg",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Nothing relevant",
+"sub": "Breathless with normal findings"
+},
+"lines": [
+"Past history: Nothing relevant. Breathless with normal findings."
+],
+"dim": 0.3
+},
+{
+"img": "lungs_preg",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "How does pregnancy connect to a low carbon dioxide?",
+"big": "Progesterone → <span style=\"color:#ff8fab\">deeper breaths</span>",
+"sub": "tidal volume ↑ ~40% · PaCO₂ ≈ 30"
+},
+"lines": [
+"How does pregnancy connect to a low carbon dioxide?",
+"Progesterone stimulates the breathing centre in the brainstem. Tidal volume rises by about forty percent, so minute ventilation rises and carbon dioxide is blown off. This creates a gradient that helps carbon dioxide pass from the fetus to the mother."
+],
+"dim": 0
+},
+{
+"img": "lungs_preg",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The lungs and the breathing centre",
+"sub": "Key clue: a low P a C O two with a normal examination"
+},
+"lines": [
+"Think of which organ is involved. Here, the lungs and the breathing centre is involved. A low P a C O two with a normal examination is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "lungs_preg",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Progesterone-driven hyperventilation",
+"sub": "Deeper breaths lower carbon dioxide, and the kidneys excrete bicarbonate to keep the pH near normal."
+},
+"lines": [
+"The underlying mechanism is progesterone-driven hyperventilation. Deeper breaths lower carbon dioxide, and the kidneys excrete bicarbonate to keep the pH near normal."
+],
+"dim": 0
+},
+{
+"img": "lungs_preg",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "COMPENSATED RESP. ALKALOSIS",
+"sub": "PaCO₂ ≈ 30 · HCO₃ ≈ 20 · pH ≈ 7.44",
+"acc": true
+},
+"lines": [
+"It leads to the normal compensated respiratory alkalosis of pregnancy.",
+"Physiological breathlessness affects most pregnant women. It does not limit daily life and the examination is normal."
+],
+"dim": 0
+},
+{
+"img": "lungs_preg",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Normal compensated respiratory alkalosis",
+"Pulmonary embolism",
+"Metabolic acidosis",
+"Acute asthma"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Normal compensated respiratory alkalosis. Which means, progesterone makes her breathe more deeply, and the kidneys compensate."
+],
+"dim": 0.6
+},
+{
+"img": "breathless_preg",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Pulmonary embolism",
+"why": "Normal SpO₂, pulse and legs",
+"i": 0
+},
+"lines": [
+"Now, the other options. Pulmonary embolism is wrong. Her saturation, pulse and legs are normal. Still, keep a low threshold to investigate in pregnancy."
+],
+"dim": 0.5
+},
+{
+"img": "abg",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Metabolic acidosis",
+"why": "pH is not low",
+"i": 1
+},
+"lines": [
+"Metabolic acidosis is wrong. The pH is seven point four four, not low. The low bicarbonate is compensation."
+],
+"dim": 0.5
+},
+{
+"img": "breathless_preg",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Acute asthma",
+"why": "Chest is clear",
+"i": 2
+},
+"lines": [
+"Acute asthma is wrong. Her chest is clear, with no wheeze."
+],
+"dim": 0.5
+},
+{
+"img": "lungs_preg",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"PaCO₂ ≈ 30 is normal",
+"#10b981"
+],
+[
+"PaCO₂ 40 in pregnancy",
+"#ef4444"
+]
+],
+"res": "CO₂ RETENTION",
+"note": "a “normal” 40 means she is tiring · treat as severe"
+},
+"lines": [
+"Rule: in pregnancy, P a C O two of about thirty is normal. A value of forty, normal outside pregnancy, means carbon dioxide retention. In asthma, that is a severe attack."
+],
+"dim": 0.7
+},
+{
+"img": "lungs_preg",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 5 · A soft heart murmur"
+},
+"lines": [
+"Next: question five."
+],
+"dim": 0.5
+}
+]

@@ -1,0 +1,453 @@
+[
+{
+"img": "lab_review",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 7,
+"topic": "A normal-looking creatinine"
+},
+"lines": [
+"Maternal-fetal physiology. Question seven. A normal-looking creatinine."
+],
+"dim": 0.2,
+"case": 7
+},
+{
+"img": "lab_review",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "26",
+"col": "#ff5d8a",
+"txt": "26 weeks · routine bloods",
+"l": 0
+},
+{
+"ic": "Cr",
+"col": "#f59e0b",
+"txt": "Creatinine 90 µmol/L (lab 60–110)",
+"l": 1
+}
+]
+},
+"lines": [
+"A thirty-three year old woman, twenty-six weeks pregnant, has routine blood tests.",
+"Her creatinine is ninety micromoles per litre. The laboratory range for adults is sixty to one hundred and ten."
+],
+"dim": 0
+},
+{
+"img": "bp_cuff",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "BP 120/75 · urine normal",
+"l": 0
+},
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "Feels well",
+"l": 1
+}
+]
+},
+"lines": [
+"Her blood pressure is one hundred and twenty over seventy-five. The urine dipstick is normal.",
+"She feels well."
+],
+"dim": 0
+},
+{
+"img": "lab_review",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the best interpretation of her creatinine?",
+"opts": [
+"Raised for pregnancy",
+"Normal result",
+"Expected rise of late pregnancy",
+"Laboratory error"
+]
+},
+"lines": [
+"What is the best interpretation of her creatinine?",
+"A. Raised for pregnancy.",
+"B. Normal result.",
+"C. Expected rise of late pregnancy.",
+"D. Laboratory error."
+],
+"dim": 0.6
+},
+{
+"img": "lab_review",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for an <b>interpretation</b>",
+"sub": "Which normal range applies in pregnancy?"
+},
+"lines": [
+"They are asking for an interpretation. Which normal range applies to a pregnant woman?"
+],
+"dim": 0.35
+},
+{
+"img": "kidney_filter",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“26 weeks”",
+"Filtration is at its highest",
+0
+],
+[
+"“creatinine 90”",
+"Inside the non-pregnant range",
+1
+]
+]
+},
+"lines": [
+"Now focus on the clues. twenty-six weeks. Filtration is at its highest.",
+"creatinine ninety. Inside the non-pregnant range."
+],
+"dim": 0.3
+},
+{
+"img": "lab_review",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“lab range 60–110”",
+"A non-pregnant range",
+0
+],
+[
+"“BP normal · urine normal”",
+"No pre-eclampsia yet",
+1
+]
+]
+},
+"lines": [
+"lab range sixty to one hundred and ten. A non-pregnant range.",
+"blood pressure normal , urine normal. No pre-eclampsia yet."
+],
+"dim": 0.3
+},
+{
+"img": "lab_review",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "No kidney disease known",
+"sub": "First check this pregnancy"
+},
+"lines": [
+"Past history: No kidney disease known. First check this pregnancy."
+],
+"dim": 0.3
+},
+{
+"img": "kidney_filter",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "How does pregnancy connect to a lower creatinine?",
+"big": "Filtration ↑ 50% → <span style=\"color:#6ee7b7\">creatinine falls</span>",
+"sub": "normal ≈ 45–65 µmol/L"
+},
+"lines": [
+"How does pregnancy connect to a lower creatinine?",
+"The glomerular filtration rate rises by about fifty percent, so creatinine is cleared faster. In normal pregnancy, creatinine falls to about forty-five to sixty-five micromoles per litre."
+],
+"dim": 0
+},
+{
+"img": "kidney_filter",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The kidneys",
+"sub": "Key clue: a creatinine in the non-pregnant range"
+},
+"lines": [
+"Think of which organ is involved. Here, the kidneys is involved. A creatinine in the non-pregnant range is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "kidney_filter",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Loss of the expected fall",
+"sub": "A rise in G F R should lower creatinine. A non-pregnant value means filtration is reduced."
+},
+"lines": [
+"The underlying mechanism is loss of the expected fall. A rise in G F R should lower creatinine. A non-pregnant value means filtration is reduced."
+],
+"dim": 0
+},
+{
+"img": "kidney_filter",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "RAISED FOR PREGNANCY",
+"sub": "> 77 µmol/L is abnormal · investigate",
+"acc": true
+},
+"lines": [
+"It leads to possible kidney impairment.",
+"Above about seventy-seven micromoles per litre is abnormal in pregnancy. Look for kidney disease or early pre-eclampsia."
+],
+"dim": 0
+},
+{
+"img": "kidney_filter",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Raised for pregnancy",
+"Normal result",
+"Expected rise of late pregnancy",
+"Laboratory error"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Raised for pregnancy. Which means, a creatinine that is normal outside pregnancy is too high in pregnancy."
+],
+"dim": 0.6
+},
+{
+"img": "lab_review",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Normal result",
+"why": "Uses the non-pregnant range",
+"i": 0
+},
+"lines": [
+"Now, the other options. Normal result is wrong. The laboratory range is for non-pregnant adults. Creatinine should be lower in pregnancy."
+],
+"dim": 0.5
+},
+{
+"img": "kidney_filter",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Expected rise of late pregnancy",
+"why": "Creatinine stays low until term",
+"i": 1
+},
+"lines": [
+"Expected rise of late pregnancy is wrong. Creatinine stays low throughout pregnancy."
+],
+"dim": 0.5
+},
+{
+"img": "lab_review",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Laboratory error",
+"why": "Repeat, but do not dismiss",
+"i": 2
+},
+"lines": [
+"Laboratory error is wrong. Repeat the test, but do not dismiss it. Investigate the kidneys."
+],
+"dim": 0.5
+},
+{
+"img": "kidney_filter",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"GFR ↑ 50%",
+"#6366f1"
+],
+[
+"Creatinine ↓",
+"#10b981"
+],
+[
+"Urea ↓",
+"#10b981"
+]
+],
+"res": "PREGNANCY RANGES",
+"note": "creatinine > 77 µmol/L = abnormal"
+},
+"lines": [
+"Rule: in pregnancy, the G F R rises by half, so creatinine and urea fall. A creatinine above about seventy-seven micromoles per litre is abnormal and needs investigation."
+],
+"dim": 0.7
+},
+{
+"img": "kidney_filter",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 8 · Thyroid tests at booking"
+},
+"lines": [
+"Next: question eight."
+],
+"dim": 0.5
+}
+]

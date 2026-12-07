@@ -1,0 +1,466 @@
+[
+{
+"img": "supine_flat",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 2,
+"topic": "Dizzy when lying flat"
+},
+"lines": [
+"Maternal-fetal physiology. Question two. Dizzy when lying flat."
+],
+"dim": 0.2,
+"case": 2
+},
+{
+"img": "supine_flat",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "32",
+"col": "#ff5d8a",
+"txt": "32 weeks · lying flat",
+"l": 0
+},
+{
+"ic": "!",
+"col": "#f59e0b",
+"txt": "Dizzy · sweaty · nauseous",
+"l": 1
+},
+{
+"ic": "BP",
+"col": "#ef4444",
+"txt": "BP 88/50 · pulse 110",
+"l": 2
+}
+]
+},
+"lines": [
+"A thirty year old woman, thirty-two weeks pregnant, lies flat on her back for an ultrasound scan.",
+"After five minutes, she feels dizzy, sweaty and sick.",
+"Her blood pressure is eighty-eight over fifty, and her pulse is one hundred and ten."
+],
+"dim": 0
+},
+{
+"img": "left_lateral",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "Better on her left side",
+"l": 0
+},
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "No bleeding · no pain",
+"l": 1
+}
+]
+},
+"lines": [
+"She is turned onto her left side, and within two minutes she feels well again.",
+"There is no vaginal bleeding and no abdominal pain."
+],
+"dim": 0
+},
+{
+"img": "supine_flat",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most likely cause of her symptoms?",
+"opts": [
+"Aortocaval compression",
+"Vasovagal syncope",
+"Placental abruption",
+"Pulmonary embolism"
+]
+},
+"lines": [
+"What is the most likely cause of her symptoms?",
+"A. Aortocaval compression.",
+"B. Vasovagal syncope.",
+"C. Placental abruption.",
+"D. Pulmonary embolism."
+],
+"dim": 0.6
+},
+{
+"img": "supine_flat",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for a <b>cause</b>",
+"sub": "What made it worse? What made it better?"
+},
+"lines": [
+"They are asking for a cause. Look at what made it worse, and what made it better."
+],
+"dim": 0.35
+},
+{
+"img": "supine_flat",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“32 weeks”",
+"A large uterus",
+0
+],
+[
+"“lying flat on her back”",
+"The uterus rests on the great vessels",
+1
+],
+[
+"“88/50 · pulse 110”",
+"Low blood pressure, fast pulse",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. thirty-two weeks. A large uterus.",
+"lying flat on her back. The uterus rests on the great vessels.",
+"eighty-eight over fifty , pulse one hundred and ten. Low blood pressure, fast pulse."
+],
+"dim": 0.3
+},
+{
+"img": "left_lateral",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“better on her left side”",
+"Pressure is taken off the vena cava",
+0
+],
+[
+"“no bleeding · no pain”",
+"Against abruption",
+1
+]
+]
+},
+"lines": [
+"better on her left side. Pressure is taken off the vena cava.",
+"no bleeding , no pain. Against abruption."
+],
+"dim": 0.3
+},
+{
+"img": "supine_flat",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Nothing relevant",
+"sub": "A positional cause"
+},
+"lines": [
+"Past history: Nothing relevant. A positional cause."
+],
+"dim": 0.3
+},
+{
+"img": "ivc_compress",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "How does lying flat connect to a low blood pressure?",
+"big": "The uterus squeezes the <span style=\"color:#ff8fab\">vena cava</span>",
+"sub": "less venous return → less output"
+},
+"lines": [
+"How does lying flat connect to a low blood pressure?",
+"In late pregnancy, the heavy uterus presses on the inferior vena cava when she lies on her back. Less blood returns to the heart, so cardiac output and blood pressure fall."
+],
+"dim": 0
+},
+{
+"img": "ivc_compress",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The inferior vena cava and the aorta",
+"sub": "Key clue: the change with position"
+},
+"lines": [
+"Think of which organ is involved. Here, the inferior vena cava and the aorta is involved. The change with position is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "ivc_compress",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Reduced venous return",
+"sub": "Compression of the inferior vena cava lowers preload, so stroke volume and blood pressure fall."
+},
+"lines": [
+"The underlying mechanism is reduced venous return. Compression of the inferior vena cava lowers preload, so stroke volume and blood pressure fall."
+],
+"dim": 0
+},
+{
+"img": "left_lateral",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "SUPINE HYPOTENSION",
+"sub": "after 20 weeks · relieved by left lateral position",
+"acc": true
+},
+"lines": [
+"It leads to supine hypotensive syndrome.",
+"It appears after about twenty weeks. Turning to the left side relieves it at once."
+],
+"dim": 0
+},
+{
+"img": "ivc_compress",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Aortocaval compression",
+"Vasovagal syncope",
+"Placental abruption",
+"Pulmonary embolism"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Aortocaval compression. Which means, the uterus presses on the inferior vena cava and aorta when she lies flat."
+],
+"dim": 0.6
+},
+{
+"img": "supine_flat",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Vasovagal syncope",
+"why": "Not relieved by turning to the left",
+"i": 0
+},
+"lines": [
+"Now, the other options. Vasovagal syncope is wrong. It usually has a slow pulse, and turning to the left side would not fix it so quickly."
+],
+"dim": 0.5
+},
+{
+"img": "left_lateral",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Placental abruption",
+"why": "No pain, no bleeding",
+"i": 1
+},
+"lines": [
+"Placental abruption is wrong. There is no pain and no bleeding, and she recovered on turning."
+],
+"dim": 0.5
+},
+{
+"img": "left_lateral",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Pulmonary embolism",
+"why": "Would not resolve with position",
+"i": 2
+},
+"lines": [
+"Pulmonary embolism is wrong. Its breathlessness and low blood pressure would not resolve by changing position."
+],
+"dim": 0.5
+},
+{
+"img": "left_lateral",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"After 20 weeks",
+"#ff5d8a"
+],
+[
+"Lying flat",
+"#f59e0b"
+],
+[
+"Low BP",
+"#ef4444"
+]
+],
+"res": "LEFT LATERAL TILT",
+"note": "in collapse or CPR: manual uterine displacement to the left"
+},
+"lines": [
+"Rule: after twenty weeks, avoid lying flat on the back. Use left lateral tilt. In collapse or cardiac arrest, displace the uterus to the left by hand."
+],
+"dim": 0.7
+},
+{
+"img": "left_lateral",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 3 · Blood pressure in mid-pregnancy"
+},
+"lines": [
+"Next: question three."
+],
+"dim": 0.5
+}
+]
