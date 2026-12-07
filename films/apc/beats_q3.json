@@ -200,7 +200,7 @@
 "ov": {
 "type": "info",
 "lbl": "How does the combined test connect to the chance of Down syndrome?",
-"big": "NT ↑ · β-hCG ↑ · <span style=\"color:#ff8fab\">PAPP-A ↓</span>",
+"big": "NT ↑ · β-hCG ↑ · <span style=\"color:#ff8fab;white-space:nowrap\">PAPP-A ↓</span>",
 "sub": "with maternal age → a chance, not a diagnosis"
 },
 "lines": [
