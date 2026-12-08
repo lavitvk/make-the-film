@@ -1,0 +1,450 @@
+[
+{
+"img": "labour_ward",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 10,
+"topic": "The post-term baby"
+},
+"lines": [
+"Post-term pregnancy. Question ten. The post-term baby."
+],
+"dim": 0.2,
+"case": 10
+},
+{
+"img": "labour_ward",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "42+3",
+"col": "#ef4444",
+"txt": "42+3 weeks · thick meconium",
+"l": 0
+}
+]
+},
+"lines": [
+"A baby is born at forty-two weeks and three days, through thick meconium-stained liquor."
+],
+"dim": 0
+},
+{
+"img": "postmature_baby",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "~",
+"col": "#f59e0b",
+"txt": "Long, thin · peeling skin · long nails",
+"l": 0
+},
+{
+"ic": "!",
+"col": "#ef4444",
+"txt": "Grunting · fast breathing · low oxygen",
+"l": 1
+}
+]
+},
+"lines": [
+"The baby is long and thin, with dry, peeling skin, and long nails.",
+"Within minutes, the baby is grunting, with fast breathing, and low oxygen levels."
+],
+"dim": 0
+},
+{
+"img": "postmature_baby",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most likely diagnosis?",
+"opts": [
+"Meconium aspiration syndrome",
+"Respiratory distress syndrome",
+"Transient tachypnoea of the newborn",
+"Congenital pneumonia"
+]
+},
+"lines": [
+"What is the most likely diagnosis?",
+"A. Meconium aspiration syndrome.",
+"B. Respiratory distress syndrome.",
+"C. Transient tachypnoea of the newborn.",
+"D. Congenital pneumonia."
+],
+"dim": 0.6
+},
+{
+"img": "postmature_baby",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>diagnosis</b>",
+"sub": "Link gestation to liquor"
+},
+"lines": [
+"They are asking for the diagnosis. Link the gestation to the liquor."
+],
+"dim": 0.35
+},
+{
+"img": "calendar",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“42+3 weeks”",
+"Post-term",
+0
+],
+[
+"“thick meconium”",
+"Can be inhaled",
+1
+]
+]
+},
+"lines": [
+"Now focus on the clues. forty-two plus three weeks. Post-term.",
+"thick meconium. Can be inhaled."
+],
+"dim": 0.3
+},
+{
+"img": "postmature_baby",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“peeling skin, long nails”",
+"Postmaturity",
+0
+],
+[
+"“grunting, low oxygen”",
+"Respiratory distress",
+1
+]
+]
+},
+"lines": [
+"peeling skin, long nails. Postmaturity.",
+"grunting, low oxygen. Respiratory distress."
+],
+"dim": 0.3
+},
+{
+"img": "postmature_baby",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Post-term birth",
+"sub": "A mature gut passes meconium"
+},
+"lines": [
+"Past history: Post-term birth. A mature gut passes meconium."
+],
+"dim": 0.3
+},
+{
+"img": "mas_lungs",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "How does meconium connect to breathing?",
+"big": "Inhaled meconium → <span style=\"color:#ff8fab\">blocked, inflamed lungs</span>",
+"sub": "surfactant inactivated"
+},
+"lines": [
+"How does meconium connect to breathing?",
+"A stressed post-term baby passes meconium, and may gasp, inhaling it. Meconium blocks small airways, inactivates surfactant, and inflames the lungs."
+],
+"dim": 0
+},
+{
+"img": "mas_lungs",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The lungs",
+"sub": "Key clue: airways blocked with meconium"
+},
+"lines": [
+"Think of which organ is involved. Here, the lungs is involved. Airways blocked with meconium is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "mas_lungs",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Meconium aspiration",
+"sub": "Inhaled meconium blocks and inflames the airways."
+},
+"lines": [
+"The underlying mechanism is meconium aspiration. Inhaled meconium blocks and inflames the airways."
+],
+"dim": 0
+},
+{
+"img": "newborn_resus",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "MECONIUM ASPIRATION",
+"sub": "post-term · thick meconium · respiratory distress",
+"acc": true
+},
+"lines": [
+"It leads to meconium aspiration syndrome.",
+"The neonatal team supports breathing, with oxygen and ventilation if needed. Prevention means avoiding post-term pregnancy."
+],
+"dim": 0
+},
+{
+"img": "mas_lungs",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Meconium aspiration syndrome",
+"Respiratory distress syndrome",
+"Transient tachypnoea of the newborn",
+"Congenital pneumonia"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Meconium aspiration syndrome. Which means, a post-term baby born through thick meconium."
+],
+"dim": 0.6
+},
+{
+"img": "newborn",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Respiratory distress syndrome",
+"why": "A disease of prematurity",
+"i": 0
+},
+"lines": [
+"Now, the other options. Respiratory distress syndrome is wrong. It is a disease of prematurity."
+],
+"dim": 0.5
+},
+{
+"img": "newborn",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Transient tachypnoea",
+"why": "Mild, after caesarean",
+"i": 1
+},
+"lines": [
+"Transient tachypnoea is wrong. It is usually mild, and follows caesarean birth."
+],
+"dim": 0.5
+},
+{
+"img": "iv_antibiotics",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Congenital pneumonia",
+"why": "No infection risk given",
+"i": 2
+},
+"lines": [
+"Congenital pneumonia is wrong. Nothing suggests infection."
+],
+"dim": 0.5
+},
+{
+"img": "mas_lungs",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Post-term",
+"#f59e0b"
+],
+[
+"Thick meconium",
+"#ef4444"
+],
+[
+"Respiratory distress",
+"#ef4444"
+],
+[
+"Neonatal team",
+"#6366f1"
+]
+],
+"res": "POST-TERM + MECONIUM → MAS",
+"note": "postmaturity: thin, peeling, long nails"
+},
+"lines": [
+"Rule: a post-term baby born through thick meconium, who develops breathing difficulty, has meconium aspiration syndrome until proven otherwise."
+],
+"dim": 0.7
+},
+{
+"img": "mas_lungs",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Topic complete",
+"acc": "Date · Sweep · Induce · Monitor"
+},
+"lines": [
+"That completes post-term pregnancy. Remember: date it accurately, offer a sweep, offer induction from forty-one weeks, and monitor closely if she waits."
+],
+"dim": 0.5
+}
+]

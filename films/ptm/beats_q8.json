@@ -1,0 +1,425 @@
+[
+{
+"img": "pg_pessary",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 8,
+"topic": "Hyperstimulation after prostaglandin"
+},
+"lines": [
+"Post-term pregnancy. Question eight. Hyperstimulation after prostaglandin."
+],
+"dim": 0.2,
+"case": 8
+},
+{
+"img": "pg_pessary",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "6h",
+"col": "#ff5d8a",
+"txt": "Dinoprostone pessary · 6 hours",
+"l": 0
+}
+]
+},
+"lines": [
+"A twenty-eight year old woman had a dinoprostone pessary inserted six hours ago, for induction at forty-one weeks."
+],
+"dim": 0
+},
+{
+"img": "ctg_decel",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "!",
+"col": "#ef4444",
+"txt": "6 contractions in 10 minutes",
+"l": 0
+},
+{
+"ic": "↓",
+"col": "#ef4444",
+"txt": "Late decelerations",
+"l": 1
+}
+]
+},
+"lines": [
+"She is now having six contractions every ten minutes.",
+"The C T G shows decelerations after each contraction."
+],
+"dim": 0
+},
+{
+"img": "ctg_decel",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate first step?",
+"opts": [
+"Remove the pessary and give tocolysis",
+"Start oxytocin",
+"Perform amniotomy",
+"Insert a second pessary"
+]
+},
+"lines": [
+"What is the most appropriate first step?",
+"A. Remove the pessary and give tocolysis.",
+"B. Start oxytocin.",
+"C. Perform amniotomy.",
+"D. Insert a second pessary."
+],
+"dim": 0.6
+},
+{
+"img": "ctg_decel",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>first step</b>",
+"sub": "Remove the cause"
+},
+"lines": [
+"They are asking for the first step. Remove the cause."
+],
+"dim": 0.35
+},
+{
+"img": "oxytocin",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“6 contractions in 10 minutes”",
+"Uterine hyperstimulation",
+0
+],
+[
+"“pessary”",
+"The cause, and it is removable",
+1
+],
+[
+"“decelerations”",
+"The baby is compromised",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. six contractions in ten minutes. Uterine hyperstimulation.",
+"pessary. The cause, and it is removable.",
+"decelerations. The baby is compromised."
+],
+"dim": 0.3
+},
+{
+"img": "iol_counsel",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Induction for late term",
+"sub": "Prostaglandin started"
+},
+"lines": [
+"Past history: Induction for late term. Prostaglandin started."
+],
+"dim": 0.3
+},
+{
+"img": "placenta_lowflow",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does hyperstimulation connect to the baby?",
+"big": "Too many contractions → <span style=\"color:#ff8fab\">fetal hypoxia</span>",
+"sub": "no time to recover"
+},
+"lines": [
+"How does hyperstimulation connect to the baby?",
+"Contractions that are too frequent squeeze the placental blood supply, without time to recover. The baby becomes hypoxic."
+],
+"dim": 0
+},
+{
+"img": "placenta_lowflow",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The uterus",
+"sub": "Key clue: overactive contractions"
+},
+"lines": [
+"Think of which organ is involved. Here, the uterus is involved. Overactive contractions is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "placenta_lowflow",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Uterine hyperstimulation",
+"sub": "Prostaglandin over-stimulates the uterus."
+},
+"lines": [
+"The underlying mechanism is uterine hyperstimulation. Prostaglandin over-stimulates the uterus."
+],
+"dim": 0
+},
+{
+"img": "pg_pessary",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "REMOVE + TOCOLYSE",
+"sub": "pull the tape · terbutaline · left side",
+"acc": true
+},
+"lines": [
+"It leads to stopping the stimulation.",
+"Remove the pessary by its tape, and give a tocolytic, such as subcutaneous terbutaline. Turn her onto her left side. If the trace does not recover, deliver."
+],
+"dim": 0
+},
+{
+"img": "pg_pessary",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Remove the pessary and give tocolysis",
+"Start oxytocin",
+"Perform amniotomy",
+"Insert a second pessary"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Remove the pessary and give tocolysis. Which means, it stops the overactive uterus."
+],
+"dim": 0.6
+},
+{
+"img": "oxytocin",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Start oxytocin",
+"why": "Worsens it",
+"i": 0
+},
+"lines": [
+"Now, the other options. Starting oxytocin is wrong. It would worsen the hyperstimulation."
+],
+"dim": 0.5
+},
+{
+"img": "amnihook",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Amniotomy",
+"why": "Adds stimulation",
+"i": 1
+},
+"lines": [
+"Amniotomy is wrong. It adds stimulation."
+],
+"dim": 0.5
+},
+{
+"img": "pg_pessary",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Second pessary",
+"why": "Dangerous",
+"i": 2
+},
+"lines": [
+"A second pessary is wrong. It is dangerous."
+],
+"dim": 0.5
+},
+{
+"img": "ctg_decel",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"More than 5 in 10 minutes",
+"#ef4444"
+],
+[
+"Remove the pessary",
+"#10b981"
+],
+[
+"Tocolysis",
+"#10b981"
+],
+[
+"Deliver if no recovery",
+"#ef4444"
+]
+],
+"res": "HYPERSTIMULATION → REMOVE + TOCOLYSE",
+"note": "a slow-release pessary can be pulled out"
+},
+"lines": [
+"Rule: hyperstimulation after prostaglandin needs the pessary removed, and tocolysis. Deliver if the trace does not recover."
+],
+"dim": 0.7
+},
+{
+"img": "ctg_decel",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 9 · Reduced fluid in a late-term pregnancy"
+},
+"lines": [
+"Next: question nine."
+],
+"dim": 0.5
+}
+]

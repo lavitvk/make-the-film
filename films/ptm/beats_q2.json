@@ -1,0 +1,414 @@
+[
+{
+"img": "booking_visit",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 2,
+"topic": "Accurate dating"
+},
+"lines": [
+"Post-term pregnancy. Question two. Accurate dating."
+],
+"dim": 0.2,
+"case": 2
+},
+{
+"img": "booking_visit",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "42+2",
+"col": "#f59e0b",
+"txt": "42+2 weeks by last period",
+"l": 0
+}
+]
+},
+"lines": [
+"A thirty-one year old woman says she is overdue. By her last menstrual period, she is forty-two weeks and two days."
+],
+"dim": 0
+},
+{
+"img": "crl_fetus",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "12w",
+"col": "#6366f1",
+"txt": "Irregular cycles · 12-week scan: 10 days later",
+"l": 0
+}
+]
+},
+"lines": [
+"Her cycles are irregular. A twelve-week scan gave a due date ten days later than her period dates."
+],
+"dim": 0
+},
+{
+"img": "crl_fetus",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is her correct gestational age?",
+"opts": [
+"40+6 weeks, by the 12-week scan",
+"42+2 weeks, by her last period",
+"The average of the two dates",
+"Decide by fundal height"
+]
+},
+"lines": [
+"What is her correct gestational age?",
+"A. forty plus six weeks, by the twelve-week scan.",
+"B. forty-two plus two weeks, by her last period.",
+"C. The average of the two dates.",
+"D. Decide by fundal height."
+],
+"dim": 0.6
+},
+{
+"img": "crl_fetus",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>gestation</b>",
+"sub": "Which date is reliable?"
+},
+"lines": [
+"They are asking for the gestation. Which date is more reliable?"
+],
+"dim": 0.35
+},
+{
+"img": "calendar",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“irregular cycles”",
+"Period dates are unreliable",
+0
+],
+[
+"“12-week scan”",
+"The most accurate dating method",
+1
+],
+[
+"“10 days later”",
+"A big enough difference to redate",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. irregular cycles. Period dates are unreliable.",
+"twelve-week scan. The most accurate dating method.",
+"ten days later. A big enough difference to redate."
+],
+"dim": 0.3
+},
+{
+"img": "calendar",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Irregular cycles",
+"sub": "Ovulation timing varies"
+},
+"lines": [
+"Past history: Irregular cycles. Ovulation timing varies."
+],
+"dim": 0.3
+},
+{
+"img": "crl_fetus",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does the scan connect to accuracy?",
+"big": "First-trimester scan → <span style=\"color:#ff8fab\">most accurate date</span>",
+"sub": "crown–rump length"
+},
+"lines": [
+"How does the scan connect to accuracy?",
+"In the first trimester, all babies grow at almost the same rate. So the crown to rump length dates a pregnancy to within a few days, much better than period dates."
+],
+"dim": 0
+},
+{
+"img": "crl_fetus",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The early fetus",
+"sub": "Key clue: crown–rump length at 12 weeks"
+},
+"lines": [
+"Think of which organ is involved. Here, the early fetus is involved. Crown to rump length at twelve weeks is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "crl_fetus",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Uniform early growth",
+"sub": "Early fetuses grow at a predictable rate."
+},
+"lines": [
+"The underlying mechanism is uniform early growth. Early fetuses grow at a predictable rate."
+],
+"dim": 0
+},
+{
+"img": "dating_scan",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "USE THE SCAN DATE",
+"sub": "crown–rump length · 10+0 to 13+6 weeks",
+"acc": true
+},
+"lines": [
+"It leads to redating by the scan.",
+"Use the first-trimester scan date. She is forty weeks and six days, so she is not post-term. Accurate dating prevents unnecessary inductions."
+],
+"dim": 0
+},
+{
+"img": "dating_scan",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"40+6 weeks, by the 12-week scan",
+"42+2 weeks, by her last period",
+"The average of the two dates",
+"Decide by fundal height"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Forty weeks and six days, by the twelve-week scan. Which means, the first-trimester scan is the most accurate."
+],
+"dim": 0.6
+},
+{
+"img": "calendar",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Period dates",
+"why": "Unreliable with irregular cycles",
+"i": 0
+},
+"lines": [
+"Now, the other options. Period dates are wrong. They are unreliable with irregular cycles."
+],
+"dim": 0.5
+},
+{
+"img": "lab_review",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Average the dates",
+"why": "Not a valid method",
+"i": 1
+},
+"lines": [
+"Averaging is wrong. It is not a valid method."
+],
+"dim": 0.5
+},
+{
+"img": "term_patient",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Fundal height",
+"why": "Too imprecise",
+"i": 2
+},
+"lines": [
+"Fundal height is wrong. It is far too imprecise for dating."
+],
+"dim": 0.5
+},
+{
+"img": "dating_scan",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"First-trimester scan",
+"#10b981"
+],
+[
+"Crown–rump length",
+"#10b981"
+],
+[
+"Over-rides period dates",
+"#f59e0b"
+]
+],
+"res": "DATE BY THE EARLY SCAN",
+"note": "fewer inductions for false post-term"
+},
+"lines": [
+"Rule: date every pregnancy by the first-trimester scan. It reduces false post-term diagnoses, and unnecessary inductions."
+],
+"dim": 0.7
+},
+{
+"img": "dating_scan",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 3 · Membrane sweep"
+},
+"lines": [
+"Next: question three."
+],
+"dim": 0.5
+}
+]

@@ -1,0 +1,425 @@
+[
+{
+"img": "term_patient",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 4,
+"topic": "When to offer induction"
+},
+"lines": [
+"Post-term pregnancy. Question four. When to offer induction."
+],
+"dim": 0.2,
+"case": 4
+},
+{
+"img": "term_patient",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "41+0",
+"col": "#f59e0b",
+"txt": "41+0 weeks",
+"l": 0
+},
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "Uncomplicated · normal movements",
+"l": 1
+}
+]
+},
+"lines": [
+"A thirty year old woman, in her second pregnancy, is at forty-one weeks and zero days.",
+"Her pregnancy is uncomplicated. Fetal movements are normal."
+],
+"dim": 0
+},
+{
+"img": "iol_counsel",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "✗",
+"col": "#f59e0b",
+"txt": "Sweep did not work",
+"l": 0
+}
+]
+},
+"lines": [
+"A membrane sweep did not start labour."
+],
+"dim": 0
+},
+{
+"img": "iol_counsel",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate management?",
+"opts": [
+"Offer induction of labour",
+"Wait until 43 weeks",
+"Elective caesarean section",
+"Weekly review until labour starts"
+]
+},
+"lines": [
+"What is the most appropriate management?",
+"A. Offer induction of labour.",
+"B. Wait until forty-three weeks.",
+"C. Elective caesarean section.",
+"D. Weekly review until labour starts."
+],
+"dim": 0.6
+},
+{
+"img": "iol_counsel",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>management</b>",
+"sub": "When does risk rise?"
+},
+"lines": [
+"They are asking for management. Think about the timing of risk."
+],
+"dim": 0.35
+},
+{
+"img": "calendar",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“41+0 weeks”",
+"Late term: offer induction",
+0
+],
+[
+"“uncomplicated”",
+"Vaginal birth is reasonable",
+1
+],
+[
+"“sweep did not work”",
+"Move to formal induction",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. forty-one plus zero weeks. Late term: offer induction.",
+"uncomplicated. Vaginal birth is reasonable.",
+"sweep did not work. Move to formal induction."
+],
+"dim": 0.3
+},
+{
+"img": "term_patient",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Previous vaginal birth",
+"sub": "Likely to labour well"
+},
+"lines": [
+"Past history: Previous vaginal birth. Likely to labour well."
+],
+"dim": 0.3
+},
+{
+"img": "aged_placenta",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does induction connect to outcome?",
+"big": "Induction at 41 weeks → <span style=\"color:#ff8fab\">less stillbirth</span>",
+"sub": "no rise in caesareans"
+},
+"lines": [
+"How does induction connect to outcome?",
+"Inducing labour from forty-one weeks lowers the risk of stillbirth, and does not increase caesarean births. Waiting allows placental function to decline further."
+],
+"dim": 0
+},
+{
+"img": "aged_placenta",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The placenta",
+"sub": "Key clue: its declining reserve"
+},
+"lines": [
+"Think of which organ is involved. Here, the placenta is involved. Its declining reserve is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "aged_placenta",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Placental ageing",
+"sub": "Placental reserve falls after forty-one weeks."
+},
+"lines": [
+"The underlying mechanism is placental ageing. Placental reserve falls after forty-one weeks."
+],
+"dim": 0
+},
+{
+"img": "iol_counsel",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "OFFER INDUCTION AT 41+0",
+"sub": "aim to give birth by 42+0 · shared decision",
+"acc": true
+},
+"lines": [
+"It leads to offering induction.",
+"Discuss the benefits and risks, and offer induction from forty-one weeks, so she gives birth before forty-two weeks. Respect her decision."
+],
+"dim": 0
+},
+{
+"img": "iol_counsel",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Offer induction of labour",
+"Wait until 43 weeks",
+"Elective caesarean section",
+"Weekly review until labour starts"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Offer induction of labour. Which means, it reduces stillbirth without raising caesarean rates."
+],
+"dim": 0.6
+},
+{
+"img": "overdue_mum",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Wait until 43 weeks",
+"why": "Risk keeps rising",
+"i": 0
+},
+"lines": [
+"Now, the other options. Waiting until forty-three weeks is wrong. The risk keeps rising."
+],
+"dim": 0.5
+},
+{
+"img": "theatre",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Elective caesarean",
+"why": "No indication",
+"i": 1
+},
+"lines": [
+"Elective caesarean is wrong. There is no indication."
+],
+"dim": 0.5
+},
+{
+"img": "calendar",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Weekly review",
+"why": "Not enough",
+"i": 2
+},
+"lines": [
+"Weekly review alone is wrong. It does not lower the risk enough."
+],
+"dim": 0.5
+},
+{
+"img": "iol_counsel",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"41+0 weeks",
+"#f59e0b"
+],
+[
+"Discuss risks",
+"#6366f1"
+],
+[
+"Offer induction",
+"#10b981"
+],
+[
+"Birth by 42+0",
+"#10b981"
+]
+],
+"res": "41 WEEKS → OFFER INDUCTION",
+"note": "her choice, fully informed"
+},
+"lines": [
+"Rule: offer induction of labour from forty-one weeks, so that birth happens before forty-two weeks."
+],
+"dim": 0.7
+},
+{
+"img": "iol_counsel",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 5 · Declining induction"
+},
+"lines": [
+"Next: question five."
+],
+"dim": 0.5
+}
+]

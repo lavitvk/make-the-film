@@ -1,0 +1,421 @@
+[
+{
+"img": "iol_counsel",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 6,
+"topic": "Unfavourable cervix"
+},
+"lines": [
+"Post-term pregnancy. Question six. Unfavourable cervix."
+],
+"dim": 0.2,
+"case": 6
+},
+{
+"img": "iol_counsel",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "41+2",
+"col": "#f59e0b",
+"txt": "41+2 weeks · induction",
+"l": 0
+}
+]
+},
+"lines": [
+"A twenty-six year old woman, at forty-one weeks and two days, is admitted for induction of labour."
+],
+"dim": 0
+},
+{
+"img": "bishop_cervix",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "3",
+"col": "#ef4444",
+"txt": "Bishop score 3 · closed, long, firm",
+"l": 0
+},
+{
+"ic": "♥",
+"col": "#10b981",
+"txt": "Normal fetal heart",
+"l": 1
+}
+]
+},
+"lines": [
+"Her cervix is closed, long, firm and posterior. The head is high. Her Bishop score is three.",
+"The fetal heart rate is normal."
+],
+"dim": 0
+},
+{
+"img": "bishop_cervix",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate method of induction?",
+"opts": [
+"Vaginal prostaglandin (dinoprostone)",
+"Amniotomy now",
+"Oxytocin infusion alone",
+"Caesarean section"
+]
+},
+"lines": [
+"What is the most appropriate method of induction?",
+"A. Vaginal prostaglandin (dinoprostone).",
+"B. Amniotomy now.",
+"C. Oxytocin infusion alone.",
+"D. Caesarean section."
+],
+"dim": 0.6
+},
+{
+"img": "bishop_cervix",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>induction method</b>",
+"sub": "Is the cervix ready?"
+},
+"lines": [
+"They are asking for the induction method. Is the cervix ready?"
+],
+"dim": 0.35
+},
+{
+"img": "bishop_cervix",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“Bishop score 3”",
+"Unfavourable: 6 or less",
+0
+],
+[
+"“closed”",
+"Amniotomy is impossible",
+1
+],
+[
+"“normal heart rate”",
+"Vaginal induction is safe",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. Bishop score three. Unfavourable: six or less.",
+"closed. Amniotomy is impossible.",
+"normal heart rate. Vaginal induction is safe."
+],
+"dim": 0.3
+},
+{
+"img": "calendar",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Late term",
+"sub": "Induction indicated"
+},
+"lines": [
+"Past history: Late term. Induction indicated."
+],
+"dim": 0.3
+},
+{
+"img": "bishop_cervix",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does the cervix connect to the method?",
+"big": "Prostaglandin → <span style=\"color:#ff8fab\">ripens the cervix</span>",
+"sub": "softens · thins · opens"
+},
+"lines": [
+"How does the cervix connect to the method?",
+"An unripe cervix is firm and closed. Prostaglandins soften and thin it, so that labour can progress. Oxytocin alone works poorly on an unripe cervix."
+],
+"dim": 0
+},
+{
+"img": "bishop_cervix",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The cervix",
+"sub": "Key clue: a closed, firm, unripe cervix"
+},
+"lines": [
+"Think of which organ is involved. Here, the cervix is involved. A closed, firm, unripe cervix is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "bishop_cervix",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Cervical ripening",
+"sub": "Prostaglandins remodel collagen, softening the cervix."
+},
+"lines": [
+"The underlying mechanism is cervical ripening. Prostaglandins remodel collagen, softening the cervix."
+],
+"dim": 0
+},
+{
+"img": "pg_pessary",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "VAGINAL DINOPROSTONE",
+"sub": "Bishop ≤ 6 · ripen first · balloon is an alternative",
+"acc": true
+},
+"lines": [
+"It leads to cervical ripening.",
+"Insert vaginal dinoprostone, as a gel, tablet or slow-release pessary, with fetal heart monitoring. A balloon catheter is an alternative."
+],
+"dim": 0
+},
+{
+"img": "pg_pessary",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Vaginal prostaglandin (dinoprostone)",
+"Amniotomy now",
+"Oxytocin infusion alone",
+"Caesarean section"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Vaginal prostaglandin, dinoprostone. Which means, the cervix needs ripening first."
+],
+"dim": 0.6
+},
+{
+"img": "amnihook",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Amniotomy",
+"why": "The cervix is closed",
+"i": 0
+},
+"lines": [
+"Now, the other options. Amniotomy is wrong. The cervix is closed."
+],
+"dim": 0.5
+},
+{
+"img": "oxytocin",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Oxytocin alone",
+"why": "Works poorly on an unripe cervix",
+"i": 1
+},
+"lines": [
+"Oxytocin alone is wrong. It works poorly on an unripe cervix."
+],
+"dim": 0.5
+},
+{
+"img": "theatre",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Caesarean",
+"why": "No indication",
+"i": 2
+},
+"lines": [
+"Caesarean is wrong. There is no indication."
+],
+"dim": 0.5
+},
+{
+"img": "pg_pessary",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Bishop ≤ 6",
+"#ef4444"
+],
+[
+"Unfavourable",
+"#f59e0b"
+],
+[
+"Ripen with prostaglandin",
+"#10b981"
+]
+],
+"res": "UNFAVOURABLE → RIPEN FIRST",
+"note": "Bishop > 8 is favourable"
+},
+"lines": [
+"Rule: with a Bishop score of six or less, ripen the cervix first, with vaginal dinoprostone."
+],
+"dim": 0.7
+},
+{
+"img": "pg_pessary",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 7 · Favourable cervix"
+},
+"lines": [
+"Next: question seven."
+],
+"dim": 0.5
+}
+]

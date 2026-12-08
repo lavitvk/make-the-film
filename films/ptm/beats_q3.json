@@ -1,0 +1,425 @@
+[
+{
+"img": "overdue_mum",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 3,
+"topic": "Membrane sweep"
+},
+"lines": [
+"Post-term pregnancy. Question three. Membrane sweep."
+],
+"dim": 0.2,
+"case": 3
+},
+{
+"img": "overdue_mum",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "40",
+"col": "#ff5d8a",
+"txt": "40 weeks · first pregnancy · low risk",
+"l": 0
+},
+{
+"ic": "?",
+"col": "#6366f1",
+"txt": "Wants to avoid formal induction",
+"l": 1
+}
+]
+},
+"lines": [
+"A twenty-seven year old woman, in her first pregnancy, is at forty weeks. The pregnancy is uncomplicated.",
+"She asks if anything can help labour start, and wants to avoid a formal induction."
+],
+"dim": 0
+},
+{
+"img": "cervix_dilate",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "Cervix soft · admits a finger",
+"l": 0
+}
+]
+},
+"lines": [
+"Her cervix is soft, and admits a finger."
+],
+"dim": 0
+},
+{
+"img": "overdue_mum",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate next step?",
+"opts": [
+"Offer a membrane sweep",
+"Castor oil at home",
+"Start an oxytocin infusion",
+"Book a caesarean at 41 weeks"
+]
+},
+"lines": [
+"What is the most appropriate next step?",
+"A. Offer a membrane sweep.",
+"B. Castor oil at home.",
+"C. Start an oxytocin infusion.",
+"D. Book a caesarean at forty-one weeks."
+],
+"dim": 0.6
+},
+{
+"img": "overdue_mum",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>next step</b>",
+"sub": "Simplest proven method"
+},
+"lines": [
+"They are asking for the next step. Choose the simplest proven method."
+],
+"dim": 0.35
+},
+{
+"img": "calendar",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“40 weeks”",
+"Approaching late term",
+0
+],
+[
+"“avoid formal induction”",
+"A sweep reduces the need for it",
+1
+],
+[
+"“admits a finger”",
+"A sweep is possible",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. forty weeks. Approaching late term.",
+"avoid formal induction. A sweep reduces the need for it.",
+"admits a finger. A sweep is possible."
+],
+"dim": 0.3
+},
+{
+"img": "overdue_mum",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "First pregnancy",
+"sub": "Often goes past the due date"
+},
+"lines": [
+"Past history: First pregnancy. Often goes past the due date."
+],
+"dim": 0.3
+},
+{
+"img": "cervix_dilate",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does a sweep connect to labour starting?",
+"big": "Sweep → <span style=\"color:#ff8fab\">natural prostaglandins</span>",
+"sub": "more likely to labour within 48 h"
+},
+"lines": [
+"How does a sweep connect to labour starting?",
+"During a vaginal examination, a finger is passed around the cervix, separating the membranes from the lower uterus. This releases natural prostaglandins that can start labour."
+],
+"dim": 0
+},
+{
+"img": "cervix_dilate",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The cervix",
+"sub": "Key clue: separating the membranes from it"
+},
+"lines": [
+"Think of which organ is involved. Here, the cervix is involved. Separating the membranes from it is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "cervix_dilate",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Local prostaglandin release",
+"sub": "Separating the membranes releases prostaglandins."
+},
+"lines": [
+"The underlying mechanism is local prostaglandin release. Separating the membranes releases prostaglandins."
+],
+"dim": 0
+},
+{
+"img": "iol_counsel",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "MEMBRANE SWEEP",
+"sub": "before formal induction · discomfort and spotting",
+"acc": true
+},
+"lines": [
+"It leads to a membrane sweep.",
+"Offer a sweep at her term antenatal visits. It increases spontaneous labour, and reduces formal induction. Warn her about discomfort, and spotting."
+],
+"dim": 0
+},
+{
+"img": "iol_counsel",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Offer a membrane sweep",
+"Castor oil at home",
+"Start an oxytocin infusion",
+"Book a caesarean at 41 weeks"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Offer a membrane sweep. Which means, it can start labour without formal induction."
+],
+"dim": 0.6
+},
+{
+"img": "pills",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Castor oil",
+"why": "Not recommended",
+"i": 0
+},
+"lines": [
+"Now, the other options. Castor oil is wrong. It is not recommended."
+],
+"dim": 0.5
+},
+{
+"img": "oxytocin",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Oxytocin infusion",
+"why": "Formal induction, and membranes intact",
+"i": 1
+},
+"lines": [
+"Oxytocin is wrong. It is formal induction, and the membranes are intact."
+],
+"dim": 0.5
+},
+{
+"img": "theatre",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Caesarean",
+"why": "No indication",
+"i": 2
+},
+"lines": [
+"Caesarean is wrong. There is no indication."
+],
+"dim": 0.5
+},
+{
+"img": "cervix_dilate",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Term visits",
+"#10b981"
+],
+[
+"Low risk",
+"#10b981"
+],
+[
+"Membrane sweep",
+"#10b981"
+],
+[
+"Fewer inductions",
+"#6366f1"
+]
+],
+"res": "OFFER A SWEEP",
+"note": "discomfort and spotting are common"
+},
+"lines": [
+"Rule: offer a membrane sweep before formal induction. It increases spontaneous labour."
+],
+"dim": 0.7
+},
+{
+"img": "cervix_dilate",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 4 · When to offer induction"
+},
+"lines": [
+"Next: question four."
+],
+"dim": 0.5
+}
+]

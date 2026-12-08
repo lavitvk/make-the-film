@@ -1,0 +1,425 @@
+[
+{
+"img": "overdue_mum",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 1,
+"topic": "Defining post-term"
+},
+"lines": [
+"Post-term pregnancy. Question one. Defining post-term."
+],
+"dim": 0.2,
+"case": 1
+},
+{
+"img": "overdue_mum",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "?",
+"col": "#6366f1",
+"txt": "First pregnancy · not in labour",
+"l": 0
+},
+{
+"ic": "42+1",
+"col": "#ff5d8a",
+"txt": "42+1 weeks by dating scan",
+"l": 1
+}
+]
+},
+"lines": [
+"A twenty-nine year old woman, in her first pregnancy, attends clinic. She is not in labour.",
+"By her first-trimester dating scan, she is forty-two weeks and one day."
+],
+"dim": 0
+},
+{
+"img": "dating_scan",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "Uncomplicated",
+"l": 0
+}
+]
+},
+"lines": [
+"Her pregnancy has otherwise been uncomplicated."
+],
+"dim": 0
+},
+{
+"img": "overdue_mum",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "How is this pregnancy best classified?",
+"opts": [
+"Post-term",
+"Late term",
+"Full term",
+"Prolonged pregnancy within normal limits"
+]
+},
+"lines": [
+"How is this pregnancy best classified?",
+"A. Post-term.",
+"B. Late term.",
+"C. Full term.",
+"D. Prolonged pregnancy within normal limits."
+],
+"dim": 0.6
+},
+{
+"img": "overdue_mum",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>classification</b>",
+"sub": "Know the cut-offs"
+},
+"lines": [
+"They are asking for the classification. Know the cut-offs."
+],
+"dim": 0.35
+},
+{
+"img": "overdue_mum",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“42+1 weeks”",
+"At or beyond 42+0 weeks",
+0
+],
+[
+"“dating scan”",
+"Accurate dating",
+1
+],
+[
+"“not in labour”",
+"Still pregnant",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. forty-two plus one weeks. At or beyond forty-two plus zero weeks.",
+"dating scan. Accurate dating.",
+"not in labour. Still pregnant."
+],
+"dim": 0.3
+},
+{
+"img": "term_patient",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Uncomplicated pregnancy",
+"sub": "Risk now comes from the dates"
+},
+"lines": [
+"Past history: Uncomplicated pregnancy. Risk now comes from the dates."
+],
+"dim": 0.3
+},
+{
+"img": "aged_placenta",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does gestation connect to risk?",
+"big": "Each week past 41 → <span style=\"color:#ff8fab\">rising risk</span>",
+"sub": "stillbirth · meconium · big baby"
+},
+"lines": [
+"How does gestation connect to risk?",
+"After forty-one weeks, the placenta gradually works less well. The risks of stillbirth, meconium, and a difficult birth rise with each extra week."
+],
+"dim": 0
+},
+{
+"img": "aged_placenta",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The placenta",
+"sub": "Key clue: its ageing function"
+},
+"lines": [
+"Think of which organ is involved. Here, the placenta is involved. Its ageing function is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "aged_placenta",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Placental ageing",
+"sub": "Placental reserve declines beyond term."
+},
+"lines": [
+"The underlying mechanism is placental ageing. Placental reserve declines beyond term."
+],
+"dim": 0
+},
+{
+"img": "calendar",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "POST-TERM = ≥ 42+0",
+"sub": "late term 41+0 to 41+6 · full term 39+0 to 40+6",
+"acc": true
+},
+"lines": [
+"It leads to the post-term label.",
+"Post-term means forty-two weeks and zero days, or more. Forty-one weeks to forty-one plus six is late term."
+],
+"dim": 0
+},
+{
+"img": "calendar",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Post-term",
+"Late term",
+"Full term",
+"Prolonged pregnancy within normal limits"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Post-term. Which means, she is beyond forty-two weeks."
+],
+"dim": 0.6
+},
+{
+"img": "calendar",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Late term",
+"why": "That is 41+0 to 41+6",
+"i": 0
+},
+"lines": [
+"Now, the other options. Late term is wrong. That is forty-one weeks to forty-one weeks and six days."
+],
+"dim": 0.5
+},
+{
+"img": "term_patient",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Full term",
+"why": "That is 39+0 to 40+6",
+"i": 1
+},
+"lines": [
+"Full term is wrong. That is thirty-nine weeks to forty weeks and six days."
+],
+"dim": 0.5
+},
+{
+"img": "overdue_mum",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Within normal limits",
+"why": "Risk is now raised",
+"i": 2
+},
+"lines": [
+"Within normal limits is wrong. Her risk is now raised."
+],
+"dim": 0.5
+},
+{
+"img": "calendar",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Early term: 37–38+6",
+"#10b981"
+],
+[
+"Full term: 39–40+6",
+"#10b981"
+],
+[
+"Late term: 41–41+6",
+"#f59e0b"
+],
+[
+"Post-term: ≥ 42+0",
+"#ef4444"
+]
+],
+"res": "≥ 42+0 WEEKS = POST-TERM",
+"note": "date by the first-trimester scan"
+},
+"lines": [
+"Rule: post-term means forty-two weeks or more. Late term is forty-one weeks. Always base it on accurate dating."
+],
+"dim": 0.7
+},
+{
+"img": "calendar",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 2 · Accurate dating"
+},
+"lines": [
+"Next: question two."
+],
+"dim": 0.5
+}
+]

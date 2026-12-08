@@ -1,0 +1,418 @@
+[
+{
+"img": "iol_counsel",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 7,
+"topic": "Favourable cervix"
+},
+"lines": [
+"Post-term pregnancy. Question seven. Favourable cervix."
+],
+"dim": 0.2,
+"case": 7
+},
+{
+"img": "iol_counsel",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "41+3",
+"col": "#f59e0b",
+"txt": "41+3 weeks · third pregnancy",
+"l": 0
+}
+]
+},
+"lines": [
+"A thirty-two year old woman, in her third pregnancy, is admitted at forty-one weeks and three days for induction."
+],
+"dim": 0
+},
+{
+"img": "bishop_cervix",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "9",
+"col": "#10b981",
+"txt": "Bishop score 9 · 3 cm · soft · anterior",
+"l": 0
+}
+]
+},
+"lines": [
+"Her cervix is three centimetres dilated, soft, short and anterior. The head is low. Her Bishop score is nine."
+],
+"dim": 0
+},
+{
+"img": "bishop_cervix",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate method of induction?",
+"opts": [
+"Amniotomy, then oxytocin if needed",
+"Vaginal dinoprostone",
+"Cervical balloon catheter",
+"Caesarean section"
+]
+},
+"lines": [
+"What is the most appropriate method of induction?",
+"A. Amniotomy, then oxytocin if needed.",
+"B. Vaginal dinoprostone.",
+"C. Cervical balloon catheter.",
+"D. Caesarean section."
+],
+"dim": 0.6
+},
+{
+"img": "bishop_cervix",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>induction method</b>",
+"sub": "Is the cervix ready?"
+},
+"lines": [
+"They are asking for the induction method. Is the cervix ready?"
+],
+"dim": 0.35
+},
+{
+"img": "bishop_cervix",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“Bishop score 9”",
+"Favourable: more than 8",
+0
+],
+[
+"“3 cm dilated”",
+"The membranes can be reached",
+1
+],
+[
+"“third pregnancy”",
+"Likely to labour quickly",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. Bishop score nine. Favourable: more than eight.",
+"three centimetres dilated. The membranes can be reached.",
+"third pregnancy. Likely to labour quickly."
+],
+"dim": 0.3
+},
+{
+"img": "term_patient",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Two previous births",
+"sub": "A favourable history"
+},
+"lines": [
+"Past history: Two previous births. A favourable history."
+],
+"dim": 0.3
+},
+{
+"img": "amnihook",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does amniotomy connect to labour?",
+"big": "Amniotomy → <span style=\"color:#ff8fab\">contractions start</span>",
+"sub": "add oxytocin if needed"
+},
+"lines": [
+"How does amniotomy connect to labour?",
+"Breaking the waters releases prostaglandins, and lets the head press on the cervix. In a ripe cervix this often starts labour. Oxytocin is added if contractions do not follow."
+],
+"dim": 0
+},
+{
+"img": "bishop_cervix",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The cervix",
+"sub": "Key clue: a ripe, open cervix"
+},
+"lines": [
+"Think of which organ is involved. Here, the cervix is involved. A ripe, open cervix is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "bishop_cervix",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "A ripe cervix",
+"sub": "The cervix is already soft, thin and open."
+},
+"lines": [
+"The underlying mechanism is a ripe cervix. The cervix is already soft, thin and open."
+],
+"dim": 0
+},
+{
+"img": "amnihook",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "AMNIOTOMY ± OXYTOCIN",
+"sub": "Bishop > 8 · no ripening needed",
+"acc": true
+},
+"lines": [
+"It leads to amniotomy.",
+"Break the waters, and start oxytocin if contractions do not establish. Ripening agents are not needed."
+],
+"dim": 0
+},
+{
+"img": "amnihook",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Amniotomy, then oxytocin if needed",
+"Vaginal dinoprostone",
+"Cervical balloon catheter",
+"Caesarean section"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Amniotomy, then oxytocin if needed. Which means, the cervix is already favourable."
+],
+"dim": 0.6
+},
+{
+"img": "pg_pessary",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Dinoprostone",
+"why": "Ripening not needed",
+"i": 0
+},
+"lines": [
+"Now, the other options. Dinoprostone is wrong. The cervix is already ripe."
+],
+"dim": 0.5
+},
+{
+"img": "bishop_cervix",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Balloon catheter",
+"why": "Ripening not needed",
+"i": 1
+},
+"lines": [
+"A balloon catheter is wrong. It is a ripening method."
+],
+"dim": 0.5
+},
+{
+"img": "theatre",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Caesarean",
+"why": "No indication",
+"i": 2
+},
+"lines": [
+"Caesarean is wrong. There is no indication."
+],
+"dim": 0.5
+},
+{
+"img": "amnihook",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Bishop > 8",
+"#10b981"
+],
+[
+"Favourable",
+"#10b981"
+],
+[
+"Amniotomy",
+"#6366f1"
+],
+[
+"Oxytocin if needed",
+"#f59e0b"
+]
+],
+"res": "FAVOURABLE → AMNIOTOMY",
+"note": "ripening agents only if unfavourable"
+},
+"lines": [
+"Rule: with a favourable cervix, a Bishop score above eight, induce with amniotomy, and add oxytocin if needed."
+],
+"dim": 0.7
+},
+{
+"img": "amnihook",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 8 · Hyperstimulation after prostaglandin"
+},
+"lines": [
+"Next: question eight."
+],
+"dim": 0.5
+}
+]

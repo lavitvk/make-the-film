@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Post-term pregnancy — question video</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1280px;height:720px;overflow:hidden;background:#0e1a3a;font-family:Inter,sans-serif;color:#fff}
+#bg{position:absolute;inset:0;overflow:hidden;z-index:0}
+#bg img{position:absolute;left:0;top:0;width:1280px;height:720px;object-fit:cover;transform-origin:center;display:none}
+#dim{position:absolute;inset:0;background:#0a122c;z-index:1}
+#ov{position:absolute;inset:0;z-index:2}
+.chip{display:inline-flex;align-items:center;gap:12px;background:#fff;color:#1b2340;border-radius:999px;padding:10px 22px 10px 10px;font-weight:700;font-size:25px;box-shadow:0 8px 24px rgba(0,0,0,.28);white-space:nowrap}
+.chip .ic{min-width:38px;height:38px;padding:0 6px;border-radius:999px;display:grid;place-items:center;font-size:18px;font-weight:800;color:#fff}
+.big{font-weight:800;font-size:54px;line-height:1.08;letter-spacing:-.01em}
+.sub{font-size:24px;color:#cbd5f0;margin-top:12px;font-weight:600;line-height:1.3}
+.tag{position:absolute;left:44px;top:32px;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:#ffb3c7;font-weight:700}
+.lbl{font-size:16px;letter-spacing:.16em;font-weight:800;text-transform:uppercase}
+.card{background:rgba(10,18,44,.84);border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:18px 24px}
+</style></head>
+<body>
+<div id="bg"></div><div id="dim"></div><div id="ov"></div>
+<script>
+let TL=null,B=null; const QN=new URLSearchParams(location.search).get('q')||'1';
+const SP=0.6; // picture speed: every animation runs at 0.6x
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), ease=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const lerp=(a,b,p)=>a+(b-a)*p, pop=x=>{x=cl(x);const c=1.2;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const FADE=0.35/SP, POP=0.45/SP, XF=0.7/SP; // entrance, pop, crossfade
+const IMGS={};
+function seg(t){let k=0;for(let i=0;i<TL.segs.length;i++) if(t>=TL.segs[i].start) k=i; return k;}
+function segEnd(k){return TL.segs[k+1]?TL.segs[k+1].start:TL.total;}
+function caseOf(k){let c=0;for(let i=0;i<=k;i++) if(B[i].case) c=B[i].case; return c;}
+
+// ---------- background: Ken Burns stills, slow crossfade between beats ----------
+function camOf(k,t){const b=B[k],S=TL.segs[k],c=b.cam,p=ease(cl((t-S.start)/(segEnd(k)-S.start)));
+  let z=lerp(c[0],c[1],p),x=lerp(c[2],c[3],p),y=lerp(c[4],c[5],p),sx=1,sy=1;
+  if(b.pulse){const q=Math.max(0,Math.sin((t-S.start)*Math.PI/(2.6/SP)));sx=1-q*0.015;sy=1-q*0.025;}
+  return `translate(${x}px,${y}px) scale(${z*sx},${z*sy})`;}
+function bg(t,k){
+  for(const n in IMGS) IMGS[n].style.display='none';
+  const show=(n,op,tr)=>{const im=IMGS[n];im.style.display='block';im.style.opacity=op;im.style.transform=tr;im.style.zIndex=Math.round(op*10);};
+  const S=TL.segs[k], lt=t-S.start;
+  // previous beat underneath during crossfade
+  const fin=k>0?cl(lt/XF):1;
+  let dim=B[k].dim||0;
+  if(k>0&&fin<1){const pk=k-1, pb=B[pk]; const pn=pb.img2?pb.img2:pb.img; show(pn,1,camOf(pk,t)); dim=lerp(pb.dim||0,dim,ease(fin));}
+  const b=B[k], tr=camOf(k,t);
+  if(b.img2){ // morph (closed -> open cervix) during the line
+    const L=S.lines[0], m=ease(cl((t-L-0.8)/(2.4/SP)));
+    show(b.img,ease(fin),tr); if(m>0) show(b.img2,m*ease(fin),tr); if(m>0) IMGS[b.img2].style.zIndex=11; IMGS[b.img].style.zIndex=10;
+  } else { show(b.img,ease(fin),tr); IMGS[b.img].style.zIndex=10; }
+  if(k>0&&fin<1) IMGS[(B[k-1].img2||B[k-1].img)].style.zIndex=1;
+  document.getElementById('dim').style.opacity=dim;
+}
+
+// ---------- overlays ----------
+function ov(t,k){
+  const b=B[k], o=b.ov, S=TL.segs[k], lt=t-S.start;
+  const at=(l,d=0)=>(S.lines[l]??S.lines[0])-S.start+(d||0)-0.15;
+  const a=x=>ease(cl((lt-x)/FADE)), P=x=>pop((lt-x)/POP);
+  const out=1-ease(cl((lt-(segEnd(k)-S.start-0.45))/0.45)); // gentle exit before next beat
+  const c=caseOf(k);
+  let h='';
+  const panel=w=>`<div style="position:absolute;left:0;top:0;width:${w}px;height:720px;background:linear-gradient(90deg,rgba(10,18,44,.94),rgba(10,18,44,.7) 58%,rgba(10,18,44,0))"></div>`;
+  const chip=(y,ic,col,txt,t0)=>`<div style="position:absolute;left:60px;top:${y}px;opacity:${a(t0)};transform:translateX(${(1-a(t0))*-30}px) scale(${P(t0)});transform-origin:left center"><span class="chip"><span class="ic" style="background:${col}">${ic}</span>${txt}</span></div>`;
+  switch(o.type){
+   case 'intro': case 'outro':
+    h+=`<div style="position:absolute;inset:0;background:radial-gradient(ellipse at 30% 50%,rgba(10,18,44,.9),rgba(10,18,44,.35) 70%)"></div>
+      <div style="position:absolute;left:80px;top:${o.type==='intro'?270:280}px;opacity:${a(0.2)};transform:translateY(${(1-a(0.2))*24}px)">
+      ${o.type==='intro'?`<div class="lbl" style="color:#ffb3c7">Obstetrics · case-based review</div><div class="big" style="font-size:84px;margin-top:10px">${o.big}</div><div class="sub" style="font-size:30px">${o.sub}</div>`
+      :`<div class="lbl" style="color:#ffb3c7">${o.big}</div><div class="big" style="font-size:64px;margin-top:10px;max-width:640px">${o.acc}</div>`}</div>`; break;
+   case 'title':
+    h+=`<div style="position:absolute;inset:0;background:radial-gradient(ellipse at 25% 50%,rgba(10,18,44,.95),rgba(10,18,44,.45) 70%)"></div>
+      <div style="position:absolute;left:80px;top:230px;opacity:${a(0.2)};transform:translateY(${(1-a(0.2))*24}px)">
+      <div class="lbl" style="color:#ffb3c7;font-size:18px">Post-term pregnancy</div>
+      <div class="big" style="font-size:96px;margin-top:10px">Question ${o.n}</div><div class="sub" style="font-size:36px;color:#fff;opacity:${a(1.0)}">${o.topic}</div></div>`; break;
+   case 'options': { const rev=o.reveal;
+    h+=`<div style="position:absolute;left:120px;top:90px;width:1040px;opacity:${a(0.1)}"><div class="lbl" style="color:${rev?'#6ee7b7':'#ffb3c7'};font-size:18px">${rev?'✓ Correct answer':'Question'}</div>
+      ${rev?'':`<div class="big" style="font-size:42px;margin-top:10px">${o.q}</div>`}</div>`;
+    o.opts.forEach((s,i)=>{const t0=rev?0.2:at(i+1), isOk=rev&&i===o.ok, g=rev?ease(cl((lt-0.9)/(0.6/SP))):0;
+      const op=rev?(i===o.ok?1:1-0.6*g):a(t0);
+      h+=`<div style="position:absolute;left:120px;top:${(rev?190:225)+i*102}px;width:1040px;opacity:${op};transform:translateX(${(1-a(t0))*-30}px) scale(${isOk?1+0.03*g:1});transform-origin:left center">
+        <div style="display:flex;align-items:center;gap:20px;background:${isOk?`rgb(${Math.round(lerp(255,16,g))},${Math.round(lerp(255,185,g))},${Math.round(lerp(255,129,g))})`:'rgba(255,255,255,.95)'};color:${isOk&&g>0.5?'#fff':'#1b2340'};border-radius:18px;padding:16px 24px;box-shadow:0 8px 24px rgba(0,0,0,.3)">
+        <div style="min-width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:24px;color:#fff;background:${isOk&&g>0.5?'#065f46':'#1b2340'}">${isOk&&g>0.5?'✓':'ABCD'[i]}</div>
+        <div style="font-size:28px;font-weight:700;line-height:1.2">${s}</div></div></div>`;}); break; }
+   case 'info': { const long=o.lbl.length>28, t1=S.lines.length>1?at(1):1.4;
+    h+=panel(760)+`<div style="position:absolute;left:62px;top:${long?200:230}px;max-width:490px;opacity:${a(0.15)};transform:translateY(${(1-a(0.15))*20}px)">
+      <div class="${long?'':'lbl'}" style="color:#ffb3c7;${long?'font-size:24px;font-weight:700;line-height:1.3':''}">${o.lbl}</div>
+      <div class="big" style="font-size:${o.big.length>24?38:46}px;margin-top:16px;${o.acc?'color:#ff8fab':''}">${o.big}</div>
+      <div class="sub" style="font-size:27px;color:#e2e8f8;opacity:${a(t1)}">${o.sub}</div></div>`; break; }
+   case 'clues': { const n=o.items.length, gap=150, y0=380-(n*gap)/2;
+    h+=panel(780)+`<div class="lbl" style="position:absolute;left:62px;top:${y0-50}px;color:#ffb3c7;opacity:${a(0)}">Clues</div>`;
+    o.items.forEach(([q,m,l],i)=>{const t0=at(l);h+=`<div class="card" style="position:absolute;left:58px;top:${y0+i*gap}px;width:560px;opacity:${a(t0)};transform:translateX(${(1-a(t0))*-30}px)">
+      <div style="font-size:24px;font-weight:700;font-style:italic;color:#ffb3c7">${q}</div><div style="font-size:27px;font-weight:800;margin-top:6px;opacity:${a(t0+0.9)}">→ ${m}</div></div>`;}); break; }
+   case 'wrong1':
+    h+=panel(820)+`<div style="position:absolute;left:62px;top:200px;width:580px;opacity:${a(0.15)};transform:translateY(${(1-a(0.15))*24}px)">
+      <div class="lbl" style="color:#fca5a5">Why not this one? · ${o.i+1} of 3</div>
+      <div style="display:flex;align-items:center;gap:18px;margin-top:18px"><div style="min-width:60px;height:60px;border-radius:50%;background:#ef4444;display:grid;place-items:center;font-size:32px;font-weight:800">✕</div>
+      <div class="big" style="font-size:${o.name.length>22?38:46}px">${o.name}</div></div>
+      <div class="sub" style="font-size:30px;color:#fff;margin-top:22px;opacity:${a(1.2)}">${o.why}</div></div>`; break;
+   case 'case':
+    h+=panel(720)+`<div style="position:absolute;left:64px;top:210px;opacity:${a(0.1)};transform:translateY(${(1-a(0.1))*20}px)">
+      <div style="display:inline-block;background:#ff5d8a;border-radius:14px;padding:8px 18px" class="lbl">Case ${o.n} of 10</div>
+      <div class="big" style="font-size:42px;max-width:450px;margin-top:22px">${o.q}</div></div>`; break;
+   case 'chips': {
+    h+=panel(640); const n=o.items.length, gap=n>4?72:84, y0=360-(n*gap)/2;
+    o.items.forEach((it,i)=>h+=chip(y0+i*gap,it.ic,it.col,it.txt,at(it.l,it.d))); break; }
+   case 'stat': { const q=ease((lt-at(0,1.0))/(3.0/SP));
+    h+=panel(560)+`<div class="card" style="position:absolute;left:58px;top:190px;width:340px;opacity:${a(0.2)}">
+      <div class="lbl" style="color:#ffb3c7">Dilated</div><div class="big" style="font-size:66px">${(q*3).toFixed(1)}<span style="font-size:30px"> cm</span></div>
+      <div style="height:10px;background:rgba(255,255,255,.15);border-radius:6px;margin-top:6px"><div style="height:10px;width:${q*30}%;background:#ff8fab;border-radius:6px"></div></div>
+      <div class="lbl" style="color:#fbbf24;margin-top:20px">Effaced</div><div class="big" style="font-size:66px">${Math.round(q*80)}<span style="font-size:30px"> %</span></div>
+      <div style="height:10px;background:rgba(255,255,255,.15);border-radius:6px;margin-top:6px"><div style="height:10px;width:${q*80}%;background:#fbbf24;border-radius:6px"></div></div></div>`; break; }
+   case 'text':
+    h+=panel(680)+`<div style="position:absolute;left:62px;top:250px;max-width:470px;opacity:${a(0.2)};transform:translateY(${(1-a(0.2))*20}px)"><div class="big" style="font-size:44px">${o.html}</div></div>`; break;
+   case 'answer':
+    h+=panel(700)+`<div style="position:absolute;left:62px;top:240px;opacity:${a(0.15)};transform:scale(${P(0.15)});transform-origin:left center">
+      <div style="display:inline-flex;align-items:center;gap:10px;background:#10b981;border-radius:12px;padding:8px 16px" class="lbl">✓ Answer</div>
+      <div class="big" style="font-size:52px;margin-top:18px;max-width:480px">${o.txt}</div><div class="sub" style="font-size:26px;max-width:470px;opacity:${a(1.2)}">${o.sub}</div></div>`; break;
+   case 'bar': { const q=ease((lt-at(0,0.6))/(2.2/SP)), X=x=>x/o.max*820, col=o.good?'#10b981':'#fbbf24';
+    h+=`<div style="position:absolute;inset:0;background:rgba(10,18,44,.55)"></div>
+      <div class="card" style="position:absolute;left:150px;top:220px;width:980px;opacity:${a(0.1)}">
+       <div class="lbl" style="color:#cbd5f0">${o.lab}</div>
+       <div class="big" style="font-size:72px;color:${col}">${Math.round(q*o.val)}<span style="font-size:32px"> mm</span></div>
+       <div style="position:relative;height:22px;margin-top:14px;width:820px;background:rgba(255,255,255,.14);border-radius:12px">
+        <div style="height:22px;width:${X(o.val)*q}px;background:${col};border-radius:12px"></div>
+        <div style="position:absolute;left:${X(o.cut)-2}px;top:-14px;width:4px;height:50px;background:#fff;opacity:${a(0.6)}"></div>
+        <div style="position:absolute;left:${X(o.cut)-60}px;top:42px;width:120px;text-align:center;font-weight:800;font-size:20px;opacity:${a(0.6)}">${o.cut} mm</div></div>
+       <div class="sub" style="font-size:28px;margin-top:44px;color:#fff;opacity:${a(at(0,0.6)+2.2/SP)}">${o.txt}</div></div>`; break; }
+   case 'timeline': { const wk=x=>140+(x-o.from)/(o.to-o.from)*1000, f0=o.fill[0], f1=o.fill[1], g=ease((lt-0.2)/(1.8/SP));
+    const ticks=[...new Set([o.from,o.to,f0,f1].concat(o.mark?[o.mark]:[]))].sort((x,y)=>x-y);
+    h+=`<div style="position:absolute;left:140px;top:420px;width:1000px;height:16px;border-radius:9px;background:rgba(255,255,255,.18);opacity:${a(0)}"></div>
+      <div style="position:absolute;left:${wk(f0)}px;top:420px;width:${(wk(f1)-wk(f0))*g}px;height:16px;border-radius:9px;background:linear-gradient(90deg,#ff5d8a,#fbbf24)"></div>
+      ${ticks.map(w=>`<div style="position:absolute;left:${wk(w)-36}px;top:448px;width:72px;text-align:center;font-weight:700;font-size:${w===o.mark?26:20}px;color:${w===o.mark?'#fff':'#cbd5f0'};opacity:${a(.4)}">${w}<span style="font-size:13px"> wk</span></div>`).join('')}
+      ${o.mark?`<div style="position:absolute;left:${wk(o.mark)-15}px;top:378px;font-size:30px;opacity:${a(.8)}">▼</div>`:''}
+      ${o.cut?`<div style="position:absolute;left:${wk(o.cut)-2}px;top:396px;width:4px;height:48px;background:#fff;opacity:${a(1)}"></div>`:''}
+      <div style="position:absolute;left:0;width:1280px;top:170px;text-align:center;opacity:${a(1.0)};transform:scale(${P(1.0)})"><div class="big" style="font-size:64px">${o.big}</div><div class="big" style="font-size:${o.band?40:70}px;color:#ff8fab;margin-top:8px">${o.acc}</div></div>`; break; }
+   case 'wrongimg': { const xs=[205,640,1075];
+    h+=o.items.map(([n,w,l],i)=>{const t0=at(l);return `<div style="position:absolute;left:${xs[i]-160}px;top:455px;width:320px;text-align:center;opacity:${a(t0)}">
+       <div style="display:inline-block;background:#fff;color:#1b2340;border-radius:16px;padding:12px 20px;box-shadow:0 8px 24px rgba(0,0,0,.35);transform:scale(${P(t0)})">
+       <div style="display:flex;align-items:center;gap:10px;justify-content:center"><span style="background:#ef4444;color:#fff;border-radius:50%;width:32px;height:32px;display:grid;place-items:center;font-weight:800">✕</span><b style="font-size:24px">${n}</b></div>
+       <div style="font-size:18px;color:#475174;margin-top:4px;font-weight:600">${w}</div></div></div>`}).join(''); break; }
+   case 'wrong': { const xs=[220,640,1060], ok=o.ok;
+    h+=`<div style="position:absolute;left:0;width:1280px;top:150px;text-align:center;opacity:${a(0.1)}"><div class="lbl" style="font-size:20px;color:${ok?'#6ee7b7':'#fca5a5'}">${ok?'The others are safe at 33 weeks':'Why not the others?'}</div></div>`;
+    h+=o.items.map(([n,w,l],i)=>{const t0=at(l);return `<div style="position:absolute;left:${xs[i]-185}px;top:250px;width:370px;opacity:${a(t0)};transform:translateY(${(1-a(t0))*24}px) scale(${P(t0)})">
+       <div style="background:#fff;color:#1b2340;border-radius:20px;padding:26px 22px;min-height:190px;box-shadow:0 12px 32px rgba(0,0,0,.4);text-align:center">
+       <div style="width:56px;height:56px;margin:0 auto 12px;border-radius:50%;display:grid;place-items:center;font-size:30px;font-weight:800;color:#fff;background:${ok?'#10b981':'#ef4444'}">${ok?'✓':'✕'}</div>
+       <div style="font-size:30px;font-weight:800">${n}</div><div style="font-size:20px;color:#475174;margin-top:8px;font-weight:600;line-height:1.3">${w}</div></div></div>`}).join(''); break; }
+   case 'rule': { const n=o.items.length, step=(segEnd(k)-S.start)*0.42/n;
+    h+=`<div style="position:absolute;left:0;width:1280px;top:120px;text-align:center;opacity:${a(0.1)}"><span class="lbl" style="background:#ff5d8a;border-radius:12px;padding:8px 18px;font-size:18px">Rule</span></div>
+      <div style="position:absolute;left:0;top:200px;width:1280px;display:flex;justify-content:center;align-items:center;gap:20px">`+
+      o.items.map(([s,col],i)=>{const t0=0.5+i*step;return `${i?`<div style="font-size:46px;font-weight:800;opacity:${a(t0)}">+</div>`:''}<div style="opacity:${a(t0)};transform:scale(${P(t0)});background:${col};border-radius:20px;padding:22px 24px;font-size:28px;font-weight:800;width:${n>2?290:340}px;text-align:center">${s}</div>`}).join('')+`</div>`;
+    const tr=0.5+n*step; h+=`<div style="position:absolute;left:0;top:370px;width:1280px;text-align:center;opacity:${a(tr)};transform:scale(${P(tr)})"><div style="font-size:40px;font-weight:800">→</div>
+      <div class="big" style="font-size:${o.res.length>18?60:76}px;color:#ff8fab">${o.res}</div>${o.note?`<div class="sub" style="font-size:28px;opacity:${a(tr+1)}">${o.note}</div>`:''}</div>`; break; }
+  }
+  if(c&&o.type!=="title") h+=`<div class="tag">Post-term · Question ${c} of 10</div>`;
+  const el=document.getElementById('ov'); el.innerHTML=h; el.style.opacity=b.ov.type==='outro'?1:out;
+}
+function render(t){
+  if(!TL) return; t=Math.min(t,TL.total-0.01);
+  const k=seg(t); bg(t,k); ov(t,k);
+  const f=Math.min(t/0.8,(TL.total-t)/1.5,1); document.body.style.opacity=Math.max(0,f);
+}
+window.render=render;
+window.ready=Promise.all([fetch('timeline_q'+QN+'.json').then(r=>r.json()),fetch('beats_q'+QN+'.json').then(r=>r.json())]).then(([tl,b])=>{TL=tl;B=b;window.TOTAL=tl.total;
+  // consecutive beats on the same picture: alternate a twin element so the crossfade never fades one image over itself
+  for(let k=1;k<b.length;k++){const p=b[k-1].img2||b[k-1].img; if(!b[k].img2&&b[k].img.replace(/~$/,'')===p.replace(/~$/,'')) b[k].img=p.endsWith('~')?p.slice(0,-1):p+'~';}
+  const names=[...new Set(b.flatMap(x=>[x.img,x.img2].filter(Boolean)))], bgd=document.getElementById('bg');
+  return Promise.all(names.map(n=>new Promise(r=>{const i=new Image();i.onload=()=>i.decode().then(r,r);i.onerror=r;i.src='jpg/'+n.replace(/~$/,'')+'.jpg';IMGS[n]=i;bgd.appendChild(i);})));});
+</script></body></html>

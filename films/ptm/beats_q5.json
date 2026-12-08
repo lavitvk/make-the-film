@@ -1,0 +1,418 @@
+[
+{
+"img": "overdue_mum",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 5,
+"topic": "Declining induction"
+},
+"lines": [
+"Post-term pregnancy. Question five. Declining induction."
+],
+"dim": 0.2,
+"case": 5
+},
+{
+"img": "overdue_mum",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "42",
+"col": "#ef4444",
+"txt": "42 weeks · declines induction",
+"l": 0
+}
+]
+},
+"lines": [
+"A thirty-three year old woman, at forty-two weeks, declines induction of labour after full counselling."
+],
+"dim": 0
+},
+{
+"img": "ctg_normal",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "♥",
+"col": "#10b981",
+"txt": "Wants to wait · normal movements",
+"l": 0
+}
+]
+},
+"lines": [
+"She wants to wait for labour to start naturally. Fetal movements are normal."
+],
+"dim": 0
+},
+{
+"img": "overdue_mum",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate management?",
+"opts": [
+"Twice-weekly CTG and amniotic fluid scan",
+"No extra monitoring",
+"Caesarean against her wishes",
+"Monthly growth scans"
+]
+},
+"lines": [
+"What is the most appropriate management?",
+"A. Twice-weekly C T G and amniotic fluid scan.",
+"B. No extra monitoring.",
+"C. Caesarean against her wishes.",
+"D. Monthly growth scans."
+],
+"dim": 0.6
+},
+{
+"img": "overdue_mum",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>management</b>",
+"sub": "Respect + monitor"
+},
+"lines": [
+"They are asking for management. Respect her choice, and keep the baby safe."
+],
+"dim": 0.35
+},
+{
+"img": "iol_counsel",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“declines”",
+"Her informed decision",
+0
+],
+[
+"“42 weeks”",
+"Post-term: increased surveillance",
+1
+],
+[
+"“normal movements”",
+"Ask her to report any change",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. declines. Her informed decision.",
+"forty-two weeks. Post-term: increased surveillance.",
+"normal movements. Ask her to report any change."
+],
+"dim": 0.3
+},
+{
+"img": "iol_counsel",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Full counselling given",
+"sub": "An informed choice"
+},
+"lines": [
+"Past history: Full counselling given. An informed choice."
+],
+"dim": 0.3
+},
+{
+"img": "low_fluid_us",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does monitoring connect to safety?",
+"big": "CTG + fluid → <span style=\"color:#ff8fab\">fetal wellbeing</span>",
+"sub": "fluid reflects placental function"
+},
+"lines": [
+"How does monitoring connect to safety?",
+"A C T G shows the baby’s current wellbeing. The amniotic fluid depth reflects placental function over recent days. Together they can detect a baby at risk."
+],
+"dim": 0
+},
+{
+"img": "low_fluid_us",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The placenta",
+"sub": "Key clue: its function shown by fluid volume"
+},
+"lines": [
+"Think of which organ is involved. Here, the placenta is involved. Its function shown by fluid volume is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "aged_placenta",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Placental reserve",
+"sub": "Less placental flow means less fetal urine, and less fluid."
+},
+"lines": [
+"The underlying mechanism is placental reserve. Less placental flow means less fetal urine, and less fluid."
+],
+"dim": 0
+},
+{
+"img": "ctg_monitor",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "TWICE-WEEKLY CTG + FLUID",
+"sub": "keep offering induction · report reduced movements",
+"acc": true
+},
+"lines": [
+"It leads to increased monitoring.",
+"Offer at least twice-weekly C T G, and ultrasound of the deepest pool of amniotic fluid. Keep offering induction, and ask her to report reduced movements."
+],
+"dim": 0
+},
+{
+"img": "ctg_monitor",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Twice-weekly CTG and amniotic fluid scan",
+"No extra monitoring",
+"Caesarean against her wishes",
+"Monthly growth scans"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Twice-weekly C T G and amniotic fluid scan. Which means, it monitors the baby while respecting her choice."
+],
+"dim": 0.6
+},
+{
+"img": "overdue_mum",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "No extra monitoring",
+"why": "Risk is higher now",
+"i": 0
+},
+"lines": [
+"Now, the other options. No extra monitoring is wrong. Her risk is now higher."
+],
+"dim": 0.5
+},
+{
+"img": "theatre",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Caesarean against her wishes",
+"why": "She has capacity",
+"i": 1
+},
+"lines": [
+"Caesarean against her wishes is wrong. She has the right to decide."
+],
+"dim": 0.5
+},
+{
+"img": "us_long",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Monthly growth scans",
+"why": "Far too infrequent",
+"i": 2
+},
+"lines": [
+"Monthly growth scans are wrong. They are far too infrequent."
+],
+"dim": 0.5
+},
+{
+"img": "ctg_monitor",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Respect her choice",
+"#6366f1"
+],
+[
+"CTG twice weekly",
+"#10b981"
+],
+[
+"Fluid depth",
+"#10b981"
+],
+[
+"Keep offering induction",
+"#f59e0b"
+]
+],
+"res": "DECLINES → MONITOR CLOSELY",
+"note": "deliver if monitoring is abnormal"
+},
+"lines": [
+"Rule: if she declines induction past forty-two weeks, offer twice-weekly C T G and amniotic fluid checks, and keep offering induction."
+],
+"dim": 0.7
+},
+{
+"img": "ctg_monitor",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 6 · Unfavourable cervix"
+},
+"lines": [
+"Next: question six."
+],
+"dim": 0.5
+}
+]
