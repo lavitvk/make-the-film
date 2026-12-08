@@ -213,7 +213,7 @@
 "dim": 0.3
 },
 {
-"img": "mas_lungs",
+"img": "newborn_resus",
 "cam": [
 1.0,
 1.08,
@@ -235,7 +235,7 @@
 "dim": 0
 },
 {
-"img": "mas_lungs",
+"img": "newborn_resus",
 "cam": [
 1.08,
 1.0,
@@ -256,7 +256,7 @@
 "dim": 0
 },
 {
-"img": "mas_lungs",
+"img": "newborn_resus",
 "cam": [
 1.02,
 1.12,
@@ -300,7 +300,7 @@
 "dim": 0
 },
 {
-"img": "mas_lungs",
+"img": "newborn_resus",
 "cam": [
 1.0,
 1.08,
@@ -390,7 +390,7 @@
 "dim": 0.5
 },
 {
-"img": "mas_lungs",
+"img": "newborn_resus",
 "cam": [
 1.0,
 1.08,
@@ -428,7 +428,7 @@
 "dim": 0.7
 },
 {
-"img": "mas_lungs",
+"img": "newborn_resus",
 "cam": [
 1.08,
 1.0,

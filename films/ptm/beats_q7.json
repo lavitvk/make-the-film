@@ -47,7 +47,7 @@
 "dim": 0
 },
 {
-"img": "bishop_cervix",
+"img": "cervix_dilate",
 "cam": [
 1.02,
 1.12,
@@ -73,7 +73,7 @@
 "dim": 0
 },
 {
-"img": "bishop_cervix",
+"img": "cervix_dilate",
 "cam": [
 1.1,
 1.02,
@@ -102,7 +102,7 @@
 "dim": 0.6
 },
 {
-"img": "bishop_cervix",
+"img": "cervix_dilate",
 "cam": [
 1.0,
 1.08,
@@ -123,7 +123,7 @@
 "dim": 0.35
 },
 {
-"img": "bishop_cervix",
+"img": "cervix_dilate",
 "cam": [
 1.08,
 1.0,
@@ -172,11 +172,11 @@
 "ov": {
 "type": "info",
 "lbl": "Past history",
-"big": "Two previous births",
+"big": "Previous vaginal births",
 "sub": "A favourable history"
 },
 "lines": [
-"Past history: Two previous births. A favourable history."
+"Past history: Previous vaginal births. A favourable history."
 ],
 "dim": 0.3
 },
@@ -203,7 +203,7 @@
 "dim": 0
 },
 {
-"img": "bishop_cervix",
+"img": "cervix_dilate",
 "cam": [
 1.0,
 1.08,
@@ -224,7 +224,7 @@
 "dim": 0
 },
 {
-"img": "bishop_cervix",
+"img": "cervix_dilate",
 "cam": [
 1.08,
 1.0,
@@ -316,7 +316,7 @@
 "dim": 0.5
 },
 {
-"img": "bishop_cervix",
+"img": "cervix_dilate",
 "cam": [
 1.08,
 1.0,
