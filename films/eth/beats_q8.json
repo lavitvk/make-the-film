@@ -1,0 +1,418 @@
+[
+{
+"img": "chaperone_exam",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 8,
+"topic": "Intimate examinations"
+},
+"lines": [
+"Legal and ethics. Question eight. Intimate examinations."
+],
+"dim": 0.2,
+"case": 8
+},
+{
+"img": "chaperone_exam",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "?",
+"col": "#6366f1",
+"txt": "Male doctor · speculum examination",
+"l": 0
+}
+]
+},
+"lines": [
+"A male doctor in a clinic needs to perform a speculum examination on a twenty-five year old woman with abnormal discharge."
+],
+"dim": 0
+},
+{
+"img": "spec_tray",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "!",
+"col": "#f59e0b",
+"txt": "Anxious · alone with the doctor",
+"l": 0
+}
+]
+},
+"lines": [
+"She looks anxious. No one else is in the room."
+],
+"dim": 0
+},
+{
+"img": "chaperone_exam",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What should the doctor do before examining?",
+"opts": [
+"Explain, get consent and offer a chaperone",
+"Examine quickly to reduce anxiety",
+"Ask her husband to wait outside only",
+"Use a chaperone only if she complains"
+]
+},
+"lines": [
+"What should the doctor do before examining?",
+"A. Explain, get consent and offer a chaperone.",
+"B. Examine quickly to reduce anxiety.",
+"C. Ask her husband to wait outside only.",
+"D. Use a chaperone only if she complains."
+],
+"dim": 0.6
+},
+{
+"img": "chaperone_exam",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>first step</b>",
+"sub": "Dignity and safety"
+},
+"lines": [
+"They are asking what comes first. Think about dignity and safety."
+],
+"dim": 0.35
+},
+{
+"img": "spec_tray",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“speculum examination”",
+"An intimate examination",
+0
+],
+[
+"“male doctor”",
+"A chaperone is especially important",
+1
+],
+[
+"“anxious”",
+"Explanation and dignity matter",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. speculum examination. An intimate examination.",
+"male doctor. A chaperone is especially important.",
+"anxious. Explanation and dignity matter."
+],
+"dim": 0.3
+},
+{
+"img": "spec_tray",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Abnormal discharge",
+"sub": "Examination is needed"
+},
+"lines": [
+"Past history: Abnormal discharge. Examination is needed."
+],
+"dim": 0.3
+},
+{
+"img": "chaperone_exam",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does a chaperone connect to care?",
+"big": "Chaperone → <span style=\"color:#ff8fab\">dignity and protection</span>",
+"sub": "for patient and doctor"
+},
+"lines": [
+"How does a chaperone connect to care?",
+"A chaperone supports the patient’s dignity and comfort, and protects both the patient and the doctor."
+],
+"dim": 0
+},
+{
+"img": "chaperone_exam",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Principle involved",
+"big": "Respect for dignity",
+"sub": "Key point: consent and a chaperone"
+},
+"lines": [
+"Think of which ethical principle is involved. Here, it is respect for dignity. The key point is consent and a chaperone."
+],
+"dim": 0
+},
+{
+"img": "chaperone_exam",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Why it matters",
+"big": "Trust and protection",
+"sub": "A chaperone protects patient and doctor."
+},
+"lines": [
+"Why does it matter? A chaperone protects patient and doctor."
+],
+"dim": 0
+},
+{
+"img": "chaperone_exam",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "EXPLAIN · CONSENT · CHAPERONE",
+"sub": "offer for every intimate exam · document",
+"acc": true
+},
+"lines": [
+"It leads to consent and a chaperone.",
+"Explain why the examination is needed, and what it involves, obtain consent, and offer a chaperone, ideally a trained female staff member. Document it."
+],
+"dim": 0
+},
+{
+"img": "chaperone_exam",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Explain, get consent and offer a chaperone",
+"Examine quickly to reduce anxiety",
+"Ask her husband to wait outside only",
+"Use a chaperone only if she complains"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Explain, get consent, and offer a chaperone. Which means, every intimate examination needs this."
+],
+"dim": 0.6
+},
+{
+"img": "spec_tray",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Examine quickly",
+"why": "No consent or explanation",
+"i": 0
+},
+"lines": [
+"Now, the other options. Examining quickly is wrong. There is no consent, or explanation."
+],
+"dim": 0.5
+},
+{
+"img": "couple_plan",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Husband waits outside",
+"why": "Not a chaperone",
+"i": 1
+},
+"lines": [
+"Sending the husband outside is wrong. That is not offering a chaperone."
+],
+"dim": 0.5
+},
+{
+"img": "chaperone_exam",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Only if she complains",
+"why": "Must be offered first",
+"i": 2
+},
+"lines": [
+"Waiting for a complaint is wrong. A chaperone must be offered beforehand."
+],
+"dim": 0.5
+},
+{
+"img": "chaperone_exam",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Explain",
+"#6366f1"
+],
+[
+"Consent",
+"#10b981"
+],
+[
+"Offer chaperone",
+"#10b981"
+],
+[
+"Document",
+"#6366f1"
+]
+],
+"res": "INTIMATE EXAM → CHAPERONE",
+"note": "offer every time · record it"
+},
+"lines": [
+"Rule: before any intimate examination, explain, obtain consent, offer a chaperone, and document it."
+],
+"dim": 0.7
+},
+{
+"img": "chaperone_exam",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 9 · Language barriers"
+},
+"lines": [
+"Next: question nine."
+],
+"dim": 0.5
+}
+]

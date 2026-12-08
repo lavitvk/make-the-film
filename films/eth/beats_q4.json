@@ -1,0 +1,425 @@
+[
+{
+"img": "unconscious_er",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 4,
+"topic": "The unconscious patient"
+},
+"lines": [
+"Legal and ethics. Question four. The unconscious patient."
+],
+"dim": 0.2,
+"case": 4
+},
+{
+"img": "unconscious_er",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "!",
+"col": "#ef4444",
+"txt": "Unconscious · ~28 weeks · no relatives",
+"l": 0
+}
+]
+},
+"lines": [
+"A woman, about twenty-eight weeks pregnant, is brought in unconscious after a road accident. No relatives are present."
+],
+"dim": 0
+},
+{
+"img": "collapse",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "↓",
+"col": "#ef4444",
+"txt": "Hypotensive · needs urgent surgery",
+"l": 0
+},
+{
+"ic": "✗",
+"col": "#64748b",
+"txt": "No advance directive",
+"l": 1
+}
+]
+},
+"lines": [
+"She is hypotensive, with signs of internal bleeding. She needs urgent surgery.",
+"There is no advance directive."
+],
+"dim": 0
+},
+{
+"img": "unconscious_er",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate action?",
+"opts": [
+"Treat now in her best interests",
+"Wait for a relative to consent",
+"Wait until she wakes up",
+"Seek a court order first"
+]
+},
+"lines": [
+"What is the most appropriate action?",
+"A. Treat now in her best interests.",
+"B. Wait for a relative to consent.",
+"C. Wait until she wakes up.",
+"D. Seek a court order first."
+],
+"dim": 0.6
+},
+{
+"img": "unconscious_er",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>action</b>",
+"sub": "Can she consent?"
+},
+"lines": [
+"They are asking for the action. Can she consent?"
+],
+"dim": 0.35
+},
+{
+"img": "unconscious_er",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“unconscious”",
+"Cannot consent",
+0
+],
+[
+"“urgent surgery”",
+"Delay risks life",
+1
+],
+[
+"“no advance directive”",
+"No known refusal",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. unconscious. Cannot consent.",
+"urgent surgery. Delay risks life.",
+"no advance directive. No known refusal."
+],
+"dim": 0.3
+},
+{
+"img": "unconscious_er",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "No relatives present",
+"sub": "No one to ask"
+},
+"lines": [
+"Past history: No relatives present. No one to ask."
+],
+"dim": 0.3
+},
+{
+"img": "unconscious_er",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does emergency connect to consent?",
+"big": "Emergency + no capacity → <span style=\"color:#ff8fab\">best interests</span>",
+"sub": "only what is immediately necessary"
+},
+"lines": [
+"How does emergency connect to consent?",
+"When a patient cannot consent, and treatment is urgent to save life or prevent serious harm, doctors may act in her best interests, without consent."
+],
+"dim": 0
+},
+{
+"img": "unconscious_er",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Principle involved",
+"big": "Beneficence",
+"sub": "Key point: acting in her best interests"
+},
+"lines": [
+"Think of which ethical principle is involved. Here, it is beneficence. The key point is acting in her best interests."
+],
+"dim": 0
+},
+{
+"img": "collapse",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Why it matters",
+"big": "Necessity",
+"sub": "Delay would cause death or serious harm."
+},
+"lines": [
+"Why does it matter? Delay would cause death or serious harm."
+],
+"dim": 0
+},
+{
+"img": "theatre",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "TREAT IN BEST INTERESTS",
+"sub": "only what is necessary · document · inform family",
+"acc": true
+},
+"lines": [
+"It leads to emergency treatment.",
+"Give life-saving treatment now, limited to what is immediately necessary. Inform her relatives as soon as possible, and document the reasons."
+],
+"dim": 0
+},
+{
+"img": "theatre",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Treat now in her best interests",
+"Wait for a relative to consent",
+"Wait until she wakes up",
+"Seek a court order first"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Treat now, in her best interests. Which means, she lacks capacity in an emergency."
+],
+"dim": 0.6
+},
+{
+"img": "call_help",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Wait for a relative",
+"why": "Delay may be fatal",
+"i": 0
+},
+"lines": [
+"Now, the other options. Waiting for a relative is wrong. Delay may be fatal."
+],
+"dim": 0.5
+},
+{
+"img": "collapse",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Wait until she wakes",
+"why": "She may not survive",
+"i": 1
+},
+"lines": [
+"Waiting until she wakes is wrong. She may not survive."
+],
+"dim": 0.5
+},
+{
+"img": "lab_review",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Court order",
+"why": "No time, not needed",
+"i": 2
+},
+"lines": [
+"A court order is wrong. There is no time, and none is needed."
+],
+"dim": 0.5
+},
+{
+"img": "unconscious_er",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"No capacity",
+"#f59e0b"
+],
+[
+"Life-threatening",
+"#ef4444"
+],
+[
+"Best interests",
+"#10b981"
+],
+[
+"Document",
+"#6366f1"
+]
+],
+"res": "EMERGENCY → BEST INTERESTS",
+"note": "unless a valid known refusal exists"
+},
+"lines": [
+"Rule: in an emergency, a patient without capacity is treated in her best interests, unless a valid refusal is known."
+],
+"dim": 0.7
+},
+{
+"img": "unconscious_er",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 5 · Valid informed consent"
+},
+"lines": [
+"Next: question five."
+],
+"dim": 0.5
+}
+]

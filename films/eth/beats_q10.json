@@ -1,0 +1,418 @@
+[
+{
+"img": "midwife_doppler",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 10,
+"topic": "Breaking bad news"
+},
+"lines": [
+"Legal and ethics. Question ten. Breaking bad news."
+],
+"dim": 0.2,
+"case": 10
+},
+{
+"img": "midwife_doppler",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "36",
+"col": "#6366f1",
+"txt": "36 weeks · no movements for a day",
+"l": 0
+}
+]
+},
+"lines": [
+"A thirty year old woman, at thirty-six weeks, comes in with no fetal movements for a day. Her husband is with her."
+],
+"dim": 0
+},
+{
+"img": "us_long",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "✗",
+"col": "#ef4444",
+"txt": "No fetal heartbeat",
+"l": 0
+}
+]
+},
+"lines": [
+"An ultrasound confirms there is no fetal heartbeat."
+],
+"dim": 0
+},
+{
+"img": "bad_news_room",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "How should the doctor begin breaking this news?",
+"opts": [
+"In a private room, ask what she understands first",
+"Tell her immediately, in the scan room corridor",
+"Ask a student to inform her",
+"Give the news by phone later"
+]
+},
+"lines": [
+"How should the doctor begin breaking this news?",
+"A. In a private room, ask what she understands first.",
+"B. Tell her immediately, in the scan room corridor.",
+"C. Ask a student to inform her.",
+"D. Give the news by phone later."
+],
+"dim": 0.6
+},
+{
+"img": "bad_news_room",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>how to begin</b>",
+"sub": "The bad-news framework"
+},
+"lines": [
+"They are asking how to begin. Think of the bad-news framework."
+],
+"dim": 0.35
+},
+{
+"img": "us_long",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“no fetal heartbeat”",
+"Devastating news",
+0
+],
+[
+"“husband is with her”",
+"Include her support",
+1
+],
+[
+"“36 weeks”",
+"A stillbirth",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. no fetal heartbeat. Devastating news.",
+"husband is with her. Include her support.",
+"thirty-six weeks. A stillbirth."
+],
+"dim": 0.3
+},
+{
+"img": "midwife_doppler",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Reduced movements",
+"sub": "She may already fear the worst"
+},
+"lines": [
+"Past history: Reduced movements. She may already fear the worst."
+],
+"dim": 0.3
+},
+{
+"img": "bad_news_room",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does the setting connect to coping?",
+"big": "Setting + perception → <span style=\"color:#ff8fab\">news she can absorb</span>",
+"sub": "SPIKES framework"
+},
+"lines": [
+"How does the setting connect to coping?",
+"Bad news given with privacy, time, and empathy helps parents understand, and cope. Finding out what she already knows lets the doctor pitch the news correctly."
+],
+"dim": 0
+},
+{
+"img": "bad_news_room",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Principle involved",
+"big": "Compassionate communication",
+"sub": "Key point: privacy, time and empathy"
+},
+"lines": [
+"Think of which ethical principle is involved. Here, it is compassionate communication. The key point is privacy, time and empathy."
+],
+"dim": 0
+},
+{
+"img": "bad_news_room",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Why it matters",
+"big": "Human dignity",
+"sub": "How news is given shapes how parents grieve."
+},
+"lines": [
+"Why does it matter? How news is given shapes how parents grieve."
+],
+"dim": 0
+},
+{
+"img": "bad_news_room",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "PRIVATE ROOM · ASK FIRST",
+"sub": "setting · perception · invitation · knowledge · emotions · strategy",
+"acc": true
+},
+"lines": [
+"It leads to the Spikes approach.",
+"Use a quiet private room, sit down, with her husband present. Find out what she understands, warn that bad news is coming, say it clearly, then respond to emotions, and plan next steps."
+],
+"dim": 0
+},
+{
+"img": "bad_news_room",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"In a private room, ask what she understands first",
+"Tell her immediately, in the scan room corridor",
+"Ask a student to inform her",
+"Give the news by phone later"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: In a private room, ask what she understands first. Which means, that is how good bad-news conversations begin."
+],
+"dim": 0.6
+},
+{
+"img": "labour_ward",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "In the corridor",
+"why": "No privacy",
+"i": 0
+},
+"lines": [
+"Now, the other options. The corridor is wrong. There is no privacy, or dignity."
+],
+"dim": 0.5
+},
+{
+"img": "team",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Ask a student",
+"why": "Senior responsibility",
+"i": 1
+},
+"lines": [
+"Asking a student is wrong. This is a senior responsibility."
+],
+"dim": 0.5
+},
+{
+"img": "phone_doctor",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "By phone later",
+"why": "Unkind and unsafe",
+"i": 2
+},
+"lines": [
+"Phoning later is wrong. It is unkind, and leaves her unsupported."
+],
+"dim": 0.5
+},
+{
+"img": "bad_news_room",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Setting",
+"#6366f1"
+],
+[
+"Perception",
+"#6366f1"
+],
+[
+"Knowledge",
+"#f59e0b"
+],
+[
+"Emotions · strategy",
+"#10b981"
+]
+],
+"res": "BAD NEWS → SPIKES",
+"note": "private · seated · clear words · empathy"
+},
+"lines": [
+"Rule: break bad news in a private room, with support present. Start by finding out what she already understands."
+],
+"dim": 0.7
+},
+{
+"img": "bad_news_room",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Topic complete",
+"acc": "Autonomy · Confidentiality · Candour · Safety"
+},
+"lines": [
+"That completes legal and ethics. Remember: respect autonomy, keep confidences, tell the truth, and always put patient safety first."
+],
+"dim": 0.5
+}
+]

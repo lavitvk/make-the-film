@@ -1,0 +1,418 @@
+[
+{
+"img": "interpreter",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 9,
+"topic": "Language barriers"
+},
+"lines": [
+"Legal and ethics. Question nine. Language barriers."
+],
+"dim": 0.2,
+"case": 9
+},
+{
+"img": "interpreter",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "?",
+"col": "#6366f1",
+"txt": "Speaks only Urdu · son aged 10",
+"l": 0
+}
+]
+},
+"lines": [
+"A twenty-three year old pregnant woman attends clinic with her ten year old son. She speaks only Urdu."
+],
+"dim": 0
+},
+{
+"img": "counselling_preg",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "!",
+"col": "#f59e0b",
+"txt": "Abnormal result · son offers to translate",
+"l": 0
+}
+]
+},
+"lines": [
+"She needs counselling about an abnormal screening result. Her son offers to translate."
+],
+"dim": 0
+},
+{
+"img": "interpreter",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate way to communicate?",
+"opts": [
+"Use a professional interpreter",
+"Let her son translate",
+"Use simple English and gestures",
+"Postpone until her husband comes"
+]
+},
+"lines": [
+"What is the most appropriate way to communicate?",
+"A. Use a professional interpreter.",
+"B. Let her son translate.",
+"C. Use simple English and gestures.",
+"D. Postpone until her husband comes."
+],
+"dim": 0.6
+},
+{
+"img": "interpreter",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>communication</b>",
+"sub": "Who should translate?"
+},
+"lines": [
+"They are asking how to communicate. Who should translate sensitive news?"
+],
+"dim": 0.35
+},
+{
+"img": "interpreter",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“speaks only Urdu”",
+"A language barrier",
+0
+],
+[
+"“10 year old son”",
+"A child must not translate",
+1
+],
+[
+"“abnormal result”",
+"Sensitive, complex information",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. speaks only Urdu. A language barrier.",
+"ten year old son. A child must not translate.",
+"abnormal result. Sensitive, complex information."
+],
+"dim": 0.3
+},
+{
+"img": "counselling_preg",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Abnormal screening result",
+"sub": "Consent and choices depend on it"
+},
+"lines": [
+"Past history: Abnormal screening result. Consent and choices depend on it."
+],
+"dim": 0.3
+},
+{
+"img": "interpreter",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does translation connect to consent?",
+"big": "Professional interpreter → <span style=\"color:#ff8fab\">accurate, confidential</span>",
+"sub": "never use a child"
+},
+"lines": [
+"How does translation connect to consent?",
+"Accurate translation is needed for informed choices. Family members, especially children, may filter information, and burden the child with sensitive news."
+],
+"dim": 0
+},
+{
+"img": "interpreter",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Principle involved",
+"big": "Informed consent",
+"sub": "Key point: accurate understanding"
+},
+"lines": [
+"Think of which ethical principle is involved. Here, it is informed consent. The key point is accurate understanding."
+],
+"dim": 0
+},
+{
+"img": "interpreter",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Why it matters",
+"big": "Accuracy and confidentiality",
+"sub": "Family interpreters may alter, or withhold, information."
+},
+"lines": [
+"Why does it matter? Family interpreters may alter, or withhold, information."
+],
+"dim": 0
+},
+{
+"img": "interpreter",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "PROFESSIONAL INTERPRETER",
+"sub": "in person or by phone · never a child",
+"acc": true
+},
+"lines": [
+"It leads to a professional interpreter.",
+"Arrange a trained interpreter, in person, or by phone. Speak to the patient, not the interpreter, and check her understanding."
+],
+"dim": 0
+},
+{
+"img": "interpreter",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Use a professional interpreter",
+"Let her son translate",
+"Use simple English and gestures",
+"Postpone until her husband comes"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Use a professional interpreter. Which means, she needs accurate, confidential information."
+],
+"dim": 0.6
+},
+{
+"img": "interpreter",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Son translates",
+"why": "A child must not interpret",
+"i": 0
+},
+"lines": [
+"Now, the other options. Her son translating is wrong. A child must not interpret sensitive information."
+],
+"dim": 0.5
+},
+{
+"img": "counselling_preg",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Simple English",
+"why": "She will not understand",
+"i": 1
+},
+"lines": [
+"Simple English is wrong. She will not understand enough to decide."
+],
+"dim": 0.5
+},
+{
+"img": "couple_plan",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Wait for husband",
+"why": "Delays care, may filter",
+"i": 2
+},
+"lines": [
+"Waiting for her husband is wrong. It delays care, and he may filter the message."
+],
+"dim": 0.5
+},
+{
+"img": "interpreter",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Language barrier",
+"#f59e0b"
+],
+[
+"Trained interpreter",
+"#10b981"
+],
+[
+"Not family",
+"#ef4444"
+],
+[
+"Not a child",
+"#ef4444"
+]
+],
+"res": "LANGUAGE BARRIER → INTERPRETER",
+"note": "check understanding"
+},
+"lines": [
+"Rule: use a professional interpreter for important discussions. Never use a child."
+],
+"dim": 0.7
+},
+{
+"img": "interpreter",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 10 · Breaking bad news"
+},
+"lines": [
+"Next: question ten."
+],
+"dim": 0.5
+}
+]

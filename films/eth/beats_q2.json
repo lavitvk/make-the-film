@@ -1,0 +1,425 @@
+[
+{
+"img": "consent_talk",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 2,
+"topic": "Assessing capacity"
+},
+"lines": [
+"Legal and ethics. Question two. Assessing capacity."
+],
+"dim": 0.2,
+"case": 2
+},
+{
+"img": "consent_talk",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "?",
+"col": "#6366f1",
+"txt": "Advised caesarean section",
+"l": 0
+}
+]
+},
+"lines": [
+"A thirty-four year old woman, in labour, is advised to have a caesarean section for a suspected large baby, and slow progress."
+],
+"dim": 0
+},
+{
+"img": "labour_ward",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "✗",
+"col": "#f59e0b",
+"txt": "Declines · history of depression",
+"l": 0
+},
+{
+"ic": "?",
+"col": "#6366f1",
+"txt": "Can she decide?",
+"l": 1
+}
+]
+},
+"lines": [
+"She declines. She has a history of depression, and is tearful.",
+"The team wonders whether she can make this decision."
+],
+"dim": 0
+},
+{
+"img": "consent_talk",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What determines whether she has capacity?",
+"opts": [
+"She can understand, retain, weigh and communicate",
+"She has no psychiatric history",
+"She agrees with the medical advice",
+"Her husband agrees with her"
+]
+},
+"lines": [
+"What determines whether she has capacity?",
+"A. She can understand, retain, weigh and communicate.",
+"B. She has no psychiatric history.",
+"C. She agrees with the medical advice.",
+"D. Her husband agrees with her."
+],
+"dim": 0.6
+},
+{
+"img": "consent_talk",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>the capacity test</b>",
+"sub": "The test, not the diagnosis"
+},
+"lines": [
+"They are asking what defines capacity. Think about the test, not the diagnosis."
+],
+"dim": 0.35
+},
+{
+"img": "consent_talk",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“declines”",
+"Refusal alone is not incapacity",
+0
+],
+[
+"“depression”",
+"A diagnosis does not remove capacity",
+1
+],
+[
+"“tearful”",
+"Emotion does not remove capacity",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. declines. Refusal alone is not incapacity.",
+"depression. A diagnosis does not remove capacity.",
+"tearful. Emotion does not remove capacity."
+],
+"dim": 0.3
+},
+{
+"img": "mum_low_mood",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "History of depression",
+"sub": "Does not mean she lacks capacity"
+},
+"lines": [
+"Past history: History of depression. Does not mean she lacks capacity."
+],
+"dim": 0.3
+},
+{
+"img": "consent_talk",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How is capacity judged?",
+"big": "Capacity = <span style=\"color:#ff8fab\">understand · retain · weigh · communicate</span>",
+"sub": "decision-specific and time-specific"
+},
+"lines": [
+"How is capacity judged?",
+"Capacity is about this decision, at this time. She must understand the information, retain it, weigh it up, and communicate her choice."
+],
+"dim": 0
+},
+{
+"img": "consent_talk",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Principle involved",
+"big": "Autonomy",
+"sub": "Key point: a capable adult decides for herself"
+},
+"lines": [
+"Think of which ethical principle is involved. Here, it is autonomy. The key point is a capable adult decides for herself."
+],
+"dim": 0
+},
+{
+"img": "consent_talk",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Why it matters",
+"big": "Respect for persons",
+"sub": "A capable adult may refuse treatment, even if unwise."
+},
+"lines": [
+"Why does it matter? A capable adult may refuse treatment, even if unwise."
+],
+"dim": 0
+},
+{
+"img": "consent_talk",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "UNDERSTAND · RETAIN · WEIGH · COMMUNICATE",
+"sub": "presume capacity · an unwise choice is not incapacity",
+"acc": true
+},
+"lines": [
+"It leads to the four-part capacity test.",
+"Assess whether she can understand, retain, weigh, and communicate the decision. Assume capacity unless shown otherwise."
+],
+"dim": 0
+},
+{
+"img": "consent_talk",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"She can understand, retain, weigh and communicate",
+"She has no psychiatric history",
+"She agrees with the medical advice",
+"Her husband agrees with her"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: She can understand, retain, weigh and communicate. Which means, that is the legal test of capacity."
+],
+"dim": 0.6
+},
+{
+"img": "mum_low_mood",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "No psychiatric history",
+"why": "A diagnosis is not the test",
+"i": 0
+},
+"lines": [
+"Now, the other options. No psychiatric history is wrong. A diagnosis is not the test."
+],
+"dim": 0.5
+},
+{
+"img": "consent_talk",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Agrees with advice",
+"why": "Refusal is allowed",
+"i": 1
+},
+"lines": [
+"Agreeing with advice is wrong. A capable patient may refuse."
+],
+"dim": 0.5
+},
+{
+"img": "couple_plan",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Husband agrees",
+"why": "His view does not decide",
+"i": 2
+},
+"lines": [
+"Her husband’s agreement is wrong. His view does not decide her capacity."
+],
+"dim": 0.5
+},
+{
+"img": "consent_talk",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Presume capacity",
+"#10b981"
+],
+[
+"Understand",
+"#6366f1"
+],
+[
+"Retain · weigh",
+"#6366f1"
+],
+[
+"Communicate",
+"#6366f1"
+]
+],
+"res": "CAPACITY = 4-PART TEST",
+"note": "decision-specific · time-specific"
+},
+"lines": [
+"Rule: capacity is decision-specific. She must understand, retain, weigh, and communicate. An unwise decision is not proof of incapacity."
+],
+"dim": 0.7
+},
+{
+"img": "consent_talk",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 3 · Refusing blood"
+},
+"lines": [
+"Next: question three."
+],
+"dim": 0.5
+}
+]

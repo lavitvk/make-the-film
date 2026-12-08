@@ -1,0 +1,425 @@
+[
+{
+"img": "booking_visit",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 5,
+"topic": "Valid informed consent"
+},
+"lines": [
+"Legal and ethics. Question five. Valid informed consent."
+],
+"dim": 0.2,
+"case": 5
+},
+{
+"img": "booking_visit",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "✓",
+"col": "#6366f1",
+"txt": "Elective caesarean",
+"l": 0
+}
+]
+},
+"lines": [
+"A thirty-two year old woman is booked for an elective caesarean section."
+],
+"dim": 0
+},
+{
+"img": "consent_talk",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "!",
+"col": "#f59e0b",
+"txt": "Benefits only · rushed signature",
+"l": 0
+},
+{
+"ic": "✗",
+"col": "#ef4444",
+"txt": "No risks · no alternatives",
+"l": 1
+}
+]
+},
+"lines": [
+"The doctor explains only the benefits, and asks her to sign the form quickly. She has questions, but signs.",
+"Risks and other options are not discussed."
+],
+"dim": 0
+},
+{
+"img": "consent_talk",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What makes this consent invalid?",
+"opts": [
+"Risks and alternatives were not explained",
+"The form was signed in clinic",
+"A doctor, not a nurse, took consent",
+"She asked questions"
+]
+},
+"lines": [
+"What makes this consent invalid?",
+"A. Risks and alternatives were not explained.",
+"B. The form was signed in clinic.",
+"C. A doctor, not a nurse, took consent.",
+"D. She asked questions."
+],
+"dim": 0.6
+},
+{
+"img": "consent_talk",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>what is missing</b>",
+"sub": "What must be disclosed?"
+},
+"lines": [
+"They are asking what is missing. What must be disclosed?"
+],
+"dim": 0.35
+},
+{
+"img": "consent_talk",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“only the benefits”",
+"Half the information",
+0
+],
+[
+"“risks not discussed”",
+"A key element missing",
+1
+],
+[
+"“signs quickly”",
+"A signature is not consent",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. only the benefits. Half the information.",
+"risks not discussed. A key element missing.",
+"signs quickly. A signature is not consent."
+],
+"dim": 0.3
+},
+{
+"img": "booking_visit",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Elective procedure",
+"sub": "Time to discuss fully"
+},
+"lines": [
+"Past history: Elective procedure. Time to discuss fully."
+],
+"dim": 0.3
+},
+{
+"img": "consent_talk",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does information connect to consent?",
+"big": "Informed + voluntary + capable → <span style=\"color:#ff8fab\">valid consent</span>",
+"sub": "a signature alone is not consent"
+},
+"lines": [
+"How does information connect to consent?",
+"Consent is only valid if it is informed, voluntary, and given by a person with capacity. She must know the material risks, the benefits, and the alternatives, including doing nothing."
+],
+"dim": 0
+},
+{
+"img": "consent_talk",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Principle involved",
+"big": "Informed consent",
+"sub": "Key point: risks, benefits and alternatives"
+},
+"lines": [
+"Think of which ethical principle is involved. Here, it is informed consent. The key point is risks, benefits and alternatives."
+],
+"dim": 0
+},
+{
+"img": "consent_talk",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Why it matters",
+"big": "Autonomy",
+"sub": "She cannot choose without the full picture."
+},
+"lines": [
+"Why does it matter? She cannot choose without the full picture."
+],
+"dim": 0
+},
+{
+"img": "consent_talk",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "RISKS · BENEFITS · ALTERNATIVES",
+"sub": "material risks · answer questions · no pressure",
+"acc": true
+},
+"lines": [
+"It leads to full disclosure.",
+"Explain the procedure, its benefits, material risks, and alternatives, including no treatment. Answer her questions, and give her time."
+],
+"dim": 0
+},
+{
+"img": "consent_talk",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Risks and alternatives were not explained",
+"The form was signed in clinic",
+"A doctor, not a nurse, took consent",
+"She asked questions"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Risks and alternatives were not explained. Which means, consent must be informed."
+],
+"dim": 0.6
+},
+{
+"img": "booking_visit",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Signed in clinic",
+"why": "The place does not matter",
+"i": 0
+},
+"lines": [
+"Now, the other options. Signing in clinic is wrong. The place does not matter."
+],
+"dim": 0.5
+},
+{
+"img": "consent_talk",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Doctor took consent",
+"why": "That is appropriate",
+"i": 1
+},
+"lines": [
+"A doctor taking consent is wrong as a reason. That is appropriate."
+],
+"dim": 0.5
+},
+{
+"img": "consent_talk",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "She asked questions",
+"why": "That is encouraged",
+"i": 2
+},
+"lines": [
+"Asking questions is wrong as a reason. Questions are encouraged."
+],
+"dim": 0.5
+},
+{
+"img": "consent_talk",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Capacity",
+"#6366f1"
+],
+[
+"Voluntary",
+"#6366f1"
+],
+[
+"Informed",
+"#10b981"
+],
+[
+"Risks · benefits · alternatives",
+"#10b981"
+]
+],
+"res": "CONSENT MUST BE INFORMED",
+"note": "a signature is only a record"
+},
+"lines": [
+"Rule: valid consent needs capacity, freedom from pressure, and full information on risks, benefits, and alternatives."
+],
+"dim": 0.7
+},
+{
+"img": "consent_talk",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 6 · A medication error"
+},
+"lines": [
+"Next: question six."
+],
+"dim": 0.5
+}
+]

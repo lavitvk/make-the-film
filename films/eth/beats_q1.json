@@ -1,0 +1,421 @@
+[
+{
+"img": "gp_consult_mum",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 1,
+"topic": "A phone call about results"
+},
+"lines": [
+"Legal and ethics. Question one. A phone call about results."
+],
+"dim": 0.2,
+"case": 1
+},
+{
+"img": "gp_consult_mum",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "✓",
+"col": "#6366f1",
+"txt": "Booking bloods incl. HIV",
+"l": 0
+}
+]
+},
+"lines": [
+"A twenty-six year old pregnant woman had antenatal blood tests, including an H I V test, at her booking visit."
+],
+"dim": 0
+},
+{
+"img": "phone_doctor",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "☎",
+"col": "#f59e0b",
+"txt": "Husband phones for her results",
+"l": 0
+},
+{
+"ic": "✗",
+"col": "#ef4444",
+"txt": "No consent to share",
+"l": 1
+}
+]
+},
+"lines": [
+"Her husband phones the clinic, and asks the doctor for her results. He says he has a right to know.",
+"She has not given permission to share her information."
+],
+"dim": 0
+},
+{
+"img": "phone_doctor",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate response?",
+"opts": [
+"Decline, and ask her permission first",
+"Give him the results",
+"Give results only if normal",
+"Confirm the result by text message"
+]
+},
+"lines": [
+"What is the most appropriate response?",
+"A. Decline, and ask her permission first.",
+"B. Give him the results.",
+"C. Give results only if normal.",
+"D. Confirm the result by text message."
+],
+"dim": 0.6
+},
+{
+"img": "phone_doctor",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>response</b>",
+"sub": "Whose information is it?"
+},
+"lines": [
+"They are asking for the response. Whose information is it?"
+],
+"dim": 0.35
+},
+{
+"img": "lab_review",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“her results”",
+"Her personal health information",
+0
+],
+[
+"“husband”",
+"A relative has no automatic right",
+1
+],
+[
+"“no permission”",
+"Consent is required",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. her results. Her personal health information.",
+"husband. A relative has no automatic right.",
+"no permission. Consent is required."
+],
+"dim": 0.3
+},
+{
+"img": "gp_consult_mum",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Adult patient",
+"sub": "Her own decision to share"
+},
+"lines": [
+"Past history: Adult patient. Her own decision to share."
+],
+"dim": 0.3
+},
+{
+"img": "phone_doctor",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does confidentiality connect to trust?",
+"big": "Confidentiality → <span style=\"color:#ff8fab\">trust in care</span>",
+"sub": "relatives have no automatic right"
+},
+"lines": [
+"How does confidentiality connect to trust?",
+"Patients share sensitive information because they trust it will be kept private. Without that trust, women may avoid testing, and care."
+],
+"dim": 0
+},
+{
+"img": "phone_doctor",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Principle involved",
+"big": "Confidentiality",
+"sub": "Key point: her information belongs to her"
+},
+"lines": [
+"Think of which ethical principle is involved. Here, it is confidentiality. The key point is her information belongs to her."
+],
+"dim": 0
+},
+{
+"img": "gp_consult_mum",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Why it matters",
+"big": "Trust in doctors",
+"sub": "Breaking confidence stops patients seeking care."
+},
+"lines": [
+"Why does it matter? Breaking confidence stops patients seeking care."
+],
+"dim": 0
+},
+{
+"img": "phone_doctor",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "DECLINE · ASK HER CONSENT",
+"sub": "do not confirm or deny anything",
+"acc": true
+},
+"lines": [
+"It leads to protecting her information.",
+"Politely decline to give any information, without confirming or denying anything. Speak to her, and share results only with her consent."
+],
+"dim": 0
+},
+{
+"img": "phone_doctor",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Decline, and ask her permission first",
+"Give him the results",
+"Give results only if normal",
+"Confirm the result by text message"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Decline, and ask her permission first. Which means, her results are confidential."
+],
+"dim": 0.6
+},
+{
+"img": "phone_doctor",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Give him the results",
+"why": "Breaches confidentiality",
+"i": 0
+},
+"lines": [
+"Now, the other options. Giving him the results is wrong. It breaches her confidentiality."
+],
+"dim": 0.5
+},
+{
+"img": "lab_review",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Only if normal",
+"why": "Still a breach",
+"i": 1
+},
+"lines": [
+"Giving normal results is wrong. It is still a breach, and implies the rest."
+],
+"dim": 0.5
+},
+{
+"img": "phone_doctor",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "By text message",
+"why": "Still disclosure",
+"i": 2
+},
+"lines": [
+"Confirming by text is wrong. It is still disclosure without consent."
+],
+"dim": 0.5
+},
+{
+"img": "phone_doctor",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Her information",
+"#6366f1"
+],
+[
+"No consent → no disclosure",
+"#ef4444"
+],
+[
+"Ask the patient",
+"#10b981"
+]
+],
+"res": "CONFIDENTIALITY: ASK HER FIRST",
+"note": "relatives have no automatic right"
+},
+"lines": [
+"Rule: a patient’s results are confidential, even from her husband. Share them only with her consent."
+],
+"dim": 0.7
+},
+{
+"img": "phone_doctor",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 2 · Assessing capacity"
+},
+"lines": [
+"Next: question two."
+],
+"dim": 0.5
+}
+]

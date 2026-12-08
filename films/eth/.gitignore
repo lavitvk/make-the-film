@@ -1,0 +1,8 @@
+img/
+jpg/
+voice/
+work/
+*.mp4
+*.log
+__pycache__/
+ids.txt

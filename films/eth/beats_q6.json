@@ -1,0 +1,425 @@
+[
+{
+"img": "iv_antibiotics",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 6,
+"topic": "A medication error"
+},
+"lines": [
+"Legal and ethics. Question six. A medication error."
+],
+"dim": 0.2,
+"case": 6
+},
+{
+"img": "iv_antibiotics",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "!",
+"col": "#ef4444",
+"txt": "Penicillin given despite recorded allergy",
+"l": 0
+}
+]
+},
+"lines": [
+"A woman after a caesarean section is given intravenous penicillin. Her notes clearly record a penicillin allergy."
+],
+"dim": 0
+},
+{
+"img": "apology_bedside",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "Mild rash · treated · now well",
+"l": 0
+},
+{
+"ic": "?",
+"col": "#f59e0b",
+"txt": "Not yet told",
+"l": 1
+}
+]
+},
+"lines": [
+"She develops a mild rash, which settles with treatment. She is now well.",
+"She has not been told what happened."
+],
+"dim": 0
+},
+{
+"img": "apology_bedside",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate next step?",
+"opts": [
+"Tell her, apologise and report the incident",
+"Say nothing, as no harm was done",
+"Tell her only if she asks",
+"Blame the nurse in the notes"
+]
+},
+"lines": [
+"What is the most appropriate next step?",
+"A. Tell her, apologise and report the incident.",
+"B. Say nothing, as no harm was done.",
+"C. Tell her only if she asks.",
+"D. Blame the nurse in the notes."
+],
+"dim": 0.6
+},
+{
+"img": "apology_bedside",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>next step</b>",
+"sub": "Duty after an error"
+},
+"lines": [
+"They are asking for the next step. What is the duty after an error?"
+],
+"dim": 0.35
+},
+{
+"img": "iv_antibiotics",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“recorded allergy”",
+"A preventable error",
+0
+],
+[
+"“rash”",
+"Harm occurred",
+1
+],
+[
+"“not been told”",
+"The duty of candour applies",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. recorded allergy. A preventable error.",
+"rash. Harm occurred.",
+"not been told. The duty of candour applies."
+],
+"dim": 0.3
+},
+{
+"img": "lab_review",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Allergy documented",
+"sub": "A system failure"
+},
+"lines": [
+"Past history: Allergy documented. A system failure."
+],
+"dim": 0.3
+},
+{
+"img": "apology_bedside",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does honesty connect to safety?",
+"big": "Candour + reporting → <span style=\"color:#ff8fab\">trust and learning</span>",
+"sub": "an apology is not an admission of liability"
+},
+"lines": [
+"How does honesty connect to safety?",
+"Being open about errors keeps trust, and reporting lets the system learn, so the same mistake is not repeated."
+],
+"dim": 0
+},
+{
+"img": "apology_bedside",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Principle involved",
+"big": "The duty of candour",
+"sub": "Key point: honest, timely disclosure"
+},
+"lines": [
+"Think of which ethical principle is involved. Here, it is the duty of candour. The key point is honest, timely disclosure."
+],
+"dim": 0
+},
+{
+"img": "apology_bedside",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Why it matters",
+"big": "Honesty and learning",
+"sub": "Openness keeps trust, and prevents repeat errors."
+},
+"lines": [
+"Why does it matter? Openness keeps trust, and prevents repeat errors."
+],
+"dim": 0
+},
+{
+"img": "apology_bedside",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "TELL · APOLOGISE · REPORT",
+"sub": "document · incident report · learn",
+"acc": true
+},
+"lines": [
+"It leads to open disclosure.",
+"Tell her promptly what happened, apologise, explain the next steps, document it, and complete an incident report."
+],
+"dim": 0
+},
+{
+"img": "apology_bedside",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Tell her, apologise and report the incident",
+"Say nothing, as no harm was done",
+"Tell her only if she asks",
+"Blame the nurse in the notes"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Tell her, apologise, and report the incident. Which means, doctors have a duty of candour."
+],
+"dim": 0.6
+},
+{
+"img": "apology_bedside",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Say nothing",
+"why": "Breaches candour",
+"i": 0
+},
+"lines": [
+"Now, the other options. Saying nothing is wrong. It breaches the duty of candour."
+],
+"dim": 0.5
+},
+{
+"img": "apology_bedside",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Only if she asks",
+"why": "Disclosure must be proactive",
+"i": 1
+},
+"lines": [
+"Telling her only if she asks is wrong. Disclosure must be proactive."
+],
+"dim": 0.5
+},
+{
+"img": "team",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Blame the nurse",
+"why": "Unprofessional, unhelpful",
+"i": 2
+},
+"lines": [
+"Blaming the nurse is wrong. It is unprofessional, and stops learning."
+],
+"dim": 0.5
+},
+{
+"img": "apology_bedside",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Error occurs",
+"#ef4444"
+],
+[
+"Tell the patient",
+"#10b981"
+],
+[
+"Apologise",
+"#10b981"
+],
+[
+"Report",
+"#6366f1"
+]
+],
+"res": "ERROR → TELL · APOLOGISE · REPORT",
+"note": "an apology is not an admission of guilt"
+},
+"lines": [
+"Rule: when an error happens, tell the patient, apologise, document it, and report it."
+],
+"dim": 0.7
+},
+{
+"img": "apology_bedside",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 7 · An impaired colleague"
+},
+"lines": [
+"Next: question seven."
+],
+"dim": 0.5
+}
+]

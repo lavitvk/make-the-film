@@ -1,0 +1,425 @@
+[
+{
+"img": "theatre",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 7,
+"topic": "An impaired colleague"
+},
+"lines": [
+"Legal and ethics. Question seven. An impaired colleague."
+],
+"dim": 0.2,
+"case": 7
+},
+{
+"img": "theatre",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "✓",
+"col": "#6366f1",
+"txt": "About to start an elective caesarean",
+"l": 0
+}
+]
+},
+"lines": [
+"A junior doctor is about to assist a consultant in an elective caesarean section."
+],
+"dim": 0
+},
+{
+"img": "impaired_colleague",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "!",
+"col": "#ef4444",
+"txt": "Smells of alcohol · unsteady",
+"l": 0
+},
+{
+"ic": "⏱",
+"col": "#f59e0b",
+"txt": "Patient waiting in theatre",
+"l": 1
+}
+]
+},
+"lines": [
+"The consultant smells strongly of alcohol, and is unsteady on his feet.",
+"The patient is already in theatre."
+],
+"dim": 0
+},
+{
+"img": "impaired_colleague",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate action?",
+"opts": [
+"Stop the operation and inform a senior",
+"Assist and say nothing",
+"Report him next week",
+"Tell the patient to go home"
+]
+},
+"lines": [
+"What is the most appropriate action?",
+"A. Stop the operation and inform a senior.",
+"B. Assist and say nothing.",
+"C. Report him next week.",
+"D. Tell the patient to go home."
+],
+"dim": 0.6
+},
+{
+"img": "impaired_colleague",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>action</b>",
+"sub": "Whose safety comes first?"
+},
+"lines": [
+"They are asking for the action. Whose safety comes first?"
+],
+"dim": 0.35
+},
+{
+"img": "impaired_colleague",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“smells of alcohol”",
+"Possibly impaired",
+0
+],
+[
+"“unsteady”",
+"Unsafe to operate",
+1
+],
+[
+"“patient in theatre”",
+"Immediate risk",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. smells of alcohol. Possibly impaired.",
+"unsteady. Unsafe to operate.",
+"patient in theatre. Immediate risk."
+],
+"dim": 0.3
+},
+{
+"img": "theatre",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Elective procedure",
+"sub": "Can safely be delayed"
+},
+"lines": [
+"Past history: Elective procedure. Can safely be delayed."
+],
+"dim": 0.3
+},
+{
+"img": "impaired_colleague",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does impairment connect to duty?",
+"big": "Patient safety → <span style=\"color:#ff8fab\">overrides loyalty</span>",
+"sub": "also support the colleague"
+},
+"lines": [
+"How does impairment connect to duty?",
+"A doctor’s first duty is to patient safety. That overrides loyalty to a colleague, or seniority."
+],
+"dim": 0
+},
+{
+"img": "impaired_colleague",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Principle involved",
+"big": "Non-maleficence",
+"sub": "Key point: do no harm to the patient"
+},
+"lines": [
+"Think of which ethical principle is involved. Here, it is non-maleficence. The key point is do no harm to the patient."
+],
+"dim": 0
+},
+{
+"img": "impaired_colleague",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Why it matters",
+"big": "Patient safety",
+"sub": "An impaired surgeon puts the patient at risk."
+},
+"lines": [
+"Why does it matter? An impaired surgeon puts the patient at risk."
+],
+"dim": 0
+},
+{
+"img": "team",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "STOP · ESCALATE NOW",
+"sub": "clinical director · support the colleague",
+"acc": true
+},
+"lines": [
+"It leads to stopping and escalating.",
+"Stop the operation from starting, and inform another consultant, or the clinical director, now. The colleague should be supported, and referred for help."
+],
+"dim": 0
+},
+{
+"img": "impaired_colleague",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Stop the operation and inform a senior",
+"Assist and say nothing",
+"Report him next week",
+"Tell the patient to go home"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Stop the operation, and inform a senior. Which means, patient safety comes first."
+],
+"dim": 0.6
+},
+{
+"img": "theatre",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Assist and say nothing",
+"why": "Puts the patient at risk",
+"i": 0
+},
+"lines": [
+"Now, the other options. Assisting and saying nothing is wrong. It puts the patient at risk."
+],
+"dim": 0.5
+},
+{
+"img": "calendar",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Report next week",
+"why": "Too late",
+"i": 1
+},
+"lines": [
+"Reporting next week is wrong. The risk is now."
+],
+"dim": 0.5
+},
+{
+"img": "patient",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Send patient home",
+"why": "Does not deal with the problem",
+"i": 2
+},
+"lines": [
+"Sending the patient home alone is wrong. It does not deal with the problem."
+],
+"dim": 0.5
+},
+{
+"img": "impaired_colleague",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Concern now",
+"#ef4444"
+],
+[
+"Stop",
+"#ef4444"
+],
+[
+"Escalate to senior",
+"#10b981"
+],
+[
+"Support colleague",
+"#6366f1"
+]
+],
+"res": "IMPAIRED COLLEAGUE → STOP + ESCALATE",
+"note": "safety over loyalty"
+},
+"lines": [
+"Rule: if a colleague seems impaired, act immediately to protect patients, and escalate to a senior."
+],
+"dim": 0.7
+},
+{
+"img": "impaired_colleague",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 8 · Intimate examinations"
+},
+"lines": [
+"Next: question eight."
+],
+"dim": 0.5
+}
+]

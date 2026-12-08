@@ -1,0 +1,425 @@
+[
+{
+"img": "delivery_bleed",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 3,
+"topic": "Refusing blood"
+},
+"lines": [
+"Legal and ethics. Question three. Refusing blood."
+],
+"dim": 0.2,
+"case": 3
+},
+{
+"img": "delivery_bleed",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "!",
+"col": "#ef4444",
+"txt": "Heavy postpartum bleeding",
+"l": 0
+}
+]
+},
+"lines": [
+"A thirty year old woman is bleeding heavily, one hour after a vaginal birth."
+],
+"dim": 0
+},
+{
+"img": "consent_talk",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "✗",
+"col": "#f59e0b",
+"txt": "Alert · capacity · refuses blood",
+"l": 0
+},
+{
+"ic": "✓",
+"col": "#6366f1",
+"txt": "Informed refusal repeated",
+"l": 1
+}
+]
+},
+"lines": [
+"She is alert, and has capacity. She is a Jehovah’s Witness, and has a signed advance directive refusing blood.",
+"She repeats her refusal after a full explanation of the risk of death."
+],
+"dim": 0
+},
+{
+"img": "delivery_bleed",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate action?",
+"opts": [
+"Respect refusal and use blood-sparing measures",
+"Transfuse blood to save her life",
+"Seek a court order first",
+"Ask her husband to consent"
+]
+},
+"lines": [
+"What is the most appropriate action?",
+"A. Respect refusal and use blood-sparing measures.",
+"B. Transfuse blood to save her life.",
+"C. Seek a court order first.",
+"D. Ask her husband to consent."
+],
+"dim": 0.6
+},
+{
+"img": "delivery_bleed",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>action</b>",
+"sub": "She has capacity"
+},
+"lines": [
+"They are asking for the action. She has capacity."
+],
+"dim": 0.35
+},
+{
+"img": "consent_talk",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“has capacity”",
+"Her decision stands",
+0
+],
+[
+"“advance directive”",
+"A valid refusal",
+1
+],
+[
+"“repeats her refusal”",
+"Fully informed",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. has capacity. Her decision stands.",
+"advance directive. A valid refusal.",
+"repeats her refusal. Fully informed."
+],
+"dim": 0.3
+},
+{
+"img": "booking_visit",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Advance directive",
+"sub": "Documented in pregnancy"
+},
+"lines": [
+"Past history: Advance directive. Documented in pregnancy."
+],
+"dim": 0.3
+},
+{
+"img": "consent_talk",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does her refusal connect to treatment?",
+"big": "Valid refusal → <span style=\"color:#ff8fab\">no blood</span>",
+"sub": "but every alternative"
+},
+"lines": [
+"How does her refusal connect to treatment?",
+"A capable adult may refuse any treatment, even life-saving treatment. Giving blood against her will would be assault. All other treatments must still be used."
+],
+"dim": 0
+},
+{
+"img": "consent_talk",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Principle involved",
+"big": "Autonomy",
+"sub": "Key point: a capable refusal must be respected"
+},
+"lines": [
+"Think of which ethical principle is involved. Here, it is autonomy. The key point is a capable refusal must be respected."
+],
+"dim": 0
+},
+{
+"img": "consent_talk",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Why it matters",
+"big": "Bodily integrity",
+"sub": "Treatment without consent is assault."
+},
+"lines": [
+"Why does it matter? Treatment without consent is assault."
+],
+"dim": 0
+},
+{
+"img": "txa_vial",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "RESPECT REFUSAL · ALL ALTERNATIVES",
+"sub": "tranexamic acid · uterotonics · cell salvage if accepted · early surgery",
+"acc": true
+},
+"lines": [
+"It leads to blood-sparing management.",
+"Respect her refusal. Use uterotonics, tranexamic acid, cell salvage if she accepts it, and early surgery. Involve a senior consultant, and document everything."
+],
+"dim": 0
+},
+{
+"img": "txa_vial",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Respect refusal and use blood-sparing measures",
+"Transfuse blood to save her life",
+"Seek a court order first",
+"Ask her husband to consent"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Respect refusal, and use blood-sparing measures. Which means, a capable adult may refuse blood."
+],
+"dim": 0.6
+},
+{
+"img": "blood_products",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Transfuse",
+"why": "Assault on a capable adult",
+"i": 0
+},
+"lines": [
+"Now, the other options. Transfusing is wrong. It would be assault on a capable adult."
+],
+"dim": 0.5
+},
+{
+"img": "lab_review",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Court order",
+"why": "Not needed for a capable adult",
+"i": 1
+},
+"lines": [
+"A court order is wrong. It is not needed when she has capacity."
+],
+"dim": 0.5
+},
+{
+"img": "couple_plan",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Husband’s consent",
+"why": "He cannot consent for her",
+"i": 2
+},
+"lines": [
+"Her husband’s consent is wrong. He cannot consent for a capable adult."
+],
+"dim": 0.5
+},
+{
+"img": "txa_vial",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Capacity",
+"#10b981"
+],
+[
+"Valid refusal",
+"#6366f1"
+],
+[
+"No blood",
+"#ef4444"
+],
+[
+"Every alternative",
+"#10b981"
+]
+],
+"res": "CAPABLE REFUSAL → RESPECT IT",
+"note": "document · senior involvement"
+},
+"lines": [
+"Rule: a capable adult may refuse blood, even if she may die. Respect it, and use every alternative."
+],
+"dim": 0.7
+},
+{
+"img": "txa_vial",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 4 · The unconscious patient"
+},
+"lines": [
+"Next: question four."
+],
+"dim": 0.5
+}
+]
