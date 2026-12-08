@@ -1,0 +1,425 @@
+[
+{
+"img": "booking_visit",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 4,
+"topic": "Smoking and fetal growth"
+},
+"lines": [
+"Fetal growth. Question four. Smoking and fetal growth."
+],
+"dim": 0.2,
+"case": 4
+},
+{
+"img": "booking_visit",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "10",
+"col": "#6366f1",
+"txt": "Booking at 10 weeks",
+"l": 0
+}
+]
+},
+"lines": [
+"A twenty-four year old woman attends her booking visit at ten weeks."
+],
+"dim": 0
+},
+{
+"img": "co_monitor",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "20/d",
+"col": "#ef4444",
+"txt": "20 cigarettes a day · high breath CO",
+"l": 0
+},
+{
+"ic": "?",
+"col": "#6366f1",
+"txt": "Wants to help her baby grow",
+"l": 1
+}
+]
+},
+"lines": [
+"She smokes twenty cigarettes a day. Her breath carbon monoxide reading is high.",
+"She asks what she can do to help her baby grow well."
+],
+"dim": 0
+},
+{
+"img": "co_monitor",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most effective intervention?",
+"opts": [
+"Support to stop smoking",
+"Low-dose aspirin",
+"A high-calorie diet",
+"Reduce to 10 cigarettes a day"
+]
+},
+"lines": [
+"What is the most effective intervention?",
+"A. Support to stop smoking.",
+"B. Low-dose aspirin.",
+"C. A high-calorie diet.",
+"D. Reduce to ten cigarettes a day."
+],
+"dim": 0.6
+},
+{
+"img": "co_monitor",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>intervention</b>",
+"sub": "Remove the cause"
+},
+"lines": [
+"They are asking for the intervention. Find the cause you can remove."
+],
+"dim": 0.35
+},
+{
+"img": "placenta_smoke",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“20 cigarettes a day”",
+"The commonest modifiable cause",
+0
+],
+[
+"“high breath CO”",
+"Carbon monoxide in her blood",
+1
+],
+[
+"“booking visit”",
+"Early: the best time to stop",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. twenty cigarettes a day. The commonest modifiable cause.",
+"high breath carbon monoxide. Carbon monoxide in her blood.",
+"booking visit. Early: the best time to stop."
+],
+"dim": 0.3
+},
+{
+"img": "placenta_smoke",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Heavy smoker",
+"sub": "Doubles the risk of a small baby"
+},
+"lines": [
+"Past history: Heavy smoker. Doubles the risk of a small baby."
+],
+"dim": 0.3
+},
+{
+"img": "placenta_smoke",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does smoking connect to growth?",
+"big": "Smoking → <span style=\"color:#ff8fab\">less oxygen to the baby</span>",
+"sub": "carbon monoxide · vessel narrowing"
+},
+"lines": [
+"How does smoking connect to growth?",
+"Carbon monoxide binds to haemoglobin, so less oxygen reaches the baby. Nicotine also narrows the placental blood vessels."
+],
+"dim": 0
+},
+{
+"img": "placenta_smoke",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The placenta",
+"sub": "Key clue: its narrowed vessels"
+},
+"lines": [
+"Think of which organ is involved. Here, the placenta is involved. Its narrowed vessels is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "placenta_smoke",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Fetal hypoxia",
+"sub": "Carbon monoxide and nicotine reduce oxygen delivery."
+},
+"lines": [
+"The underlying mechanism is fetal hypoxia. Carbon monoxide and nicotine reduce oxygen delivery."
+],
+"dim": 0
+},
+{
+"img": "nrt_patch",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "STOP SMOKING",
+"sub": "refer · nicotine replacement · CO checks",
+"acc": true
+},
+"lines": [
+"It leads to smoking cessation.",
+"Refer her to a stop-smoking service, with nicotine replacement if needed, and check carbon monoxide at each visit."
+],
+"dim": 0
+},
+{
+"img": "nrt_patch",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Support to stop smoking",
+"Low-dose aspirin",
+"A high-calorie diet",
+"Reduce to 10 cigarettes a day"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Support to stop smoking. Which means, it removes the main modifiable cause."
+],
+"dim": 0.6
+},
+{
+"img": "aspirin_tabs",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Low-dose aspirin",
+"why": "For high-risk placental history",
+"i": 0
+},
+"lines": [
+"Now, the other options. Low-dose aspirin is wrong. It is for women with a high-risk placental history."
+],
+"dim": 0.5
+},
+{
+"img": "patient",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "High-calorie diet",
+"why": "Does not improve growth",
+"i": 1
+},
+"lines": [
+"A high-calorie diet is wrong. It does not improve fetal growth."
+],
+"dim": 0.5
+},
+{
+"img": "placenta_smoke",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Cutting down",
+"why": "No safe level",
+"i": 2
+},
+"lines": [
+"Cutting down is wrong. There is no safe level of smoking."
+],
+"dim": 0.5
+},
+{
+"img": "nrt_patch",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Ask at booking",
+"#6366f1"
+],
+[
+"Carbon monoxide test",
+"#f59e0b"
+],
+[
+"Refer to stop-smoking",
+"#10b981"
+],
+[
+"Nicotine replacement",
+"#10b981"
+]
+],
+"res": "SMOKER → STOP-SMOKING SUPPORT",
+"note": "stopping at any stage helps"
+},
+"lines": [
+"Rule: smoking is the most important modifiable cause of a small baby. Refer every smoker for stop-smoking support."
+],
+"dim": 0.7
+},
+{
+"img": "nrt_patch",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 5 · Preventing recurrence"
+},
+"lines": [
+"Next: question five."
+],
+"dim": 0.5
+}
+]

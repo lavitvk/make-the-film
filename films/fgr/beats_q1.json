@@ -1,0 +1,421 @@
+[
+{
+"img": "booking_visit",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 1,
+"topic": "A small bump"
+},
+"lines": [
+"Fetal growth. Question one. A small bump."
+],
+"dim": 0.2,
+"case": 1
+},
+{
+"img": "booking_visit",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "32",
+"col": "#6366f1",
+"txt": "32 weeks · routine visit",
+"l": 0
+}
+]
+},
+"lines": [
+"A twenty-eight year old woman, in her first pregnancy, attends a routine antenatal visit at thirty-two weeks."
+],
+"dim": 0
+},
+{
+"img": "sfh_tape",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "28",
+"col": "#ef4444",
+"txt": "Fundal height 28 cm",
+"l": 0
+},
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "Normal movements · normal BP",
+"l": 1
+}
+]
+},
+"lines": [
+"Her symphysis to fundal height is twenty-eight centimetres.",
+"She feels the baby moving normally. Her blood pressure is normal."
+],
+"dim": 0
+},
+{
+"img": "sfh_tape",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate next step?",
+"opts": [
+"Ultrasound for fetal growth, fluid and Doppler",
+"Reassure and re-measure in 4 weeks",
+"Induce labour now",
+"Admit for bed rest"
+]
+},
+"lines": [
+"What is the most appropriate next step?",
+"A. Ultrasound for fetal growth, fluid and Doppler.",
+"B. Reassure and re-measure in four weeks.",
+"C. Induce labour now.",
+"D. Admit for bed rest."
+],
+"dim": 0.6
+},
+{
+"img": "sfh_tape",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>next step</b>",
+"sub": "Is the bump the right size?"
+},
+"lines": [
+"They are asking for the next step. Is this bump the right size?"
+],
+"dim": 0.35
+},
+{
+"img": "calendar",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“32 weeks”",
+"Fundal height should be about 32 cm",
+0
+],
+[
+"“28 cm”",
+"4 cm less than expected",
+1
+],
+[
+"“normal movements”",
+"No emergency now",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. thirty-two weeks. Fundal height should be about thirty-two centimetres.",
+"twenty-eight centimetres. four centimetres less than expected.",
+"normal movements. No emergency now."
+],
+"dim": 0.3
+},
+{
+"img": "booking_visit",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "First pregnancy",
+"sub": "No previous growth history"
+},
+"lines": [
+"Past history: First pregnancy. No previous growth history."
+],
+"dim": 0.3
+},
+{
+"img": "sfh_tape",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does fundal height connect to growth?",
+"big": "SFH ≈ weeks of pregnancy → <span style=\"color:#ff8fab\">3 cm less = scan</span>",
+"sub": "plot on a growth chart"
+},
+"lines": [
+"How does fundal height connect to growth?",
+"From twenty-four weeks, the fundal height in centimetres roughly equals the weeks of pregnancy. A measurement more than three centimetres below that suggests a small baby, or too little fluid."
+],
+"dim": 0
+},
+{
+"img": "small_fetus_us",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The fetus",
+"sub": "Key clue: its estimated size"
+},
+"lines": [
+"Think of which organ is involved. Here, the fetus is involved. Its estimated size is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "sfh_tape",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "A growth screening test",
+"sub": "A small fundal height needs a scan to confirm."
+},
+"lines": [
+"The underlying mechanism is a growth screening test. A small fundal height needs a scan to confirm."
+],
+"dim": 0
+},
+{
+"img": "small_fetus_us",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "ULTRASOUND: GROWTH + FLUID + DOPPLER",
+"sub": "SFH > 3 cm below weeks · or below 10th centile",
+"acc": true
+},
+"lines": [
+"It leads to a growth scan.",
+"Arrange an ultrasound for estimated fetal weight, abdominal circumference, amniotic fluid, and umbilical artery Doppler."
+],
+"dim": 0
+},
+{
+"img": "small_fetus_us",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Ultrasound for fetal growth, fluid and Doppler",
+"Reassure and re-measure in 4 weeks",
+"Induce labour now",
+"Admit for bed rest"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Ultrasound for fetal growth, fluid and Doppler. Which means, a small fundal height must be confirmed by scan."
+],
+"dim": 0.6
+},
+{
+"img": "calendar",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Re-measure in 4 weeks",
+"why": "Delays diagnosis",
+"i": 0
+},
+"lines": [
+"Now, the other options. Re-measuring in four weeks is wrong. It delays the diagnosis."
+],
+"dim": 0.5
+},
+{
+"img": "iol_counsel",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Induce labour now",
+"why": "Nothing is confirmed yet",
+"i": 1
+},
+"lines": [
+"Inducing labour now is wrong. Nothing is confirmed yet."
+],
+"dim": 0.5
+},
+{
+"img": "patient",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Bed rest",
+"why": "No proven benefit",
+"i": 2
+},
+"lines": [
+"Bed rest is wrong. It has no proven benefit for growth."
+],
+"dim": 0.5
+},
+{
+"img": "sfh_tape",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Measure from 24 weeks",
+"#10b981"
+],
+[
+"Plot on a chart",
+"#6366f1"
+],
+[
+"Small or static → scan",
+"#f59e0b"
+]
+],
+"res": "SMALL BUMP → GROWTH SCAN",
+"note": "fetal weight · fluid · umbilical Doppler"
+},
+"lines": [
+"Rule: if the fundal height is small for dates, arrange an ultrasound for growth, fluid, and umbilical artery Doppler."
+],
+"dim": 0.7
+},
+{
+"img": "sfh_tape",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 2 · Defining small for gestational age"
+},
+"lines": [
+"Next: question two."
+],
+"dim": 0.5
+}
+]

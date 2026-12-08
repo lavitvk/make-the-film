@@ -1,0 +1,418 @@
+[
+{
+"img": "small_fetus_us",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 7,
+"topic": "Timing birth with normal Doppler"
+},
+"lines": [
+"Fetal growth. Question seven. Timing birth with normal Doppler."
+],
+"dim": 0.2,
+"case": 7
+},
+{
+"img": "small_fetus_us",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "6th",
+"col": "#f59e0b",
+"txt": "34 weeks · EFW 6th centile",
+"l": 0
+}
+]
+},
+"lines": [
+"A twenty-nine year old woman, at thirty-four weeks, has a fetus on the sixth centile."
+],
+"dim": 0
+},
+{
+"img": "ua_doppler",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "Steady growth · normal Doppler and fluid",
+"l": 0
+}
+]
+},
+"lines": [
+"Serial scans show steady growth along that centile. Umbilical artery Doppler and fluid are normal."
+],
+"dim": 0
+},
+{
+"img": "ua_doppler",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "When should birth be offered?",
+"opts": [
+"At 37 weeks",
+"Immediately",
+"At 34 weeks after steroids",
+"Not before 41 weeks"
+]
+},
+"lines": [
+"When should birth be offered?",
+"A. At thirty-seven weeks.",
+"B. Immediately.",
+"C. At thirty-four weeks after steroids.",
+"D. Not before forty-one weeks."
+],
+"dim": 0.6
+},
+{
+"img": "ua_doppler",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>timing</b>",
+"sub": "Doppler is normal"
+},
+"lines": [
+"They are asking for timing. The Doppler is normal."
+],
+"dim": 0.35
+},
+{
+"img": "small_fetus_us",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“6th centile”",
+"Small for gestational age",
+0
+],
+[
+"“steady growth”",
+"Not falling off the curve",
+1
+],
+[
+"“normal Doppler”",
+"The placenta is coping",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. sixth centile. Small for gestational age.",
+"steady growth. Not falling off the curve.",
+"normal Doppler. The placenta is coping."
+],
+"dim": 0.3
+},
+{
+"img": "us_long",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Serial scans",
+"sub": "Growth is tracking"
+},
+"lines": [
+"Past history: Serial scans. Growth is tracking."
+],
+"dim": 0.3
+},
+{
+"img": "calendar",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does timing connect to risk?",
+"big": "Normal Doppler → <span style=\"color:#ff8fab\">birth at 37 weeks</span>",
+"sub": "balances stillbirth vs prematurity"
+},
+"lines": [
+"How does timing connect to risk?",
+"A small fetus with normal Doppler is at low immediate risk. But stillbirth risk rises near term, so birth is offered at thirty-seven weeks, when prematurity risk is low."
+],
+"dim": 0
+},
+{
+"img": "aged_placenta",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The placenta",
+"sub": "Key clue: its adequate but limited reserve"
+},
+"lines": [
+"Think of which organ is involved. Here, the placenta is involved. Its adequate but limited reserve is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "aged_placenta",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Limited placental reserve",
+"sub": "A small fetus has less reserve as term approaches."
+},
+"lines": [
+"The underlying mechanism is limited placental reserve. A small fetus has less reserve as term approaches."
+],
+"dim": 0
+},
+{
+"img": "iol_counsel",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "OFFER BIRTH AT 37 WEEKS",
+"sub": "Doppler every 2 weeks · earlier if abnormal",
+"acc": true
+},
+"lines": [
+"It leads to birth at thirty-seven weeks.",
+"Continue Doppler every two weeks, and offer induction, or delivery, at thirty-seven weeks. Deliver sooner if Doppler or C T G become abnormal."
+],
+"dim": 0
+},
+{
+"img": "iol_counsel",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"At 37 weeks",
+"Immediately",
+"At 34 weeks after steroids",
+"Not before 41 weeks"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: At thirty-seven weeks. Which means, a small fetus with normal Doppler balances both risks then."
+],
+"dim": 0.6
+},
+{
+"img": "newborn_resus",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Immediately",
+"why": "Unnecessary prematurity",
+"i": 0
+},
+"lines": [
+"Now, the other options. Immediate birth is wrong. It causes unnecessary prematurity."
+],
+"dim": 0.5
+},
+{
+"img": "injection",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "At 34 weeks",
+"why": "Doppler is normal",
+"i": 1
+},
+"lines": [
+"Birth at thirty-four weeks is wrong. The Doppler is normal."
+],
+"dim": 0.5
+},
+{
+"img": "overdue_mum",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Not before 41 weeks",
+"why": "Stillbirth risk too high",
+"i": 2
+},
+"lines": [
+"Waiting until forty-one weeks is wrong. The stillbirth risk is too high."
+],
+"dim": 0.5
+},
+{
+"img": "calendar",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"SGA",
+"#f59e0b"
+],
+[
+"Normal Doppler",
+"#10b981"
+],
+[
+"Doppler every 2 weeks",
+"#6366f1"
+],
+[
+"Birth at 37 weeks",
+"#10b981"
+]
+],
+"res": "SGA + NORMAL DOPPLER → 37 WEEKS",
+"note": "earlier if Doppler or CTG worsen"
+},
+"lines": [
+"Rule: a small fetus with normal umbilical Doppler should be offered birth at thirty-seven weeks."
+],
+"dim": 0.7
+},
+{
+"img": "calendar",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 8 · Reversed end-diastolic flow"
+},
+"lines": [
+"Next: question eight."
+],
+"dim": 0.5
+}
+]

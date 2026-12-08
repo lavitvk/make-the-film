@@ -1,0 +1,418 @@
+[
+{
+"img": "booking_visit",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 5,
+"topic": "Preventing recurrence"
+},
+"lines": [
+"Fetal growth. Question five. Preventing recurrence."
+],
+"dim": 0.2,
+"case": 5
+},
+{
+"img": "booking_visit",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "9",
+"col": "#6366f1",
+"txt": "Booking at 9 weeks · second pregnancy",
+"l": 0
+}
+]
+},
+"lines": [
+"A thirty year old woman, in her second pregnancy, books at nine weeks."
+],
+"dim": 0
+},
+{
+"img": "small_newborn",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "1.9",
+"col": "#ef4444",
+"txt": "Previous baby 1.9 kg · severe pre-eclampsia",
+"l": 0
+}
+]
+},
+"lines": [
+"Her first baby was born at thirty-six weeks, weighing one point nine kilograms, after severe pre-eclampsia."
+],
+"dim": 0
+},
+{
+"img": "booking_visit",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Which medication should be offered?",
+"opts": [
+"Low-dose aspirin from 12 weeks",
+"Low molecular weight heparin",
+"Antenatal corticosteroids now",
+"No medication is needed"
+]
+},
+"lines": [
+"Which medication should be offered?",
+"A. Low-dose aspirin from twelve weeks.",
+"B. Low molecular weight heparin.",
+"C. Antenatal corticosteroids now.",
+"D. No medication is needed."
+],
+"dim": 0.6
+},
+{
+"img": "booking_visit",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>prevention</b>",
+"sub": "Reduce placental disease"
+},
+"lines": [
+"They are asking for prevention. What reduces placental disease?"
+],
+"dim": 0.35
+},
+{
+"img": "small_newborn",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“previous 1.9 kg baby”",
+"Previous growth restriction",
+0
+],
+[
+"“severe pre-eclampsia”",
+"A high-risk factor",
+1
+],
+[
+"“9 weeks”",
+"Early enough to start",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. previous one point nine kilograms baby. Previous growth restriction.",
+"severe pre-eclampsia. A high-risk factor.",
+"nine weeks. Early enough to start."
+],
+"dim": 0.3
+},
+{
+"img": "bp_woman",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Severe pre-eclampsia",
+"sub": "High risk of recurrence"
+},
+"lines": [
+"Past history: Severe pre-eclampsia. High risk of recurrence."
+],
+"dim": 0.3
+},
+{
+"img": "aspirin_tabs",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does aspirin connect to the placenta?",
+"big": "Aspirin before 16 weeks → <span style=\"color:#ff8fab\">better placentation</span>",
+"sub": "less pre-eclampsia · less FGR"
+},
+"lines": [
+"How does aspirin connect to the placenta?",
+"Low-dose aspirin, started before sixteen weeks, improves how the placenta implants into the uterine arteries. This lowers the risk of pre-eclampsia, and of a small baby."
+],
+"dim": 0
+},
+{
+"img": "placenta_lowflow",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The placenta",
+"sub": "Key clue: its blood supply from the uterine arteries"
+},
+"lines": [
+"Think of which organ is involved. Here, the placenta is involved. Its blood supply from the uterine arteries is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "placenta_lowflow",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Poor placentation",
+"sub": "Shallow placental invasion causes pre-eclampsia and growth restriction."
+},
+"lines": [
+"The underlying mechanism is poor placentation. Shallow placental invasion causes pre-eclampsia and growth restriction."
+],
+"dim": 0
+},
+{
+"img": "aspirin_tabs",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "LOW-DOSE ASPIRIN FROM 12 WEEKS",
+"sub": "75–150 mg nightly · until birth · serial growth scans",
+"acc": true
+},
+"lines": [
+"It leads to low-dose aspirin.",
+"Offer aspirin, seventy-five to one hundred and fifty milligrams nightly, from twelve weeks until birth, plus serial growth scans in the third trimester."
+],
+"dim": 0
+},
+{
+"img": "aspirin_tabs",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Low-dose aspirin from 12 weeks",
+"Low molecular weight heparin",
+"Antenatal corticosteroids now",
+"No medication is needed"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Low-dose aspirin from twelve weeks. Which means, it reduces recurrent pre-eclampsia and growth restriction."
+],
+"dim": 0.6
+},
+{
+"img": "lmwh",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Heparin",
+"why": "Not for this indication",
+"i": 0
+},
+"lines": [
+"Now, the other options. Heparin is wrong. It is not used to prevent growth restriction."
+],
+"dim": 0.5
+},
+{
+"img": "injection",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Corticosteroids now",
+"why": "Only before preterm birth",
+"i": 1
+},
+"lines": [
+"Corticosteroids now are wrong. They are given only before preterm birth."
+],
+"dim": 0.5
+},
+{
+"img": "bp_woman",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "No medication",
+"why": "High risk of recurrence",
+"i": 2
+},
+"lines": [
+"No medication is wrong. Her risk of recurrence is high."
+],
+"dim": 0.5
+},
+{
+"img": "aspirin_tabs",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"High-risk history",
+"#ef4444"
+],
+[
+"Aspirin from 12 weeks",
+"#10b981"
+],
+[
+"Until birth",
+"#6366f1"
+],
+[
+"Serial growth scans",
+"#f59e0b"
+]
+],
+"res": "HIGH RISK → ASPIRIN FROM 12 WEEKS",
+"note": "start before 16 weeks"
+},
+"lines": [
+"Rule: a woman at high risk of placental disease should take low-dose aspirin from twelve weeks until birth."
+],
+"dim": 0.7
+},
+{
+"img": "aspirin_tabs",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 6 · Monitoring a small fetus"
+},
+"lines": [
+"Next: question six."
+],
+"dim": 0.5
+}
+]

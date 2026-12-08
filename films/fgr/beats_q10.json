@@ -1,0 +1,418 @@
+[
+{
+"img": "small_newborn",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 10,
+"topic": "The small baby after birth"
+},
+"lines": [
+"Fetal growth. Question ten. The small baby after birth."
+],
+"dim": 0.2,
+"case": 10
+},
+{
+"img": "small_newborn",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "2.1",
+"col": "#f59e0b",
+"txt": "39 weeks · 2.1 kg",
+"l": 0
+}
+]
+},
+"lines": [
+"A baby is born at thirty-nine weeks, weighing two point one kilograms, after growth restriction."
+],
+"dim": 0
+},
+{
+"img": "heel_prick",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "!",
+"col": "#ef4444",
+"txt": "Jittery · feeding poorly at 3 hours",
+"l": 0
+}
+]
+},
+"lines": [
+"At three hours, the baby is jittery, and feeding poorly. Temperature is normal."
+],
+"dim": 0
+},
+{
+"img": "small_newborn",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most likely cause of the jitteriness?",
+"opts": [
+"Hypoglycaemia",
+"Hypocalcaemia",
+"Neonatal sepsis",
+"Drug withdrawal"
+]
+},
+"lines": [
+"What is the most likely cause of the jitteriness?",
+"A. Hypoglycaemia.",
+"B. Hypocalcaemia.",
+"C. Neonatal sepsis.",
+"D. Drug withdrawal."
+],
+"dim": 0.6
+},
+{
+"img": "small_newborn",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>cause</b>",
+"sub": "Energy stores"
+},
+"lines": [
+"They are asking for the cause. Think about the baby’s energy stores."
+],
+"dim": 0.35
+},
+{
+"img": "small_newborn",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“2.1 kg at 39 weeks”",
+"Growth restricted",
+0
+],
+[
+"“jittery”",
+"A sign of low glucose",
+1
+],
+[
+"“3 hours”",
+"Glucose falls in the first hours",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. two point one kilograms at thirty-nine weeks. Growth restricted.",
+"jittery. A sign of low glucose.",
+"three hours. Glucose falls in the first hours."
+],
+"dim": 0.3
+},
+{
+"img": "small_newborn",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Growth restriction",
+"sub": "Low glycogen and fat stores"
+},
+"lines": [
+"Past history: Growth restriction. Low glycogen and fat stores."
+],
+"dim": 0.3
+},
+{
+"img": "heel_prick",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does growth restriction connect to glucose?",
+"big": "Low glycogen → <span style=\"color:#ff8fab\">hypoglycaemia</span>",
+"sub": "also hypothermia · polycythaemia"
+},
+"lines": [
+"How does growth restriction connect to glucose?",
+"A growth-restricted baby has little liver glycogen, and little fat. After the cord is cut, glucose supply stops, and the baby cannot make enough of its own."
+],
+"dim": 0
+},
+{
+"img": "small_newborn",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The liver",
+"sub": "Key clue: its low glycogen stores"
+},
+"lines": [
+"Think of which organ is involved. Here, the liver is involved. Its low glycogen stores is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "small_newborn",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Depleted glycogen stores",
+"sub": "Too little stored fuel to maintain glucose."
+},
+"lines": [
+"The underlying mechanism is depleted glycogen stores. Too little stored fuel to maintain glucose."
+],
+"dim": 0
+},
+{
+"img": "heel_prick",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "CHECK GLUCOSE + FEED",
+"sub": "early feeding · keep warm · IV dextrose if needed",
+"acc": true
+},
+"lines": [
+"It leads to hypoglycaemia.",
+"Check a heel-prick blood glucose. Feed early, and often. If glucose stays low, give buccal glucose gel, or intravenous dextrose."
+],
+"dim": 0
+},
+{
+"img": "heel_prick",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Hypoglycaemia",
+"Hypocalcaemia",
+"Neonatal sepsis",
+"Drug withdrawal"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Hypoglycaemia. Which means, a growth-restricted baby has low glycogen stores."
+],
+"dim": 0.6
+},
+{
+"img": "lab_review",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Hypocalcaemia",
+"why": "Less likely at 3 hours",
+"i": 0
+},
+"lines": [
+"Now, the other options. Hypocalcaemia is wrong. It is less likely this early."
+],
+"dim": 0.5
+},
+{
+"img": "iv_antibiotics",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Neonatal sepsis",
+"why": "No risk factors, normal temperature",
+"i": 1
+},
+"lines": [
+"Neonatal sepsis is wrong. There are no risk factors, and the temperature is normal."
+],
+"dim": 0.5
+},
+{
+"img": "pills",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Drug withdrawal",
+"why": "No history of drug use",
+"i": 2
+},
+"lines": [
+"Drug withdrawal is wrong. There is no history of drug use."
+],
+"dim": 0.5
+},
+{
+"img": "heel_prick",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Growth-restricted baby",
+"#f59e0b"
+],
+[
+"Check glucose",
+"#10b981"
+],
+[
+"Feed early",
+"#10b981"
+],
+[
+"Keep warm",
+"#6366f1"
+]
+],
+"res": "SMALL BABY → WATCH GLUCOSE",
+"note": "also hypothermia and polycythaemia"
+},
+"lines": [
+"Rule: a growth-restricted newborn is at high risk of hypoglycaemia. Feed early, keep warm, and monitor blood glucose."
+],
+"dim": 0.7
+},
+{
+"img": "heel_prick",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Topic complete",
+"acc": "Measure · Scan · Doppler · Deliver"
+},
+"lines": [
+"That completes fetal growth. Remember: measure the bump, scan when it is small or large, watch the umbilical Doppler, and time the birth carefully."
+],
+"dim": 0.5
+}
+]

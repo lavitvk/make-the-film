@@ -1,0 +1,425 @@
+[
+{
+"img": "small_fetus_us",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 8,
+"topic": "Reversed end-diastolic flow"
+},
+"lines": [
+"Fetal growth. Question eight. Reversed end-diastolic flow."
+],
+"dim": 0.2,
+"case": 8
+},
+{
+"img": "small_fetus_us",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "<3rd",
+"col": "#ef4444",
+"txt": "31 weeks · EFW < 3rd centile",
+"l": 0
+}
+]
+},
+"lines": [
+"A thirty-three year old woman, at thirty-one weeks, has a fetus below the third centile."
+],
+"dim": 0
+},
+{
+"img": "redf_doppler",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "↓",
+"col": "#ef4444",
+"txt": "Reversed end-diastolic flow",
+"l": 0
+},
+{
+"ic": "♥",
+"col": "#10b981",
+"txt": "Normal CTG",
+"l": 1
+}
+]
+},
+"lines": [
+"Umbilical artery Doppler shows reversed end-diastolic flow.",
+"The C T G is normal."
+],
+"dim": 0
+},
+{
+"img": "redf_doppler",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate management?",
+"opts": [
+"Steroids, magnesium sulphate, then caesarean",
+"Repeat Doppler in 1 week",
+"Induce labour with prostaglandin",
+"Await 37 weeks"
+]
+},
+"lines": [
+"What is the most appropriate management?",
+"A. Steroids, magnesium sulphate, then caesarean.",
+"B. Repeat Doppler in one week.",
+"C. Induce labour with prostaglandin.",
+"D. Await thirty-seven weeks."
+],
+"dim": 0.6
+},
+{
+"img": "redf_doppler",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>management</b>",
+"sub": "What does reversed flow mean?"
+},
+"lines": [
+"They are asking for management. What does reversed flow mean?"
+],
+"dim": 0.35
+},
+{
+"img": "small_fetus_us",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“below the 3rd centile”",
+"Severe growth restriction",
+0
+],
+[
+"“reversed flow”",
+"The placenta is failing",
+1
+],
+[
+"“31 weeks”",
+"Preterm: steroids and magnesium",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. below the threerd centile. Severe growth restriction.",
+"reversed flow. The placenta is failing.",
+"thirty-one weeks. Preterm: steroids and magnesium."
+],
+"dim": 0.3
+},
+{
+"img": "small_fetus_us",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Severe restriction",
+"sub": "Little fetal reserve"
+},
+"lines": [
+"Past history: Severe restriction. Little fetal reserve."
+],
+"dim": 0.3
+},
+{
+"img": "redf_doppler",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does reversed flow connect to danger?",
+"big": "Reversed flow → <span style=\"color:#ff8fab\">near-failure of the placenta</span>",
+"sub": "high risk of stillbirth"
+},
+"lines": [
+"How does reversed flow connect to danger?",
+"When placental resistance is very high, blood flows backwards in the umbilical artery between heartbeats. This fetus is close to acidosis, and stillbirth."
+],
+"dim": 0
+},
+{
+"img": "redf_doppler",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The umbilical artery",
+"sub": "Key clue: blood flowing backwards"
+},
+"lines": [
+"Think of which organ is involved. Here, the umbilical artery is involved. Blood flowing backwards is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "redf_doppler",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Placental failure",
+"sub": "Very high resistance reverses flow in diastole."
+},
+"lines": [
+"The underlying mechanism is placental failure. Very high resistance reverses flow in diastole."
+],
+"dim": 0
+},
+{
+"img": "theatre",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "STEROIDS + MAGNESIUM + CAESAREAN",
+"sub": "before 32 weeks: magnesium for neuroprotection",
+"acc": true
+},
+"lines": [
+"It leads to urgent delivery.",
+"Give corticosteroids, and magnesium sulphate for brain protection before thirty-two weeks, then deliver by caesarean section. This fetus will not tolerate labour."
+],
+"dim": 0
+},
+{
+"img": "theatre",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Steroids, magnesium sulphate, then caesarean",
+"Repeat Doppler in 1 week",
+"Induce labour with prostaglandin",
+"Await 37 weeks"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Steroids, magnesium sulphate, then caesarean. Which means, reversed flow means the placenta is failing."
+],
+"dim": 0.6
+},
+{
+"img": "calendar",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Repeat in 1 week",
+"why": "The fetus may die",
+"i": 0
+},
+"lines": [
+"Now, the other options. Repeating in a week is wrong. The fetus may die in that time."
+],
+"dim": 0.5
+},
+{
+"img": "pg_pessary",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Induce with prostaglandin",
+"why": "Cannot tolerate labour",
+"i": 1
+},
+"lines": [
+"Induction is wrong. This fetus cannot tolerate labour."
+],
+"dim": 0.5
+},
+{
+"img": "overdue_mum",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Await 37 weeks",
+"why": "Stillbirth risk",
+"i": 2
+},
+"lines": [
+"Awaiting thirty-seven weeks is wrong. The stillbirth risk is very high."
+],
+"dim": 0.5
+},
+{
+"img": "redf_doppler",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Absent or reversed flow",
+"#ef4444"
+],
+[
+"Steroids",
+"#6366f1"
+],
+[
+"Magnesium < 32 weeks",
+"#6366f1"
+],
+[
+"Caesarean",
+"#ef4444"
+]
+],
+"res": "REVERSED FLOW → DELIVER",
+"note": "steroids + magnesium first"
+},
+"lines": [
+"Rule: absent or reversed end-diastolic flow means a failing placenta. Give steroids and magnesium, then deliver by caesarean section."
+],
+"dim": 0.7
+},
+{
+"img": "redf_doppler",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 9 · A large bump"
+},
+"lines": [
+"Next: question nine."
+],
+"dim": 0.5
+}
+]

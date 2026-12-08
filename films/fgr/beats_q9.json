@@ -1,0 +1,450 @@
+[
+{
+"img": "booking_visit",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 9,
+"topic": "A large bump"
+},
+"lines": [
+"Fetal growth. Question nine. A large bump."
+],
+"dim": 0.2,
+"case": 9
+},
+{
+"img": "booking_visit",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "36",
+"col": "#ef4444",
+"txt": "30 weeks · fundal height 36 cm · BMI 34",
+"l": 0
+}
+]
+},
+"lines": [
+"A thirty-four year old woman, at thirty weeks, has a fundal height of thirty-six centimetres. Her body mass index is thirty-four."
+],
+"dim": 0
+},
+{
+"img": "big_baby",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": ">95th",
+"col": "#ef4444",
+"txt": "AC > 95th centile · polyhydramnios",
+"l": 0
+},
+{
+"ic": "?",
+"col": "#f59e0b",
+"txt": "No glucose screening yet",
+"l": 1
+}
+]
+},
+"lines": [
+"A scan shows the abdominal circumference above the ninety-fifth centile, and excess amniotic fluid.",
+"Her early glucose test was not done."
+],
+"dim": 0
+},
+{
+"img": "big_baby",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate next investigation?",
+"opts": [
+"75 g oral glucose tolerance test",
+"Fasting lipid profile",
+"Thyroid function tests",
+"Amniocentesis"
+]
+},
+"lines": [
+"What is the most appropriate next investigation?",
+"A. seventy-five gram oral glucose tolerance test.",
+"B. Fasting lipid profile.",
+"C. Thyroid function tests.",
+"D. Amniocentesis."
+],
+"dim": 0.6
+},
+{
+"img": "big_baby",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>next investigation</b>",
+"sub": "Why is the baby large?"
+},
+"lines": [
+"They are asking for the next investigation. Why is the baby large?"
+],
+"dim": 0.35
+},
+{
+"img": "sfh_tape",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“36 cm at 30 weeks”",
+"6 cm above dates",
+0
+],
+[
+"“AC > 95th centile”",
+"A large baby",
+1
+]
+]
+},
+"lines": [
+"Now focus on the clues. thirty-six centimetres at thirty weeks. six centimetres above dates.",
+"abdominal circumference more than ninety-fiveth centile. A large baby."
+],
+"dim": 0.3
+},
+{
+"img": "amnio_us",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“excess fluid”",
+"Fetal polyuria from high glucose",
+0
+],
+[
+"“BMI 34”",
+"A risk factor for diabetes",
+1
+]
+]
+},
+"lines": [
+"excess fluid. Fetal polyuria from high glucose.",
+"B M I thirty-four. A risk factor for diabetes."
+],
+"dim": 0.3
+},
+{
+"img": "booking_bmi",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Obesity",
+"sub": "A risk factor for gestational diabetes"
+},
+"lines": [
+"Past history: Obesity. A risk factor for gestational diabetes."
+],
+"dim": 0.3
+},
+{
+"img": "glycated_rbc",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "How does glucose connect to growth?",
+"big": "Maternal glucose → <span style=\"color:#ff8fab\">fetal insulin → growth</span>",
+"sub": "polyuria → polyhydramnios"
+},
+"lines": [
+"How does glucose connect to growth?",
+"Maternal glucose crosses the placenta. The fetus responds with extra insulin, a growth hormone, so the abdomen and shoulders grow large. High fetal glucose also causes polyuria, and excess fluid."
+],
+"dim": 0
+},
+{
+"img": "big_baby",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The fetal pancreas",
+"sub": "Key clue: its excess insulin"
+},
+"lines": [
+"Think of which organ is involved. Here, the fetal pancreas is involved. Its excess insulin is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "big_baby",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Fetal hyperinsulinaemia",
+"sub": "Fetal insulin drives growth of fat and organs."
+},
+"lines": [
+"The underlying mechanism is fetal hyperinsulinaemia. Fetal insulin drives growth of fat and organs."
+],
+"dim": 0
+},
+{
+"img": "glucose_drink",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "75 g OGTT",
+"sub": "large baby + excess fluid → test for diabetes",
+"acc": true
+},
+"lines": [
+"It leads to a glucose tolerance test.",
+"Arrange a seventy-five gram oral glucose tolerance test. If gestational diabetes is confirmed, treat with diet, then metformin or insulin."
+],
+"dim": 0
+},
+{
+"img": "glucose_drink",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"75 g oral glucose tolerance test",
+"Fasting lipid profile",
+"Thyroid function tests",
+"Amniocentesis"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Seventy-five gram oral glucose tolerance test. Which means, a large baby with excess fluid suggests gestational diabetes."
+],
+"dim": 0.6
+},
+{
+"img": "lab_review",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Lipid profile",
+"why": "Does not explain this",
+"i": 0
+},
+"lines": [
+"Now, the other options. A lipid profile is wrong. It does not explain this picture."
+],
+"dim": 0.5
+},
+{
+"img": "thyroid",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Thyroid tests",
+"why": "Not the leading cause",
+"i": 1
+},
+"lines": [
+"Thyroid tests are wrong. Thyroid disease is not the leading cause."
+],
+"dim": 0.5
+},
+{
+"img": "amnio_us",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Amniocentesis",
+"why": "Invasive, not first line",
+"i": 2
+},
+"lines": [
+"Amniocentesis is wrong. It is invasive, and not first line."
+],
+"dim": 0.5
+},
+{
+"img": "glucose_drink",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Large bump",
+"#f59e0b"
+],
+[
+"AC > 90th centile",
+"#ef4444"
+],
+[
+"Excess fluid",
+"#ef4444"
+],
+[
+"Glucose tolerance test",
+"#10b981"
+]
+],
+"res": "LARGE BABY → TEST FOR DIABETES",
+"note": "LGA = > 90th centile"
+},
+"lines": [
+"Rule: a large-for-dates baby, especially with excess fluid, needs a glucose tolerance test for gestational diabetes."
+],
+"dim": 0.7
+},
+{
+"img": "glucose_drink",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 10 · The small baby after birth"
+},
+"lines": [
+"Next: question ten."
+],
+"dim": 0.5
+}
+]

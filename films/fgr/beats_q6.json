@@ -1,0 +1,418 @@
+[
+{
+"img": "small_fetus_us",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 6,
+"topic": "Monitoring a small fetus"
+},
+"lines": [
+"Fetal growth. Question six. Monitoring a small fetus."
+],
+"dim": 0.2,
+"case": 6
+},
+{
+"img": "small_fetus_us",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "5th",
+"col": "#f59e0b",
+"txt": "30 weeks · EFW 5th centile",
+"l": 0
+}
+]
+},
+"lines": [
+"A thirty-one year old woman, at thirty weeks, has a scan showing an estimated fetal weight on the fifth centile."
+],
+"dim": 0
+},
+{
+"img": "ctg_normal",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "Normal movements · normal BP",
+"l": 0
+}
+]
+},
+"lines": [
+"Fetal movements are normal. Her blood pressure is normal."
+],
+"dim": 0
+},
+{
+"img": "small_fetus_us",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most important test to monitor this fetus?",
+"opts": [
+"Umbilical artery Doppler",
+"Daily fetal kick counts alone",
+"Weekly fundal height",
+"Maternal serum hCG"
+]
+},
+"lines": [
+"What is the most important test to monitor this fetus?",
+"A. Umbilical artery Doppler.",
+"B. Daily fetal kick counts alone.",
+"C. Weekly fundal height.",
+"D. Maternal serum H C G."
+],
+"dim": 0.6
+},
+{
+"img": "small_fetus_us",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>monitoring test</b>",
+"sub": "Which predicts outcome?"
+},
+"lines": [
+"They are asking for the monitoring test. Which one predicts outcome?"
+],
+"dim": 0.35
+},
+{
+"img": "small_fetus_us",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“5th centile”",
+"Small for gestational age",
+0
+],
+[
+"“30 weeks”",
+"Preterm: timing is critical",
+1
+],
+[
+"“normal movements”",
+"Stable for now",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. fiveth centile. Small for gestational age.",
+"thirty weeks. Preterm: timing is critical.",
+"normal movements. Stable for now."
+],
+"dim": 0.3
+},
+{
+"img": "bp_cuff",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Normal blood pressure",
+"sub": "No pre-eclampsia yet"
+},
+"lines": [
+"Past history: Normal blood pressure. No pre-eclampsia yet."
+],
+"dim": 0.3
+},
+{
+"img": "ua_doppler",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does Doppler connect to the placenta?",
+"big": "Rising placental resistance → <span style=\"color:#ff8fab\">less end-diastolic flow</span>",
+"sub": "reduced → absent → reversed"
+},
+"lines": [
+"How does Doppler connect to the placenta?",
+"Umbilical artery Doppler measures resistance in the placenta. As the placenta fails, flow at the end of each heartbeat falls, then disappears, then reverses."
+],
+"dim": 0
+},
+{
+"img": "ua_doppler",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The umbilical artery",
+"sub": "Key clue: blood flow into the placenta"
+},
+"lines": [
+"Think of which organ is involved. Here, the umbilical artery is involved. Blood flow into the placenta is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "ua_doppler",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Placental resistance",
+"sub": "A failing placenta resists blood flow from the baby."
+},
+"lines": [
+"The underlying mechanism is placental resistance. A failing placenta resists blood flow from the baby."
+],
+"dim": 0
+},
+{
+"img": "ua_doppler",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "UMBILICAL ARTERY DOPPLER",
+"sub": "main surveillance test · growth every 2 weeks",
+"acc": true
+},
+"lines": [
+"It leads to umbilical artery Doppler.",
+"Use umbilical artery Doppler as the main surveillance test. It reduces perinatal death in small babies. Add growth scans every two weeks."
+],
+"dim": 0
+},
+{
+"img": "ua_doppler",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Umbilical artery Doppler",
+"Daily fetal kick counts alone",
+"Weekly fundal height",
+"Maternal serum hCG"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Umbilical artery Doppler. Which means, it detects placental failure and guides timing of birth."
+],
+"dim": 0.6
+},
+{
+"img": "midwife_doppler",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Kick counts alone",
+"why": "Too insensitive",
+"i": 0
+},
+"lines": [
+"Now, the other options. Kick counts alone are wrong. They are far too insensitive."
+],
+"dim": 0.5
+},
+{
+"img": "sfh_tape",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Fundal height",
+"why": "Cannot monitor a known small fetus",
+"i": 1
+},
+"lines": [
+"Fundal height is wrong. It cannot monitor a known small fetus."
+],
+"dim": 0.5
+},
+{
+"img": "blood_test_preg",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Serum hCG",
+"why": "No role here",
+"i": 2
+},
+"lines": [
+"Serum H C G is wrong. It has no role here."
+],
+"dim": 0.5
+},
+{
+"img": "ua_doppler",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Small fetus",
+"#f59e0b"
+],
+[
+"Umbilical Doppler",
+"#10b981"
+],
+[
+"Growth every 2 weeks",
+"#6366f1"
+],
+[
+"CTG as needed",
+"#6366f1"
+]
+],
+"res": "SGA → UMBILICAL ARTERY DOPPLER",
+"note": "reduces perinatal death"
+},
+"lines": [
+"Rule: umbilical artery Doppler is the main test for monitoring a small fetus."
+],
+"dim": 0.7
+},
+{
+"img": "ua_doppler",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 7 · Timing birth with normal Doppler"
+},
+"lines": [
+"Next: question seven."
+],
+"dim": 0.5
+}
+]

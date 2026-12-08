@@ -1,0 +1,421 @@
+[
+{
+"img": "small_fetus_us",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 2,
+"topic": "Defining small for gestational age"
+},
+"lines": [
+"Fetal growth. Question two. Defining small for gestational age."
+],
+"dim": 0.2,
+"case": 2
+},
+{
+"img": "small_fetus_us",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "34",
+"col": "#6366f1",
+"txt": "34 weeks · dated by early scan",
+"l": 0
+},
+{
+"ic": "8th",
+"col": "#f59e0b",
+"txt": "EFW 8th centile · AC 6th centile",
+"l": 1
+}
+]
+},
+"lines": [
+"A growth scan at thirty-four weeks, in a pregnancy dated by an early scan, is reviewed.",
+"The estimated fetal weight is on the eighth centile. The abdominal circumference is on the sixth centile."
+],
+"dim": 0
+},
+{
+"img": "ua_doppler",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "Normal fluid and Doppler",
+"l": 0
+}
+]
+},
+"lines": [
+"Fluid volume and umbilical artery Doppler are normal."
+],
+"dim": 0
+},
+{
+"img": "small_fetus_us",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "How is this fetus best classified?",
+"opts": [
+"Small for gestational age",
+"Normal growth",
+"Severe growth restriction",
+"Large for gestational age"
+]
+},
+"lines": [
+"How is this fetus best classified?",
+"A. Small for gestational age.",
+"B. Normal growth.",
+"C. Severe growth restriction.",
+"D. Large for gestational age."
+],
+"dim": 0.6
+},
+{
+"img": "small_fetus_us",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>classification</b>",
+"sub": "Know the cut-offs"
+},
+"lines": [
+"They are asking for the classification. Know the centile cut-offs."
+],
+"dim": 0.35
+},
+{
+"img": "small_fetus_us",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“EFW 8th centile”",
+"Below the 10th centile",
+0
+],
+[
+"“AC 6th centile”",
+"Below the 10th centile",
+1
+],
+[
+"“dated by early scan”",
+"The dates are reliable",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. estimated fetal weight eightth centile. Below the tenth centile.",
+"abdominal circumference sixth centile. Below the tenth centile.",
+"dated by early scan. The dates are reliable."
+],
+"dim": 0.3
+},
+{
+"img": "dating_scan",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Accurate dating",
+"sub": "The small size is real"
+},
+"lines": [
+"Past history: Accurate dating. The small size is real."
+],
+"dim": 0.3
+},
+{
+"img": "small_fetus_us",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does the centile connect to the label?",
+"big": "EFW or AC < 10th centile → <span style=\"color:#ff8fab\">small for gestational age</span>",
+"sub": "below the 3rd centile = severe"
+},
+"lines": [
+"How does the centile connect to the label?",
+"Small for gestational age means an estimated fetal weight, or abdominal circumference, below the tenth centile. Severe means below the third centile."
+],
+"dim": 0
+},
+{
+"img": "small_fetus_us",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The fetal abdomen",
+"sub": "Key clue: its circumference, which reflects liver size"
+},
+"lines": [
+"Think of which organ is involved. Here, the fetal abdomen is involved. Its circumference, which reflects liver size is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "small_fetus_us",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Reduced fetal stores",
+"sub": "A smaller liver and less fat shrink the abdomen first."
+},
+"lines": [
+"The underlying mechanism is reduced fetal stores. A smaller liver and less fat shrink the abdomen first."
+],
+"dim": 0
+},
+{
+"img": "small_fetus_us",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "SGA = EFW OR AC < 10th CENTILE",
+"sub": "severe < 3rd centile",
+"acc": true
+},
+"lines": [
+"It leads to the label small for gestational age.",
+"This fetus is small for gestational age. Some are healthy and small, others are growth restricted. Doppler and growth over time tell them apart."
+],
+"dim": 0
+},
+{
+"img": "small_fetus_us",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Small for gestational age",
+"Normal growth",
+"Severe growth restriction",
+"Large for gestational age"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Small for gestational age. Which means, both measurements are below the tenth centile."
+],
+"dim": 0.6
+},
+{
+"img": "calendar",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Normal growth",
+"why": "Both are below the 10th centile",
+"i": 0
+},
+"lines": [
+"Now, the other options. Normal growth is wrong. Both measurements are below the tenth centile."
+],
+"dim": 0.5
+},
+{
+"img": "redf_doppler",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Severe growth restriction",
+"why": "Severe means below the 3rd centile",
+"i": 1
+},
+"lines": [
+"Severe growth restriction is wrong. Severe means below the third centile, or abnormal Doppler."
+],
+"dim": 0.5
+},
+{
+"img": "big_baby",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Large for gestational age",
+"why": "That is above the 90th centile",
+"i": 2
+},
+"lines": [
+"Large for gestational age is wrong. That is above the ninetieth centile."
+],
+"dim": 0.5
+},
+{
+"img": "small_fetus_us",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"< 10th centile: small",
+"#f59e0b"
+],
+[
+"< 3rd centile: severe",
+"#ef4444"
+],
+[
+"> 90th centile: large",
+"#6366f1"
+]
+],
+"res": "SGA = < 10th CENTILE",
+"note": "Doppler separates healthy small from restricted"
+},
+"lines": [
+"Rule: small for gestational age means an estimated fetal weight, or abdominal circumference, below the tenth centile."
+],
+"dim": 0.7
+},
+{
+"img": "small_fetus_us",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 3 · Early, symmetric growth restriction"
+},
+"lines": [
+"Next: question three."
+],
+"dim": 0.5
+}
+]
