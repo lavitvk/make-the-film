@@ -1,0 +1,8 @@
+phone_doctor https://cdn.openart.ai/openart-ai/production/2026-12/create-image/Ui2Cl7UjZybhl7UCM3yp/gpt-image-2-6-flare-1_1796748548629_54f00f10.png
+consent_talk https://cdn.openart.ai/openart-ai/production/2026-12/create-image/Ui2Cl7UjZybhl7UCM3yp/gpt-image-2-6-flare-1_1796748549294_9a72a197.png
+bad_news_room https://cdn.openart.ai/openart-ai/production/2026-12/create-image/Ui2Cl7UjZybhl7UCM3yp/gpt-image-2-6-flare-1_1796748548703_c2ef1821.png
+apology_bedside https://cdn.openart.ai/openart-ai/production/2026-12/create-image/Ui2Cl7UjZybhl7UCM3yp/gpt-image-2-6-flare-1_1796748548555_b4393081.png
+impaired_colleague https://cdn.openart.ai/openart-ai/production/2026-12/create-image/Ui2Cl7UjZybhl7UCM3yp/gpt-image-2-6-flare-1_1796748552310_505afd47.png
+chaperone_exam https://cdn.openart.ai/openart-ai/production/2026-12/create-image/Ui2Cl7UjZybhl7UCM3yp/gpt-image-2-6-flare-1_1796748558098_acee6f86.png
+interpreter https://cdn.openart.ai/openart-ai/production/2026-12/create-image/Ui2Cl7UjZybhl7UCM3yp/gpt-image-2-6-flare-1_1796748554560_1fdd2c95.png
+unconscious_er https://cdn.openart.ai/openart-ai/production/2026-12/create-image/Ui2Cl7UjZybhl7UCM3yp/gpt-image-2-6-flare-1_1796748555136_103eb567.png
