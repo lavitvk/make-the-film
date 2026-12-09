@@ -130,7 +130,7 @@
 "dim": 0.35
 },
 {
-"img": "discharge",
+"img": "swab_plate",
 "cam": [
 1.08,
 1.0,
@@ -256,7 +256,7 @@
 "dim": 0
 },
 {
-"img": "discharge",
+"img": "nitrazine",
 "cam": [
 1.02,
 1.12,
@@ -390,7 +390,7 @@
 "dim": 0.5
 },
 {
-"img": "discharge",
+"img": "swab_plate",
 "cam": [
 1.0,
 1.08,
@@ -424,7 +424,7 @@
 "dim": 0.7
 },
 {
-"img": "discharge",
+"img": "swab_plate",
 "cam": [
 1.08,
 1.0,
