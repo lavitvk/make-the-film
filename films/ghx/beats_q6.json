@@ -80,7 +80,7 @@
 "dim": 0
 },
 {
-"img": "haematocolpos",
+"img": "chaperone_exam",
 "cam": [
 1.1,
 1.02,
@@ -106,7 +106,7 @@
 "dim": 0
 },
 {
-"img": "haematocolpos",
+"img": "pelvis_model",
 "cam": [
 1.0,
 1.08,
@@ -135,7 +135,7 @@
 "dim": 0.6
 },
 {
-"img": "haematocolpos",
+"img": "pelvis_model",
 "cam": [
 1.08,
 1.0,
@@ -239,7 +239,7 @@
 "dim": 0.3
 },
 {
-"img": "haematocolpos",
+"img": "pelvis_model",
 "cam": [
 1.08,
 1.0,
@@ -261,7 +261,7 @@
 "dim": 0
 },
 {
-"img": "haematocolpos",
+"img": "pelvis_model",
 "cam": [
 1.02,
 1.12,
@@ -282,7 +282,7 @@
 "dim": 0
 },
 {
-"img": "haematocolpos",
+"img": "pelvis_model",
 "cam": [
 1.1,
 1.02,
@@ -326,7 +326,7 @@
 "dim": 0
 },
 {
-"img": "haematocolpos",
+"img": "pelvis_model",
 "cam": [
 1.08,
 1.0,
@@ -416,7 +416,7 @@
 "dim": 0.5
 },
 {
-"img": "haematocolpos",
+"img": "pelvis_model",
 "cam": [
 1.08,
 1.0,
@@ -450,7 +450,7 @@
 "dim": 0.7
 },
 {
-"img": "haematocolpos",
+"img": "pelvis_model",
 "cam": [
 1.02,
 1.12,

@@ -144,7 +144,7 @@
 "items": [
 [
 "“62 years · bloating”",
-"New symptoms after fifty",
+"New symptoms in later life",
 0
 ],
 [
@@ -160,7 +160,7 @@
 ]
 },
 "lines": [
-"Now focus on the clues. sixty-two years , bloating. New symptoms after fifty.",
+"Now focus on the clues. sixty-two years , bloating. New symptoms in later life.",
 "shifting dullness. Ascites.",
 "hard irregular mass. Suspicious of malignancy."
 ],
@@ -335,7 +335,7 @@
 "ov": {
 "type": "wrong1",
 "name": "Irritable bowel syndrome",
-"why": "Rarely starts after fifty",
+"why": "Rarely starts in later life",
 "i": 1
 },
 "lines": [
