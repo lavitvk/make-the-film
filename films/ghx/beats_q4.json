@@ -1,6 +1,6 @@
 [
 {
-"img": "fever_patient",
+"img": "fever_woman",
 "cam": [
 1.0,
 1.08,
@@ -21,7 +21,7 @@
 "case": 4
 },
 {
-"img": "fever_patient",
+"img": "fever_woman",
 "cam": [
 1.08,
 1.0,
@@ -130,7 +130,7 @@
 "dim": 0.35
 },
 {
-"img": "fever_patient",
+"img": "fever_woman",
 "cam": [
 1.08,
 1.0,
@@ -161,7 +161,7 @@
 "dim": 0.3
 },
 {
-"img": "ascend",
+"img": "pid_tubes",
 "cam": [
 1.02,
 1.12,
@@ -235,7 +235,7 @@
 "dim": 0
 },
 {
-"img": "ascend",
+"img": "pid_tubes",
 "cam": [
 1.08,
 1.0,
@@ -256,7 +256,7 @@
 "dim": 0
 },
 {
-"img": "ascend",
+"img": "pid_tubes",
 "cam": [
 1.02,
 1.12,
