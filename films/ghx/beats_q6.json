@@ -1,0 +1,472 @@
+[
+{
+"img": "gp_consult_mum",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 6,
+"topic": "No periods and monthly pain"
+},
+"lines": [
+"Gynaecology history and examination. Question six. No periods and monthly pain."
+],
+"dim": 0.2,
+"case": 6
+},
+{
+"img": "gp_consult_mum",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "15",
+"col": "#6366f1",
+"txt": "15 years · never had a period",
+"l": 0
+}
+]
+},
+"lines": [
+"A fifteen year old girl is brought by her mother. She has never had a period."
+],
+"dim": 0
+},
+{
+"img": "calendar",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "6",
+"col": "#f59e0b",
+"txt": "Monthly cyclical pain · 6 months",
+"l": 0
+},
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "Normal breasts and pubic hair",
+"l": 1
+}
+]
+},
+"lines": [
+"For six months she has had lower abdominal pain, for a few days every month.",
+"Her breasts and pubic hair are normal for her age."
+],
+"dim": 0
+},
+{
+"img": "haematocolpos",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "!",
+"col": "#ef4444",
+"txt": "Bluish bulging membrane at the introitus",
+"l": 0
+}
+]
+},
+"lines": [
+"With a chaperone, examination shows a bluish, bulging membrane at the vaginal opening."
+],
+"dim": 0
+},
+{
+"img": "haematocolpos",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "options",
+"q": "What is the most likely diagnosis?",
+"opts": [
+"Imperforate hymen",
+"Turner syndrome",
+"Androgen insensitivity",
+"Constitutional delay"
+]
+},
+"lines": [
+"What is the most likely diagnosis?",
+"A. Imperforate hymen.",
+"B. Turner syndrome.",
+"C. Androgen insensitivity.",
+"D. Constitutional delay."
+],
+"dim": 0.6
+},
+{
+"img": "haematocolpos",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>diagnosis</b>",
+"sub": "Is the outflow blocked?"
+},
+"lines": [
+"They are asking for the diagnosis. The ovaries work, but the blood cannot get out."
+],
+"dim": 0.35
+},
+{
+"img": "calendar",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“never had a period”",
+"Primary amenorrhoea",
+0
+],
+[
+"“monthly pain”",
+"The cycles are happening",
+1
+]
+]
+},
+"lines": [
+"Now focus on the clues. never had a period. Primary amenorrhoea.",
+"monthly pain. The cycles are happening."
+],
+"dim": 0.3
+},
+{
+"img": "gp_consult_mum",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“normal breasts”",
+"The ovaries are working",
+0
+],
+[
+"“bluish bulging membrane”",
+"Blood trapped behind the hymen",
+1
+]
+]
+},
+"lines": [
+"normal breasts. The ovaries are working.",
+"bluish bulging membrane. Blood trapped behind the hymen."
+],
+"dim": 0.3
+},
+{
+"img": "gp_consult_mum",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Normal puberty",
+"sub": "Normal hormones"
+},
+"lines": [
+"Past history: Normal puberty. Normal hormones."
+],
+"dim": 0.3
+},
+{
+"img": "haematocolpos",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does the examination connect to the diagnosis?",
+"big": "Cyclical pain + blue bulge → <span style=\"color:#ff8fab\">imperforate hymen</span>",
+"sub": "blood collects: haematocolpos"
+},
+"lines": [
+"How does the examination connect to the diagnosis?",
+"She is cycling normally, but the hymen has no opening. Menstrual blood collects in the vagina, and stretches the hymen into a blue bulge."
+],
+"dim": 0
+},
+{
+"img": "haematocolpos",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The hymen",
+"sub": "Key clue: its lack of an opening"
+},
+"lines": [
+"Think of which organ is involved. Here, the hymen is involved. Its lack of an opening is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "haematocolpos",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Outflow obstruction",
+"sub": "Trapped menstrual blood distends the vagina."
+},
+"lines": [
+"The underlying mechanism is outflow obstruction. Trapped menstrual blood distends the vagina."
+],
+"dim": 0
+},
+{
+"img": "theatre",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "IMPERFORATE HYMEN",
+"sub": "refer for incision · drains the blood",
+"acc": true
+},
+"lines": [
+"It leads to imperforate hymen.",
+"Refer to gynaecology for a simple incision of the hymen, which drains the blood."
+],
+"dim": 0
+},
+{
+"img": "haematocolpos",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Imperforate hymen",
+"Turner syndrome",
+"Androgen insensitivity",
+"Constitutional delay"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Imperforate hymen. Which means, normal puberty, cyclical pain, and a blue bulging membrane."
+],
+"dim": 0.6
+},
+{
+"img": "chromosomes",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Turner syndrome",
+"why": "No breast development",
+"i": 0
+},
+"lines": [
+"Now, the other options. Turner syndrome is wrong. Breasts would not develop, and she would be short."
+],
+"dim": 0.5
+},
+{
+"img": "chromosomes",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Androgen insensitivity",
+"why": "No uterus, so no cyclical pain",
+"i": 1
+},
+"lines": [
+"Androgen insensitivity is wrong. There is no uterus, so no cyclical pain."
+],
+"dim": 0.5
+},
+{
+"img": "calendar",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Constitutional delay",
+"why": "No pain, no mass",
+"i": 2
+},
+"lines": [
+"Constitutional delay is wrong. It causes no pain and no mass."
+],
+"dim": 0.5
+},
+{
+"img": "haematocolpos",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Never had a period",
+"#6366f1"
+],
+[
+"Monthly pain",
+"#f59e0b"
+],
+[
+"Blue bulge",
+"#ef4444"
+]
+],
+"res": "CYCLICAL PAIN + NO PERIODS → OUTFLOW BLOCK",
+"note": "examine with a chaperone · refer"
+},
+"lines": [
+"Rule: primary amenorrhoea with normal puberty and monthly pain suggests an outflow block, such as an imperforate hymen."
+],
+"dim": 0.7
+},
+{
+"img": "haematocolpos",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 7 · Bleeding after intercourse"
+},
+"lines": [
+"Next: question seven."
+],
+"dim": 0.5
+}
+]

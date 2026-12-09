@@ -1,0 +1,446 @@
+[
+{
+"img": "gp_consult_mum",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 10,
+"topic": "A fishy discharge"
+},
+"lines": [
+"Gynaecology history and examination. Question ten. A fishy discharge."
+],
+"dim": 0.2,
+"case": 10
+},
+{
+"img": "gp_consult_mum",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "~",
+"col": "#f59e0b",
+"txt": "Thin grey fishy discharge",
+"l": 0
+}
+]
+},
+"lines": [
+"A twenty-eight year old woman has a thin, grey, fishy-smelling vaginal discharge, worse after intercourse."
+],
+"dim": 0
+},
+{
+"img": "spec_tray",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "No itch · normal vulva",
+"l": 0
+},
+{
+"ic": ">4.5",
+"col": "#ef4444",
+"txt": "pH > 4.5 · clue cells",
+"l": 1
+}
+]
+},
+"lines": [
+"She has no itching and no pain. The vulva looks normal.",
+"The vaginal P H is above four point five, and microscopy shows clue cells."
+],
+"dim": 0
+},
+{
+"img": "nitrazine",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate treatment?",
+"opts": [
+"Oral metronidazole",
+"Clotrimazole pessary",
+"Ceftriaxone injection",
+"Treat the partner only"
+]
+},
+"lines": [
+"What is the most appropriate treatment?",
+"A. Oral metronidazole.",
+"B. Clotrimazole pessary.",
+"C. Ceftriaxone injection.",
+"D. Treat the partner only."
+],
+"dim": 0.6
+},
+{
+"img": "nitrazine",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>treatment</b>",
+"sub": "Name the discharge"
+},
+"lines": [
+"They are asking for treatment. Name the discharge first."
+],
+"dim": 0.35
+},
+{
+"img": "discharge",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“thin grey fishy”",
+"Typical of bacterial vaginosis",
+0
+],
+[
+"“no itch”",
+"Not candida",
+1
+]
+]
+},
+"lines": [
+"Now focus on the clues. thin grey fishy. Typical of bacterial vaginosis.",
+"no itch. Not candida."
+],
+"dim": 0.3
+},
+{
+"img": "nitrazine",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“pH > 4.5”",
+"Loss of lactobacilli",
+0
+],
+[
+"“clue cells”",
+"Cells coated with bacteria",
+1
+]
+]
+},
+"lines": [
+"P H more than four point five. Loss of lactobacilli.",
+"clue cells. Cells coated with bacteria."
+],
+"dim": 0.3
+},
+{
+"img": "couple_plan",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Worse after intercourse",
+"sub": "Semen is alkaline, so the smell increases"
+},
+"lines": [
+"Past history: Worse after intercourse. Semen is alkaline, so the smell increases."
+],
+"dim": 0.3
+},
+{
+"img": "nitrazine",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "How do the findings connect to the diagnosis?",
+"big": "Fishy + pH > 4.5 + clue cells → <span style=\"color:#ff8fab\">bacterial vaginosis</span>",
+"sub": "Amsel criteria: 3 of 4"
+},
+"lines": [
+"How do the findings connect to the diagnosis?",
+"In bacterial vaginosis, protective lactobacilli are replaced by anaerobes. The P H rises above four point five, and the amines give a fishy smell."
+],
+"dim": 0
+},
+{
+"img": "nitrazine",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The vaginal flora",
+"sub": "Key clue: their loss of lactobacilli"
+},
+"lines": [
+"Think of which organ is involved. Here, the vaginal flora is involved. Their loss of lactobacilli is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "discharge",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "An anaerobic overgrowth",
+"sub": "Anaerobes release amines, which smell fishy."
+},
+"lines": [
+"The underlying mechanism is an anaerobic overgrowth. Anaerobes release amines, which smell fishy."
+],
+"dim": 0
+},
+{
+"img": "pills",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "ORAL METRONIDAZOLE",
+"sub": "partner treatment not needed",
+"acc": true
+},
+"lines": [
+"It leads to bacterial vaginosis.",
+"Treat with oral metronidazole for seven days. The partner does not need treatment."
+],
+"dim": 0
+},
+{
+"img": "pills",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Oral metronidazole",
+"Clotrimazole pessary",
+"Ceftriaxone injection",
+"Treat the partner only"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Oral metronidazole. Which means, bacterial vaginosis is treated with metronidazole."
+],
+"dim": 0.6
+},
+{
+"img": "pills",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Clotrimazole",
+"why": "For candida: itch, thick white",
+"i": 0
+},
+"lines": [
+"Now, the other options. Clotrimazole is wrong. It is for candida, which is itchy and thick white."
+],
+"dim": 0.5
+},
+{
+"img": "injection",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Ceftriaxone",
+"why": "For gonorrhoea",
+"i": 1
+},
+"lines": [
+"Ceftriaxone is wrong. It is for gonorrhoea."
+],
+"dim": 0.5
+},
+{
+"img": "couple_plan",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Treat the partner only",
+"why": "Not a sexually transmitted infection",
+"i": 2
+},
+"lines": [
+"Treating the partner is wrong. Bacterial vaginosis is not sexually transmitted."
+],
+"dim": 0.5
+},
+{
+"img": "discharge",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Thin grey · fishy",
+"#f59e0b"
+],
+[
+"pH > 4.5",
+"#ef4444"
+],
+[
+"Clue cells",
+"#6366f1"
+]
+],
+"res": "BV → METRONIDAZOLE",
+"note": "candida: itchy · pH normal"
+},
+"lines": [
+"Rule: a thin, grey, fishy discharge with a P H above four point five and clue cells is bacterial vaginosis. Treat with metronidazole."
+],
+"dim": 0.7
+},
+{
+"img": "discharge",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Topic complete",
+"acc": "Exclude pregnancy · History · Examine · Refer"
+},
+"lines": [
+"That completes gynaecology history and examination. Remember: always exclude pregnancy, listen to the bleeding pattern, examine carefully, and refer red flags early."
+],
+"dim": 0.5
+}
+]

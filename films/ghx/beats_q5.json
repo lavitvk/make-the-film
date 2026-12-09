@@ -1,0 +1,465 @@
+[
+{
+"img": "gp_consult_mum",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 5,
+"topic": "Painful periods and a fixed uterus"
+},
+"lines": [
+"Gynaecology history and examination. Question five. Painful periods and a fixed uterus."
+],
+"dim": 0.2,
+"case": 5
+},
+{
+"img": "gp_consult_mum",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "5",
+"col": "#6366f1",
+"txt": "Worsening painful periods · 5 years",
+"l": 0
+}
+]
+},
+"lines": [
+"A thirty year old woman has painful periods that have become worse over five years."
+],
+"dim": 0
+},
+{
+"img": "couple_plan",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "2",
+"col": "#f59e0b",
+"txt": "Deep dyspareunia · subfertile 2 years",
+"l": 0
+}
+]
+},
+"lines": [
+"She has deep pain during intercourse, and has been trying to conceive for two years."
+],
+"dim": 0
+},
+{
+"img": "endometriosis_pelvis",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "!",
+"col": "#ef4444",
+"txt": "Fixed retroverted uterus · tender nodules",
+"l": 0
+}
+]
+},
+"lines": [
+"On bimanual examination, the uterus is fixed and retroverted, with tender nodules behind it."
+],
+"dim": 0
+},
+{
+"img": "endometriosis_pelvis",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "options",
+"q": "What is the most likely diagnosis?",
+"opts": [
+"Endometriosis",
+"Pelvic inflammatory disease",
+"Uterine fibroids",
+"Adenomyosis"
+]
+},
+"lines": [
+"What is the most likely diagnosis?",
+"A. Endometriosis.",
+"B. Pelvic inflammatory disease.",
+"C. Uterine fibroids.",
+"D. Adenomyosis."
+],
+"dim": 0.6
+},
+{
+"img": "endometriosis_pelvis",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>diagnosis</b>",
+"sub": "Pain pattern + examination"
+},
+"lines": [
+"They are asking for the diagnosis. Put the pain pattern and the examination together."
+],
+"dim": 0.35
+},
+{
+"img": "calendar",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“worsening painful periods”",
+"Secondary dysmenorrhoea",
+0
+],
+[
+"“deep dyspareunia”",
+"Disease behind the uterus",
+1
+]
+]
+},
+"lines": [
+"Now focus on the clues. worsening painful periods. Secondary dysmenorrhoea.",
+"deep dyspareunia. Disease behind the uterus."
+],
+"dim": 0.3
+},
+{
+"img": "couple_plan",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“trying to conceive”",
+"Subfertility",
+0
+],
+[
+"“fixed · nodules”",
+"Scarring and deposits",
+1
+]
+]
+},
+"lines": [
+"trying to conceive. Subfertility.",
+"fixed , nodules. Scarring and deposits."
+],
+"dim": 0.3
+},
+{
+"img": "couple_plan",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Subfertility",
+"sub": "Two years without conceiving"
+},
+"lines": [
+"Past history: Subfertility. Two years without conceiving."
+],
+"dim": 0.3
+},
+{
+"img": "endometriosis_pelvis",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does the examination connect to the diagnosis?",
+"big": "Fixed retroverted uterus + nodules → <span style=\"color:#ff8fab\">endometriosis</span>",
+"sub": "confirm by laparoscopy"
+},
+"lines": [
+"How does the examination connect to the diagnosis?",
+"Endometrial tissue outside the uterus bleeds each cycle. This causes scarring, which fixes the uterus backwards, and nodules on the uterosacral ligaments."
+],
+"dim": 0
+},
+{
+"img": "endometriosis_pelvis",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The uterosacral ligaments",
+"sub": "Key clue: their tender nodules"
+},
+"lines": [
+"Think of which organ is involved. Here, the uterosacral ligaments is involved. Their tender nodules is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "endometriosis_pelvis",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Ectopic endometrium",
+"sub": "Deposits bleed each cycle, causing inflammation and scarring."
+},
+"lines": [
+"The underlying mechanism is ectopic endometrium. Deposits bleed each cycle, causing inflammation and scarring."
+],
+"dim": 0
+},
+{
+"img": "endometriosis_pelvis",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "ENDOMETRIOSIS",
+"sub": "laparoscopy confirms · treat pain · fertility advice",
+"acc": true
+},
+"lines": [
+"It leads to endometriosis.",
+"Diagnosis is confirmed by laparoscopy. Treat pain, and refer for fertility advice."
+],
+"dim": 0
+},
+{
+"img": "endometriosis_pelvis",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Endometriosis",
+"Pelvic inflammatory disease",
+"Uterine fibroids",
+"Adenomyosis"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Endometriosis. Which means, painful periods, deep dyspareunia, and a fixed, nodular pelvis."
+],
+"dim": 0.6
+},
+{
+"img": "fever_patient",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Pelvic inflammatory disease",
+"why": "Fever and discharge",
+"i": 0
+},
+"lines": [
+"Now, the other options. Pelvic inflammatory disease is wrong. It usually comes with fever and discharge."
+],
+"dim": 0.5
+},
+{
+"img": "fibroid_uterus",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Uterine fibroids",
+"why": "Bulky irregular uterus",
+"i": 1
+},
+"lines": [
+"Fibroids are wrong. They give a bulky, irregular, mobile uterus."
+],
+"dim": 0.5
+},
+{
+"img": "us_long",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Adenomyosis",
+"why": "Bulky tender uterus, no nodules",
+"i": 2
+},
+"lines": [
+"Adenomyosis is wrong. It gives a bulky, tender uterus, without nodules."
+],
+"dim": 0.5
+},
+{
+"img": "endometriosis_pelvis",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Painful periods",
+"#f59e0b"
+],
+[
+"Deep dyspareunia",
+"#ef4444"
+],
+[
+"Fixed · nodular",
+"#8b5cf6"
+]
+],
+"res": "3 Ds + FIXED UTERUS → ENDOMETRIOSIS",
+"note": "dysmenorrhoea · dyspareunia · subfertility"
+},
+"lines": [
+"Rule: painful periods, deep dyspareunia and subfertility, with a fixed, nodular pelvis, suggest endometriosis."
+],
+"dim": 0.7
+},
+{
+"img": "endometriosis_pelvis",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 6 · No periods and monthly pain"
+},
+"lines": [
+"Next: question six."
+],
+"dim": 0.5
+}
+]

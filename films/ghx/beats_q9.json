@@ -1,0 +1,446 @@
+[
+{
+"img": "emergency",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 9,
+"topic": "Sudden one-sided pain"
+},
+"lines": [
+"Gynaecology history and examination. Question nine. Sudden one-sided pain."
+],
+"dim": 0.2,
+"case": 9
+},
+{
+"img": "emergency",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "3",
+"col": "#ef4444",
+"txt": "Sudden severe pain · 3 hours · vomiting",
+"l": 0
+}
+]
+},
+"lines": [
+"A twenty-six year old woman has sudden, severe left-sided lower abdominal pain for three hours, with vomiting."
+],
+"dim": 0
+},
+{
+"img": "twisted_ovary",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "6",
+"col": "#f59e0b",
+"txt": "Known 6 cm cyst · tender adnexal mass",
+"l": 0
+},
+{
+"ic": "↓",
+"col": "#ef4444",
+"txt": "Enlarged ovary · reduced flow",
+"l": 1
+}
+]
+},
+"lines": [
+"She has a known six-centimetre ovarian cyst. There is a tender left adnexal mass. Her pregnancy test is negative.",
+"Ultrasound shows an enlarged left ovary with reduced blood flow."
+],
+"dim": 0
+},
+{
+"img": "twisted_ovary",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate management?",
+"opts": [
+"Urgent laparoscopy to untwist the ovary",
+"Analgesia and review tomorrow",
+"Intravenous antibiotics",
+"Methotrexate"
+]
+},
+"lines": [
+"What is the most appropriate management?",
+"A. Urgent laparoscopy to untwist the ovary.",
+"B. Analgesia and review tomorrow.",
+"C. Intravenous antibiotics.",
+"D. Methotrexate."
+],
+"dim": 0.6
+},
+{
+"img": "twisted_ovary",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>management</b>",
+"sub": "Is the blood supply cut off?"
+},
+"lines": [
+"They are asking for management. Is the ovary losing its blood supply?"
+],
+"dim": 0.35
+},
+{
+"img": "emergency",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“sudden severe pain + vomiting”",
+"A twisted organ",
+0
+],
+[
+"“6 cm cyst”",
+"A heavy ovary twists",
+1
+]
+]
+},
+"lines": [
+"Now focus on the clues. sudden severe pain + vomiting. A twisted organ.",
+"six centimetres cyst. A heavy ovary twists."
+],
+"dim": 0.3
+},
+{
+"img": "twisted_ovary",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“reduced blood flow”",
+"The ovary is ischaemic",
+0
+],
+[
+"“pregnancy test negative”",
+"Not an ectopic",
+1
+]
+]
+},
+"lines": [
+"reduced blood flow. The ovary is ischaemic.",
+"pregnancy test negative. Not an ectopic."
+],
+"dim": 0.3
+},
+{
+"img": "us_long",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Known ovarian cyst",
+"sub": "Makes the ovary heavy"
+},
+"lines": [
+"Past history: Known ovarian cyst. Makes the ovary heavy."
+],
+"dim": 0.3
+},
+{
+"img": "twisted_ovary",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "How does the examination connect to treatment?",
+"big": "Cyst + sudden pain + vomiting → <span style=\"color:#ff8fab\">torsion</span>",
+"sub": "time is ovary"
+},
+"lines": [
+"How does the examination connect to treatment?",
+"A cyst makes the ovary heavy, so it twists on its pedicle. This cuts off the blood supply. Untwisting it quickly can save the ovary."
+],
+"dim": 0
+},
+{
+"img": "twisted_ovary",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The ovary",
+"sub": "Key clue: its twisted pedicle"
+},
+"lines": [
+"Think of which organ is involved. Here, the ovary is involved. Its twisted pedicle is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "twisted_ovary",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Ischaemia",
+"sub": "The twist blocks first the veins, then the arteries."
+},
+"lines": [
+"The underlying mechanism is ischaemia. The twist blocks first the veins, then the arteries."
+],
+"dim": 0
+},
+{
+"img": "theatre",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "URGENT LAPAROSCOPY",
+"sub": "untwist and conserve the ovary",
+"acc": true
+},
+"lines": [
+"It leads to ovarian torsion.",
+"This is a surgical emergency. Do urgent laparoscopy to untwist the ovary, and conserve it."
+],
+"dim": 0
+},
+{
+"img": "theatre",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Urgent laparoscopy to untwist the ovary",
+"Analgesia and review tomorrow",
+"Intravenous antibiotics",
+"Methotrexate"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Urgent laparoscopy to untwist the ovary. Which means, ovarian torsion is a surgical emergency."
+],
+"dim": 0.6
+},
+{
+"img": "calendar",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Review tomorrow",
+"why": "The ovary will die",
+"i": 0
+},
+"lines": [
+"Now, the other options. Review tomorrow is wrong. The ovary may die."
+],
+"dim": 0.5
+},
+{
+"img": "iv_antibiotics",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Intravenous antibiotics",
+"why": "There is no infection",
+"i": 1
+},
+"lines": [
+"Antibiotics are wrong. There is no fever or infection."
+],
+"dim": 0.5
+},
+{
+"img": "injection",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Methotrexate",
+"why": "Not an ectopic",
+"i": 2
+},
+"lines": [
+"Methotrexate is wrong. The pregnancy test is negative."
+],
+"dim": 0.5
+},
+{
+"img": "twisted_ovary",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Sudden pain + vomiting",
+"#ef4444"
+],
+[
+"Adnexal mass",
+"#f59e0b"
+],
+[
+"Laparoscopy now",
+"#6366f1"
+]
+],
+"res": "TORSION → URGENT LAPAROSCOPY",
+"note": "do not wait for a perfect scan"
+},
+"lines": [
+"Rule: sudden one-sided pain, vomiting and an adnexal mass mean ovarian torsion until proven otherwise. Operate urgently."
+],
+"dim": 0.7
+},
+{
+"img": "twisted_ovary",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 10 · A fishy discharge"
+},
+"lines": [
+"Next: question ten."
+],
+"dim": 0.5
+}
+]

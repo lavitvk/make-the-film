@@ -1,0 +1,421 @@
+[
+{
+"img": "older_woman_gp",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 2,
+"topic": "Bleeding after the menopause"
+},
+"lines": [
+"Gynaecology history and examination. Question two. Bleeding after the menopause."
+],
+"dim": 0.2,
+"case": 2
+},
+{
+"img": "older_woman_gp",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "58",
+"col": "#6366f1",
+"txt": "58 years · menopause 6 years ago",
+"l": 0
+}
+]
+},
+"lines": [
+"A fifty-eight year old woman reached the menopause six years ago."
+],
+"dim": 0
+},
+{
+"img": "older_woman_gp",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "1×",
+"col": "#ef4444",
+"txt": "One episode of bleeding · no HRT",
+"l": 0
+},
+{
+"ic": "34",
+"col": "#f59e0b",
+"txt": "BMI 34 · diabetes",
+"l": 1
+}
+]
+},
+"lines": [
+"She has had one episode of vaginal bleeding last week. She is not taking hormone replacement therapy.",
+"Her body mass index is thirty-four, and she has diabetes."
+],
+"dim": 0
+},
+{
+"img": "tvus_endometrium",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate next step?",
+"opts": [
+"Transvaginal ultrasound of the endometrium",
+"Reassure: one episode is normal",
+"Cervical smear only",
+"Start hormone replacement therapy"
+]
+},
+"lines": [
+"What is the most appropriate next step?",
+"A. Transvaginal ultrasound of the endometrium.",
+"B. Reassure: one episode is normal.",
+"C. Cervical smear only.",
+"D. Start hormone replacement therapy."
+],
+"dim": 0.6
+},
+{
+"img": "tvus_endometrium",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>next step</b>",
+"sub": "Postmenopausal bleeding = red flag"
+},
+"lines": [
+"They are asking for the next step. Any bleeding after the menopause is a red flag."
+],
+"dim": 0.35
+},
+{
+"img": "older_woman_gp",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“menopause 6 years ago”",
+"This is postmenopausal bleeding",
+0
+],
+[
+"“one episode”",
+"Even once needs investigation",
+1
+],
+[
+"“BMI 34 · diabetes”",
+"Risk factors for endometrial cancer",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. menopause six years ago. This is postmenopausal bleeding.",
+"one episode. Even once needs investigation.",
+"B M I thirty-four , diabetes. Risk factors for endometrial cancer."
+],
+"dim": 0.3
+},
+{
+"img": "diabetes_woman",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Obesity and diabetes",
+"sub": "Extra oestrogen raises endometrial risk"
+},
+"lines": [
+"Past history: Obesity and diabetes. Extra oestrogen raises endometrial risk."
+],
+"dim": 0.3
+},
+{
+"img": "tvus_endometrium",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does the bleeding connect to the scan?",
+"big": "Endometrium ≥ 4 mm → <span style=\"color:#ff8fab\">biopsy</span>",
+"sub": "thin and regular → usually atrophy"
+},
+"lines": [
+"How does the bleeding connect to the scan?",
+"Postmenopausal bleeding is endometrial cancer until proven otherwise. A transvaginal scan measures the endometrial thickness. If it is four millimetres or more, take a biopsy."
+],
+"dim": 0
+},
+{
+"img": "tvus_endometrium",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The endometrium",
+"sub": "Key clue: its thickness on the scan"
+},
+"lines": [
+"Think of which organ is involved. Here, the endometrium is involved. Its thickness on the scan is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "tvus_endometrium",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Unopposed oestrogen",
+"sub": "Fat makes oestrogen, which thickens the endometrium."
+},
+"lines": [
+"The underlying mechanism is unopposed oestrogen. Fat makes oestrogen, which thickens the endometrium."
+],
+"dim": 0
+},
+{
+"img": "tvus_endometrium",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "TRANSVAGINAL ULTRASOUND",
+"sub": "endometrium ≥ 4 mm → biopsy",
+"acc": true
+},
+"lines": [
+"It leads to a transvaginal ultrasound.",
+"Refer urgently. Measure the endometrial thickness, and take a biopsy if it is thickened."
+],
+"dim": 0
+},
+{
+"img": "tvus_endometrium",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Transvaginal ultrasound of the endometrium",
+"Reassure: one episode is normal",
+"Cervical smear only",
+"Start hormone replacement therapy"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Transvaginal ultrasound of the endometrium. Which means, postmenopausal bleeding needs the endometrium assessed."
+],
+"dim": 0.6
+},
+{
+"img": "older_woman_gp",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Reassure",
+"why": "Even one episode is a red flag",
+"i": 0
+},
+"lines": [
+"Now, the other options. Reassurance is wrong. Even one episode is a red flag."
+],
+"dim": 0.5
+},
+{
+"img": "spec_tray",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Cervical smear only",
+"why": "Does not assess the endometrium",
+"i": 1
+},
+"lines": [
+"A cervical smear alone is wrong. It does not assess the endometrium."
+],
+"dim": 0.5
+},
+{
+"img": "pills",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Start HRT",
+"why": "Hides the cause",
+"i": 2
+},
+"lines": [
+"Starting hormone replacement therapy is wrong. It hides the cause."
+],
+"dim": 0.5
+},
+{
+"img": "tvus_endometrium",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Any bleeding after menopause",
+"#ef4444"
+],
+[
+"Urgent referral",
+"#f59e0b"
+],
+[
+"Scan · then biopsy",
+"#6366f1"
+]
+],
+"res": "PMB → TVUS ± BIOPSY",
+"note": "endometrium ≥ 4 mm → biopsy"
+},
+"lines": [
+"Rule: postmenopausal bleeding needs urgent transvaginal ultrasound, and a biopsy if the endometrium is four millimetres or more."
+],
+"dim": 0.7
+},
+{
+"img": "tvus_endometrium",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 3 · Heavy periods and a bulky uterus"
+},
+"lines": [
+"Next: question three."
+],
+"dim": 0.5
+}
+]

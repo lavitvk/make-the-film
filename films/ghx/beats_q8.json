@@ -1,0 +1,421 @@
+[
+{
+"img": "older_woman_gp",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 8,
+"topic": "Bloating and a pelvic mass"
+},
+"lines": [
+"Gynaecology history and examination. Question eight. Bloating and a pelvic mass."
+],
+"dim": 0.2,
+"case": 8
+},
+{
+"img": "older_woman_gp",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "62",
+"col": "#6366f1",
+"txt": "62 years · bloating · early satiety · weight loss",
+"l": 0
+}
+]
+},
+"lines": [
+"A sixty-two year old woman has persistent bloating, early fullness, and weight loss for three months."
+],
+"dim": 0
+},
+{
+"img": "us_long",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "!",
+"col": "#f59e0b",
+"txt": "Distended abdomen · shifting dullness",
+"l": 0
+},
+{
+"ic": "!",
+"col": "#ef4444",
+"txt": "Hard irregular adnexal mass",
+"l": 1
+}
+]
+},
+"lines": [
+"Her abdomen is distended, with shifting dullness.",
+"Bimanual examination finds a hard, irregular mass in the right adnexa."
+],
+"dim": 0
+},
+{
+"img": "us_long",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate first investigation?",
+"opts": [
+"Serum CA-125 and pelvic ultrasound",
+"Colonoscopy",
+"Diagnose irritable bowel syndrome",
+"Stool culture"
+]
+},
+"lines": [
+"What is the most appropriate first investigation?",
+"A. Serum C A one two five and pelvic ultrasound.",
+"B. Colonoscopy.",
+"C. Diagnose irritable bowel syndrome.",
+"D. Stool culture."
+],
+"dim": 0.6
+},
+{
+"img": "us_long",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>first investigation</b>",
+"sub": "Bloating over 50 → think ovary"
+},
+"lines": [
+"They are asking for the first investigation. New bloating over fifty: think of the ovary."
+],
+"dim": 0.35
+},
+{
+"img": "older_woman_gp",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“62 years · bloating”",
+"New symptoms after fifty",
+0
+],
+[
+"“shifting dullness”",
+"Ascites",
+1
+],
+[
+"“hard irregular mass”",
+"Suspicious of malignancy",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. sixty-two years , bloating. New symptoms after fifty.",
+"shifting dullness. Ascites.",
+"hard irregular mass. Suspicious of malignancy."
+],
+"dim": 0.3
+},
+{
+"img": "older_woman_gp",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Postmenopausal",
+"sub": "Higher ovarian cancer risk"
+},
+"lines": [
+"Past history: Postmenopausal. Higher ovarian cancer risk."
+],
+"dim": 0.3
+},
+{
+"img": "lab_review",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How do the symptoms connect to the test?",
+"big": "CA-125 ≥ 35 → <span style=\"color:#ff8fab\">pelvic ultrasound</span>",
+"sub": "mass + ascites → urgent referral"
+},
+"lines": [
+"How do the symptoms connect to the test?",
+"Ovarian cancer presents late, with vague symptoms like bloating. Check the C A one two five. If it is thirty-five or more, arrange a pelvic ultrasound. With ascites and a mass, refer urgently."
+],
+"dim": 0
+},
+{
+"img": "us_long",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The ovary",
+"sub": "Key clue: its hard, irregular mass"
+},
+"lines": [
+"Think of which organ is involved. Here, the ovary is involved. Its hard, irregular mass is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "us_long",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Peritoneal spread",
+"sub": "Tumour seeds the peritoneum, which makes fluid."
+},
+"lines": [
+"The underlying mechanism is peritoneal spread. Tumour seeds the peritoneum, which makes fluid."
+],
+"dim": 0
+},
+{
+"img": "lab_review",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "CA-125 + PELVIC ULTRASOUND",
+"sub": "refer urgently · risk of malignancy index",
+"acc": true
+},
+"lines": [
+"It leads to suspected ovarian cancer.",
+"Check C A one two five and a pelvic ultrasound, and refer urgently to gynaecology oncology."
+],
+"dim": 0
+},
+{
+"img": "lab_review",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Serum CA-125 and pelvic ultrasound",
+"Colonoscopy",
+"Diagnose irritable bowel syndrome",
+"Stool culture"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Serum C A one two five and pelvic ultrasound. Which means, new bloating, ascites, and an adnexal mass suggest ovarian cancer."
+],
+"dim": 0.6
+},
+{
+"img": "lab_review",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Colonoscopy",
+"why": "The mass is in the pelvis",
+"i": 0
+},
+"lines": [
+"Now, the other options. Colonoscopy is wrong. The mass is in the adnexa."
+],
+"dim": 0.5
+},
+{
+"img": "older_woman_gp",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Irritable bowel syndrome",
+"why": "Rarely starts after fifty",
+"i": 1
+},
+"lines": [
+"Irritable bowel syndrome is wrong. It rarely starts after fifty."
+],
+"dim": 0.5
+},
+{
+"img": "swab_plate",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Stool culture",
+"why": "No diarrhoea or infection",
+"i": 2
+},
+"lines": [
+"A stool culture is wrong. There is no infection."
+],
+"dim": 0.5
+},
+{
+"img": "us_long",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Bloating over 50",
+"#f59e0b"
+],
+[
+"CA-125",
+"#6366f1"
+],
+[
+"Ultrasound · refer",
+"#ef4444"
+]
+],
+"res": "BLOATING > 50 → CA-125 + ULTRASOUND",
+"note": "ascites or mass → urgent referral"
+},
+"lines": [
+"Rule: persistent bloating in a woman over fifty needs a C A one two five and a pelvic ultrasound. Refer urgently if there is a mass or ascites."
+],
+"dim": 0.7
+},
+{
+"img": "us_long",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 9 · Sudden one-sided pain"
+},
+"lines": [
+"Next: question nine."
+],
+"dim": 0.5
+}
+]

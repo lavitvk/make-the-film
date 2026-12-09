@@ -1,0 +1,446 @@
+[
+{
+"img": "gp_consult_mum",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 3,
+"topic": "Heavy periods and a bulky uterus"
+},
+"lines": [
+"Gynaecology history and examination. Question three. Heavy periods and a bulky uterus."
+],
+"dim": 0.2,
+"case": 3
+},
+{
+"img": "gp_consult_mum",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "40",
+"col": "#6366f1",
+"txt": "40 years · heavy periods · tired",
+"l": 0
+}
+]
+},
+"lines": [
+"A forty year old woman complains of heavy periods for one year. She feels tired."
+],
+"dim": 0
+},
+{
+"img": "fibroid_uterus",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "16",
+"col": "#f59e0b",
+"txt": "Uterus enlarged to 16 weeks' size",
+"l": 0
+},
+{
+"ic": "✓",
+"col": "#ef4444",
+"txt": "Firm · irregular · non-tender · moves with cervix",
+"l": 1
+}
+]
+},
+"lines": [
+"On abdominal and bimanual examination, the uterus is enlarged to sixteen weeks' size.",
+"It is firm, irregular and not tender, and it moves with the cervix. Her pregnancy test is negative."
+],
+"dim": 0
+},
+{
+"img": "fibroid_uterus",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most likely diagnosis?",
+"opts": [
+"Uterine fibroids",
+"Adenomyosis",
+"Ovarian cyst",
+"Pregnancy"
+]
+},
+"lines": [
+"What is the most likely diagnosis?",
+"A. Uterine fibroids.",
+"B. Adenomyosis.",
+"C. Ovarian cyst.",
+"D. Pregnancy."
+],
+"dim": 0.6
+},
+{
+"img": "fibroid_uterus",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>diagnosis</b>",
+"sub": "Feel the shape of the uterus"
+},
+"lines": [
+"They are asking for the diagnosis. Feel the shape of the uterus."
+],
+"dim": 0.35
+},
+{
+"img": "calendar",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“heavy periods”",
+"Bigger cavity, more bleeding",
+0
+],
+[
+"“firm · irregular”",
+"Knobbly, not smooth",
+1
+]
+]
+},
+"lines": [
+"Now focus on the clues. heavy periods. Bigger cavity, more bleeding.",
+"firm , irregular. Knobbly, not smooth."
+],
+"dim": 0.3
+},
+{
+"img": "pelvis_model",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“moves with the cervix”",
+"The mass is the uterus",
+0
+],
+[
+"“pregnancy test negative”",
+"Not a pregnancy",
+1
+]
+]
+},
+"lines": [
+"moves with the cervix. The mass is the uterus.",
+"pregnancy test negative. Not a pregnancy."
+],
+"dim": 0.3
+},
+{
+"img": "tired_preg",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Tiredness",
+"sub": "Think iron deficiency anaemia"
+},
+"lines": [
+"Past history: Tiredness. Think iron deficiency anaemia."
+],
+"dim": 0.3
+},
+{
+"img": "fibroid_uterus",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "How does the examination connect to the diagnosis?",
+"big": "Bulky · firm · irregular uterus → <span style=\"color:#ff8fab\">fibroids</span>",
+"sub": "confirm with pelvic ultrasound"
+},
+"lines": [
+"How does the examination connect to the diagnosis?",
+"Fibroids are benign smooth muscle lumps. They make the uterus bulky, firm and irregular. A mass that moves with the cervix belongs to the uterus."
+],
+"dim": 0
+},
+{
+"img": "fibroid_uterus",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The myometrium",
+"sub": "Key clue: its knobbly enlargement"
+},
+"lines": [
+"Think of which organ is involved. Here, the myometrium is involved. Its knobbly enlargement is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "fibroid_uterus",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Benign smooth muscle growth",
+"sub": "Fibroids enlarge the cavity and increase menstrual loss."
+},
+"lines": [
+"The underlying mechanism is benign smooth muscle growth. Fibroids enlarge the cavity and increase menstrual loss."
+],
+"dim": 0
+},
+{
+"img": "fibroid_uterus",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "UTERINE FIBROIDS",
+"sub": "pelvic ultrasound · full blood count",
+"acc": true
+},
+"lines": [
+"It leads to uterine fibroids.",
+"Confirm with a pelvic ultrasound. Check a full blood count for anaemia."
+],
+"dim": 0
+},
+{
+"img": "fibroid_uterus",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Uterine fibroids",
+"Adenomyosis",
+"Ovarian cyst",
+"Pregnancy"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Uterine fibroids. Which means, a bulky, firm, irregular, non-tender uterus."
+],
+"dim": 0.6
+},
+{
+"img": "patient",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Adenomyosis",
+"why": "Uniformly bulky and tender",
+"i": 0
+},
+"lines": [
+"Now, the other options. Adenomyosis is wrong. The uterus is uniformly bulky and tender."
+],
+"dim": 0.5
+},
+{
+"img": "us_long",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Ovarian cyst",
+"why": "Separate from the uterus",
+"i": 1
+},
+"lines": [
+"An ovarian cyst is wrong. It is felt separate from the uterus."
+],
+"dim": 0.5
+},
+{
+"img": "preg_test",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Pregnancy",
+"why": "The test is negative",
+"i": 2
+},
+"lines": [
+"Pregnancy is wrong. The test is negative."
+],
+"dim": 0.5
+},
+{
+"img": "fibroid_uterus",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Bulky irregular uterus",
+"#f59e0b"
+],
+[
+"Moves with cervix",
+"#6366f1"
+],
+[
+"Confirm with scan",
+"#10b981"
+]
+],
+"res": "FIRM IRREGULAR UTERUS → FIBROIDS",
+"note": "check FBC · pelvic ultrasound"
+},
+"lines": [
+"Rule: a bulky, firm, irregular, non-tender uterus with heavy periods suggests fibroids. Confirm with ultrasound."
+],
+"dim": 0.7
+},
+{
+"img": "fibroid_uterus",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 4 · Fever, discharge and a tender cervix"
+},
+"lines": [
+"Next: question four."
+],
+"dim": 0.5
+}
+]

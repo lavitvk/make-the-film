@@ -1,0 +1,446 @@
+[
+{
+"img": "gp_consult_mum",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 1,
+"topic": "Pain and a late period"
+},
+"lines": [
+"Gynaecology history and examination. Question one. Pain and a late period."
+],
+"dim": 0.2,
+"case": 1
+},
+{
+"img": "gp_consult_mum",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "24",
+"col": "#6366f1",
+"txt": "24 years · pelvic pain 2 days",
+"l": 0
+}
+]
+},
+"lines": [
+"A twenty-four year old woman presents to the clinic with lower abdominal pain for two days."
+],
+"dim": 0
+},
+{
+"img": "calendar",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "7",
+"col": "#ef4444",
+"txt": "LMP 7 weeks ago · no contraception",
+"l": 0
+},
+{
+"ic": "~",
+"col": "#f59e0b",
+"txt": "Light spotting today",
+"l": 1
+}
+]
+},
+"lines": [
+"Her last menstrual period was seven weeks ago. She is sexually active and uses no contraception.",
+"She has had some light vaginal spotting today."
+],
+"dim": 0
+},
+{
+"img": "preg_test",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the first investigation?",
+"opts": [
+"Urine pregnancy test",
+"Abdominal X-ray",
+"High vaginal swab",
+"Full blood count"
+]
+},
+"lines": [
+"What is the first investigation?",
+"A. Urine pregnancy test.",
+"B. Abdominal X-ray.",
+"C. High vaginal swab.",
+"D. Full blood count."
+],
+"dim": 0.6
+},
+{
+"img": "preg_test",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>first test</b>",
+"sub": "What must you exclude first?"
+},
+"lines": [
+"They are asking for the first test. In any woman of reproductive age, what must you exclude first?"
+],
+"dim": 0.35
+},
+{
+"img": "gp_consult_mum",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“24 years old”",
+"Reproductive age",
+0
+],
+[
+"“LMP 7 weeks ago”",
+"A missed period",
+1
+]
+]
+},
+"lines": [
+"Now focus on the clues. twenty-four years old. Reproductive age.",
+"last menstrual period seven weeks ago. A missed period."
+],
+"dim": 0.3
+},
+{
+"img": "couple_plan",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“no contraception”",
+"Pregnancy is possible",
+0
+],
+[
+"“pain + spotting”",
+"Think ectopic pregnancy",
+1
+]
+]
+},
+"lines": [
+"no contraception. Pregnancy is possible.",
+"pain + spotting. Think ectopic pregnancy."
+],
+"dim": 0.3
+},
+{
+"img": "couple_plan",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "No contraception",
+"sub": "Pregnancy is possible"
+},
+"lines": [
+"Past history: No contraception. Pregnancy is possible."
+],
+"dim": 0.3
+},
+{
+"img": "preg_test",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "How does the history connect to the test?",
+"big": "Missed period + pain → <span style=\"color:#ff8fab\">pregnancy test first</span>",
+"sub": "positive → transvaginal ultrasound"
+},
+"lines": [
+"How does the history connect to the test?",
+"Pain and bleeding after a missed period may be an ectopic pregnancy or a miscarriage. A urine pregnancy test takes minutes, and it changes everything that follows."
+],
+"dim": 0
+},
+{
+"img": "us_long",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The uterus or the tube",
+"sub": "Key clue: a possible pregnancy"
+},
+"lines": [
+"Think of which organ is involved. Here, the uterus or the tube is involved. A possible pregnancy is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "preg_test",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "A possible early pregnancy",
+"sub": "A positive test points to miscarriage or ectopic pregnancy."
+},
+"lines": [
+"The underlying mechanism is a possible early pregnancy. A positive test points to miscarriage or ectopic pregnancy."
+],
+"dim": 0
+},
+{
+"img": "preg_test",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "URINE PREGNANCY TEST FIRST",
+"sub": "positive → transvaginal ultrasound",
+"acc": true
+},
+"lines": [
+"It leads to a urine pregnancy test.",
+"If it is positive, arrange a transvaginal ultrasound to find where the pregnancy is."
+],
+"dim": 0
+},
+{
+"img": "preg_test",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Urine pregnancy test",
+"Abdominal X-ray",
+"High vaginal swab",
+"Full blood count"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Urine pregnancy test. Which means, pregnancy must be excluded first in every woman of reproductive age."
+],
+"dim": 0.6
+},
+{
+"img": "lab_review",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Abdominal X-ray",
+"why": "Radiation · not useful",
+"i": 0
+},
+"lines": [
+"Now, the other options. An abdominal X-ray is wrong. It is not useful, and it uses radiation."
+],
+"dim": 0.5
+},
+{
+"img": "swab_plate",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "High vaginal swab",
+"why": "Comes later, if needed",
+"i": 1
+},
+"lines": [
+"A high vaginal swab is wrong. It may come later, but pregnancy comes first."
+],
+"dim": 0.5
+},
+{
+"img": "blood_test_preg",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Full blood count",
+"why": "Does not change the diagnosis",
+"i": 2
+},
+"lines": [
+"A full blood count is wrong as the first test. It does not make the diagnosis."
+],
+"dim": 0.5
+},
+{
+"img": "preg_test",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Reproductive age",
+"#6366f1"
+],
+[
+"Pain or bleeding",
+"#f59e0b"
+],
+[
+"Pregnancy test first",
+"#ef4444"
+]
+],
+"res": "EXCLUDE PREGNANCY FIRST",
+"note": "positive + pain → think ectopic"
+},
+"lines": [
+"Rule: in every woman of reproductive age with pelvic pain or abnormal bleeding, do a pregnancy test first."
+],
+"dim": 0.7
+},
+{
+"img": "preg_test",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 2 · Bleeding after the menopause"
+},
+"lines": [
+"Next: question two."
+],
+"dim": 0.5
+}
+]

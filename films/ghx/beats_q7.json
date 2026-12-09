@@ -1,0 +1,421 @@
+[
+{
+"img": "gp_consult_mum",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 7,
+"topic": "Bleeding after intercourse"
+},
+"lines": [
+"Gynaecology history and examination. Question seven. Bleeding after intercourse."
+],
+"dim": 0.2,
+"case": 7
+},
+{
+"img": "gp_consult_mum",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "3",
+"col": "#ef4444",
+"txt": "Postcoital bleeding · 3 months",
+"l": 0
+}
+]
+},
+"lines": [
+"A forty-five year old woman has had bleeding after intercourse for three months."
+],
+"dim": 0
+},
+{
+"img": "spec_tray",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "!",
+"col": "#f59e0b",
+"txt": "Missed cervical screening",
+"l": 0
+},
+{
+"ic": "!",
+"col": "#ef4444",
+"txt": "Irregular friable cervical lesion",
+"l": 1
+}
+]
+},
+"lines": [
+"She has missed her last cervical screening. With a chaperone, speculum examination is done.",
+"There is an irregular, friable lesion on the cervix, which bleeds on touch."
+],
+"dim": 0
+},
+{
+"img": "colposcope",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate next step?",
+"opts": [
+"Urgent referral for colposcopy",
+"Take a cervical smear and wait",
+"Antibiotics for cervicitis",
+"Reassure: cervical ectropion"
+]
+},
+"lines": [
+"What is the most appropriate next step?",
+"A. Urgent referral for colposcopy.",
+"B. Take a cervical smear and wait.",
+"C. Antibiotics for cervicitis.",
+"D. Reassure: cervical ectropion."
+],
+"dim": 0.6
+},
+{
+"img": "colposcope",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>next step</b>",
+"sub": "A visible lesion?"
+},
+"lines": [
+"They are asking for the next step. A visible lesion changes the pathway."
+],
+"dim": 0.35
+},
+{
+"img": "calendar",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“bleeding after intercourse”",
+"A cervical cause",
+0
+],
+[
+"“missed screening”",
+"No recent smear",
+1
+],
+[
+"“irregular friable lesion”",
+"Suspicious of cancer",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. bleeding after intercourse. A cervical cause.",
+"missed screening. No recent smear.",
+"irregular friable lesion. Suspicious of cancer."
+],
+"dim": 0.3
+},
+{
+"img": "spec_tray",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Missed screening",
+"sub": "No recent smear"
+},
+"lines": [
+"Past history: Missed screening. No recent smear."
+],
+"dim": 0.3
+},
+{
+"img": "colposcope",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does the examination connect to the next step?",
+"big": "Visible suspicious lesion → <span style=\"color:#ff8fab\">urgent colposcopy</span>",
+"sub": "a smear is for screening, not diagnosis"
+},
+"lines": [
+"How does the examination connect to the next step?",
+"A smear is a screening test for women without symptoms. A suspicious lesion on the cervix needs urgent referral for colposcopy and biopsy, even if a smear was normal."
+],
+"dim": 0
+},
+{
+"img": "colposcope",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The cervix",
+"sub": "Key clue: its irregular, friable lesion"
+},
+"lines": [
+"Think of which organ is involved. Here, the cervix is involved. Its irregular, friable lesion is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "colposcope",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "A possible cervical cancer",
+"sub": "Abnormal fragile vessels bleed when touched."
+},
+"lines": [
+"The underlying mechanism is a possible cervical cancer. Abnormal fragile vessels bleed when touched."
+],
+"dim": 0
+},
+{
+"img": "colposcope",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "URGENT COLPOSCOPY + BIOPSY",
+"sub": "suspected cancer pathway",
+"acc": true
+},
+"lines": [
+"It leads to urgent colposcopy.",
+"Refer urgently to gynaecology, on the suspected cancer pathway, for colposcopy and biopsy."
+],
+"dim": 0
+},
+{
+"img": "colposcope",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Urgent referral for colposcopy",
+"Take a cervical smear and wait",
+"Antibiotics for cervicitis",
+"Reassure: cervical ectropion"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Urgent referral for colposcopy. Which means, a visible suspicious cervical lesion needs biopsy."
+],
+"dim": 0.6
+},
+{
+"img": "calendar",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Smear and wait",
+"why": "A smear can miss cancer",
+"i": 0
+},
+"lines": [
+"Now, the other options. Taking a smear and waiting is wrong. A smear can miss cancer, and delays diagnosis."
+],
+"dim": 0.5
+},
+{
+"img": "antibiotics",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Antibiotics for cervicitis",
+"why": "The lesion is suspicious",
+"i": 1
+},
+"lines": [
+"Antibiotics are wrong. The lesion is suspicious, not infective."
+],
+"dim": 0.5
+},
+{
+"img": "gp_consult_mum",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Reassure: ectropion",
+"why": "An ectropion is smooth and regular",
+"i": 2
+},
+"lines": [
+"Reassurance is wrong. An ectropion is smooth and regular."
+],
+"dim": 0.5
+},
+{
+"img": "colposcope",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Postcoital bleeding",
+"#f59e0b"
+],
+[
+"Look at the cervix",
+"#6366f1"
+],
+[
+"Lesion → refer",
+"#ef4444"
+]
+],
+"res": "SUSPICIOUS CERVIX → URGENT COLPOSCOPY",
+"note": "do not rely on a smear"
+},
+"lines": [
+"Rule: if the cervix looks suspicious, refer urgently for colposcopy and biopsy. Do not rely on a smear."
+],
+"dim": 0.7
+},
+{
+"img": "colposcope",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 8 · Bloating and a pelvic mass"
+},
+"lines": [
+"Next: question eight."
+],
+"dim": 0.5
+}
+]

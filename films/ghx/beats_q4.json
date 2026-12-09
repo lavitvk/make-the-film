@@ -1,0 +1,446 @@
+[
+{
+"img": "fever_patient",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 4,
+"topic": "Fever, discharge and a tender cervix"
+},
+"lines": [
+"Gynaecology history and examination. Question four. Fever, discharge and a tender cervix."
+],
+"dim": 0.2,
+"case": 4
+},
+{
+"img": "fever_patient",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "38.4",
+"col": "#ef4444",
+"txt": "Pelvic pain · temperature 38.4 °C",
+"l": 0
+}
+]
+},
+"lines": [
+"A twenty-two year old woman has lower abdominal pain and fever for three days. Her temperature is thirty-eight point four."
+],
+"dim": 0
+},
+{
+"img": "spec_tray",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "!",
+"col": "#f59e0b",
+"txt": "New partner · purulent cervical discharge",
+"l": 0
+},
+{
+"ic": "✓",
+"col": "#6366f1",
+"txt": "Cervical motion tenderness · negative pregnancy test",
+"l": 1
+}
+]
+},
+"lines": [
+"She has a new sexual partner. Speculum examination shows a purulent discharge from the cervix.",
+"There is cervical motion tenderness and adnexal tenderness. Her pregnancy test is negative."
+],
+"dim": 0
+},
+{
+"img": "spec_tray",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate management?",
+"opts": [
+"Start antibiotics now",
+"Wait for swab results",
+"Laparoscopy",
+"Reassure"
+]
+},
+"lines": [
+"What is the most appropriate management?",
+"A. Start antibiotics now.",
+"B. Wait for swab results.",
+"C. Laparoscopy.",
+"D. Reassure."
+],
+"dim": 0.6
+},
+{
+"img": "spec_tray",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>management</b>",
+"sub": "Wait for swabs?"
+},
+"lines": [
+"They are asking for management. Do you wait for the swab results?"
+],
+"dim": 0.35
+},
+{
+"img": "fever_patient",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“fever + pelvic pain”",
+"Pelvic infection",
+0
+],
+[
+"“new partner”",
+"Risk of sexually transmitted infection",
+1
+]
+]
+},
+"lines": [
+"Now focus on the clues. fever + pelvic pain. Pelvic infection.",
+"new partner. Risk of sexually transmitted infection."
+],
+"dim": 0.3
+},
+{
+"img": "pelvis_model",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“cervical motion tenderness”",
+"Inflamed pelvic organs",
+0
+],
+[
+"“pregnancy test negative”",
+"Not an ectopic pregnancy",
+1
+]
+]
+},
+"lines": [
+"cervical motion tenderness. Inflamed pelvic organs.",
+"pregnancy test negative. Not an ectopic pregnancy."
+],
+"dim": 0.3
+},
+{
+"img": "couple_plan",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "New sexual partner",
+"sub": "Chlamydia and gonorrhoea risk"
+},
+"lines": [
+"Past history: New sexual partner. Chlamydia and gonorrhoea risk."
+],
+"dim": 0.3
+},
+{
+"img": "spec_tray",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "How does the examination connect to treatment?",
+"big": "Pelvic pain + cervical motion tenderness → <span style=\"color:#ff8fab\">treat PID now</span>",
+"sub": "swabs first · do not wait for results"
+},
+"lines": [
+"How does the examination connect to treatment?",
+"Pelvic inflammatory disease is a clinical diagnosis. Take swabs, but start antibiotics straight away, because delay risks tubal damage and infertility."
+],
+"dim": 0
+},
+{
+"img": "pelvis_model",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The fallopian tubes",
+"sub": "Key clue: their risk of scarring"
+},
+"lines": [
+"Think of which organ is involved. Here, the fallopian tubes is involved. Their risk of scarring is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "ascend",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "An ascending infection",
+"sub": "Bacteria spread from the cervix up to the tubes."
+},
+"lines": [
+"The underlying mechanism is an ascending infection. Bacteria spread from the cervix up to the tubes."
+],
+"dim": 0
+},
+{
+"img": "antibiotics",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "START ANTIBIOTICS NOW",
+"sub": "ceftriaxone + doxycycline + metronidazole",
+"acc": true
+},
+"lines": [
+"It leads to pelvic inflammatory disease.",
+"Take swabs, then start ceftriaxone, doxycycline and metronidazole. Trace and treat the partner."
+],
+"dim": 0
+},
+{
+"img": "antibiotics",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Start antibiotics now",
+"Wait for swab results",
+"Laparoscopy",
+"Reassure"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Start antibiotics now. Which means, pelvic inflammatory disease is treated empirically, without waiting."
+],
+"dim": 0.6
+},
+{
+"img": "swab_plate",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Wait for swab results",
+"why": "Delay damages the tubes",
+"i": 0
+},
+"lines": [
+"Now, the other options. Waiting for swab results is wrong. Delay damages the tubes."
+],
+"dim": 0.5
+},
+{
+"img": "theatre",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Laparoscopy",
+"why": "Not needed first",
+"i": 1
+},
+"lines": [
+"Laparoscopy is wrong. It is not needed for a typical case."
+],
+"dim": 0.5
+},
+{
+"img": "gp_consult_mum",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Reassure",
+"why": "This is an infection",
+"i": 2
+},
+"lines": [
+"Reassurance is wrong. This is an infection."
+],
+"dim": 0.5
+},
+{
+"img": "antibiotics",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Swab",
+"#6366f1"
+],
+[
+"Treat now",
+"#ef4444"
+],
+[
+"Treat partner",
+"#f59e0b"
+]
+],
+"res": "PID → TREAT EMPIRICALLY",
+"note": "do not wait for swab results"
+},
+"lines": [
+"Rule: suspect pelvic inflammatory disease with pelvic pain and cervical motion tenderness. Take swabs, and start antibiotics straight away."
+],
+"dim": 0.7
+},
+{
+"img": "antibiotics",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 5 · Painful periods and a fixed uterus"
+},
+"lines": [
+"Next: question five."
+],
+"dim": 0.5
+}
+]
