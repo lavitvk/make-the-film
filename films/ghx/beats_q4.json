@@ -161,7 +161,7 @@
 "dim": 0.3
 },
 {
-"img": "pelvis_model",
+"img": "ascend",
 "cam": [
 1.02,
 1.12,
@@ -235,7 +235,7 @@
 "dim": 0
 },
 {
-"img": "pelvis_model",
+"img": "ascend",
 "cam": [
 1.08,
 1.0,
