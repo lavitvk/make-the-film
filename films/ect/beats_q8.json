@@ -73,7 +73,7 @@
 "dim": 0
 },
 {
-"img": "anti_d_inj",
+"img": "mtx_syringe",
 "cam": [
 1.1,
 1.02,
@@ -102,7 +102,7 @@
 "dim": 0.6
 },
 {
-"img": "anti_d_inj",
+"img": "mtx_syringe",
 "cam": [
 1.0,
 1.08,
@@ -239,7 +239,7 @@
 "dim": 0
 },
 {
-"img": "anti_d_inj",
+"img": "mtx_syringe",
 "cam": [
 1.02,
 1.12,
@@ -262,7 +262,7 @@
 "dim": 0
 },
 {
-"img": "anti_d_inj",
+"img": "mtx_syringe",
 "cam": [
 1.1,
 1.02,
@@ -352,7 +352,7 @@
 "dim": 0.5
 },
 {
-"img": "anti_d_inj",
+"img": "mtx_syringe",
 "cam": [
 1.1,
 1.02,
@@ -386,7 +386,7 @@
 "dim": 0.7
 },
 {
-"img": "anti_d_inj",
+"img": "mtx_syringe",
 "cam": [
 1.0,
 1.08,
