@@ -93,7 +93,7 @@
 "type": "options",
 "q": "What is the most appropriate next step?",
 "opts": [
-"Repeat serum H C G in 48 hours",
+"Repeat serum hCG in 48 hours",
 "Methotrexate now",
 "Laparoscopy now",
 "Reassure and discharge"
@@ -199,7 +199,7 @@
 ],
 "ov": {
 "type": "info",
-"lbl": "How does the H C G connect to the plan?",
+"lbl": "How does the hCG connect to the plan?",
 "big": "hCG ↑ > 63% → likely intrauterine · ↓ > 50% → <span style=\"color:#ff8fab\">failing</span>",
 "sub": "in between → review within 24 hours"
 },
@@ -288,7 +288,7 @@
 "type": "options",
 "q": "Correct answer",
 "opts": [
-"Repeat serum H C G in 48 hours",
+"Repeat serum hCG in 48 hours",
 "Methotrexate now",
 "Laparoscopy now",
 "Reassure and discharge"
@@ -302,7 +302,7 @@
 "dim": 0.6
 },
 {
-"img": "injection",
+"img": "mtx_syringe",
 "cam": [
 1.0,
 1.08,

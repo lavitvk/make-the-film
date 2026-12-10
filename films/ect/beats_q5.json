@@ -80,7 +80,7 @@
 "dim": 0
 },
 {
-"img": "injection",
+"img": "mtx_syringe",
 "cam": [
 1.1,
 1.02,
@@ -109,7 +109,7 @@
 "dim": 0.6
 },
 {
-"img": "injection",
+"img": "mtx_syringe",
 "cam": [
 1.0,
 1.08,
@@ -213,7 +213,7 @@
 "dim": 0.3
 },
 {
-"img": "injection",
+"img": "mtx_syringe",
 "cam": [
 1.0,
 1.08,
@@ -256,7 +256,7 @@
 "dim": 0
 },
 {
-"img": "injection",
+"img": "mtx_syringe",
 "cam": [
 1.02,
 1.12,
@@ -277,7 +277,7 @@
 "dim": 0
 },
 {
-"img": "injection",
+"img": "mtx_syringe",
 "cam": [
 1.1,
 1.02,
@@ -300,7 +300,7 @@
 "dim": 0
 },
 {
-"img": "injection",
+"img": "mtx_syringe",
 "cam": [
 1.0,
 1.08,
@@ -390,7 +390,7 @@
 "dim": 0.5
 },
 {
-"img": "injection",
+"img": "mtx_syringe",
 "cam": [
 1.0,
 1.08,
@@ -424,7 +424,7 @@
 "dim": 0.7
 },
 {
-"img": "injection",
+"img": "mtx_syringe",
 "cam": [
 1.08,
 1.0,

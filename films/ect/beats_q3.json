@@ -95,7 +95,7 @@
 "opts": [
 "Resuscitate and urgent surgery",
 "Methotrexate injection",
-"Repeat H C G in 48 hours",
+"Repeat hCG in 48 hours",
 "Expectant management"
 ]
 },
@@ -315,7 +315,7 @@
 "opts": [
 "Resuscitate and urgent surgery",
 "Methotrexate injection",
-"Repeat H C G in 48 hours",
+"Repeat hCG in 48 hours",
 "Expectant management"
 ],
 "ok": 0,
@@ -327,7 +327,7 @@
 "dim": 0.6
 },
 {
-"img": "injection",
+"img": "mtx_syringe",
 "cam": [
 1.08,
 1.0,
@@ -359,7 +359,7 @@
 ],
 "ov": {
 "type": "wrong1",
-"name": "Repeat H C G in 48 hours",
+"name": "Repeat hCG in 48 hours",
 "why": "She is bleeding now",
 "i": 1
 },

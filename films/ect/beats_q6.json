@@ -123,7 +123,7 @@
 "dim": 0.35
 },
 {
-"img": "injection",
+"img": "mtx_syringe",
 "cam": [
 1.08,
 1.0,
@@ -154,7 +154,7 @@
 "dim": 0.3
 },
 {
-"img": "injection",
+"img": "mtx_syringe",
 "cam": [
 1.02,
 1.12,
@@ -175,7 +175,7 @@
 "dim": 0.3
 },
 {
-"img": "injection",
+"img": "mtx_syringe",
 "cam": [
 1.1,
 1.02,
@@ -218,7 +218,7 @@
 "dim": 0
 },
 {
-"img": "injection",
+"img": "mtx_syringe",
 "cam": [
 1.08,
 1.0,

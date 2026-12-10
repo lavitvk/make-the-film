@@ -269,7 +269,7 @@
 "type": "info",
 "lbl": "Underlying mechanism",
 "big": "An active ectopic",
-"sub": "A heartbeat and high H C G mean a high risk of rupture."
+"sub": "A heartbeat and high hCG mean a high risk of rupture."
 },
 "lines": [
 "The underlying mechanism is an active ectopic. A heartbeat and high H C G mean a high risk of rupture."
@@ -327,7 +327,7 @@
 "dim": 0.6
 },
 {
-"img": "injection",
+"img": "mtx_syringe",
 "cam": [
 1.08,
 1.0,
