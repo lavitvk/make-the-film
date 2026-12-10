@@ -1,0 +1,414 @@
+[
+{
+"img": "couple_plan",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 2,
+"topic": "Who is at risk?"
+},
+"lines": [
+"Ectopic pregnancy. Question two. Who is at risk?."
+],
+"dim": 0.2,
+"case": 2
+},
+{
+"img": "couple_plan",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "6",
+"col": "#6366f1",
+"txt": "6 weeks pregnant · no symptoms",
+"l": 0
+}
+]
+},
+"lines": [
+"A thirty year old woman, six weeks pregnant, attends for advice. She has no pain or bleeding."
+],
+"dim": 0
+},
+{
+"img": "calendar",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "!",
+"col": "#f59e0b",
+"txt": "Previous ectopic · caesarean · miscarriage",
+"l": 0
+}
+]
+},
+"lines": [
+"Two years ago she was treated for an ectopic pregnancy. She has also had one caesarean section and one miscarriage."
+],
+"dim": 0
+},
+{
+"img": "tubal_ectopic",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Which factor most increases her risk of ectopic pregnancy?",
+"opts": [
+"Previous ectopic pregnancy",
+"Previous caesarean section",
+"Previous miscarriage",
+"Age 30"
+]
+},
+"lines": [
+"Which factor most increases her risk of ectopic pregnancy?",
+"A. Previous ectopic pregnancy.",
+"B. Previous caesarean section.",
+"C. Previous miscarriage.",
+"D. Age thirty."
+],
+"dim": 0.6
+},
+{
+"img": "tubal_ectopic",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>strongest risk factor</b>",
+"sub": "Which one damages the tube?"
+},
+"lines": [
+"They are asking for the strongest risk factor. Which one damages the tube?"
+],
+"dim": 0.35
+},
+{
+"img": "tubal_ectopic",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“previous ectopic”",
+"The strongest risk factor",
+0
+],
+[
+"“caesarean”",
+"Uterine scar, not the tube",
+1
+],
+[
+"“miscarriage”",
+"Not linked to the tube",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. previous ectopic. The strongest risk factor.",
+"caesarean. Uterine scar, not the tube.",
+"miscarriage. Not linked to the tube."
+],
+"dim": 0.3
+},
+{
+"img": "tubal_ectopic",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Previous ectopic pregnancy",
+"sub": "A damaged tube"
+},
+"lines": [
+"Past history: Previous ectopic pregnancy. A damaged tube."
+],
+"dim": 0.3
+},
+{
+"img": "pid_tubes",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does the history connect to risk?",
+"big": "Damaged tube → <span style=\"color:#ff8fab\">embryo gets stuck</span>",
+"sub": "previous ectopic · tubal surgery · PID"
+},
+"lines": [
+"How does the history connect to risk?",
+"Anything that damages the fallopian tube slows the embryo's journey. A previous ectopic, previous tubal surgery, and pelvic inflammatory disease are the main causes."
+],
+"dim": 0
+},
+{
+"img": "tubal_ectopic",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The fallopian tube",
+"sub": "Key clue: its previous damage"
+},
+"lines": [
+"Think of which organ is involved. Here, the fallopian tube is involved. Its previous damage is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "pid_tubes",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Impaired tubal transport",
+"sub": "Scarred tubes slow the embryo, so it implants early."
+},
+"lines": [
+"The underlying mechanism is impaired tubal transport. Scarred tubes slow the embryo, so it implants early."
+],
+"dim": 0
+},
+{
+"img": "empty_uterus_us",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "EARLY SCAN AT ~6 WEEKS",
+"sub": "previous ectopic · tubal damage · IUD · IVF",
+"acc": true
+},
+"lines": [
+"It leads to an early scan.",
+"Offer an early transvaginal scan, at about six weeks, to confirm the pregnancy is inside the uterus."
+],
+"dim": 0
+},
+{
+"img": "tubal_ectopic",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Previous ectopic pregnancy",
+"Previous caesarean section",
+"Previous miscarriage",
+"Age 30"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Previous ectopic pregnancy. Which means, it is the strongest risk factor for another."
+],
+"dim": 0.6
+},
+{
+"img": "theatre",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Previous caesarean",
+"why": "Scars the uterus, not the tube",
+"i": 0
+},
+"lines": [
+"Now, the other options. Previous caesarean is wrong. It scars the uterus, not the tube."
+],
+"dim": 0.5
+},
+{
+"img": "calendar",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Previous miscarriage",
+"why": "Not a tubal factor",
+"i": 1
+},
+"lines": [
+"Previous miscarriage is wrong. It is not a tubal factor."
+],
+"dim": 0.5
+},
+{
+"img": "gp_consult_mum",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Age 30",
+"why": "A small effect only",
+"i": 2
+},
+"lines": [
+"Age thirty is wrong. Age has only a small effect."
+],
+"dim": 0.5
+},
+{
+"img": "empty_uterus_us",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Previous ectopic",
+"#ef4444"
+],
+[
+"Tubal surgery · PID",
+"#f59e0b"
+],
+[
+"IUD · IVF · smoking",
+"#6366f1"
+]
+],
+"res": "PREVIOUS ECTOPIC = STRONGEST RISK",
+"note": "offer an early scan"
+},
+"lines": [
+"Rule: a previous ectopic pregnancy is the strongest risk factor. Offer an early scan in the next pregnancy."
+],
+"dim": 0.7
+},
+{
+"img": "empty_uterus_us",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 3 · Collapse in early pregnancy"
+},
+"lines": [
+"Next: question three."
+],
+"dim": 0.5
+}
+]

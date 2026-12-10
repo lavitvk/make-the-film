@@ -1,0 +1,421 @@
+[
+{
+"img": "ectopic_pain",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 4,
+"topic": "Pregnancy of unknown location"
+},
+"lines": [
+"Ectopic pregnancy. Question four. Pregnancy of unknown location."
+],
+"dim": 0.2,
+"case": 4
+},
+{
+"img": "ectopic_pain",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "5",
+"col": "#6366f1",
+"txt": "5 weeks · mild pain · stable",
+"l": 0
+}
+]
+},
+"lines": [
+"A twenty-five year old woman has mild lower abdominal pain at five weeks of pregnancy. She is stable."
+],
+"dim": 0
+},
+{
+"img": "empty_uterus_us",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "∅",
+"col": "#f59e0b",
+"txt": "No pregnancy seen anywhere",
+"l": 0
+},
+{
+"ic": "1000",
+"col": "#ef4444",
+"txt": "Serum hCG 1000 IU/L",
+"l": 1
+}
+]
+},
+"lines": [
+"Transvaginal ultrasound shows no pregnancy in the uterus, and no adnexal mass.",
+"Her serum H C G is one thousand units per litre."
+],
+"dim": 0
+},
+{
+"img": "hcg_trend",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate next step?",
+"opts": [
+"Repeat serum H C G in 48 hours",
+"Methotrexate now",
+"Laparoscopy now",
+"Reassure and discharge"
+]
+},
+"lines": [
+"What is the most appropriate next step?",
+"A. Repeat serum H C G in forty-eight hours.",
+"B. Methotrexate now.",
+"C. Laparoscopy now.",
+"D. Reassure and discharge."
+],
+"dim": 0.6
+},
+{
+"img": "hcg_trend",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>next step</b>",
+"sub": "Not found yet"
+},
+"lines": [
+"They are asking for the next step. The pregnancy has not been found yet."
+],
+"dim": 0.35
+},
+{
+"img": "ectopic_pain",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“stable · mild pain”",
+"No emergency",
+0
+],
+[
+"“nothing seen on scan”",
+"Pregnancy of unknown location",
+1
+],
+[
+"“hCG 1000”",
+"Possibly too early to see",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. stable , mild pain. No emergency.",
+"nothing seen on scan. Pregnancy of unknown location.",
+"H C G one thousand. Possibly too early to see."
+],
+"dim": 0.3
+},
+{
+"img": "calendar",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Very early pregnancy",
+"sub": "May be too early to see"
+},
+"lines": [
+"Past history: Very early pregnancy. May be too early to see."
+],
+"dim": 0.3
+},
+{
+"img": "hcg_trend",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does the H C G connect to the plan?",
+"big": "hCG ↑ > 63% → likely intrauterine · ↓ > 50% → <span style=\"color:#ff8fab\">failing</span>",
+"sub": "in between → review within 24 hours"
+},
+"lines": [
+"How does the H C G connect to the plan?",
+"Repeat the H C G after forty-eight hours. A rise of more than sixty-three percent suggests a pregnancy in the uterus. A fall of more than fifty percent suggests it is failing."
+],
+"dim": 0
+},
+{
+"img": "empty_uterus_us",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The uterus or the tube",
+"sub": "Key clue: a pregnancy not yet seen"
+},
+"lines": [
+"Think of which organ is involved. Here, the uterus or the tube is involved. A pregnancy not yet seen is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "hcg_trend",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "An early pregnancy",
+"sub": "It may be too small to see on the scan yet."
+},
+"lines": [
+"The underlying mechanism is an early pregnancy. It may be too small to see on the scan yet."
+],
+"dim": 0
+},
+{
+"img": "hcg_trend",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "REPEAT hCG AT 48 HOURS",
+"sub": "safety-net: return with pain or collapse",
+"acc": true
+},
+"lines": [
+"It leads to a pregnancy of unknown location.",
+"Repeat the serum H C G after forty-eight hours, and give clear safety-net advice to return with pain or collapse."
+],
+"dim": 0
+},
+{
+"img": "hcg_trend",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Repeat serum H C G in 48 hours",
+"Methotrexate now",
+"Laparoscopy now",
+"Reassure and discharge"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Repeat serum H C G in forty-eight hours. Which means, the trend shows where the pregnancy is going."
+],
+"dim": 0.6
+},
+{
+"img": "injection",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Methotrexate now",
+"why": "No diagnosis yet",
+"i": 0
+},
+"lines": [
+"Now, the other options. Methotrexate now is wrong. It could end a wanted pregnancy in the uterus."
+],
+"dim": 0.5
+},
+{
+"img": "laparoscopy_tower",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Laparoscopy now",
+"why": "She is stable",
+"i": 1
+},
+"lines": [
+"Laparoscopy now is wrong. She is stable, and nothing has been found."
+],
+"dim": 0.5
+},
+{
+"img": "gp_consult_mum",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Reassure and discharge",
+"why": "Ectopic not excluded",
+"i": 2
+},
+"lines": [
+"Discharging her is wrong. An ectopic has not been excluded."
+],
+"dim": 0.5
+},
+{
+"img": "hcg_trend",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Nothing on scan",
+"#f59e0b"
+],
+[
+"Stable",
+"#10b981"
+],
+[
+"hCG at 0 and 48 hours",
+"#6366f1"
+]
+],
+"res": "PUL → SERIAL hCG",
+"note": "rise > 63% · fall > 50%"
+},
+"lines": [
+"Rule: in a pregnancy of unknown location, repeat the serum H C G after forty-eight hours, and safety-net."
+],
+"dim": 0.7
+},
+{
+"img": "hcg_trend",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 5 · Choosing methotrexate"
+},
+"lines": [
+"Next: question five."
+],
+"dim": 0.5
+}
+]

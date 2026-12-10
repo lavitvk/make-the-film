@@ -1,0 +1,446 @@
+[
+{
+"img": "ectopic_pain",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 7,
+"topic": "Choosing the operation"
+},
+"lines": [
+"Ectopic pregnancy. Question seven. Choosing the operation."
+],
+"dim": 0.2,
+"case": 7
+},
+{
+"img": "ectopic_pain",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "!",
+"col": "#ef4444",
+"txt": "Tubal ectopic · significant pain",
+"l": 0
+}
+]
+},
+"lines": [
+"A thirty-two year old woman has a tubal ectopic pregnancy, with significant pain."
+],
+"dim": 0
+},
+{
+"img": "empty_uterus_us",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "40",
+"col": "#f59e0b",
+"txt": "Mass 40 mm · heartbeat · hCG 6000",
+"l": 0
+},
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "Stable · other tube healthy",
+"l": 1
+}
+]
+},
+"lines": [
+"The mass is forty millimetres, with a fetal heartbeat. Her serum H C G is six thousand.",
+"She is stable. Her other fallopian tube looks healthy."
+],
+"dim": 0
+},
+{
+"img": "laparoscopy_tower",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate management?",
+"opts": [
+"Laparoscopic salpingectomy",
+"Methotrexate",
+"Laparoscopic salpingotomy",
+"Expectant management"
+]
+},
+"lines": [
+"What is the most appropriate management?",
+"A. Laparoscopic salpingectomy.",
+"B. Methotrexate.",
+"C. Laparoscopic salpingotomy.",
+"D. Expectant management."
+],
+"dim": 0.6
+},
+{
+"img": "laparoscopy_tower",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>management</b>",
+"sub": "Remove or open the tube?"
+},
+"lines": [
+"They are asking for management. Remove the tube, or open it?"
+],
+"dim": 0.35
+},
+{
+"img": "ectopic_pain",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“significant pain”",
+"Not for medical treatment",
+0
+],
+[
+"“40 mm · heartbeat”",
+"Too large and active for methotrexate",
+1
+]
+]
+},
+"lines": [
+"Now focus on the clues. significant pain. Not for medical treatment.",
+"forty mm , heartbeat. Too large and active for methotrexate."
+],
+"dim": 0.3
+},
+{
+"img": "hcg_trend",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“hCG 6000”",
+"Well above 1500",
+0
+],
+[
+"“other tube healthy”",
+"Remove the affected tube",
+1
+]
+]
+},
+"lines": [
+"H C G six thousand. Well above fifteen hundred.",
+"other tube healthy. Remove the affected tube."
+],
+"dim": 0.3
+},
+{
+"img": "tubal_ectopic",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Healthy other tube",
+"sub": "Fertility is preserved"
+},
+"lines": [
+"Past history: Healthy other tube. Fertility is preserved."
+],
+"dim": 0.3
+},
+{
+"img": "laparoscopy_tower",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "How do the findings connect to the operation?",
+"big": "Surgery + healthy other tube → <span style=\"color:#ff8fab\">salpingectomy</span>",
+"sub": "other tube damaged → consider salpingotomy"
+},
+"lines": [
+"How do the findings connect to the operation?",
+"Pain, a heartbeat, or an H C G of five thousand or more need surgery. If the other tube is healthy, remove the affected tube. Opening the tube leaves a risk of persistent trophoblast."
+],
+"dim": 0
+},
+{
+"img": "tubal_ectopic",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The affected tube",
+"sub": "Key clue: its ongoing pregnancy"
+},
+"lines": [
+"Think of which organ is involved. Here, the affected tube is involved. Its ongoing pregnancy is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "tubal_ectopic",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "An active ectopic",
+"sub": "A heartbeat and high H C G mean a high risk of rupture."
+},
+"lines": [
+"The underlying mechanism is an active ectopic. A heartbeat and high H C G mean a high risk of rupture."
+],
+"dim": 0
+},
+{
+"img": "laparoscopy_tower",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "LAPAROSCOPIC SALPINGECTOMY",
+"sub": "salpingotomy if the other tube is damaged",
+"acc": true
+},
+"lines": [
+"It leads to surgical management.",
+"Do a laparoscopic salpingectomy, which removes the affected tube."
+],
+"dim": 0
+},
+{
+"img": "laparoscopy_tower",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Laparoscopic salpingectomy",
+"Methotrexate",
+"Laparoscopic salpingotomy",
+"Expectant management"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Laparoscopic salpingectomy. Which means, surgery is needed, and the other tube is healthy."
+],
+"dim": 0.6
+},
+{
+"img": "injection",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Methotrexate",
+"why": "Heartbeat and high hCG",
+"i": 0
+},
+"lines": [
+"Now, the other options. Methotrexate is wrong. There is a heartbeat, and the H C G is high."
+],
+"dim": 0.5
+},
+{
+"img": "pid_tubes",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Salpingotomy",
+"why": "Only if the other tube is damaged",
+"i": 1
+},
+"lines": [
+"Salpingotomy is wrong here. It is for when the other tube is damaged."
+],
+"dim": 0.5
+},
+{
+"img": "calendar",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Expectant management",
+"why": "Unsafe with an active ectopic",
+"i": 2
+},
+"lines": [
+"Expectant management is wrong. The ectopic is active."
+],
+"dim": 0.5
+},
+{
+"img": "laparoscopy_tower",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Pain · heartbeat",
+"#ef4444"
+],
+[
+"hCG ≥ 5000",
+"#f59e0b"
+],
+[
+"Healthy other tube",
+"#10b981"
+]
+],
+"res": "SURGERY → SALPINGECTOMY",
+"note": "by laparoscopy"
+},
+"lines": [
+"Rule: when surgery is needed and the other tube is healthy, do a laparoscopic salpingectomy."
+],
+"dim": 0.7
+},
+{
+"img": "laparoscopy_tower",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 8 · Rhesus-negative after surgery"
+},
+"lines": [
+"Next: question eight."
+],
+"dim": 0.5
+}
+]

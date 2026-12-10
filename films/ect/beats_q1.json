@@ -1,0 +1,446 @@
+[
+{
+"img": "ectopic_pain",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 1,
+"topic": "Pain, spotting and an empty uterus"
+},
+"lines": [
+"Ectopic pregnancy. Question one. Pain, spotting and an empty uterus."
+],
+"dim": 0.2,
+"case": 1
+},
+{
+"img": "ectopic_pain",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "26",
+"col": "#6366f1",
+"txt": "26 years · left pelvic pain · spotting",
+"l": 0
+},
+{
+"ic": "+",
+"col": "#ef4444",
+"txt": "LMP 7 weeks · pregnancy test positive",
+"l": 1
+}
+]
+},
+"lines": [
+"A twenty-six year old woman presents with left-sided lower abdominal pain and light vaginal spotting.",
+"Her last period was seven weeks ago. Her urine pregnancy test is positive."
+],
+"dim": 0
+},
+{
+"img": "empty_uterus_us",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "!",
+"col": "#f59e0b",
+"txt": "Empty uterus · left adnexal mass",
+"l": 0
+}
+]
+},
+"lines": [
+"She is stable. Transvaginal ultrasound shows an empty uterus, and a small mass beside the left ovary."
+],
+"dim": 0
+},
+{
+"img": "empty_uterus_us",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most likely diagnosis?",
+"opts": [
+"Ectopic pregnancy",
+"Threatened miscarriage",
+"Complete miscarriage",
+"Ovarian torsion"
+]
+},
+"lines": [
+"What is the most likely diagnosis?",
+"A. Ectopic pregnancy.",
+"B. Threatened miscarriage.",
+"C. Complete miscarriage.",
+"D. Ovarian torsion."
+],
+"dim": 0.6
+},
+{
+"img": "empty_uterus_us",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>diagnosis</b>",
+"sub": "Where is the pregnancy?"
+},
+"lines": [
+"They are asking for the diagnosis. Where is the pregnancy?"
+],
+"dim": 0.35
+},
+{
+"img": "preg_test",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“7 weeks · test positive”",
+"She is pregnant",
+0
+],
+[
+"“one-sided pain + spotting”",
+"Classic ectopic triad",
+1
+]
+]
+},
+"lines": [
+"Now focus on the clues. seven weeks , test positive. She is pregnant.",
+"one-sided pain + spotting. Classic ectopic triad."
+],
+"dim": 0.3
+},
+{
+"img": "empty_uterus_us",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“empty uterus”",
+"No pregnancy inside",
+0
+],
+[
+"“adnexal mass”",
+"The pregnancy is outside",
+1
+]
+]
+},
+"lines": [
+"empty uterus. No pregnancy inside.",
+"adnexal mass. The pregnancy is outside."
+],
+"dim": 0.3
+},
+{
+"img": "preg_test",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Pregnancy test positive",
+"sub": "Location still unknown"
+},
+"lines": [
+"Past history: Pregnancy test positive. Location still unknown."
+],
+"dim": 0.3
+},
+{
+"img": "empty_uterus_us",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "How does the scan connect to the diagnosis?",
+"big": "Empty uterus + adnexal mass → <span style=\"color:#ff8fab\">ectopic</span>",
+"sub": "most are in the fallopian tube"
+},
+"lines": [
+"How does the scan connect to the diagnosis?",
+"At seven weeks, a pregnancy inside the uterus should be seen on a transvaginal scan. An empty uterus with a mass beside the ovary means the pregnancy is in the tube."
+],
+"dim": 0
+},
+{
+"img": "tubal_ectopic",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The fallopian tube",
+"sub": "Key clue: the mass beside the ovary"
+},
+"lines": [
+"Think of which organ is involved. Here, the fallopian tube is involved. The mass beside the ovary is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "tubal_ectopic",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Implantation outside the uterus",
+"sub": "The embryo implants in the tube, which cannot stretch."
+},
+"lines": [
+"The underlying mechanism is implantation outside the uterus. The embryo implants in the tube, which cannot stretch."
+],
+"dim": 0
+},
+{
+"img": "tubal_ectopic",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "ECTOPIC PREGNANCY",
+"sub": "refer urgently · early pregnancy unit",
+"acc": true
+},
+"lines": [
+"It leads to ectopic pregnancy.",
+"Refer urgently to the early pregnancy unit, and plan management by her symptoms, H C G level, and scan."
+],
+"dim": 0
+},
+{
+"img": "tubal_ectopic",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Ectopic pregnancy",
+"Threatened miscarriage",
+"Complete miscarriage",
+"Ovarian torsion"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Ectopic pregnancy. Which means, a positive test, one-sided pain, an empty uterus, and an adnexal mass."
+],
+"dim": 0.6
+},
+{
+"img": "us_long",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Threatened miscarriage",
+"why": "The pregnancy would be inside",
+"i": 0
+},
+"lines": [
+"Now, the other options. Threatened miscarriage is wrong. The pregnancy would be seen inside the uterus."
+],
+"dim": 0.5
+},
+{
+"img": "calendar",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Complete miscarriage",
+"why": "No adnexal mass",
+"i": 1
+},
+"lines": [
+"Complete miscarriage is wrong. There would be no adnexal mass."
+],
+"dim": 0.5
+},
+{
+"img": "twisted_ovary",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Ovarian torsion",
+"why": "The test would be negative",
+"i": 2
+},
+"lines": [
+"Ovarian torsion is wrong. It does not explain the positive test and empty uterus."
+],
+"dim": 0.5
+},
+{
+"img": "tubal_ectopic",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Positive test",
+"#6366f1"
+],
+[
+"Empty uterus",
+"#f59e0b"
+],
+[
+"Adnexal mass",
+"#ef4444"
+]
+],
+"res": "POSITIVE TEST + EMPTY UTERUS + MASS → ECTOPIC",
+"note": "refer to the early pregnancy unit"
+},
+"lines": [
+"Rule: a positive pregnancy test, an empty uterus, and an adnexal mass mean ectopic pregnancy until proven otherwise."
+],
+"dim": 0.7
+},
+{
+"img": "tubal_ectopic",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 2 · Who is at risk?"
+},
+"lines": [
+"Next: question two."
+],
+"dim": 0.5
+}
+]

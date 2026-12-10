@@ -1,0 +1,408 @@
+[
+{
+"img": "consent_talk",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 6,
+"topic": "After methotrexate"
+},
+"lines": [
+"Ectopic pregnancy. Question six. After methotrexate."
+],
+"dim": 0.2,
+"case": 6
+},
+{
+"img": "consent_talk",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "✓",
+"col": "#6366f1",
+"txt": "Methotrexate given",
+"l": 0
+}
+]
+},
+"lines": [
+"A woman has just received methotrexate for a tubal ectopic pregnancy."
+],
+"dim": 0
+},
+{
+"img": "couple_plan",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "?",
+"col": "#f59e0b",
+"txt": "Wants to conceive soon",
+"l": 0
+}
+]
+},
+"lines": [
+"She and her husband want to try for another baby as soon as possible."
+],
+"dim": 0
+},
+{
+"img": "consent_talk",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most important advice?",
+"opts": [
+"Avoid pregnancy for 3 months",
+"Start folic acid today",
+"Try to conceive next cycle",
+"No follow-up is needed"
+]
+},
+"lines": [
+"What is the most important advice?",
+"A. Avoid pregnancy for three months.",
+"B. Start folic acid today.",
+"C. Try to conceive next cycle.",
+"D. No follow-up is needed."
+],
+"dim": 0.6
+},
+{
+"img": "consent_talk",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>advice</b>",
+"sub": "Drug effect on the next pregnancy"
+},
+"lines": [
+"They are asking for advice. Think about the drug's effect on the next pregnancy."
+],
+"dim": 0.35
+},
+{
+"img": "injection",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“methotrexate given”",
+"A teratogenic folate antagonist",
+0
+],
+[
+"“conceive soon”",
+"Needs timing advice",
+1
+]
+]
+},
+"lines": [
+"Now focus on the clues. methotrexate given. A teratogenic folate antagonist.",
+"conceive soon. Needs timing advice."
+],
+"dim": 0.3
+},
+{
+"img": "injection",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Methotrexate",
+"sub": "Teratogenic"
+},
+"lines": [
+"Past history: Methotrexate. Teratogenic."
+],
+"dim": 0.3
+},
+{
+"img": "injection",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does the drug connect to the advice?",
+"big": "Methotrexate → <span style=\"color:#ff8fab\">avoid pregnancy 3 months</span>",
+"sub": "no folate · no alcohol · no NSAIDs during treatment"
+},
+"lines": [
+"How does the drug connect to the advice?",
+"Methotrexate is teratogenic, and lowers folate. She should avoid pregnancy for three months, and take no folic acid, alcohol, or anti-inflammatory painkillers during treatment."
+],
+"dim": 0
+},
+{
+"img": "couple_plan",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The next pregnancy",
+"sub": "Key clue: its risk of harm"
+},
+"lines": [
+"Think of which organ is involved. Here, the next pregnancy is involved. Its risk of harm is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "injection",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Teratogenicity",
+"sub": "Methotrexate can harm a developing baby."
+},
+"lines": [
+"The underlying mechanism is teratogenicity. Methotrexate can harm a developing baby."
+],
+"dim": 0
+},
+{
+"img": "contraception",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "AVOID PREGNANCY 3 MONTHS",
+"sub": "hCG until negative · return with pain",
+"acc": true
+},
+"lines": [
+"It leads to safe contraception.",
+"Advise reliable contraception for three months, follow the H C G until negative, and return with pain."
+],
+"dim": 0
+},
+{
+"img": "contraception",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Avoid pregnancy for 3 months",
+"Start folic acid today",
+"Try to conceive next cycle",
+"No follow-up is needed"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Avoid pregnancy for three months. Which means, methotrexate is teratogenic."
+],
+"dim": 0.6
+},
+{
+"img": "folic_tabs",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Folic acid today",
+"why": "Blocks the treatment",
+"i": 0
+},
+"lines": [
+"Now, the other options. Starting folic acid today is wrong. It works against methotrexate."
+],
+"dim": 0.5
+},
+{
+"img": "calendar",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Conceive next cycle",
+"why": "Risk of harm to the baby",
+"i": 1
+},
+"lines": [
+"Conceiving next cycle is wrong. The drug could harm the baby."
+],
+"dim": 0.5
+},
+{
+"img": "hcg_trend",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "No follow-up",
+"why": "Treatment may fail",
+"i": 2
+},
+"lines": [
+"No follow-up is wrong. Treatment can fail, so the H C G must be followed."
+],
+"dim": 0.5
+},
+{
+"img": "contraception",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Avoid pregnancy",
+"#ef4444"
+],
+[
+"Follow hCG to negative",
+"#6366f1"
+],
+[
+"Return with pain",
+"#f59e0b"
+]
+],
+"res": "AFTER METHOTREXATE: 3 MONTHS CONTRACEPTION",
+"note": "no folate · alcohol · NSAIDs"
+},
+"lines": [
+"Rule: after methotrexate, avoid pregnancy for three months, and follow the H C G until negative."
+],
+"dim": 0.7
+},
+{
+"img": "contraception",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 7 · Choosing the operation"
+},
+"lines": [
+"Next: question seven."
+],
+"dim": 0.5
+}
+]

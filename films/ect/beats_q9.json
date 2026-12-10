@@ -1,0 +1,414 @@
+[
+{
+"img": "iud_device",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 9,
+"topic": "Pregnant with a coil"
+},
+"lines": [
+"Ectopic pregnancy. Question nine. Pregnant with a coil."
+],
+"dim": 0.2,
+"case": 9
+},
+{
+"img": "iud_device",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "2",
+"col": "#6366f1",
+"txt": "Copper coil · period 2 weeks late",
+"l": 0
+}
+]
+},
+"lines": [
+"A thirty-four year old woman has had a copper coil for two years. Her period is two weeks late."
+],
+"dim": 0
+},
+{
+"img": "preg_test",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "+",
+"col": "#ef4444",
+"txt": "Positive test · mild left pain",
+"l": 0
+}
+]
+},
+"lines": [
+"Her urine pregnancy test is positive. She has mild left-sided pelvic pain."
+],
+"dim": 0
+},
+{
+"img": "iud_device",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate next step?",
+"opts": [
+"Urgent transvaginal ultrasound",
+"Reassure: the coil prevents pregnancy",
+"Repeat the test in a week",
+"Remove the coil and discharge"
+]
+},
+"lines": [
+"What is the most appropriate next step?",
+"A. Urgent transvaginal ultrasound.",
+"B. Reassure: the coil prevents pregnancy.",
+"C. Repeat the test in a week.",
+"D. Remove the coil and discharge."
+],
+"dim": 0.6
+},
+{
+"img": "iud_device",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>next step</b>",
+"sub": "Where is the pregnancy?"
+},
+"lines": [
+"They are asking for the next step. If a coil fails, where is the pregnancy likely to be?"
+],
+"dim": 0.35
+},
+{
+"img": "iud_device",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“copper coil”",
+"Prevents uterine pregnancy best",
+0
+],
+[
+"“positive test”",
+"The coil has failed",
+1
+],
+[
+"“left pelvic pain”",
+"Possible ectopic",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. copper coil. Prevents uterine pregnancy best.",
+"positive test. The coil has failed.",
+"left pelvic pain. Possible ectopic."
+],
+"dim": 0.3
+},
+{
+"img": "iud_device",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Copper coil",
+"sub": "Pregnancy is rare, but often ectopic"
+},
+"lines": [
+"Past history: Copper coil. Pregnancy is rare, but often ectopic."
+],
+"dim": 0.3
+},
+{
+"img": "iud_device",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does the coil connect to the risk?",
+"big": "Pregnant with a coil → <span style=\"color:#ff8fab\">exclude ectopic</span>",
+"sub": "urgent transvaginal scan"
+},
+"lines": [
+"How does the coil connect to the risk?",
+"A coil prevents pregnancy in the uterus very well, but less well in the tube. So if pregnancy happens with a coil, an ectopic is much more likely."
+],
+"dim": 0
+},
+{
+"img": "tubal_ectopic",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The fallopian tube",
+"sub": "Key clue: a possible ectopic"
+},
+"lines": [
+"Think of which organ is involved. Here, the fallopian tube is involved. A possible ectopic is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "iud_device",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Relative protection",
+"sub": "The coil protects the uterus more than the tube."
+},
+"lines": [
+"The underlying mechanism is relative protection. The coil protects the uterus more than the tube."
+],
+"dim": 0
+},
+{
+"img": "empty_uterus_us",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "URGENT TRANSVAGINAL SCAN",
+"sub": "pregnant with a coil = ectopic until excluded",
+"acc": true
+},
+"lines": [
+"It leads to a suspected ectopic.",
+"Arrange an urgent transvaginal ultrasound through the early pregnancy unit."
+],
+"dim": 0
+},
+{
+"img": "empty_uterus_us",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Urgent transvaginal ultrasound",
+"Reassure: the coil prevents pregnancy",
+"Repeat the test in a week",
+"Remove the coil and discharge"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Urgent transvaginal ultrasound. Which means, pregnancy with a coil is ectopic until proven otherwise."
+],
+"dim": 0.6
+},
+{
+"img": "gp_consult_mum",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Reassure",
+"why": "Ectopic not excluded",
+"i": 0
+},
+"lines": [
+"Now, the other options. Reassurance is wrong. An ectopic has not been excluded."
+],
+"dim": 0.5
+},
+{
+"img": "calendar",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Repeat test in a week",
+"why": "Delay risks rupture",
+"i": 1
+},
+"lines": [
+"Waiting a week is wrong. Delay risks rupture."
+],
+"dim": 0.5
+},
+{
+"img": "iud_device",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Remove coil and discharge",
+"why": "The pregnancy is not located",
+"i": 2
+},
+"lines": [
+"Removing the coil and discharging her is wrong. The pregnancy has not been located."
+],
+"dim": 0.5
+},
+{
+"img": "empty_uterus_us",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Coil in place",
+"#6366f1"
+],
+[
+"Positive test",
+"#ef4444"
+],
+[
+"Urgent scan",
+"#f59e0b"
+]
+],
+"res": "PREGNANT WITH A COIL → EXCLUDE ECTOPIC",
+"note": "urgent transvaginal ultrasound"
+},
+"lines": [
+"Rule: a positive pregnancy test with a coil in place needs an urgent scan to exclude ectopic pregnancy."
+],
+"dim": 0.7
+},
+{
+"img": "empty_uterus_us",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 10 · Watch and wait"
+},
+"lines": [
+"Next: question ten."
+],
+"dim": 0.5
+}
+]

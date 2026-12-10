@@ -1,0 +1,408 @@
+[
+{
+"img": "laparoscopy_tower",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 8,
+"topic": "Rhesus-negative after surgery"
+},
+"lines": [
+"Ectopic pregnancy. Question eight. Rhesus-negative after surgery."
+],
+"dim": 0.2,
+"case": 8
+},
+{
+"img": "laparoscopy_tower",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "✓",
+"col": "#6366f1",
+"txt": "Salpingectomy done",
+"l": 0
+}
+]
+},
+"lines": [
+"A twenty-nine year old woman has had a laparoscopic salpingectomy for a tubal ectopic pregnancy."
+],
+"dim": 0
+},
+{
+"img": "rh_cells",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "Rh−",
+"col": "#ef4444",
+"txt": "O rhesus negative · no antibodies",
+"l": 0
+}
+]
+},
+"lines": [
+"Her blood group is O rhesus negative. She has no antibodies."
+],
+"dim": 0
+},
+{
+"img": "anti_d_inj",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What should she be offered?",
+"opts": [
+"Anti-D immunoglobulin",
+"No further treatment",
+"Methotrexate",
+"Iron infusion"
+]
+},
+"lines": [
+"What should she be offered?",
+"A. Anti-D immunoglobulin.",
+"B. No further treatment.",
+"C. Methotrexate.",
+"D. Iron infusion."
+],
+"dim": 0.6
+},
+{
+"img": "anti_d_inj",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking what to <b>offer</b>",
+"sub": "Think about her blood group"
+},
+"lines": [
+"They are asking what to offer. Think about her blood group."
+],
+"dim": 0.35
+},
+{
+"img": "rh_cells",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“rhesus negative”",
+"Can make anti-D antibodies",
+0
+],
+[
+"“surgery for ectopic”",
+"Fetal blood may enter her circulation",
+1
+]
+]
+},
+"lines": [
+"Now focus on the clues. rhesus negative. Can make anti-D antibodies.",
+"surgery for ectopic. Fetal blood may enter her circulation."
+],
+"dim": 0.3
+},
+{
+"img": "rh_cells",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Rhesus negative",
+"sub": "No antibodies yet"
+},
+"lines": [
+"Past history: Rhesus negative. No antibodies yet."
+],
+"dim": 0.3
+},
+{
+"img": "rh_cells",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does the blood group connect to treatment?",
+"big": "Rh-negative + surgical ectopic → <span style=\"color:#ff8fab\">anti-D</span>",
+"sub": "within 72 hours"
+},
+"lines": [
+"How does the blood group connect to treatment?",
+"If fetal rhesus-positive cells enter her blood, she may make antibodies. These can harm a future rhesus-positive baby. Anti-D stops this."
+],
+"dim": 0
+},
+{
+"img": "rh_cells",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "Her immune system",
+"sub": "Key clue: its sensitisation"
+},
+"lines": [
+"Think of which organ is involved. Here, her immune system is involved. Its sensitisation is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "rh_cells",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Alloimmunisation",
+"sub": "Fetal red cells trigger maternal antibodies."
+},
+"lines": [
+"The underlying mechanism is alloimmunisation. Fetal red cells trigger maternal antibodies."
+],
+"dim": 0
+},
+{
+"img": "anti_d_inj",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "ANTI-D WITHIN 72 HOURS",
+"sub": "after surgical management of ectopic",
+"acc": true
+},
+"lines": [
+"It leads to anti-D prophylaxis.",
+"Give two hundred and fifty units of anti-D immunoglobulin, within seventy-two hours."
+],
+"dim": 0
+},
+{
+"img": "anti_d_inj",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Anti-D immunoglobulin",
+"No further treatment",
+"Methotrexate",
+"Iron infusion"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Anti-D immunoglobulin. Which means, rhesus-negative women need it after surgery for an ectopic."
+],
+"dim": 0.6
+},
+{
+"img": "calendar",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "No further treatment",
+"why": "Risk of sensitisation",
+"i": 0
+},
+"lines": [
+"Now, the other options. No further treatment is wrong. She could become sensitised."
+],
+"dim": 0.5
+},
+{
+"img": "injection",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Methotrexate",
+"why": "The pregnancy was removed",
+"i": 1
+},
+"lines": [
+"Methotrexate is wrong. The pregnancy has been removed."
+],
+"dim": 0.5
+},
+{
+"img": "iron_tabs",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Iron infusion",
+"why": "Not indicated",
+"i": 2
+},
+"lines": [
+"An iron infusion is wrong. It is not indicated."
+],
+"dim": 0.5
+},
+{
+"img": "anti_d_inj",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Rhesus negative",
+"#ef4444"
+],
+[
+"Surgical ectopic",
+"#f59e0b"
+],
+[
+"Anti-D within 72 h",
+"#6366f1"
+]
+],
+"res": "Rh − + SURGERY → ANTI-D",
+"note": "not needed after methotrexate alone"
+},
+"lines": [
+"Rule: offer anti-D to rhesus-negative women who have surgery for an ectopic pregnancy."
+],
+"dim": 0.7
+},
+{
+"img": "anti_d_inj",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 9 · Pregnant with a coil"
+},
+"lines": [
+"Next: question nine."
+],
+"dim": 0.5
+}
+]

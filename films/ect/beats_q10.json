@@ -1,0 +1,414 @@
+[
+{
+"img": "empty_uterus_us",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 10,
+"topic": "Watch and wait"
+},
+"lines": [
+"Ectopic pregnancy. Question ten. Watch and wait."
+],
+"dim": 0.2,
+"case": 10
+},
+{
+"img": "empty_uterus_us",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "✓",
+"col": "#10b981",
+"txt": "Small tubal ectopic · no pain · stable",
+"l": 0
+}
+]
+},
+"lines": [
+"A twenty-seven year old woman has a small tubal ectopic pregnancy. She has no pain, and is stable."
+],
+"dim": 0
+},
+{
+"img": "hcg_trend",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "900 → 600",
+"col": "#6366f1",
+"txt": "Mass 15 mm · hCG 900 → 600",
+"l": 0
+}
+]
+},
+"lines": [
+"The mass is fifteen millimetres, with no heartbeat. Her serum H C G was nine hundred, and forty-eight hours later is six hundred."
+],
+"dim": 0
+},
+{
+"img": "hcg_trend",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate management?",
+"opts": [
+"Expectant management",
+"Methotrexate",
+"Laparoscopic salpingectomy",
+"Laparotomy"
+]
+},
+"lines": [
+"What is the most appropriate management?",
+"A. Expectant management.",
+"B. Methotrexate.",
+"C. Laparoscopic salpingectomy.",
+"D. Laparotomy."
+],
+"dim": 0.6
+},
+{
+"img": "hcg_trend",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>management</b>",
+"sub": "Already resolving?"
+},
+"lines": [
+"They are asking for management. Is the ectopic already resolving?"
+],
+"dim": 0.35
+},
+{
+"img": "empty_uterus_us",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“no pain · stable”",
+"Safe to watch",
+0
+],
+[
+"“15 mm · no heartbeat”",
+"Small and inactive",
+1
+],
+[
+"“hCG 900 → 600”",
+"Below 1000 and falling",
+2
+]
+]
+},
+"lines": [
+"Now focus on the clues. no pain , stable. Safe to watch.",
+"fifteen mm , no heartbeat. Small and inactive.",
+"H C G nine hundred , so six hundred. Below one thousand and falling."
+],
+"dim": 0.3
+},
+{
+"img": "calendar",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Clinically stable",
+"sub": "Able to follow up"
+},
+"lines": [
+"Past history: Clinically stable. Able to follow up."
+],
+"dim": 0.3
+},
+{
+"img": "hcg_trend",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "How does the trend connect to management?",
+"big": "hCG < 1000 + falling → <span style=\"color:#ff8fab\">expectant</span>",
+"sub": "repeat hCG on days 2, 4 and 7"
+},
+"lines": [
+"How does the trend connect to management?",
+"Many small ectopics resolve on their own. If she is stable and pain-free, the mass is under thirty-five millimetres with no heartbeat, and the H C G is below one thousand and falling, you can watch and wait."
+],
+"dim": 0
+},
+{
+"img": "hcg_trend",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The trophoblast",
+"sub": "Key clue: its natural decline"
+},
+"lines": [
+"Think of which organ is involved. Here, the trophoblast is involved. Its natural decline is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "hcg_trend",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Spontaneous resolution",
+"sub": "The ectopic is failing on its own."
+},
+"lines": [
+"The underlying mechanism is spontaneous resolution. The ectopic is failing on its own."
+],
+"dim": 0
+},
+{
+"img": "hcg_trend",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "EXPECTANT MANAGEMENT",
+"sub": "hCG < 1000 and falling · no pain · < 35 mm",
+"acc": true
+},
+"lines": [
+"It leads to expectant management.",
+"Repeat the H C G on days two, four and seven, then weekly until negative. Return at once with pain."
+],
+"dim": 0
+},
+{
+"img": "hcg_trend",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Expectant management",
+"Methotrexate",
+"Laparoscopic salpingectomy",
+"Laparotomy"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Expectant management. Which means, the H C G is low and falling, and she is well."
+],
+"dim": 0.6
+},
+{
+"img": "injection",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "wrong1",
+"name": "Methotrexate",
+"why": "Not needed when resolving",
+"i": 0
+},
+"lines": [
+"Now, the other options. Methotrexate is wrong. It is not needed when the ectopic is resolving."
+],
+"dim": 0.5
+},
+{
+"img": "laparoscopy_tower",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Salpingectomy",
+"why": "Unnecessary surgery",
+"i": 1
+},
+"lines": [
+"Salpingectomy is wrong. It would be unnecessary surgery."
+],
+"dim": 0.5
+},
+{
+"img": "theatre",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Laparotomy",
+"why": "She is stable",
+"i": 2
+},
+"lines": [
+"Laparotomy is wrong. She is stable."
+],
+"dim": 0.5
+},
+{
+"img": "hcg_trend",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Expectant: hCG < 1000, falling",
+"#10b981"
+],
+[
+"Medical: hCG < 1500",
+"#6366f1"
+],
+[
+"Surgical: pain · heartbeat · ≥ 5000",
+"#ef4444"
+]
+],
+"res": "EXPECTANT · MEDICAL · SURGICAL",
+"note": "choose by pain · size · heartbeat · hCG"
+},
+"lines": [
+"Rule: watch and wait when she is stable and pain-free, the mass is small with no heartbeat, and the H C G is below one thousand and falling."
+],
+"dim": 0.7
+},
+{
+"img": "hcg_trend",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Topic complete",
+"acc": "Test · Scan · Stabilise · Treat"
+},
+"lines": [
+"That completes ectopic pregnancy. Remember: test for pregnancy, scan for location, resuscitate if unstable, and choose expectant, medical or surgical care by the criteria."
+],
+"dim": 0.5
+}
+]

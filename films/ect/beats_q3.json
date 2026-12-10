@@ -1,0 +1,446 @@
+[
+{
+"img": "collapse_iv",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "title",
+"n": 3,
+"topic": "Collapse in early pregnancy"
+},
+"lines": [
+"Ectopic pregnancy. Question three. Collapse in early pregnancy."
+],
+"dim": 0.2,
+"case": 3
+},
+{
+"img": "collapse_iv",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "6",
+"col": "#6366f1",
+"txt": "Collapse · 6 weeks pregnant",
+"l": 0
+},
+{
+"ic": "!",
+"col": "#f59e0b",
+"txt": "Abdominal pain · shoulder-tip pain",
+"l": 1
+}
+]
+},
+"lines": [
+"A twenty-eight year old woman collapses at home. She is six weeks pregnant.",
+"She has severe abdominal pain, and pain at the tip of her right shoulder."
+],
+"dim": 0
+},
+{
+"img": "collapse_iv",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "chips",
+"items": [
+{
+"ic": "80/50",
+"col": "#ef4444",
+"txt": "BP 80/50 · pulse 125 · rigid abdomen",
+"l": 0
+}
+]
+},
+"lines": [
+"Her blood pressure is eighty over fifty, and her pulse is one hundred and twenty-five. Her abdomen is rigid."
+],
+"dim": 0
+},
+{
+"img": "collapse_iv",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "options",
+"q": "What is the most appropriate management?",
+"opts": [
+"Resuscitate and urgent surgery",
+"Methotrexate injection",
+"Repeat H C G in 48 hours",
+"Expectant management"
+]
+},
+"lines": [
+"What is the most appropriate management?",
+"A. Resuscitate and urgent surgery.",
+"B. Methotrexate injection.",
+"C. Repeat H C G in forty-eight hours.",
+"D. Expectant management."
+],
+"dim": 0.6
+},
+{
+"img": "collapse_iv",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "Think first",
+"big": "Asking for <b>management</b>",
+"sub": "Is she stable?"
+},
+"lines": [
+"They are asking for management. Is she stable?"
+],
+"dim": 0.35
+},
+{
+"img": "collapse_iv",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“collapse”",
+"Major blood loss",
+0
+],
+[
+"“shoulder-tip pain”",
+"Blood irritating the diaphragm",
+1
+]
+]
+},
+"lines": [
+"Now focus on the clues. collapse. Major blood loss.",
+"shoulder-tip pain. Blood irritating the diaphragm."
+],
+"dim": 0.3
+},
+{
+"img": "collapse_iv",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "clues",
+"items": [
+[
+"“BP 80/50 · pulse 125”",
+"Haemorrhagic shock",
+0
+],
+[
+"“rigid abdomen”",
+"Blood in the peritoneum",
+1
+]
+]
+},
+"lines": [
+"blood pressure eightzero fifthszero , pulse one hundred and twenty-five. Haemorrhagic shock.",
+"rigid abdomen. Blood in the peritoneum."
+],
+"dim": 0.3
+},
+{
+"img": "preg_test",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Past history",
+"big": "Early pregnancy",
+"sub": "Ectopic until proven otherwise"
+},
+"lines": [
+"Past history: Early pregnancy. Ectopic until proven otherwise."
+],
+"dim": 0.3
+},
+{
+"img": "tubal_ectopic",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "info",
+"lbl": "How do the signs connect to management?",
+"big": "Ruptured ectopic + shock → <span style=\"color:#ff8fab\">resuscitate + surgery</span>",
+"sub": "no time for scans or drugs"
+},
+"lines": [
+"How do the signs connect to management?",
+"A ruptured ectopic bleeds into the abdomen. Shock and peritonism mean she is unstable. Only surgery stops the bleeding."
+],
+"dim": 0
+},
+{
+"img": "tubal_ectopic",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "Organ involved",
+"big": "The fallopian tube",
+"sub": "Key clue: its rupture"
+},
+"lines": [
+"Think of which organ is involved. Here, the fallopian tube is involved. Its rupture is also an important clue."
+],
+"dim": 0
+},
+{
+"img": "tubal_ectopic",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "info",
+"lbl": "Underlying mechanism",
+"big": "Haemorrhagic shock",
+"sub": "The ruptured tube bleeds into the peritoneal cavity."
+},
+"lines": [
+"The underlying mechanism is haemorrhagic shock. The ruptured tube bleeds into the peritoneal cavity."
+],
+"dim": 0
+},
+{
+"img": "laparoscopy_tower",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "info",
+"lbl": "It leads to",
+"big": "RESUSCITATE + URGENT SURGERY",
+"sub": "2 large cannulas · cross-match · theatre",
+"acc": true
+},
+"lines": [
+"It leads to a ruptured ectopic pregnancy.",
+"Call for help, give oxygen, insert two large cannulas, cross-match blood, and take her straight to theatre."
+],
+"dim": 0
+},
+{
+"img": "laparoscopy_tower",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "options",
+"q": "Correct answer",
+"opts": [
+"Resuscitate and urgent surgery",
+"Methotrexate injection",
+"Repeat H C G in 48 hours",
+"Expectant management"
+],
+"ok": 0,
+"reveal": true
+},
+"lines": [
+"So, the correct answer is: Resuscitate and urgent surgery. Which means, an unstable, ruptured ectopic needs surgery now."
+],
+"dim": 0.6
+},
+{
+"img": "injection",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Methotrexate",
+"why": "Only for stable women",
+"i": 0
+},
+"lines": [
+"Now, the other options. Methotrexate is wrong. It is only for stable women."
+],
+"dim": 0.5
+},
+{
+"img": "hcg_trend",
+"cam": [
+1.02,
+1.12,
+0,
+-50,
+0,
+-15
+],
+"ov": {
+"type": "wrong1",
+"name": "Repeat H C G in 48 hours",
+"why": "She is bleeding now",
+"i": 1
+},
+"lines": [
+"Repeating the H C G is wrong. She is bleeding now."
+],
+"dim": 0.5
+},
+{
+"img": "calendar",
+"cam": [
+1.1,
+1.02,
+-50,
+-10,
+-10,
+0
+],
+"ov": {
+"type": "wrong1",
+"name": "Expectant management",
+"why": "Unsafe when unstable",
+"i": 2
+},
+"lines": [
+"Expectant management is wrong. It is unsafe when she is unstable."
+],
+"dim": 0.5
+},
+{
+"img": "laparoscopy_tower",
+"cam": [
+1.0,
+1.08,
+0,
+-40,
+0,
+-10
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Shock or peritonism",
+"#ef4444"
+],
+[
+"Resuscitate",
+"#f59e0b"
+],
+[
+"Straight to theatre",
+"#6366f1"
+]
+],
+"res": "UNSTABLE ECTOPIC → SURGERY NOW",
+"note": "call for help · 2 large cannulas · blood"
+},
+"lines": [
+"Rule: a woman with a suspected ectopic and signs of shock needs resuscitation and urgent surgery."
+],
+"dim": 0.7
+},
+{
+"img": "laparoscopy_tower",
+"cam": [
+1.08,
+1.0,
+-40,
+0,
+-10,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Question 4 · Pregnancy of unknown location"
+},
+"lines": [
+"Next: question four."
+],
+"dim": 0.5
+}
+]
