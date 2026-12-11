@@ -1,0 +1,584 @@
+[
+{
+"img": "delivery_bleed",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"big": "Postpartum haemorrhage",
+"sub": "Read the stem · decode every clue"
+},
+"lines": [
+"Postpartum haemorrhage. One question, step by step. Read the stem with me, then we will decode every clue."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"32-year-old woman, para 4",
+"p1",
+0
+],
+[
+", ",
+null,
+0
+],
+[
+"delivered a 4.3 kg baby",
+"p2",
+0
+],
+[
+" vaginally ",
+null,
+0
+],
+[
+"20 minutes ago",
+"p3",
+0
+],
+[
+" after a ",
+null,
+0
+],
+[
+"22-hour labour that needed oxytocin augmentation",
+"p4",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"The ",
+null,
+1
+],
+[
+"placenta was delivered complete",
+"p5",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"She now has ",
+null,
+2
+],
+[
+"heavy vaginal bleeding, estimated at 900 mL",
+"p6",
+2
+],
+[
+". ",
+null,
+2
+],
+[
+"Her ",
+null,
+3
+],
+[
+"pulse is 118/min and blood pressure is 96/60 mmHg",
+"p7",
+3
+],
+[
+". ",
+null,
+3
+],
+[
+"On abdominal examination the ",
+null,
+4
+],
+[
+"uterus is soft, boggy and felt above the umbilicus",
+"p8",
+4
+],
+[
+". ",
+null,
+4
+],
+[
+"What is the most ",
+null,
+5
+],
+[
+"likely cause",
+"p9",
+5
+],
+[
+" of the bleeding?",
+null,
+5
+]
+],
+"opts": [
+"Uterine atony",
+"Genital tract laceration",
+"Retained placental tissue",
+"Coagulopathy"
+],
+"ok": 0,
+"topic": "Postpartum haemorrhage"
+},
+{
+"img": "delivery_bleed",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty-two year old woman, para four, delivered a four point three kilogram baby vaginally twenty minutes ago, after a twenty-two hour labour that needed oxytocin augmentation.",
+"The placenta was delivered complete.",
+"She now has heavy vaginal bleeding, estimated at nine hundred millilitres.",
+"Her pulse is one hundred and eighteen per minute, and her blood pressure is ninety-six over sixty.",
+"On abdominal examination, the uterus is soft, boggy, and felt above the umbilicus.",
+"What is the most likely cause of the bleeding?"
+]
+},
+{
+"img": "delivery_bleed",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Uterine atony.",
+"B. Genital tract laceration.",
+"C. Retained placental tissue.",
+"D. Coagulopathy."
+]
+},
+{
+"img": "para4",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Parity",
+"big": "Para 4 = many births",
+"sub": "Each pregnancy stretches the uterine muscle → it contracts less well → risk of atony"
+},
+"lines": [
+"Now let us decode the clues. Para four means she has given birth four times.",
+"Every pregnancy stretches the uterine muscle. After many births it contracts less well, so high parity is a risk factor for uterine atony."
+]
+},
+{
+"img": "big_baby",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Baby weight",
+"big": "4.3 kg = big baby",
+"sub": "Macrosomia over-stretches the uterus → over-stretched muscle contracts poorly"
+},
+"lines": [
+"A four point three kilogram baby is a big baby. We call it macrosomia.",
+"A big baby over-stretches the uterus, and over-stretched muscle contracts poorly. Another risk factor for atony."
+]
+},
+{
+"img": "birth_clock",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · Timing",
+"big": "20 minutes = primary PPH",
+"sub": "Bleeding within 24 hours of birth is primary PPH. In the first hours, think of a uterus that is not contracting"
+},
+"lines": [
+"Twenty minutes ago tells us the timing.",
+"Bleeding within twenty-four hours of birth is primary postpartum haemorrhage. Early heavy bleeding usually means the uterus is not contracting."
+]
+},
+{
+"img": "long_labour",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 4 · Labour",
+"big": "Long labour + oxytocin = tired uterus",
+"sub": "A 22-hour labour exhausts the muscle; long oxytocin use makes its receptors less responsive"
+},
+"lines": [
+"A twenty-two hour labour is prolonged, and it needed oxytocin to keep it going.",
+"The uterine muscle is exhausted, and long oxytocin exposure makes its receptors less responsive. So after birth, the uterus may fail to contract."
+]
+},
+{
+"img": "placenta_dish",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p5",
+"lbl": "Clue 5 · Placenta",
+"big": "Complete = nothing left inside",
+"sub": "The placenta was checked and is complete → retained tissue is unlikely"
+},
+"lines": [
+"The placenta was delivered complete.",
+"Nothing is left inside the uterus, so retained placental tissue becomes unlikely. Keep this clue for later."
+]
+},
+{
+"img": "blood_measure",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p6",
+"lbl": "Clue 6 · Blood loss",
+"big": "900 mL = PPH",
+"sub": "PPH = blood loss of 500 mL or more after a vaginal birth"
+},
+"lines": [
+"Heavy bleeding, estimated at nine hundred millilitres.",
+"After a vaginal birth, a blood loss of five hundred millilitres or more is postpartum haemorrhage. So this is a true P P H."
+]
+},
+{
+"img": "bp_patient",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p7",
+"lbl": "Clue 7 · Vital signs",
+"big": "Pulse 118 · BP 96/60 = shock",
+"sub": "Fast pulse + low BP = she is losing circulating volume. Pulse higher than systolic BP is a danger sign"
+},
+"lines": [
+"Pulse one hundred and eighteen, blood pressure ninety-six over sixty.",
+"A fast pulse with a low blood pressure means she is going into haemorrhagic shock. When the pulse is higher than the systolic pressure, treat it as an emergency."
+]
+},
+{
+"img": "boggy",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "phrase",
+"p": "p8",
+"lbl": "Clue 8 · The key clue",
+"big": "Soft, boggy, high uterus = NOT contracted",
+"sub": "A contracted uterus is firm and at or below the umbilicus. Soft and high = atony"
+},
+"lines": [
+"This is the key clue. The uterus is soft, boggy, and above the umbilicus.",
+"After birth, a well contracted uterus feels firm, and sits at or below the umbilicus. A soft, high uterus is not contracting. That is uterine atony."
+]
+},
+{
+"img": "ligatures",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p8",
+"lbl": "Why a soft uterus bleeds",
+"big": "Muscle = living ligatures",
+"sub": "Contracted fibres squeeze the placental-bed vessels shut. Relaxed fibres leave them open → bleeding"
+},
+"lines": [
+"Why does a soft uterus bleed? After delivery, the uterine muscle fibres contract and squeeze the blood vessels of the placental bed shut, like living ligatures.",
+"If the muscle stays relaxed, those vessels stay open, and she keeps bleeding."
+]
+},
+{
+"img": "four_ts",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "cause",
+"p": "p9",
+"items": [
+[
+"Tone",
+"uterine atony",
+"~70%"
+],
+[
+"Trauma",
+"tears, laceration",
+"~20%"
+],
+[
+"Tissue",
+"retained placenta",
+"~10%"
+],
+[
+"Thrombin",
+"clotting problem",
+"<1%"
+]
+]
+},
+"lines": [
+"The question asks for the most likely cause. Remember the four Ts of postpartum haemorrhage.",
+"Tone, meaning uterine atony, causes about seventy percent of cases. Trauma about twenty percent. Tissue about ten percent. And thrombin, a clotting problem, less than one percent."
+]
+},
+{
+"img": "boggy",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p4",
+"p8"
+],
+"big": "A · Uterine atony",
+"sub": "Para 4 + big baby + long oxytocin labour + soft boggy uterus above the umbilicus → the uterus has failed to contract"
+},
+"lines": [
+"So the answer is A, uterine atony.",
+"High parity, a big baby, a long labour with oxytocin, and a soft, boggy uterus above the umbilicus, all point to a uterus that has failed to contract."
+]
+},
+{
+"img": "repair",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p8",
+"big": "Trauma bleeds with a FIRM uterus",
+"sub": "Tears bleed even when the uterus is well contracted. Here it is soft → trauma is not the main cause (still check for tears)"
+},
+"lines": [
+"Now, why are the others wrong? B, genital tract laceration.",
+"A tear bleeds even when the uterus is firm and well contracted. Here the uterus is soft, so trauma is not the main cause. Still, always examine for tears."
+]
+},
+{
+"img": "placenta_dish",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p5",
+"big": "The placenta was complete",
+"sub": "No missing cotyledon or membranes → no retained tissue"
+},
+"lines": [
+"C, retained placental tissue.",
+"The stem tells us the placenta was delivered complete. Nothing was left behind, so this is unlikely."
+]
+},
+{
+"img": "oozing",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": null,
+"big": "No clue of a clotting problem",
+"sub": "Expect oozing from drip sites, blood that will not clot, and a trigger such as abruption, pre-eclampsia or massive transfusion"
+},
+"lines": [
+"D, coagulopathy.",
+"It is rare. You would expect oozing from drip sites, blood that does not clot, and a trigger such as abruption, pre-eclampsia, or massive transfusion. Nothing in this stem suggests it."
+]
+},
+{
+"img": "massage",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Soft, boggy uterus",
+"TONE",
+"#10b981"
+],
+[
+"Firm uterus, still bleeding",
+"TRAUMA",
+"#f59e0b"
+],
+[
+"Placenta incomplete",
+"TISSUE",
+"#8b5cf6"
+],
+[
+"Oozing, no clots",
+"THROMBIN",
+"#ef4444"
+]
+],
+"note": "Atony first step: rub up the uterus + give oxytocin"
+},
+"lines": [
+"Remember it like this. Soft, boggy uterus: tone. Firm uterus, but still bleeding: trauma. Placenta incomplete: tissue. Oozing blood that will not clot: thrombin.",
+"And for atony, the first step is to rub up the uterus and give oxytocin."
+]
+},
+{
+"img": "firm_uterus",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Soft uterus after birth?",
+"acc": "Think TONE first"
+},
+"lines": [
+"That completes this question. A soft uterus after birth? Think tone first."
+]
+}
+]
