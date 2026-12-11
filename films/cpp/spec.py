@@ -248,7 +248,7 @@ Q.append(dict(n=8, topic='Mind and body',
   (0, 'theatre', 'p3', 'Hysterectomy: no disease', 'Will not fix mood or pain', ['Now, why are the others wrong? A, hysterectomy.', 'There is no disease. It will not fix the mood, or the pain.']),
   (2, 'pills', 'p1', 'Stop analgesia: harmful', 'Pain still needs control', ['C, stop all painkillers.', 'Her pain still needs control.']),
   (3, 'us_long', 'p3', 'Repeat MRI: low yield', 'Feeds anxiety', ['D, repeat M R I.', 'Tests are already normal. Repeating them feeds anxiety.'])],
- rule=([['Chronic pain', 'SCREEN MOOD', V], ['Low mood', 'CBT + SUPPORT', G], ['Approach', 'PAIN TEAM', P]], 'Psychological care is added, never a sign the pain is not real', 'team',
+ rule=([['Chronic pain', 'SCREEN MOOD', V], ['Low mood', 'CBT + SUPPORT', G], ['Approach', 'PAIN TEAM', P]], 'Psychological care is added, never a sign the pain is not real', 'cbt_session',
    ['Remember it like this. Chronic pain: screen for mood. Low mood: talking therapy and support. Approach: a pain team.',
     'Psychological care is added. It never means the pain is not real.'])))
 
