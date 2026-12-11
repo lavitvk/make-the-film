@@ -1,0 +1,426 @@
+[
+{
+"img": "preg28",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Pain in pregnancy"
+},
+"lines": [
+"Uterine leiomyomas. Question five. Pain in pregnancy."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"26-year-old woman at 22 weeks of gestation",
+"p1",
+0
+],
+[
+", with a ",
+null,
+0
+],
+[
+"known large fibroid",
+"p2",
+0
+],
+[
+", ",
+null,
+0
+],
+[
+"presents with ",
+null,
+1
+],
+[
+"severe, localised abdominal pain",
+"p3",
+1
+],
+[
+" and a ",
+null,
+1
+],
+[
+"temperature of 37.8 °C",
+"p4",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"There is ",
+null,
+2
+],
+[
+"tenderness exactly over the fibroid",
+"p5",
+2
+],
+[
+". Fetal heart rate is normal and there is no bleeding. ",
+null,
+2
+],
+[
+"What is the ",
+null,
+3
+],
+[
+"most likely diagnosis",
+"p6",
+3
+],
+[
+"? ",
+null,
+3
+]
+],
+"opts": [
+"Red degeneration",
+"Placental abruption",
+"Acute appendicitis",
+"Preterm labour"
+],
+"ok": 0,
+"topic": "Uterine leiomyomas",
+"n": 5
+},
+{
+"img": "preg28",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-six year old woman at twenty-two weeks of gestation, with a known large fibroid,",
+"presents with severe, localised abdominal pain, and a temperature of thirty-seven point eight degrees.",
+"There is tenderness exactly over the fibroid. Fetal heart rate is normal, and there is no bleeding.",
+"What is the most likely diagnosis?"
+]
+},
+{
+"img": "preg28",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Red degeneration.",
+"B. Placental abruption.",
+"C. Acute appendicitis.",
+"D. Preterm labour."
+]
+},
+{
+"img": "preg28",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Setting",
+"big": "Second trimester",
+"sub": "Fibroids grow fast in pregnancy"
+},
+"lines": [
+"Let us decode the clues. She is twenty-two weeks pregnant.",
+"Fibroids grow fast in pregnancy, under the effect of oestrogen."
+]
+},
+{
+"img": "fibroid_uterus",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · History",
+"big": "Known large fibroid",
+"sub": "It may outgrow its blood supply"
+},
+"lines": [
+"She has a known large fibroid.",
+"A fast-growing fibroid can outgrow its own blood supply."
+]
+},
+{
+"img": "red_degen",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p5",
+"lbl": "Clue 3 · The key clue",
+"big": "Tender over the fibroid",
+"sub": "Pain localised to the fibroid itself"
+},
+"lines": [
+"The key clue: tenderness exactly over the fibroid.",
+"The pain comes from the fibroid itself."
+]
+},
+{
+"img": "red_degen",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 4 · Sign",
+"big": "Low-grade fever",
+"sub": "Infarction → inflammation"
+},
+"lines": [
+"A low-grade fever.",
+"The fibroid infarcts, and the inflammation causes a mild fever, and a raised white cell count."
+]
+},
+{
+"img": "red_degen",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "concept",
+"p": "p6",
+"title": "Diagnosis?? → fibroid degeneration",
+"rows": [
+[
+"Red",
+"pregnancy: pain, tenderness, low fever"
+],
+[
+"Hyaline",
+"most common, usually silent"
+],
+[
+"Calcific",
+"after the menopause"
+],
+[
+"Sarcomatous",
+"rare; rapid growth"
+]
+],
+"hi": [
+0
+]
+},
+"lines": [
+"The question asks for the diagnosis. Fibroids can degenerate in different ways.",
+"Red degeneration: in pregnancy, with pain, tenderness, and a low fever. Hyaline: the most common, usually silent. Calcific: after the menopause. And sarcomatous change: rare, with rapid growth."
+]
+},
+{
+"img": "red_degen",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p4",
+"p5"
+],
+"big": "A · Red degeneration",
+"sub": "Pregnancy + known fibroid + localised pain/tenderness + low fever → red degeneration. Rest + analgesia"
+},
+"lines": [
+"So the answer is A, red degeneration.",
+"Treat with rest, fluids, and pain relief. It settles in a few days. Avoid anti-inflammatory drugs later in pregnancy."
+]
+},
+{
+"img": "tired_preg",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p5",
+"big": "Abruption: tense uterus, fetal distress",
+"sub": "Usually bleeding; pain not localised to a fibroid"
+},
+"lines": [
+"Now, why are the others wrong? B, placental abruption.",
+"Abruption gives a tense, woody uterus, often with bleeding and fetal distress. Here the baby is fine, and the pain is over the fibroid."
+]
+},
+{
+"img": "ectopic_pain",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p5",
+"big": "Appendicitis: right iliac fossa",
+"sub": "Tenderness is over the fibroid, not the appendix"
+},
+"lines": [
+"C, acute appendicitis.",
+"Always consider it in pregnancy. But here the tenderness is exactly over the fibroid."
+]
+},
+{
+"img": "preg28",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p5",
+"big": "Preterm labour: regular contractions",
+"sub": "With cervical change, not localised tenderness"
+},
+"lines": [
+"D, preterm labour.",
+"This gives regular contractions, and cervical change. Not one tender spot."
+]
+},
+{
+"img": "red_degen",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Pregnant + fibroid + pain",
+"RED DEGENERATION",
+"#ef4444"
+],
+[
+"Treatment",
+"REST + ANALGESIA",
+"#10b981"
+],
+[
+"Surgery",
+"NOT NEEDED",
+"#f59e0b"
+]
+],
+"note": "Never do myomectomy in pregnancy"
+},
+"lines": [
+"Remember it like this. Pregnant, a known fibroid, and localised pain: red degeneration. Treat with rest, and pain relief. Surgery is not needed.",
+"And never do a myomectomy in pregnancy."
+]
+},
+{
+"img": "red_degen",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q6 · Before myomectomy"
+},
+"lines": [
+"Next: question six."
+]
+}
+]

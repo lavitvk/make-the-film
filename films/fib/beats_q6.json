@@ -1,0 +1,421 @@
+[
+{
+"img": "fibroid_uterus",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Before myomectomy"
+},
+"lines": [
+"Uterine leiomyomas. Question six. Before myomectomy."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"36-year-old woman",
+"p1",
+0
+],
+[
+" with a ",
+null,
+0
+],
+[
+"10 cm intramural fibroid",
+"p2",
+0
+],
+[
+" is ",
+null,
+0
+],
+[
+"booked for open myomectomy in three months",
+"p3",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"She has ",
+null,
+1
+],
+[
+"heavy periods",
+"p4",
+1
+],
+[
+" and her ",
+null,
+1
+],
+[
+"haemoglobin is 8.6 g/dL",
+"p5",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"Besides oral iron, what is the most appropriate ",
+null,
+2
+],
+[
+"preoperative treatment",
+"p6",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Immediate hysterectomy",
+"GnRH analogue for three months",
+"Combined oral contraceptive pill",
+"Blood transfusion now"
+],
+"ok": 1,
+"topic": "Uterine leiomyomas",
+"n": 6
+},
+{
+"img": "fibroid_uterus",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty-six year old woman with a ten centimetre intramural fibroid is booked for open myomectomy in three months.",
+"She has heavy periods, and her haemoglobin is eight point six grams per decilitre.",
+"Besides oral iron, what is the most appropriate preoperative treatment?"
+]
+},
+{
+"img": "fibroid_uterus",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Immediate hysterectomy.",
+"B. G n R H analogue for three months.",
+"C. Combined oral contraceptive pill.",
+"D. Blood transfusion now."
+]
+},
+{
+"img": "fibroid_uterus",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · Size",
+"big": "10 cm fibroid",
+"sub": "Large → more blood loss at surgery"
+},
+"lines": [
+"Let us decode the clues. A ten centimetre fibroid.",
+"A large fibroid means more blood loss at surgery."
+]
+},
+{
+"img": "myomectomy",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · Plan",
+"big": "Surgery in 3 months",
+"sub": "Time to prepare her"
+},
+"lines": [
+"Myomectomy is booked in three months.",
+"So we have time to prepare her."
+]
+},
+{
+"img": "fbc_anaemia",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p5",
+"lbl": "Clue 3 · The key clue",
+"big": "Anaemic + still bleeding",
+"sub": "Stop the bleeding so iron can work"
+},
+"lines": [
+"The key clue: she is anaemic, and still bleeding.",
+"We need to stop the bleeding, so the iron can rebuild her haemoglobin."
+]
+},
+{
+"img": "gnrh_shrink",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p6",
+"title": "Preoperative?? → prepare for surgery",
+"rows": [
+[
+"Iron",
+"correct anaemia before surgery"
+],
+[
+"GnRH analogue",
+"3 months: shrinks it, stops bleeding"
+],
+[
+"Benefit",
+"less blood loss, easier surgery"
+],
+[
+"Limit",
+"short term: bone loss, hot flushes"
+]
+],
+"hi": [
+0,
+1
+]
+},
+"lines": [
+"The question asks for preoperative treatment.",
+"Iron to correct the anaemia. A G n R H analogue for three months: it shrinks the fibroid, and stops the periods. That means less blood loss, and easier surgery. But it is short term only, because of bone loss and hot flushes."
+]
+},
+{
+"img": "gnrh_shrink",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p6",
+"lbl": "How it works",
+"big": "Switches off the ovaries",
+"sub": "Low oestrogen → fibroid shrinks, periods stop, haemoglobin recovers"
+},
+"lines": [
+"How does it work? It switches off the ovaries, creating a temporary menopause.",
+"Low oestrogen shrinks the fibroid, and stops the periods, so the haemoglobin can recover."
+]
+},
+{
+"img": "gnrh_shrink",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3",
+"p5"
+],
+"big": "B · GnRH analogue for three months",
+"sub": "Large fibroid + anaemia + planned surgery → GnRH analogue for 3 months (+ iron)"
+},
+"lines": [
+"So the answer is B, a G n R H analogue for three months.",
+"It shrinks the fibroid, stops the bleeding, and lets her haemoglobin recover before surgery."
+]
+},
+{
+"img": "theatre",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "Hysterectomy: she chose myomectomy",
+"sub": "And operating while anaemic is unsafe"
+},
+"lines": [
+"Now, why are the others wrong? A, immediate hysterectomy.",
+"She has chosen to keep her uterus, and operating while she is anaemic is not safe."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p2",
+"big": "Pill: does not shrink fibroids",
+"sub": "Little effect on a large fibroid"
+},
+"lines": [
+"C, the combined pill.",
+"It does not shrink fibroids, and has little effect on a fibroid this large."
+]
+},
+{
+"img": "iron_tabs",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p5",
+"big": "Transfusion: not needed now",
+"sub": "She is stable; time allows iron to work"
+},
+"lines": [
+"D, blood transfusion now.",
+"She is stable, and there are three months for iron to work."
+]
+},
+{
+"img": "gnrh_shrink",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Before surgery",
+"IRON",
+"#10b981"
+],
+[
+"Shrink + stop bleeding",
+"GnRH 3 MONTHS",
+"#3b82f6"
+],
+[
+"Long term",
+"NO: BONE LOSS",
+"#ef4444"
+]
+],
+"note": "GnRH also makes fibroids harder to find at myomectomy"
+},
+"lines": [
+"Remember it like this. Before surgery: iron. To shrink the fibroid and stop the bleeding: a G n R H analogue for three months. Long term: no, because of bone loss.",
+"And it can make small fibroids harder to find at surgery."
+]
+},
+{
+"img": "gnrh_shrink",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q7 · Family complete, wants a cure"
+},
+"lines": [
+"Next: question seven."
+]
+}
+]

@@ -1,0 +1,398 @@
+[
+{
+"img": "fib_us",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Found by chance"
+},
+"lines": [
+"Uterine leiomyomas. Question ten. Found by chance."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"35-year-old woman",
+"p1",
+0
+],
+[
+" has a ",
+null,
+0
+],
+[
+"routine pelvic ultrasound",
+"p2",
+0
+],
+[
+" that shows a ",
+null,
+0
+],
+[
+"single 3 cm intramural fibroid",
+"p3",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"Her periods are ",
+null,
+1
+],
+[
+"normal",
+"p4",
+1
+],
+[
+" and she has ",
+null,
+1
+],
+[
+"no pain or pressure symptoms",
+"p5",
+1
+],
+[
+". Haemoglobin is normal. ",
+null,
+1
+],
+[
+"What is the most appropriate ",
+null,
+2
+],
+[
+"management",
+"p6",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Reassure and observe",
+"Myomectomy",
+"GnRH analogue",
+"Hysterectomy"
+],
+"ok": 0,
+"topic": "Uterine leiomyomas",
+"n": 10
+},
+{
+"img": "fib_us",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty-five year old woman has a routine pelvic ultrasound, that shows a single three centimetre intramural fibroid.",
+"Her periods are normal, and she has no pain, or pressure symptoms. Haemoglobin is normal.",
+"What is the most appropriate management?"
+]
+},
+{
+"img": "fib_us",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Reassure and observe.",
+"B. Myomectomy.",
+"C. G n R H analogue.",
+"D. Hysterectomy."
+]
+},
+{
+"img": "fib_us",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · Finding",
+"big": "Found by chance",
+"sub": "An incidental fibroid"
+},
+"lines": [
+"Let us decode the clues. Found on a routine scan.",
+"This is an incidental fibroid."
+]
+},
+{
+"img": "fib_types",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · Size",
+"big": "Small, intramural",
+"sub": "Not distorting the cavity"
+},
+"lines": [
+"A single, three centimetre intramural fibroid.",
+"Small, and not distorting the cavity."
+]
+},
+{
+"img": "gp_woman",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p5",
+"lbl": "Clue 3 · The key clue",
+"big": "No symptoms",
+"sub": "We treat symptoms, not scans"
+},
+"lines": [
+"The key clue: normal periods, and no symptoms at all.",
+"We treat symptoms, not scan findings."
+]
+},
+{
+"img": "treat_ladder",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p6",
+"title": "Management?? → the fibroid ladder",
+"rows": [
+[
+"Observe",
+"small, no symptoms"
+],
+[
+"Medical",
+"LNG-IUS, tranexamic, GnRH short term"
+],
+[
+"Myomectomy",
+"removes fibroids, keeps the uterus"
+],
+[
+"Hysterectomy",
+"definitive, family complete"
+]
+],
+"hi": [
+0
+]
+},
+"lines": [
+"The question asks for management. Back to the ladder.",
+"Small fibroids with no symptoms: observe. Medical treatment for symptoms. Myomectomy to keep the uterus. Hysterectomy when the family is complete."
+]
+},
+{
+"img": "gp_woman",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p3",
+"p4",
+"p5"
+],
+"big": "A · Reassure and observe",
+"sub": "Small asymptomatic fibroid → reassure; review if symptoms develop"
+},
+"lines": [
+"So the answer is A, reassure and observe.",
+"Explain what fibroids are, and ask her to return if she develops heavy periods, or pressure symptoms."
+]
+},
+{
+"img": "myomectomy",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p5",
+"big": "Myomectomy: for symptoms",
+"sub": "Surgery has risks; no benefit here"
+},
+"lines": [
+"Now, why are the others wrong? B, myomectomy.",
+"Surgery has risks, and there is nothing to gain without symptoms."
+]
+},
+{
+"img": "gnrh_shrink",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p5",
+"big": "GnRH: temporary, side effects",
+"sub": "No reason to treat"
+},
+"lines": [
+"C, a G n R H analogue.",
+"It is temporary, with side effects, and there is nothing to treat."
+]
+},
+{
+"img": "theatre",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p1",
+"big": "Hysterectomy: never for this",
+"sub": "Young, no symptoms"
+},
+"lines": [
+"D, hysterectomy.",
+"Never for a young woman with a small fibroid and no symptoms."
+]
+},
+{
+"img": "fib_us",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"No symptoms",
+"OBSERVE",
+"#10b981"
+],
+[
+"Symptoms",
+"MEDICAL FIRST",
+"#f59e0b"
+],
+[
+"Failed medical",
+"SURGERY",
+"#8b5cf6"
+]
+],
+"note": "Treat the woman, not the scan"
+},
+"lines": [
+"Remember it like this. No symptoms: observe. Symptoms: medical treatment first. Failed medical treatment: surgery.",
+"Treat the woman, not the scan."
+]
+},
+{
+"img": "fib_us",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Topic complete",
+"acc": "Ultrasound first · Myomectomy keeps fertility · Postmenopausal growth = red flag"
+},
+"lines": [
+"That completes uterine fibroids. Remember: ultrasound first; submucosal fibroids cause bleeding and subfertility; myomectomy keeps the uterus, hysterectomy is the definitive cure; and a fibroid that grows after the menopause is a red flag."
+]
+}
+]

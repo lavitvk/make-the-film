@@ -1,0 +1,409 @@
+[
+{
+"img": "ttc_couple",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Submucosal fibroid, wants pregnancy"
+},
+"lines": [
+"Uterine leiomyomas. Question four. Submucosal fibroid, wants pregnancy."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"30-year-old woman",
+"p1",
+0
+],
+[
+" who is ",
+null,
+0
+],
+[
+"trying to conceive",
+"p2",
+0
+],
+[
+" has ",
+null,
+0
+],
+[
+"heavy periods",
+"p3",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"Hysteroscopy shows a ",
+null,
+1
+],
+[
+"2 cm submucosal fibroid",
+"p4",
+1
+],
+[
+"; the rest of the uterus is normal. ",
+null,
+1
+],
+[
+"What is the most appropriate ",
+null,
+2
+],
+[
+"management",
+"p5",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Hysterectomy",
+"Long-term GnRH agonist",
+"Uterine artery embolisation",
+"Hysteroscopic resection"
+],
+"ok": 3,
+"topic": "Uterine leiomyomas",
+"n": 4
+},
+{
+"img": "ttc_couple",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty year old woman who is trying to conceive has heavy periods.",
+"Hysteroscopy shows a two centimetre submucosal fibroid. The rest of the uterus is normal.",
+"What is the most appropriate management?"
+]
+},
+{
+"img": "ttc_couple",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Hysterectomy.",
+"B. Long-term G n R H agonist.",
+"C. Uterine artery embolisation.",
+"D. Hysteroscopic resection."
+]
+},
+{
+"img": "ttc_couple",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · Goal",
+"big": "Wants pregnancy",
+"sub": "Keep the uterus; avoid contraceptive treatment"
+},
+"lines": [
+"Let us decode the clues. She is trying to conceive.",
+"We must keep her uterus, and avoid treatments that stop ovulation."
+]
+},
+{
+"img": "heavy_pads",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · Symptom",
+"big": "Heavy periods",
+"sub": "Typical of a submucosal fibroid"
+},
+"lines": [
+"Heavy periods.",
+"Typical of a submucosal fibroid."
+]
+},
+{
+"img": "hysteroscopy",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · The key clue",
+"big": "2 cm, in the cavity",
+"sub": "Small and reachable from inside"
+},
+"lines": [
+"The key clue: a small, two centimetre fibroid inside the cavity.",
+"It can be reached from inside the uterus, with no cut on the abdomen."
+]
+},
+{
+"img": "treat_ladder",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p5",
+"title": "Management?? → the fibroid ladder",
+"rows": [
+[
+"Observe",
+"small, no symptoms"
+],
+[
+"Medical",
+"LNG-IUS, tranexamic, GnRH short term"
+],
+[
+"Myomectomy",
+"removes fibroids, keeps the uterus"
+],
+[
+"Hysterectomy",
+"definitive, family complete"
+]
+],
+"hi": [
+2
+]
+},
+"lines": [
+"The question asks for management. Here is the fibroid ladder.",
+"Observe small fibroids with no symptoms. Medical treatment: the hormonal coil, tranexamic acid, or a G n R H analogue for a short time. Myomectomy removes the fibroids and keeps the uterus. Hysterectomy is definitive, when the family is complete."
+]
+},
+{
+"img": "hys_resect",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p5",
+"lbl": "How it is done",
+"big": "Myomectomy from inside",
+"sub": "A loop through the hysteroscope shaves the fibroid away"
+},
+"lines": [
+"How is it done? This is a myomectomy, from inside the uterus.",
+"A wire loop through the hysteroscope shaves the fibroid away. No abdominal cut, and a quick recovery."
+]
+},
+{
+"img": "hys_resect",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p4"
+],
+"big": "D · Hysteroscopic resection",
+"sub": "Submucosal fibroid + wants pregnancy → hysteroscopic resection (myomectomy)"
+},
+"lines": [
+"So the answer is D, hysteroscopic resection.",
+"It removes the fibroid, restores the cavity, and improves her chance of pregnancy."
+]
+},
+{
+"img": "theatre",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p2",
+"big": "Hysterectomy: ends fertility",
+"sub": "She wants a baby"
+},
+"lines": [
+"Now, why are the others wrong? A, hysterectomy.",
+"It ends her fertility. She wants a baby."
+]
+},
+{
+"img": "gnrh_shrink",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p2",
+"big": "GnRH: temporary, stops ovulation",
+"sub": "Fibroid regrows when stopped"
+},
+"lines": [
+"B, a long-term G n R H agonist.",
+"It stops ovulation, and the fibroid regrows when the drug stops. It is not long-term treatment."
+]
+},
+{
+"img": "fibroid_uterus",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p2",
+"big": "Embolisation: not if pregnancy wanted",
+"sub": "May affect fertility and pregnancy"
+},
+"lines": [
+"C, uterine artery embolisation.",
+"It is generally avoided in women who want pregnancy, because it may affect fertility."
+]
+},
+{
+"img": "hys_resect",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Submucosal + wants baby",
+"HYSTEROSCOPIC",
+"#10b981"
+],
+[
+"Large intramural",
+"MYOMECTOMY",
+"#f59e0b"
+],
+[
+"Family complete",
+"HYSTERECTOMY",
+"#8b5cf6"
+]
+],
+"note": "GnRH analogues are temporary, never long-term"
+},
+"lines": [
+"Remember it like this. Submucosal fibroid, wanting a baby: hysteroscopic resection. Large fibroids in the wall: myomectomy. Family complete: hysterectomy.",
+"And G n R H analogues are temporary, never long term."
+]
+},
+{
+"img": "hys_resect",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q5 · Pain in pregnancy"
+},
+"lines": [
+"Next: question five."
+]
+}
+]

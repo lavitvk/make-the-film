@@ -1,0 +1,442 @@
+[
+{
+"img": "heavy_pads",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Keep the uterus"
+},
+"lines": [
+"Uterine leiomyomas. Question eight. Keep the uterus."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"32-year-old woman",
+"p1",
+0
+],
+[
+" has ",
+null,
+0
+],
+[
+"heavy periods and pelvic pressure",
+"p2",
+0
+],
+[
+" from ",
+null,
+0
+],
+[
+"three intramural fibroids, the largest 7 cm",
+"p3",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"The ",
+null,
+1
+],
+[
+"LNG-IUS has not helped",
+"p4",
+1
+],
+[
+". She is ",
+null,
+1
+],
+[
+"planning a pregnancy next year",
+"p5",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the most appropriate ",
+null,
+2
+],
+[
+"surgical management",
+"p6",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Hysterectomy",
+"Endometrial ablation",
+"Hysteroscopic resection",
+"Myomectomy"
+],
+"ok": 3,
+"topic": "Uterine leiomyomas",
+"n": 8
+},
+{
+"img": "heavy_pads",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty-two year old woman has heavy periods, and pelvic pressure, from three intramural fibroids, the largest seven centimetres.",
+"The hormonal coil has not helped. She is planning a pregnancy next year.",
+"What is the most appropriate surgical management?"
+]
+},
+{
+"img": "heavy_pads",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Hysterectomy.",
+"B. Endometrial ablation.",
+"C. Hysteroscopic resection.",
+"D. Myomectomy."
+]
+},
+{
+"img": "heavy_pads",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · Symptoms",
+"big": "Bleeding + pressure",
+"sub": "Symptomatic fibroids need treatment"
+},
+"lines": [
+"Let us decode the clues. Heavy periods, and pelvic pressure.",
+"Her fibroids are causing symptoms, and need treatment."
+]
+},
+{
+"img": "fib_types",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · Type",
+"big": "Intramural, up to 7 cm",
+"sub": "In the wall: not reachable from inside"
+},
+"lines": [
+"Three intramural fibroids, the largest seven centimetres.",
+"They lie inside the wall, so they cannot be reached through a hysteroscope."
+]
+},
+{
+"img": "lng_ius",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · History",
+"big": "Coil failed",
+"sub": "Medical treatment failed → surgery"
+},
+"lines": [
+"The hormonal coil has not helped.",
+"Medical treatment has failed, so we move to surgery."
+]
+},
+{
+"img": "ttc_couple",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "phrase",
+"p": "p5",
+"lbl": "Clue 4 · The key clue",
+"big": "Wants pregnancy",
+"sub": "The uterus must be kept"
+},
+"lines": [
+"The key clue: she is planning a pregnancy.",
+"So the uterus must be kept."
+]
+},
+{
+"img": "treat_ladder",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "concept",
+"p": "p6",
+"title": "Surgical management?? → the ladder",
+"rows": [
+[
+"Observe",
+"small, no symptoms"
+],
+[
+"Medical",
+"LNG-IUS, tranexamic, GnRH short term"
+],
+[
+"Myomectomy",
+"removes fibroids, keeps the uterus"
+],
+[
+"Hysterectomy",
+"definitive, family complete"
+]
+],
+"hi": [
+2
+]
+},
+"lines": [
+"The question asks for surgical management. Back to the ladder.",
+"Observe, medical treatment, myomectomy, and hysterectomy. When medical treatment fails, and she wants children: myomectomy."
+]
+},
+{
+"img": "myomectomy",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p6",
+"lbl": "What it is",
+"big": "Fibroids removed, uterus kept",
+"sub": "Open or laparoscopic; the wall is stitched"
+},
+"lines": [
+"What is a myomectomy? The fibroids are removed, and the uterus is kept.",
+"It can be open, or laparoscopic. The wall is stitched closed. A caesarean section may be advised later, if the cavity was entered."
+]
+},
+{
+"img": "myomectomy",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p3",
+"p4",
+"p5"
+],
+"big": "D · Myomectomy",
+"sub": "Symptomatic intramural fibroids + failed medical Rx + wants pregnancy → myomectomy"
+},
+"lines": [
+"So the answer is D, myomectomy.",
+"It treats her symptoms, and keeps her uterus for pregnancy."
+]
+},
+{
+"img": "theatre",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p5",
+"big": "Hysterectomy: ends fertility",
+"sub": "She plans a pregnancy"
+},
+"lines": [
+"Now, why are the others wrong? A, hysterectomy.",
+"It ends her fertility, and she plans a pregnancy."
+]
+},
+{
+"img": "hysteroscopy",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p5",
+"big": "Ablation: destroys the lining",
+"sub": "Contraindicated if pregnancy is wanted"
+},
+"lines": [
+"B, endometrial ablation.",
+"It destroys the lining, and is contraindicated if she wants a pregnancy."
+]
+},
+{
+"img": "hys_resect",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p3",
+"big": "Hysteroscopic: submucosal only",
+"sub": "Cannot reach fibroids inside the wall"
+},
+"lines": [
+"C, hysteroscopic resection.",
+"This is only for submucosal fibroids. It cannot reach fibroids inside the wall."
+]
+},
+{
+"img": "myomectomy",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Submucosal",
+"HYSTEROSCOPIC",
+"#10b981"
+],
+[
+"Intramural / subserosal",
+"MYOMECTOMY",
+"#f59e0b"
+],
+[
+"Wants pregnancy",
+"NO ABLATION",
+"#ef4444"
+]
+],
+"note": "Myomectomy keeps the uterus, but fibroids can recur"
+},
+"lines": [
+"Remember it like this. Submucosal: hysteroscopic resection. Intramural or subserosal: myomectomy. Wanting pregnancy: no ablation.",
+"And myomectomy keeps the uterus, but fibroids can come back."
+]
+},
+{
+"img": "myomectomy",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q9 · Growth after the menopause"
+},
+"lines": [
+"Next: question nine."
+]
+}
+]

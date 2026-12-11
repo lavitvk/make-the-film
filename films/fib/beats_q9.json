@@ -1,0 +1,389 @@
+[
+{
+"img": "older_woman_gp",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Growth after the menopause"
+},
+"lines": [
+"Uterine leiomyomas. Question nine. Growth after the menopause."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"62-year-old woman",
+"p1",
+0
+],
+[
+", ",
+null,
+0
+],
+[
+"postmenopausal for ten years",
+"p2",
+0
+],
+[
+" and ",
+null,
+0
+],
+[
+"not on hormone therapy",
+"p3",
+0
+],
+[
+", had known fibroids. ",
+null,
+0
+],
+[
+"She now has ",
+null,
+1
+],
+[
+"pelvic pain and a uterus that has grown rapidly over six months",
+"p4",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"most concerning diagnosis",
+"p5",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Red degeneration",
+"Leiomyosarcoma",
+"Calcified fibroid",
+"Adenomyosis"
+],
+"ok": 1,
+"topic": "Uterine leiomyomas",
+"n": 9
+},
+{
+"img": "older_woman_gp",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A sixty-two year old woman, postmenopausal for ten years, and not on hormone therapy, had known fibroids.",
+"She now has pelvic pain, and a uterus that has grown rapidly over six months.",
+"What is the most concerning diagnosis?"
+]
+},
+{
+"img": "older_woman_gp",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Red degeneration.",
+"B. Leiomyosarcoma.",
+"C. Calcified fibroid.",
+"D. Adenomyosis."
+]
+},
+{
+"img": "older_woman_gp",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · Setting",
+"big": "Postmenopausal",
+"sub": "Low oestrogen → fibroids should shrink"
+},
+"lines": [
+"Let us decode the clues. Ten years after the menopause.",
+"With low oestrogen, fibroids should shrink."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · Drugs",
+"big": "No hormone therapy",
+"sub": "No oestrogen to explain growth"
+},
+"lines": [
+"She is not on hormone therapy.",
+"So there is no oestrogen to explain growth."
+]
+},
+{
+"img": "endo_cancer",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · The key clue",
+"big": "Rapid growth after menopause",
+"sub": "A red flag for malignancy"
+},
+"lines": [
+"The key clue: rapid growth after the menopause.",
+"This is a red flag for malignancy."
+]
+},
+{
+"img": "fibroid_uterus",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p5",
+"title": "Most concerning?? → red flags",
+"rows": [
+[
+"Fibroid",
+"shrinks after the menopause"
+],
+[
+"Red flag",
+"growth after the menopause"
+],
+[
+"Red flag",
+"rapid growth with pain or bleeding"
+],
+[
+"Action",
+"urgent referral, MRI, histology"
+]
+],
+"hi": [
+1,
+2
+]
+},
+"lines": [
+"The question asks for the most concerning diagnosis. Know the red flags.",
+"A benign fibroid shrinks after the menopause. Growth after the menopause is a red flag. So is rapid growth with pain or bleeding. The action is urgent referral, M R I, and diagnosis by histology."
+]
+},
+{
+"img": "endo_cancer",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3",
+"p4"
+],
+"big": "B · Leiomyosarcoma",
+"sub": "Postmenopausal + no HRT + rapidly enlarging uterus + pain → suspect leiomyosarcoma; urgent referral"
+},
+"lines": [
+"So the answer is B, leiomyosarcoma.",
+"It is rare, but must be excluded. Refer urgently to gynaecological oncology."
+]
+},
+{
+"img": "red_degen",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p2",
+"big": "Red degeneration: pregnancy",
+"sub": "Not after the menopause"
+},
+"lines": [
+"Now, why are the others wrong? A, red degeneration.",
+"This happens in pregnancy, not after the menopause."
+]
+},
+{
+"img": "fibroid_uterus",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p4",
+"big": "Calcified: shrinks and hardens",
+"sub": "Does not grow rapidly"
+},
+"lines": [
+"C, calcified fibroid.",
+"Calcification happens as fibroids shrink. It does not grow rapidly."
+]
+},
+{
+"img": "adeno_fibroid",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p2",
+"big": "Adenomyosis: regresses after menopause",
+"sub": "Also oestrogen-dependent"
+},
+"lines": [
+"D, adenomyosis.",
+"It is also oestrogen-dependent, so it settles after the menopause."
+]
+},
+{
+"img": "older_woman_gp",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Fibroid after menopause",
+"SHOULD SHRINK",
+"#10b981"
+],
+[
+"Growth after menopause",
+"RED FLAG",
+"#ef4444"
+],
+[
+"Red flag",
+"URGENT REFERRAL",
+"#f59e0b"
+]
+],
+"note": "Sarcoma is rare, but never ignore postmenopausal growth"
+},
+"lines": [
+"Remember it like this. After the menopause, a fibroid should shrink. Growth after the menopause is a red flag. A red flag means urgent referral.",
+"Sarcoma is rare, but never ignore growth after the menopause."
+]
+},
+{
+"img": "older_woman_gp",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q10 · Found by chance"
+},
+"lines": [
+"Next: question ten."
+]
+}
+]

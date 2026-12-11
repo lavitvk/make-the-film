@@ -1,0 +1,426 @@
+[
+{
+"img": "fibroid_uterus",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Family complete, wants a cure"
+},
+"lines": [
+"Uterine leiomyomas. Question seven. Family complete, wants a cure."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"47-year-old woman, para 3",
+"p1",
+0
+],
+[
+", has ",
+null,
+0
+],
+[
+"multiple fibroids with an 18-week-size uterus",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"She has ",
+null,
+1
+],
+[
+"heavy periods despite the LNG-IUS and tranexamic acid",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"She has ",
+null,
+2
+],
+[
+"completed her family",
+"p4",
+2
+],
+[
+" and ",
+null,
+2
+],
+[
+"wants a definitive solution",
+"p5",
+2
+],
+[
+". ",
+null,
+2
+],
+[
+"What is the most appropriate ",
+null,
+3
+],
+[
+"management",
+"p6",
+3
+],
+[
+"? ",
+null,
+3
+]
+],
+"opts": [
+"Myomectomy",
+"Endometrial ablation",
+"Hysterectomy",
+"Long-term GnRH analogue"
+],
+"ok": 2,
+"topic": "Uterine leiomyomas",
+"n": 7
+},
+{
+"img": "fibroid_uterus",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A forty-seven year old woman, para three, has multiple fibroids, with an eighteen-week-size uterus.",
+"She has heavy periods, despite the hormonal coil and tranexamic acid.",
+"She has completed her family, and wants a definitive solution.",
+"What is the most appropriate management?"
+]
+},
+{
+"img": "fibroid_uterus",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Myomectomy.",
+"B. Endometrial ablation.",
+"C. Hysterectomy.",
+"D. Long-term G n R H analogue."
+]
+},
+{
+"img": "fibroid_uterus",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · Size",
+"big": "Multiple, large",
+"sub": "18-week-size uterus"
+},
+"lines": [
+"Let us decode the clues. Multiple fibroids, with an eighteen-week-size uterus.",
+"This is a large, distorted uterus."
+]
+},
+{
+"img": "treat_ladder",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · History",
+"big": "Medical treatment failed",
+"sub": "Coil and tranexamic acid did not work"
+},
+"lines": [
+"Medical treatment has failed.",
+"The hormonal coil, and tranexamic acid, did not work."
+]
+},
+{
+"img": "older_woman_gp",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · Family",
+"big": "Family complete",
+"sub": "No need to keep the uterus"
+},
+"lines": [
+"She has completed her family.",
+"There is no need to keep the uterus."
+]
+},
+{
+"img": "consent_talk",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "phrase",
+"p": "p5",
+"lbl": "Clue 4 · The key clue",
+"big": "Wants definitive",
+"sub": "Only one option cures fibroids for good"
+},
+"lines": [
+"The key clue: she wants a definitive solution.",
+"Only one option removes fibroids for good."
+]
+},
+{
+"img": "treat_ladder",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "concept",
+"p": "p6",
+"title": "Management?? → the fibroid ladder",
+"rows": [
+[
+"Observe",
+"small, no symptoms"
+],
+[
+"Medical",
+"LNG-IUS, tranexamic, GnRH short term"
+],
+[
+"Myomectomy",
+"removes fibroids, keeps the uterus"
+],
+[
+"Hysterectomy",
+"definitive, family complete"
+]
+],
+"hi": [
+3
+]
+},
+"lines": [
+"The question asks for management. Back to the fibroid ladder.",
+"Observe small fibroids. Medical treatment first for symptoms. Myomectomy to keep the uterus. And hysterectomy: definitive, when the family is complete."
+]
+},
+{
+"img": "theatre",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p3",
+"p4",
+"p5"
+],
+"big": "C · Hysterectomy",
+"sub": "Large fibroids + failed medical treatment + family complete + wants definitive → hysterectomy"
+},
+"lines": [
+"So the answer is C, hysterectomy.",
+"It cures the bleeding and the fibroids for good, with no chance of recurrence."
+]
+},
+{
+"img": "myomectomy",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p4",
+"big": "Myomectomy: to keep fertility",
+"sub": "Fibroids can recur; she wants definitive"
+},
+"lines": [
+"Now, why are the others wrong? A, myomectomy.",
+"It is for women who want to keep their uterus. Fibroids can come back, and she wants a definitive answer."
+]
+},
+{
+"img": "hysteroscopy",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p2",
+"big": "Ablation: not for a large, distorted uterus",
+"sub": "Works only in a normal-sized cavity"
+},
+"lines": [
+"B, endometrial ablation.",
+"It works only in a normal-sized cavity. Not in a large, distorted uterus."
+]
+},
+{
+"img": "gnrh_shrink",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p5",
+"big": "GnRH: temporary only",
+"sub": "Bone loss; fibroids regrow"
+},
+"lines": [
+"D, a long-term G n R H analogue.",
+"It is temporary. It causes bone loss, and the fibroids regrow when it stops."
+]
+},
+{
+"img": "theatre",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Wants fertility",
+"MYOMECTOMY",
+"#f59e0b"
+],
+[
+"Family complete + failed Rx",
+"HYSTERECTOMY",
+"#8b5cf6"
+],
+[
+"Large, distorted cavity",
+"NO ABLATION",
+"#ef4444"
+]
+],
+"note": "Hysterectomy is the only definitive cure"
+},
+"lines": [
+"Remember it like this. Wanting fertility: myomectomy. Family complete with failed treatment: hysterectomy. A large, distorted cavity: no ablation.",
+"Hysterectomy is the only definitive cure."
+]
+},
+{
+"img": "theatre",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q8 · Keep the uterus"
+},
+"lines": [
+"Next: question eight."
+]
+}
+]

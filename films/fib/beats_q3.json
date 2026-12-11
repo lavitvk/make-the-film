@@ -1,0 +1,388 @@
+[
+{
+"img": "heavy_pads",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Which fibroid type?"
+},
+"lines": [
+"Uterine leiomyomas. Question three. Which fibroid type?."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"32-year-old woman",
+"p1",
+0
+],
+[
+" has ",
+null,
+0
+],
+[
+"very heavy periods",
+"p2",
+0
+],
+[
+" and has been ",
+null,
+0
+],
+[
+"unable to conceive for two years",
+"p3",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"Ultrasound shows a ",
+null,
+1
+],
+[
+"single 3 cm fibroid distorting the uterine cavity",
+"p4",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"Which ",
+null,
+2
+],
+[
+"type of fibroid",
+"p5",
+2
+],
+[
+" is this? ",
+null,
+2
+]
+],
+"opts": [
+"Subserosal",
+"Pedunculated subserosal",
+"Submucosal",
+"Cervical"
+],
+"ok": 2,
+"topic": "Uterine leiomyomas",
+"n": 3
+},
+{
+"img": "heavy_pads",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty-two year old woman has very heavy periods, and has been unable to conceive for two years.",
+"Ultrasound shows a single three centimetre fibroid, distorting the uterine cavity.",
+"Which type of fibroid is this?"
+]
+},
+{
+"img": "heavy_pads",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Subserosal.",
+"B. Pedunculated subserosal.",
+"C. Submucosal.",
+"D. Cervical."
+]
+},
+{
+"img": "heavy_pads",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · Symptom",
+"big": "Very heavy periods",
+"sub": "Even a small fibroid can bleed a lot if it is in the cavity"
+},
+"lines": [
+"Let us decode the clues. Very heavy periods.",
+"Even a small fibroid can cause heavy bleeding, if it lies in the cavity."
+]
+},
+{
+"img": "ttc_couple",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · Fertility",
+"big": "Subfertility",
+"sub": "A distorted cavity stops implantation"
+},
+"lines": [
+"Unable to conceive for two years.",
+"A distorted cavity makes it hard for an embryo to implant."
+]
+},
+{
+"img": "fib_types",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · The key clue",
+"big": "Distorts the cavity",
+"sub": "It bulges into the endometrial cavity"
+},
+"lines": [
+"The key clue: it distorts the uterine cavity.",
+"So the fibroid bulges into the cavity, under the lining."
+]
+},
+{
+"img": "fib_types",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p5",
+"title": "Type of fibroid?? → by position",
+"rows": [
+[
+"Submucosal",
+"into the cavity: bleeding, subfertility"
+],
+[
+"Intramural",
+"in the wall: bulky uterus, bleeding"
+],
+[
+"Subserosal",
+"on the surface: pressure symptoms"
+],
+[
+"Pedunculated",
+"on a stalk: may twist → acute pain"
+]
+],
+"hi": [
+0
+]
+},
+"lines": [
+"The question asks for the type. Fibroids are named by position.",
+"Submucosal: into the cavity, causing bleeding and subfertility. Intramural: inside the wall, causing a bulky uterus and bleeding. Subserosal: on the surface, causing pressure symptoms. And pedunculated: on a stalk, which may twist and cause acute pain."
+]
+},
+{
+"img": "fib_types",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3",
+"p4"
+],
+"big": "C · Submucosal",
+"sub": "Small fibroid + heavy bleeding + subfertility + distorted cavity → submucosal fibroid"
+},
+"lines": [
+"So the answer is C, submucosal.",
+"Heavy bleeding, subfertility, and a fibroid distorting the cavity."
+]
+},
+{
+"img": "fib_types",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p4",
+"big": "Subserosal: on the outside",
+"sub": "Pressure symptoms; does not distort the cavity"
+},
+"lines": [
+"Now, why are the others wrong? A, subserosal.",
+"These grow on the outside. They cause pressure symptoms, and do not distort the cavity."
+]
+},
+{
+"img": "fib_types",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p4",
+"big": "Pedunculated: on a stalk",
+"sub": "Risk of torsion; cavity normal"
+},
+"lines": [
+"B, pedunculated subserosal.",
+"This hangs on a stalk outside the uterus. It can twist, but it does not distort the cavity."
+]
+},
+{
+"img": "fibroid_uterus",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p4",
+"big": "Cervical: rare",
+"sub": "In the cervix, not the cavity"
+},
+"lines": [
+"D, cervical.",
+"Cervical fibroids are rare, and lie in the cervix, not the cavity."
+]
+},
+{
+"img": "fib_types",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Into the cavity",
+"SUBMUCOSAL",
+"#ef4444"
+],
+[
+"In the wall",
+"INTRAMURAL",
+"#f59e0b"
+],
+[
+"On the surface",
+"SUBSEROSAL",
+"#3b82f6"
+]
+],
+"note": "Submucosal = small but troublesome: bleeding + subfertility"
+},
+"lines": [
+"Remember it like this. Into the cavity: submucosal. In the wall: intramural. On the surface: subserosal.",
+"Submucosal fibroids are small, but troublesome: bleeding, and subfertility."
+]
+},
+{
+"img": "fib_types",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q4 · Submucosal fibroid, wants pregnancy"
+},
+"lines": [
+"Next: question four."
+]
+}
+]

@@ -1,0 +1,422 @@
+[
+{
+"img": "heavy_pads",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Heavy periods, bulky uterus"
+},
+"lines": [
+"Uterine leiomyomas. Question one. Heavy periods, bulky uterus."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"40-year-old woman",
+"p1",
+0
+],
+[
+" has ",
+null,
+0
+],
+[
+"heavy, prolonged periods for two years",
+"p2",
+0
+],
+[
+", ",
+null,
+0
+],
+[
+"with a ",
+null,
+1
+],
+[
+"feeling of pelvic heaviness and urinary frequency",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"Examination shows a ",
+null,
+2
+],
+[
+"firm, irregular, non-tender uterus, about 16 weeks size",
+"p4",
+2
+],
+[
+". ",
+null,
+2
+],
+[
+"Pregnancy test is negative",
+"p5",
+3
+],
+[
+". What is the ",
+null,
+3
+],
+[
+"most likely diagnosis",
+"p6",
+3
+],
+[
+"? ",
+null,
+3
+]
+],
+"opts": [
+"Uterine leiomyoma",
+"Adenomyosis",
+"Endometrial cancer",
+"Pregnancy"
+],
+"ok": 0,
+"topic": "Uterine leiomyomas",
+"n": 1
+},
+{
+"img": "heavy_pads",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A forty year old woman has heavy, prolonged periods for two years,",
+"with a feeling of pelvic heaviness, and urinary frequency.",
+"Examination shows a firm, irregular, non-tender uterus, about sixteen weeks size.",
+"Pregnancy test is negative. What is the most likely diagnosis?"
+]
+},
+{
+"img": "heavy_pads",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Uterine leiomyoma.",
+"B. Adenomyosis.",
+"C. Endometrial cancer.",
+"D. Pregnancy."
+]
+},
+{
+"img": "heavy_pads",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · Symptom",
+"big": "Heavy, prolonged periods",
+"sub": "The most common symptom of fibroids"
+},
+"lines": [
+"Let us decode the clues. Heavy, prolonged periods.",
+"This is the most common symptom of fibroids."
+]
+},
+{
+"img": "gp_woman",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · Pressure",
+"big": "Heaviness + frequency",
+"sub": "A big uterus presses on the bladder"
+},
+"lines": [
+"Pelvic heaviness, and urinary frequency.",
+"A large uterus presses on the bladder. These are pressure symptoms."
+]
+},
+{
+"img": "fibroid_uterus",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · The key clue",
+"big": "Firm, irregular, non-tender",
+"sub": "Knobbly uterus = fibroids"
+},
+"lines": [
+"The key clue: a firm, irregular, non-tender uterus.",
+"A knobbly, firm uterus is the classic sign of fibroids."
+]
+},
+{
+"img": "preg_test",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "phrase",
+"p": "p5",
+"lbl": "Clue 4 · Test",
+"big": "Not pregnant",
+"sub": "Always exclude pregnancy with an enlarged uterus"
+},
+"lines": [
+"The pregnancy test is negative.",
+"Always exclude pregnancy when the uterus is enlarged."
+]
+},
+{
+"img": "fib_types",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "concept",
+"p": "p6",
+"title": "Diagnosis?? → what are fibroids?",
+"rows": [
+[
+"Common",
+"most common pelvic tumour in women"
+],
+[
+"Benign",
+"smooth muscle, oestrogen-dependent"
+],
+[
+"Grow",
+"in pregnancy and on oestrogen"
+],
+[
+"Shrink",
+"after the menopause"
+]
+],
+"hi": [
+0,
+1
+]
+},
+"lines": [
+"The question asks for the diagnosis. What are fibroids?",
+"They are the most common pelvic tumour in women. They are benign growths of smooth muscle, and they depend on oestrogen. So they grow in pregnancy, and shrink after the menopause."
+]
+},
+{
+"img": "fibroid_uterus",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3",
+"p4"
+],
+"big": "A · Uterine leiomyoma",
+"sub": "Heavy periods + pressure symptoms + firm, irregular, non-tender uterus → uterine leiomyoma (fibroids)"
+},
+"lines": [
+"So the answer is A, uterine leiomyoma.",
+"Heavy periods, pressure symptoms, and a firm, irregular, non-tender uterus."
+]
+},
+{
+"img": "adeno_fibroid",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p4",
+"big": "Adenomyosis: soft, uniform, tender",
+"sub": "Painful periods; not knobbly"
+},
+"lines": [
+"Now, why are the others wrong? B, adenomyosis.",
+"Adenomyosis gives a uniformly enlarged, soft, tender uterus, with painful periods. Not a firm, knobbly one."
+]
+},
+{
+"img": "endo_cancer",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p1",
+"big": "Cancer: usually postmenopausal",
+"sub": "Bleeding after the menopause; uterus often normal size"
+},
+"lines": [
+"C, endometrial cancer.",
+"This usually presents with bleeding after the menopause, and the uterus is often a normal size."
+]
+},
+{
+"img": "preg_test",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p5",
+"big": "Pregnancy: test is negative",
+"sub": "Excluded"
+},
+"lines": [
+"D, pregnancy.",
+"The pregnancy test is negative, so pregnancy is excluded."
+]
+},
+{
+"img": "fibroid_uterus",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Firm, irregular, non-tender",
+"FIBROIDS",
+"#10b981"
+],
+[
+"Soft, uniform, tender",
+"ADENOMYOSIS",
+"#8b5cf6"
+],
+[
+"Enlarged uterus",
+"PREGNANCY TEST",
+"#f59e0b"
+]
+],
+"note": "Fibroids grow with oestrogen and shrink after the menopause"
+},
+"lines": [
+"Remember it like this. Firm, irregular, non-tender: fibroids. Soft, uniform, tender: adenomyosis. Any enlarged uterus: do a pregnancy test.",
+"And fibroids grow with oestrogen, and shrink after the menopause."
+]
+},
+{
+"img": "fibroid_uterus",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q2 · The first investigation"
+},
+"lines": [
+"Next: question two."
+]
+}
+]

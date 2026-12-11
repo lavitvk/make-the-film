@@ -1,0 +1,386 @@
+[
+{
+"img": "heavy_pads",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "The first investigation"
+},
+"lines": [
+"Uterine leiomyomas. Question two. The first investigation."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"38-year-old woman",
+"p1",
+0
+],
+[
+" has ",
+null,
+0
+],
+[
+"heavy menstrual bleeding",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"Bimanual examination reveals an ",
+null,
+1
+],
+[
+"enlarged, irregular uterus",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"Haemoglobin is 10.2 g/dL",
+"p4",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the most appropriate ",
+null,
+2
+],
+[
+"initial imaging",
+"p5",
+2
+],
+[
+" to confirm the cause? ",
+null,
+2
+]
+],
+"opts": [
+"MRI of the pelvis",
+"Pelvic ultrasound",
+"CT of the abdomen",
+"Hysterosalpingography"
+],
+"ok": 1,
+"topic": "Uterine leiomyomas",
+"n": 2
+},
+{
+"img": "heavy_pads",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty-eight year old woman has heavy menstrual bleeding.",
+"Bimanual examination reveals an enlarged, irregular uterus. Haemoglobin is ten point two grams per decilitre.",
+"What is the most appropriate initial imaging to confirm the cause?"
+]
+},
+{
+"img": "heavy_pads",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. M R I of the pelvis.",
+"B. Pelvic ultrasound.",
+"C. C T of the abdomen.",
+"D. Hysterosalpingography."
+]
+},
+{
+"img": "heavy_pads",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · Symptom",
+"big": "Heavy bleeding",
+"sub": "Look for a structural cause"
+},
+"lines": [
+"Let us decode the clues. Heavy menstrual bleeding.",
+"We need to look for a structural cause."
+]
+},
+{
+"img": "fibroid_uterus",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · The key clue",
+"big": "Enlarged, irregular uterus",
+"sub": "Suspect fibroids → image the uterus"
+},
+"lines": [
+"The key clue: an enlarged, irregular uterus.",
+"This suggests fibroids, so we need to image the uterus."
+]
+},
+{
+"img": "fbc_anaemia",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · Blood",
+"big": "Anaemia",
+"sub": "Bleeding is significant; treat with iron"
+},
+"lines": [
+"Her haemoglobin is low.",
+"The bleeding is significant. She needs iron as well."
+]
+},
+{
+"img": "fib_us",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p5",
+"title": "Initial imaging?? → fibroid work-up",
+"rows": [
+[
+"Ultrasound",
+"first: transvaginal ± abdominal"
+],
+[
+"FBC",
+"check for anaemia"
+],
+[
+"Hysteroscopy",
+"submucosal: see it and resect it"
+],
+[
+"MRI",
+"mapping before surgery, or unclear"
+]
+],
+"hi": [
+0
+]
+},
+"lines": [
+"The question asks for the initial imaging. Here is the fibroid work-up.",
+"Pelvic ultrasound first, transvaginal with or without abdominal. A full blood count for anaemia. Hysteroscopy for a fibroid inside the cavity, to see it and remove it. And M R I for mapping before surgery, or when the picture is unclear."
+]
+},
+{
+"img": "fib_us",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p3"
+],
+"big": "B · Pelvic ultrasound",
+"sub": "Enlarged irregular uterus → pelvic ultrasound (transvaginal ± transabdominal) is the first-line imaging"
+},
+"lines": [
+"So the answer is B, pelvic ultrasound.",
+"It is cheap, safe, and shows the number, size, and position of the fibroids."
+]
+},
+{
+"img": "tvus_endometrium",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p5",
+"big": "MRI: second line",
+"sub": "For surgical planning, or if ultrasound is unclear"
+},
+"lines": [
+"Now, why are the others wrong? A, M R I.",
+"M R I is second line, for planning surgery, or when the ultrasound is unclear."
+]
+},
+{
+"img": "us_long",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p5",
+"big": "CT: poor for the uterus",
+"sub": "Radiation, and less detail"
+},
+"lines": [
+"C, C T.",
+"C T shows the uterus poorly, and gives radiation."
+]
+},
+{
+"img": "hysteroscopy",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p5",
+"big": "HSG: tests tubal patency",
+"sub": "Used in subfertility, not for fibroid diagnosis"
+},
+"lines": [
+"D, hysterosalpingography.",
+"This checks if the tubes are open, in subfertility. It is not the test for fibroids."
+]
+},
+{
+"img": "fib_us",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Suspected fibroids",
+"ULTRASOUND",
+"#10b981"
+],
+[
+"Inside the cavity",
+"HYSTEROSCOPY",
+"#f59e0b"
+],
+[
+"Before surgery",
+"MRI",
+"#3b82f6"
+]
+],
+"note": "Always check a full blood count for anaemia"
+},
+"lines": [
+"Remember it like this. Suspected fibroids: ultrasound. Inside the cavity: hysteroscopy. Before surgery: M R I.",
+"And always check a full blood count for anaemia."
+]
+},
+{
+"img": "fib_us",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q3 · Which fibroid type?"
+},
+"lines": [
+"Next: question three."
+]
+}
+]
