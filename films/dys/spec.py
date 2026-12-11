@@ -352,7 +352,7 @@ Q.append(dict(n=10, topic='Treating endometriosis',
  answer=(['p3', 'p4', 'p5'], 'cocp_suppress', 'Endometriosis pain + no pregnancy wish → analgesia (NSAID) + hormonal suppression (combined pill or progestogen)',
    ['So the answer is A, an anti-inflammatory drug plus the combined oral contraceptive pill.', 'Pain relief, plus hormonal suppression, is first line.']),
  wrong=[
-  (1, 'injection', 'p6', 'GnRH agonist: second line', 'Menopausal side effects and bone loss → needs add-back',
+  (1, 'pills', 'p6', 'GnRH agonist: second line', 'Menopausal side effects and bone loss → needs add-back',
    ['Now, why are the others wrong? B, a G n R H agonist alone.', 'It is second line. Alone, it causes menopausal symptoms and bone loss, so add-back hormones are needed.']),
   (2, 'theatre', 'p1', 'Hysterectomy: not for a 26-year-old', 'Only when the family is complete and all else fails',
    ['C, total hysterectomy.', 'Not for a twenty-six year old. Only when her family is complete, and everything else has failed.']),
