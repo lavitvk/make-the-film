@@ -90,7 +90,7 @@ null,
 ],
 "opts": [
 "Oestrogen",
-"Prostaglandin F two alpha",
+"Prostaglandin F2α",
 "Progesterone",
 "Oxytocin"
 ],
@@ -261,7 +261,7 @@ null,
 "p3",
 "p4"
 ],
-"big": "B · Prostaglandin F two alpha",
+"big": "B · Prostaglandin F2α",
 "sub": "Excess endometrial prostaglandin F2α → strong contractions + ischaemia → pain; gut effects → nausea, diarrhoea"
 },
 "lines": [

@@ -54,7 +54,7 @@ Q.append(dict(n=2, topic='Why do periods hurt?',
  read=['A sixteen year old girl has severe cramping pain on the first day of each period, with nausea and loose stools.',
        'Examination is normal. Her doctor explains that the pain is caused by excess production of a substance in the endometrium.',
        'Which substance is mainly responsible?'],
- opts=['Oestrogen', 'Prostaglandin F two alpha', 'Progesterone', 'Oxytocin'],
+ opts=['Oestrogen', 'Prostaglandin F2α', 'Progesterone', 'Oxytocin'],
  sopts=['Oestrogen', 'Prostaglandin F two alpha', 'Progesterone', 'Oxytocin'], ok=1,
  clues=[
   ('p2', 'cramp_teen', 'Clue 1 · Symptom', 'Cramps on day one', 'Pain is worst when the lining sheds',
