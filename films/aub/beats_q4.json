@@ -1,0 +1,433 @@
+[
+{
+"img": "heavy_pads",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Heavy periods and a pelvic mass"
+},
+"lines": [
+"Abnormal uterine bleeding. Question four. Heavy periods and a pelvic mass."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"45-year-old woman",
+"p1",
+0
+],
+[
+" presents with ",
+null,
+0
+],
+[
+"heavy, prolonged periods",
+"p2",
+0
+],
+[
+" for two years. ",
+null,
+0
+],
+[
+"She also has ",
+null,
+1
+],
+[
+"urinary frequency",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"Abdominal examination shows ",
+null,
+2
+],
+[
+"a firm, irregular, non-tender mass",
+"p4",
+2
+],
+[
+" arising from the pelvis, ",
+null,
+2
+],
+[
+"the size of a 16-week pregnancy",
+"p5",
+2
+],
+[
+". ",
+null,
+2
+],
+[
+"Pregnancy test is negative. ",
+null,
+3
+],
+[
+"What is the most likely ",
+null,
+4
+],
+[
+"diagnosis",
+"p6",
+4
+],
+[
+"? ",
+null,
+4
+]
+],
+"opts": [
+"Uterine leiomyoma",
+"Adenomyosis",
+"Endometrial carcinoma",
+"Endometrial polyp"
+],
+"ok": 0,
+"topic": "Abnormal uterine bleeding",
+"n": 4
+},
+{
+"img": "heavy_pads",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A forty-five year old woman presents with heavy, prolonged periods for two years.",
+"She also has urinary frequency.",
+"Abdominal examination shows a firm, irregular, non-tender mass arising from the pelvis, the size of a sixteen week pregnancy.",
+"Pregnancy test is negative.",
+"What is the most likely diagnosis?"
+]
+},
+{
+"img": "heavy_pads",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Uterine leiomyoma.",
+"B. Adenomyosis.",
+"C. Endometrial carcinoma.",
+"D. Endometrial polyp."
+]
+},
+{
+"img": "heavy_pads",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · Symptom",
+"big": "Heavy, prolonged periods",
+"sub": "A bigger cavity means a bigger bleeding surface"
+},
+"lines": [
+"Let us decode the clues. Heavy, prolonged periods.",
+"When the uterus is enlarged, the lining covers a bigger surface, so periods are heavier and longer."
+]
+},
+{
+"img": "older_woman_gp",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · Pressure",
+"big": "Urinary frequency",
+"sub": "A big uterus presses on the bladder"
+},
+"lines": [
+"She has urinary frequency.",
+"A big uterus presses on the bladder in front of it. That is a pressure symptom."
+]
+},
+{
+"img": "fibroid_uterus",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · The key clue",
+"big": "Firm, irregular, non-tender",
+"sub": "Irregular = separate lumps on the uterus = fibroids"
+},
+"lines": [
+"The key clue: a firm, irregular, non-tender mass.",
+"Irregular means separate lumps on the uterus. That is the typical feel of fibroids."
+]
+},
+{
+"img": "adeno_fibroid",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "phrase",
+"p": "p5",
+"lbl": "Clue 4 · Size",
+"big": "Uterus = 16-week size",
+"sub": "Uterine size is described in weeks of pregnancy"
+},
+"lines": [
+"It is the size of a sixteen week pregnancy.",
+"We describe uterine size in weeks of pregnancy. Sixteen weeks reaches about halfway to the umbilicus."
+]
+},
+{
+"img": "palm_chart",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "concept",
+"p": "p6",
+"title": "Diagnosis?? → PALM: structural causes",
+"rows": [
+[
+"Polyp",
+"uterus normal size, intermenstrual bleeding"
+],
+[
+"Adenomyosis",
+"bulky, globular, tender, painful periods"
+],
+[
+"Leiomyoma",
+"firm, irregular, non-tender"
+],
+[
+"Malignancy",
+"older, postmenopausal, risk factors"
+]
+],
+"hi": [
+2
+]
+},
+"lines": [
+"The question asks for the diagnosis. Causes of abnormal bleeding are remembered as palm coein. Palm are the structural causes.",
+"Polyp: normal-sized uterus. Adenomyosis: bulky, globular and tender, with painful periods. Leiomyoma: firm, irregular, non-tender. Malignancy: older women, with risk factors."
+]
+},
+{
+"img": "fibroid_uterus",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3",
+"p4",
+"p5"
+],
+"big": "A · Uterine leiomyoma",
+"sub": "Heavy periods + pressure symptoms + firm, irregular, enlarged uterus → fibroids; confirm with pelvic ultrasound"
+},
+"lines": [
+"So the answer is A, uterine leiomyoma, a fibroid.",
+"Heavy periods, pressure symptoms, and a firm, irregular, enlarged uterus. Confirm it with a pelvic ultrasound."
+]
+},
+{
+"img": "adeno_fibroid",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p4",
+"big": "Adenomyosis: smooth, globular, tender",
+"sub": "Here the uterus is irregular and non-tender"
+},
+"lines": [
+"Now, why are the others wrong? B, adenomyosis.",
+"Adenomyosis gives a smooth, globular, tender uterus, with painful periods. Here it is irregular and non-tender."
+]
+},
+{
+"img": "endo_cancer",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p1",
+"big": "Cancer: usually postmenopausal bleeding",
+"sub": "She still has periods, and the mass is lumpy"
+},
+"lines": [
+"C, endometrial carcinoma.",
+"It usually presents with bleeding after the menopause. She still has periods, and the lumpy mass fits fibroids."
+]
+},
+{
+"img": "hysteroscopy",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p5",
+"big": "Polyp: uterus stays normal size",
+"sub": "A polyp cannot make a 16-week mass"
+},
+"lines": [
+"D, endometrial polyp.",
+"A polyp sits inside the cavity, and the uterus stays normal in size. It cannot make a sixteen week mass."
+]
+},
+{
+"img": "fibroid_uterus",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Irregular, firm, non-tender",
+"FIBROID",
+"#10b981"
+],
+[
+"Globular, tender",
+"ADENOMYOSIS",
+"#f59e0b"
+],
+[
+"Normal size, IMB",
+"POLYP",
+"#8b5cf6"
+]
+],
+"note": "Confirm with pelvic ultrasound"
+},
+"lines": [
+"Remember it like this. Irregular, firm, non-tender: fibroid. Globular and tender: adenomyosis. Normal size, with bleeding between periods: polyp.",
+"And confirm with a pelvic ultrasound."
+]
+},
+{
+"img": "fibroid_uterus",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q5 · Postmenopausal bleeding"
+},
+"lines": [
+"Next: question five."
+]
+}
+]

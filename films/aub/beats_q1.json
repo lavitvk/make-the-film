@@ -1,0 +1,436 @@
+[
+{
+"img": "heavy_pads",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Heavy periods: the first test"
+},
+"lines": [
+"Abnormal uterine bleeding. Question one. Heavy periods: the first test."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"34-year-old woman",
+"p1",
+0
+],
+[
+" presents with ",
+null,
+0
+],
+[
+"heavy menstrual bleeding for 8 months",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"Her periods are ",
+null,
+1
+],
+[
+"regular, but she floods through a pad every hour and passes large clots",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"She feels ",
+null,
+2
+],
+[
+"tired and breathless on stairs",
+"p4",
+2
+],
+[
+". ",
+null,
+2
+],
+[
+"Abdominal and ",
+null,
+3
+],
+[
+"pelvic examination are normal",
+"p5",
+3
+],
+[
+". ",
+null,
+3
+],
+[
+"What is the most appropriate ",
+null,
+4
+],
+[
+"initial investigation",
+"p6",
+4
+],
+[
+"? ",
+null,
+4
+]
+],
+"opts": [
+"Full blood count",
+"Endometrial biopsy",
+"CT scan of the pelvis",
+"Hysteroscopy"
+],
+"ok": 0,
+"topic": "Abnormal uterine bleeding",
+"n": 1
+},
+{
+"img": "heavy_pads",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty-four year old woman presents with heavy menstrual bleeding for eight months.",
+"Her periods are regular, but she floods through a pad every hour, and passes large clots.",
+"She feels tired, and breathless on stairs.",
+"Abdominal and pelvic examination are normal.",
+"What is the most appropriate initial investigation?"
+]
+},
+{
+"img": "heavy_pads",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Full blood count.",
+"B. Endometrial biopsy.",
+"C. C T scan of the pelvis.",
+"D. Hysteroscopy."
+]
+},
+{
+"img": "heavy_pads",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · Symptom",
+"big": "Heavy menstrual bleeding",
+"sub": "Blood loss heavy enough to disturb her physical, social or emotional life"
+},
+"lines": [
+"Let us decode the clues. Heavy menstrual bleeding for eight months.",
+"Heavy menstrual bleeding means blood loss heavy enough to disturb her physical, social, or emotional life. We do not measure it; we believe the woman."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · Pattern",
+"big": "Regular + flooding + clots",
+"sub": "Regular cycle = she is ovulating. Flooding and clots = true heavy loss"
+},
+"lines": [
+"Her periods are regular, with flooding and clots.",
+"A regular cycle tells us she is ovulating. Flooding and large clots tell us the loss is truly heavy."
+]
+},
+{
+"img": "fbc_anaemia",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · The key clue",
+"big": "Tired + breathless = anaemia?",
+"sub": "Months of heavy loss drain iron → iron-deficiency anaemia"
+},
+"lines": [
+"The key clue: she is tired and breathless on stairs.",
+"Months of heavy bleeding drain her iron stores. Think iron deficiency anaemia."
+]
+},
+{
+"img": "gp_woman",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "phrase",
+"p": "p5",
+"lbl": "Clue 4 · Examination",
+"big": "Pelvis normal",
+"sub": "No enlarged uterus, no mass → imaging is not the first step"
+},
+"lines": [
+"Pelvic examination is normal.",
+"No enlarged uterus and no mass, so imaging is not the first step."
+]
+},
+{
+"img": "fbc_anaemia",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "concept",
+"p": "p6",
+"title": "Initial investigation?? → heavy bleeding work-up",
+"rows": [
+[
+"Full blood count",
+"every woman with HMB"
+],
+[
+"Pelvic ultrasound",
+"big uterus, mass, or failed treatment"
+],
+[
+"Hysteroscopy",
+"suspected polyp / submucosal fibroid"
+],
+[
+"Biopsy",
+"age ≥45 + failed treatment, or persistent IMB"
+],
+[
+"Thyroid, clotting",
+"only if signs point there"
+]
+],
+"hi": [
+0
+]
+},
+"lines": [
+"The question asks for the initial investigation. Here is the work-up for heavy menstrual bleeding.",
+"Full blood count for every woman. Pelvic ultrasound if the uterus is big, or there is a mass. Hysteroscopy if a polyp or a fibroid inside the cavity is suspected. Endometrial biopsy from forty-five years, if treatment fails. Thyroid and clotting tests only if signs point there."
+]
+},
+{
+"img": "fbc_anaemia",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3",
+"p4"
+],
+"big": "A · Full blood count",
+"sub": "Every woman with heavy menstrual bleeding → full blood count, to find and treat iron-deficiency anaemia"
+},
+"lines": [
+"So the answer is A, full blood count.",
+"Every woman with heavy menstrual bleeding needs a full blood count, to find anaemia and treat it with iron."
+]
+},
+{
+"img": "pipelle",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p1",
+"big": "Biopsy: age ≥45 or treatment failure",
+"sub": "She is 34 with regular periods → no biopsy yet"
+},
+"lines": [
+"Now, why are the others wrong? B, endometrial biopsy.",
+"Biopsy is for women aged forty-five or older, or when treatment fails, or with persistent bleeding between periods. She is thirty-four."
+]
+},
+{
+"img": "tvus_endometrium",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p5",
+"big": "CT does not assess the uterus well",
+"sub": "If imaging is needed → pelvic ultrasound"
+},
+"lines": [
+"C, a C T scan.",
+"C T is not used to assess the uterus. If imaging is needed, pelvic ultrasound is the test."
+]
+},
+{
+"img": "hysteroscopy",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p5",
+"big": "Hysteroscopy: suspected polyp or fibroid",
+"sub": "Her examination is normal → not the first test"
+},
+"lines": [
+"D, hysteroscopy.",
+"This is for a suspected polyp, or a fibroid inside the cavity. It is not a first test."
+]
+},
+{
+"img": "fbc_anaemia",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Heavy periods",
+"FBC",
+"#10b981"
+],
+[
+"Big uterus or mass",
+"ULTRASOUND",
+"#f59e0b"
+],
+[
+"Age ≥45 + failed Rx",
+"BIOPSY",
+"#8b5cf6"
+]
+],
+"note": "Thyroid tests only if there are signs of thyroid disease"
+},
+"lines": [
+"Remember it like this. Heavy periods: full blood count. Big uterus or a mass: ultrasound. Forty-five or older, with failed treatment: biopsy.",
+"And test the thyroid only if there are signs of thyroid disease."
+]
+},
+{
+"img": "fbc_anaemia",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q2 · Heavy periods, wants contraception"
+},
+"lines": [
+"Next: question two."
+]
+}
+]

@@ -1,0 +1,459 @@
+[
+{
+"img": "teen_mum_gp",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Teenager with heavy periods and easy bleeding"
+},
+"lines": [
+"Abnormal uterine bleeding. Question seven. Teenager with heavy periods and easy bleeding."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"15-year-old girl",
+"p1",
+0
+],
+[
+" has had ",
+null,
+0
+],
+[
+"very heavy periods since menarche",
+"p2",
+0
+],
+[
+" 2 years ago. ",
+null,
+0
+],
+[
+"She ",
+null,
+1
+],
+[
+"bled for 2 days after a tooth extraction",
+"p3",
+1
+],
+[
+" and has ",
+null,
+1
+],
+[
+"frequent nosebleeds",
+"p4",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"Her ",
+null,
+2
+],
+[
+"mother also has heavy periods",
+"p5",
+2
+],
+[
+". ",
+null,
+2
+],
+[
+"Haemoglobin is 9.8 g/dL. ",
+null,
+3
+],
+[
+"What is the most likely ",
+null,
+4
+],
+[
+"cause",
+"p6",
+4
+],
+[
+"? ",
+null,
+4
+]
+],
+"opts": [
+"Hypothyroidism",
+"Polycystic ovary syndrome",
+"Von Willebrand disease",
+"Endometrial polyp"
+],
+"ok": 2,
+"topic": "Abnormal uterine bleeding",
+"n": 7
+},
+{
+"img": "teen_mum_gp",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A fifteen year old girl has had very heavy periods since her first period, two years ago.",
+"She bled for two days after a tooth extraction, and has frequent nosebleeds.",
+"Her mother also has heavy periods.",
+"Her haemoglobin is nine point eight grams per decilitre.",
+"What is the most likely cause?"
+]
+},
+{
+"img": "teen_mum_gp",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Hypothyroidism.",
+"B. Polycystic ovary syndrome.",
+"C. Von Willebrand disease.",
+"D. Endometrial polyp."
+]
+},
+{
+"img": "teen_mum_gp",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · Timing",
+"big": "Heavy since the first period",
+"sub": "Heavy bleeding from menarche → think bleeding disorder"
+},
+"lines": [
+"Let us decode the clues. Very heavy periods since her first period.",
+"Heavy bleeding right from the start should make you think of a bleeding disorder."
+]
+},
+{
+"img": "dental_bleed",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · The key clue",
+"big": "Bleeding after a tooth extraction",
+"sub": "Bleeding in other places → the problem is in the blood, not the uterus"
+},
+"lines": [
+"The key clue: she bled for two days after a tooth extraction.",
+"She bleeds in other places too. So the problem is in her blood, not in her uterus."
+]
+},
+{
+"img": "vwf_platelets",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · Pattern",
+"big": "Nosebleeds",
+"sub": "Mucosal bleeding = platelet-type bleeding"
+},
+"lines": [
+"She has frequent nosebleeds.",
+"Bleeding from gums, nose and uterus is mucosal bleeding. That is the pattern of a platelet-type problem."
+]
+},
+{
+"img": "heavy_pads",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "phrase",
+"p": "p5",
+"lbl": "Clue 4 · Family",
+"big": "Mother bleeds heavily too",
+"sub": "Usually inherited as autosomal dominant"
+},
+"lines": [
+"Her mother also has heavy periods.",
+"This condition is usually inherited, autosomal dominant."
+]
+},
+{
+"img": "palm_chart",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "concept",
+"p": "p6",
+"title": "Cause?? → COEIN: non-structural causes",
+"rows": [
+[
+"Coagulopathy",
+"von Willebrand disease"
+],
+[
+"Ovulatory",
+"PCOS, thyroid, adolescence, perimenopause"
+],
+[
+"Endometrial",
+"primary lining disorder"
+],
+[
+"Iatrogenic",
+"anticoagulants, hormones, IUD"
+],
+[
+"Not classified",
+"rare causes"
+]
+],
+"hi": [
+0
+]
+},
+"lines": [
+"The question asks for the cause. Coein are the non-structural causes.",
+"Coagulopathy, such as von Willebrand disease. Ovulatory problems. Endometrial. Iatrogenic, from drugs or devices. And not yet classified."
+]
+},
+{
+"img": "vwf_platelets",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p6",
+"lbl": "Why she bleeds",
+"big": "Missing von Willebrand factor",
+"sub": "vWF glues platelets to injured vessel walls and carries factor VIII"
+},
+"lines": [
+"Why does she bleed? Von Willebrand factor glues platelets to an injured vessel wall, and carries factor eight.",
+"Without enough of it, platelets slip away, and mucosal surfaces keep oozing."
+]
+},
+{
+"img": "vwf_platelets",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3",
+"p4",
+"p5"
+],
+"big": "C · Von Willebrand disease",
+"sub": "Heavy periods since menarche + dental and nose bleeds + family history → von Willebrand disease; test vWF and clotting"
+},
+"lines": [
+"So the answer is C, von Willebrand disease.",
+"It is the commonest inherited bleeding disorder. Check von Willebrand factor levels and a clotting screen, with a haematologist."
+]
+},
+{
+"img": "thyroid",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": null,
+"big": "Hypothyroidism: no dental bleeding",
+"sub": "It would also cause tiredness, weight gain, cold intolerance"
+},
+"lines": [
+"Now, why are the others wrong? A, hypothyroidism.",
+"It can cause heavy periods, but not bleeding after dental work, or nosebleeds."
+]
+},
+{
+"img": "pcos_ovary",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p3",
+"big": "PCOS: irregular, infrequent periods",
+"sub": "It does not cause bleeding elsewhere"
+},
+"lines": [
+"B, polycystic ovary syndrome.",
+"It causes irregular, infrequent periods. It does not cause bleeding from the gums or nose."
+]
+},
+{
+"img": "hysteroscopy",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p4",
+"big": "Polyps: rare in teenagers",
+"sub": "And a polyp cannot cause nosebleeds"
+},
+"lines": [
+"D, endometrial polyp.",
+"Polyps are rare in teenagers, and cannot explain bleeding from the nose or gums."
+]
+},
+{
+"img": "dental_bleed",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Heavy since menarche",
+"THINK BLOOD",
+"#f59e0b"
+],
+[
+"+ dental or nose bleeds",
+"VON WILLEBRAND",
+"#ef4444"
+],
+[
+"Test",
+"vWF + CLOTTING",
+"#8b5cf6"
+]
+],
+"note": "The commonest inherited bleeding disorder"
+},
+"lines": [
+"Remember it like this. Heavy periods since the first period: think of the blood. Plus dental bleeding or nosebleeds: von Willebrand disease.",
+"Test von Willebrand factor and clotting."
+]
+},
+{
+"img": "dental_bleed",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q8 · Irregular heavy periods with hirsutism"
+},
+"lines": [
+"Next: question eight."
+]
+}
+]

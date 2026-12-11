@@ -1,0 +1,394 @@
+[
+{
+"img": "heavy_pads",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Acute heavy bleeding with shock"
+},
+"lines": [
+"Abnormal uterine bleeding. Question ten. Acute heavy bleeding with shock."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"40-year-old woman",
+"p1",
+0
+],
+[
+" is brought to the emergency department with ",
+null,
+0
+],
+[
+"very heavy vaginal bleeding",
+"p2",
+0
+],
+[
+", soaking a pad every 15 minutes. ",
+null,
+0
+],
+[
+"She is ",
+null,
+1
+],
+[
+"pale and dizzy",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"Pulse is ",
+null,
+2
+],
+[
+"124/min and blood pressure 86/52 mmHg",
+"p4",
+2
+],
+[
+". ",
+null,
+2
+],
+[
+"What is the most appropriate ",
+null,
+3
+],
+[
+"initial step",
+"p5",
+3
+],
+[
+"? ",
+null,
+3
+]
+],
+"opts": [
+"Two large-bore IV cannulae, fluids and crossmatch",
+"Oral norethisterone and discharge",
+"Urgent hysterectomy",
+"Pelvic ultrasound"
+],
+"ok": 0,
+"topic": "Abnormal uterine bleeding",
+"n": 10
+},
+{
+"img": "heavy_pads",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A forty year old woman is brought to the emergency department with very heavy vaginal bleeding, soaking a pad every fifteen minutes.",
+"She is pale, and dizzy.",
+"Her pulse is one hundred and twenty-four per minute, and her blood pressure is eighty-six over fifty-two.",
+"What is the most appropriate initial step?"
+]
+},
+{
+"img": "heavy_pads",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Two large bore I V cannulas, fluids, and crossmatch.",
+"B. Oral norethisterone, and discharge.",
+"C. Urgent hysterectomy.",
+"D. Pelvic ultrasound."
+]
+},
+{
+"img": "heavy_pads",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · Symptom",
+"big": "Acute heavy bleeding",
+"sub": "A pad every 15 minutes = rapid blood loss"
+},
+"lines": [
+"Let us decode the clues. Very heavy bleeding, a pad every fifteen minutes.",
+"That is rapid blood loss."
+]
+},
+{
+"img": "collapse_iv",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · Signs",
+"big": "Pale and dizzy",
+"sub": "Poor blood supply to the brain"
+},
+"lines": [
+"She is pale and dizzy.",
+"Her brain is not getting enough blood."
+]
+},
+{
+"img": "emergency",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · The key clue",
+"big": "Fast pulse + low blood pressure = shock",
+"sub": "Haemodynamically unstable → resuscitate before anything else"
+},
+"lines": [
+"The key clue: pulse one hundred and twenty-four, and blood pressure eighty-six over fifty-two.",
+"A fast pulse with low blood pressure is shock. She is unstable, so resuscitate before anything else."
+]
+},
+{
+"img": "blood_products",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p5",
+"title": "Initial step?? → acute uterine bleeding",
+"rows": [
+[
+"Resuscitate",
+"ABC, IV access, fluids, blood"
+],
+[
+"Pregnancy test",
+"exclude pregnancy"
+],
+[
+"Stop bleeding",
+"tranexamic acid, high-dose progestogen"
+],
+[
+"Find the cause",
+"PALM-COEIN, once stable"
+]
+],
+"hi": [
+0
+]
+},
+"lines": [
+"The question asks for the initial step. Here is the order for acute uterine bleeding.",
+"One, resuscitate: airway, breathing, circulation, with I V access, fluids, and blood. Two, a pregnancy test. Three, stop the bleeding, with tranexamic acid or a high-dose progestogen. Four, find the cause, once she is stable."
+]
+},
+{
+"img": "collapse_iv",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3",
+"p4"
+],
+"big": "A · Two large-bore IV cannulae, fluids and crossmatch",
+"sub": "Unstable → ABC first: two large-bore cannulae, fluids, crossmatch blood; then pregnancy test and stop the bleeding"
+},
+"lines": [
+"So the answer is A: two large bore I V cannulas, fluids, and crossmatch.",
+"Take blood for a full blood count, clotting, and group and crossmatch. Then a pregnancy test, and stop the bleeding."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p4",
+"big": "Never discharge an unstable patient",
+"sub": "Hormones act over hours to days"
+},
+"lines": [
+"Now, why are the others wrong? B, oral norethisterone and discharge.",
+"Never discharge an unstable patient. Hormones take hours to days to work."
+]
+},
+{
+"img": "theatre",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p4",
+"big": "Hysterectomy: last resort",
+"sub": "Resuscitate first; most respond to medical treatment"
+},
+"lines": [
+"C, urgent hysterectomy.",
+"It is the last resort. Resuscitate first. Most women respond to medical treatment."
+]
+},
+{
+"img": "tvus_endometrium",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p4",
+"big": "Scan later, once stable",
+"sub": "Never send an unstable patient for imaging"
+},
+"lines": [
+"D, pelvic ultrasound.",
+"The scan comes later. Never send an unstable patient for imaging."
+]
+},
+{
+"img": "collapse_iv",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Shocked",
+"RESUSCITATE",
+"#ef4444"
+],
+[
+"Then",
+"PREGNANCY TEST",
+"#f59e0b"
+],
+[
+"Then",
+"STOP BLEEDING",
+"#10b981"
+]
+],
+"note": "Then find the cause: PALM-COEIN"
+},
+"lines": [
+"Remember it like this. Shocked: resuscitate. Then a pregnancy test. Then stop the bleeding.",
+"And only then, find the cause, with palm coein."
+]
+},
+{
+"img": "collapse_iv",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Topic complete",
+"acc": "Pregnancy test · Resuscitate · PALM-COEIN · Postmenopausal bleeding"
+},
+"lines": [
+"That completes abnormal uterine bleeding. Remember: pregnancy test first, resuscitate if unstable, then think palm coein, and never ignore bleeding after the menopause."
+]
+}
+]

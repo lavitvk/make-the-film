@@ -1,0 +1,400 @@
+[
+{
+"img": "colposcope",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Bleeding after intercourse"
+},
+"lines": [
+"Abnormal uterine bleeding. Question six. Bleeding after intercourse."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"32-year-old woman",
+"p1",
+0
+],
+[
+" presents with ",
+null,
+0
+],
+[
+"bleeding after sexual intercourse",
+"p2",
+0
+],
+[
+" for 3 months. ",
+null,
+0
+],
+[
+"She also has ",
+null,
+1
+],
+[
+"occasional spotting between periods",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"Her ",
+null,
+2
+],
+[
+"last cervical screening was 5 years ago",
+"p4",
+2
+],
+[
+". ",
+null,
+2
+],
+[
+"Pregnancy test is negative. ",
+null,
+3
+],
+[
+"What is the most appropriate ",
+null,
+4
+],
+[
+"next step",
+"p5",
+4
+],
+[
+"? ",
+null,
+4
+]
+],
+"opts": [
+"Tranexamic acid",
+"Combined oral contraceptive pill",
+"Pelvic ultrasound",
+"Speculum examination of the cervix"
+],
+"ok": 3,
+"topic": "Abnormal uterine bleeding",
+"n": 6
+},
+{
+"img": "colposcope",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty-two year old woman presents with bleeding after sexual intercourse for three months.",
+"She also has occasional spotting between periods.",
+"Her last cervical screening was five years ago.",
+"Pregnancy test is negative.",
+"What is the most appropriate next step?"
+]
+},
+{
+"img": "colposcope",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Tranexamic acid.",
+"B. Combined oral contraceptive pill.",
+"C. Pelvic ultrasound.",
+"D. Speculum examination of the cervix."
+]
+},
+{
+"img": "colposcope",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · The key clue",
+"big": "Postcoital bleeding = think cervix",
+"sub": "The cervix is touched during intercourse → bleeds if its surface is abnormal"
+},
+"lines": [
+"Let us decode the clues. The key clue: bleeding after intercourse.",
+"The cervix is touched during intercourse. If its surface is abnormal, it bleeds. So think cervix."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · Pattern",
+"big": "Spotting between periods",
+"sub": "Intermenstrual bleeding also points to the cervix or the lining"
+},
+"lines": [
+"She also spots between periods.",
+"Bleeding between periods also points to the cervix, or the lining."
+]
+},
+{
+"img": "gp_woman",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · Screening",
+"big": "Screening overdue",
+"sub": "Cervical cancer must be excluded"
+},
+"lines": [
+"Her last cervical screening was five years ago.",
+"She is overdue. Cervical cancer must be excluded."
+]
+},
+{
+"img": "colposcope",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p5",
+"title": "Next step?? → causes of postcoital bleeding",
+"rows": [
+[
+"Ectropion",
+"common; pill users, pregnancy"
+],
+[
+"Cervicitis",
+"chlamydia, gonorrhoea"
+],
+[
+"Cervical polyp",
+"small, smooth, red"
+],
+[
+"Cervical cancer",
+"must be excluded"
+]
+],
+"hi": [
+3
+]
+},
+"lines": [
+"The question asks for the next step. First, know the causes of bleeding after intercourse.",
+"Ectropion, common in pill users. Cervicitis, from chlamydia or gonorrhoea. A cervical polyp. And cervical cancer, which must always be excluded. All of them are seen by looking at the cervix."
+]
+},
+{
+"img": "spec_tray",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3",
+"p4"
+],
+"big": "D · Speculum examination of the cervix",
+"sub": "Postcoital bleeding → look at the cervix with a speculum and swab for chlamydia; suspicious cervix → urgent colposcopy"
+},
+"lines": [
+"So the answer is D, speculum examination of the cervix.",
+"Look at the cervix, and take swabs for chlamydia and gonorrhoea. If the cervix looks suspicious, refer urgently for colposcopy."
+]
+},
+{
+"img": "txa_vial",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p2",
+"big": "Tranexamic acid treats heavy periods",
+"sub": "It does not find the cause"
+},
+"lines": [
+"Now, why are the others wrong? A, tranexamic acid.",
+"It treats heavy periods. It does not find the cause of bleeding after intercourse."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p4",
+"big": "Never treat before looking",
+"sub": "The pill can even cause an ectropion"
+},
+"lines": [
+"B, the combined pill.",
+"Never treat before you look at the cervix. The pill can even cause an ectropion."
+]
+},
+{
+"img": "tvus_endometrium",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p2",
+"big": "Ultrasound does not show the cervix surface",
+"sub": "The cervix must be seen directly"
+},
+"lines": [
+"C, pelvic ultrasound.",
+"Ultrasound does not show the surface of the cervix. It must be seen directly."
+]
+},
+{
+"img": "colposcope",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Postcoital bleeding",
+"SPECULUM",
+"#10b981"
+],
+[
+"Suspicious cervix",
+"COLPOSCOPY",
+"#ef4444"
+],
+[
+"Always swab for",
+"CHLAMYDIA",
+"#8b5cf6"
+]
+],
+"note": "A screening test is not a test for symptoms"
+},
+"lines": [
+"Remember it like this. Bleeding after intercourse: speculum examination. Suspicious cervix: urgent colposcopy. And always swab for chlamydia.",
+"A routine screening test is not the way to investigate symptoms."
+]
+},
+{
+"img": "colposcope",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q7 · Teenager with heavy periods and easy bleeding"
+},
+"lines": [
+"Next: question seven."
+]
+}
+]

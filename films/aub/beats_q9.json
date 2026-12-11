@@ -1,0 +1,396 @@
+[
+{
+"img": "gp_woman",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Irregular bleeding: the first test"
+},
+"lines": [
+"Abnormal uterine bleeding. Question nine. Irregular bleeding: the first test."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"27-year-old woman",
+"p1",
+0
+],
+[
+" presents with ",
+null,
+0
+],
+[
+"irregular vaginal bleeding for 10 days",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"She is ",
+null,
+1
+],
+[
+"sexually active and does not use contraception",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"Her ",
+null,
+2
+],
+[
+"last normal period was 7 weeks ago",
+"p4",
+2
+],
+[
+". ",
+null,
+2
+],
+[
+"She is haemodynamically stable. ",
+null,
+3
+],
+[
+"What is the most appropriate ",
+null,
+4
+],
+[
+"first investigation",
+"p5",
+4
+],
+[
+"? ",
+null,
+4
+]
+],
+"opts": [
+"Pelvic ultrasound",
+"Full blood count",
+"Endometrial biopsy",
+"Pregnancy test (β-hCG)"
+],
+"ok": 3,
+"topic": "Abnormal uterine bleeding",
+"n": 9
+},
+{
+"img": "gp_woman",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-seven year old woman presents with irregular vaginal bleeding for ten days.",
+"She is sexually active, and does not use contraception.",
+"Her last normal period was seven weeks ago.",
+"She is haemodynamically stable.",
+"What is the most appropriate first investigation?"
+]
+},
+{
+"img": "gp_woman",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Pelvic ultrasound.",
+"B. Full blood count.",
+"C. Endometrial biopsy.",
+"D. Pregnancy test."
+]
+},
+{
+"img": "gp_woman",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Patient",
+"big": "Reproductive age",
+"sub": "Every woman who could be pregnant: think pregnancy first"
+},
+"lines": [
+"Let us decode the clues. A twenty-seven year old woman.",
+"She is of reproductive age. In any woman who could be pregnant, think pregnancy first."
+]
+},
+{
+"img": "contraception",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · Risk",
+"big": "No contraception",
+"sub": "She can become pregnant"
+},
+"lines": [
+"She is sexually active, without contraception.",
+"So she can become pregnant."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · The key clue",
+"big": "Last period 7 weeks ago",
+"sub": "A late period + bleeding = pregnancy complication until proven otherwise"
+},
+"lines": [
+"The key clue: her last normal period was seven weeks ago.",
+"A late period followed by bleeding is a complication of pregnancy, until proven otherwise. Miscarriage, or ectopic pregnancy."
+]
+},
+{
+"img": "preg_test",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p5",
+"title": "First investigation?? → bleeding in a woman who could be pregnant",
+"rows": [
+[
+"Pregnancy test",
+"always first"
+],
+[
+"Positive",
+"miscarriage or ectopic pathway"
+],
+[
+"Negative",
+"PALM-COEIN work-up"
+]
+],
+"hi": [
+0
+]
+},
+"lines": [
+"The question asks for the first investigation. The rule is simple.",
+"Pregnancy test first. If positive, follow the early pregnancy pathway: miscarriage or ectopic. If negative, work through palm coein."
+]
+},
+{
+"img": "preg_test",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3",
+"p4"
+],
+"big": "D · Pregnancy test (β-hCG)",
+"sub": "Any abnormal bleeding in a woman of reproductive age → pregnancy test first; positive → scan for miscarriage or ectopic"
+},
+"lines": [
+"So the answer is D, a pregnancy test.",
+"Any abnormal bleeding in a woman of reproductive age: pregnancy test first. If positive, scan for miscarriage or ectopic pregnancy."
+]
+},
+{
+"img": "tvus_endometrium",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p4",
+"big": "Ultrasound comes after the test",
+"sub": "The hCG result tells us what the scan should show"
+},
+"lines": [
+"Now, why are the others wrong? A, pelvic ultrasound.",
+"The scan comes after the test. The pregnancy hormone level tells us what the scan should show."
+]
+},
+{
+"img": "fbc_anaemia",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": null,
+"big": "FBC is useful, but not first",
+"sub": "It does not tell us why she is bleeding"
+},
+"lines": [
+"B, full blood count.",
+"Useful, but it does not tell us why she is bleeding."
+]
+},
+{
+"img": "pipelle",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p4",
+"big": "Never biopsy before excluding pregnancy",
+"sub": "It could disturb a pregnancy"
+},
+"lines": [
+"C, endometrial biopsy.",
+"Never put an instrument into the uterus before you exclude pregnancy."
+]
+},
+{
+"img": "preg_test",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Could be pregnant + bleeding",
+"hCG FIRST",
+"#ef4444"
+],
+[
+"Positive",
+"EARLY PREGNANCY",
+"#f59e0b"
+],
+[
+"Negative",
+"PALM-COEIN",
+"#8b5cf6"
+]
+],
+"note": "Pregnancy test before any scan, biopsy or hormone"
+},
+"lines": [
+"Remember it like this. Any woman who could be pregnant and is bleeding: pregnancy test first. Positive: the early pregnancy pathway. Negative: palm coein.",
+"Always before any scan, biopsy, or hormone."
+]
+},
+{
+"img": "preg_test",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q10 · Acute heavy bleeding with shock"
+},
+"lines": [
+"Next: question ten."
+]
+}
+]

@@ -1,0 +1,454 @@
+[
+{
+"img": "heavy_pads",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Heavy periods, trying to conceive"
+},
+"lines": [
+"Abnormal uterine bleeding. Question three. Heavy periods, trying to conceive."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"29-year-old woman",
+"p1",
+0
+],
+[
+" has ",
+null,
+0
+],
+[
+"heavy but regular periods",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"Her ",
+null,
+1
+],
+[
+"examination and pelvic ultrasound are normal",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"She and her husband are ",
+null,
+2
+],
+[
+"trying to conceive",
+"p4",
+2
+],
+[
+". ",
+null,
+2
+],
+[
+"She asks for something to ",
+null,
+3
+],
+[
+"reduce the bleeding during her periods",
+"p5",
+3
+],
+[
+". ",
+null,
+3
+],
+[
+"Which ",
+null,
+4
+],
+[
+"treatment",
+"p6",
+4
+],
+[
+" is most appropriate? ",
+null,
+4
+]
+],
+"opts": [
+"Levonorgestrel intrauterine system",
+"Combined oral contraceptive pill",
+"Tranexamic acid",
+"Oral norethisterone"
+],
+"ok": 2,
+"topic": "Abnormal uterine bleeding",
+"n": 3
+},
+{
+"img": "heavy_pads",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-nine year old woman has heavy, but regular periods.",
+"Her examination and pelvic ultrasound are normal.",
+"She and her husband are trying to conceive.",
+"She asks for something to reduce the bleeding during her periods.",
+"Which treatment is most appropriate?"
+]
+},
+{
+"img": "heavy_pads",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Levonorgestrel intrauterine system.",
+"B. Combined oral contraceptive pill.",
+"C. Tranexamic acid.",
+"D. Oral norethisterone."
+]
+},
+{
+"img": "heavy_pads",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · Symptom",
+"big": "Heavy, regular periods",
+"sub": "Ovulatory heavy menstrual bleeding"
+},
+"lines": [
+"Let us decode the clues. Heavy, but regular periods.",
+"She is ovulating. This is ovulatory heavy menstrual bleeding."
+]
+},
+{
+"img": "tvus_endometrium",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · Scan",
+"big": "Normal uterus",
+"sub": "No structural cause → medical treatment"
+},
+"lines": [
+"Examination and ultrasound are normal.",
+"No structural cause, so medical treatment is the answer."
+]
+},
+{
+"img": "ttc_couple",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · The key clue",
+"big": "Trying to conceive",
+"sub": "Anything that is a contraceptive is unacceptable"
+},
+"lines": [
+"The key clue: they are trying to conceive.",
+"So any treatment that works as a contraceptive is unacceptable."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "phrase",
+"p": "p5",
+"lbl": "Clue 4 · Timing",
+"big": "Only during periods",
+"sub": "Taken only on bleeding days → no effect on conception"
+},
+"lines": [
+"She wants something just during her periods.",
+"A drug taken only on bleeding days does not stop her conceiving."
+]
+},
+{
+"img": "treat_ladder",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "concept",
+"p": "p6",
+"title": "Treatment?? → heavy bleeding ladder",
+"rows": [
+[
+"LNG-IUS",
+"1st line when no structural cause"
+],
+[
+"Tranexamic / mefenamic acid",
+"non-hormonal, only on bleeding days"
+],
+[
+"Combined pill / progestogen",
+"hormonal tablets"
+],
+[
+"Surgery",
+"ablation, myomectomy, hysterectomy"
+]
+],
+"hi": [
+1
+]
+},
+"lines": [
+"The question asks for the treatment. Go back to the ladder.",
+"The intrauterine system, the combined pill, and progestogens all prevent pregnancy. The non-hormonal choices are tranexamic acid and mefenamic acid."
+]
+},
+{
+"img": "txa_vial",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p6",
+"lbl": "How it works",
+"big": "Tranexamic acid protects the clot",
+"sub": "Antifibrinolytic: stops clots in the uterus breaking down → less bleeding. 1 g three times a day, up to 4 days"
+},
+"lines": [
+"How does tranexamic acid work? It is an antifibrinolytic.",
+"It stops the clots in the uterus from breaking down, so bleeding is less. One gram three times a day, for up to four days, starting with the period."
+]
+},
+{
+"img": "txa_vial",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p3",
+"p4",
+"p5"
+],
+"big": "C · Tranexamic acid",
+"sub": "Wants pregnancy → non-hormonal treatment on bleeding days: tranexamic acid (or mefenamic acid)"
+},
+"lines": [
+"So the answer is C, tranexamic acid.",
+"She wants to conceive, so we choose a non-hormonal drug, taken only on the days of bleeding."
+]
+},
+{
+"img": "lng_ius",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p4",
+"big": "The IUS is a contraceptive",
+"sub": "She is trying to conceive"
+},
+"lines": [
+"Now, why are the others wrong? A, the intrauterine system.",
+"It is a contraceptive, and she wants to become pregnant."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p4",
+"big": "The combined pill stops ovulation",
+"sub": "It would stop her conceiving"
+},
+"lines": [
+"B, the combined pill.",
+"It stops ovulation, so she could not conceive."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p4",
+"big": "Norethisterone suppresses ovulation",
+"sub": "Long-cycle norethisterone for heavy periods is not for a woman trying to conceive"
+},
+"lines": [
+"D, oral norethisterone.",
+"Given for heavy periods over most of the cycle, it suppresses ovulation. Not for a woman trying to conceive."
+]
+},
+{
+"img": "txa_vial",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Wants contraception",
+"LNG-IUS",
+"#10b981"
+],
+[
+"Wants pregnancy",
+"TRANEXAMIC",
+"#f59e0b"
+],
+[
+"Pain as well",
+"MEFENAMIC",
+"#8b5cf6"
+]
+],
+"note": "Both are taken only on the days of bleeding"
+},
+"lines": [
+"Remember it like this. Wants contraception: the intrauterine system. Wants pregnancy: tranexamic acid. Painful periods as well: mefenamic acid.",
+"Both tablets are taken only on the days of bleeding."
+]
+},
+{
+"img": "txa_vial",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q4 · Heavy periods and a pelvic mass"
+},
+"lines": [
+"Next: question four."
+]
+}
+]

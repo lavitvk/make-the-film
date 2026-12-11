@@ -1,0 +1,453 @@
+[
+{
+"img": "calendar",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Irregular heavy periods with hirsutism"
+},
+"lines": [
+"Abnormal uterine bleeding. Question eight. Irregular heavy periods with hirsutism."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"24-year-old woman",
+"p1",
+0
+],
+[
+" has ",
+null,
+0
+],
+[
+"irregular periods every 2–4 months",
+"p2",
+0
+],
+[
+", which are ",
+null,
+0
+],
+[
+"heavy and prolonged",
+"p3",
+0
+],
+[
+" when they come. ",
+null,
+0
+],
+[
+"She has ",
+null,
+1
+],
+[
+"acne and excess facial hair",
+"p4",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"Her ",
+null,
+2
+],
+[
+"BMI is 33 kg/m²",
+"p5",
+2
+],
+[
+". Pregnancy test is negative. ",
+null,
+2
+],
+[
+"What is the most likely ",
+null,
+3
+],
+[
+"cause of her bleeding",
+"p6",
+3
+],
+[
+"? ",
+null,
+3
+]
+],
+"opts": [
+"Endometrial polyp",
+"Ovulatory dysfunction (PCOS)",
+"Adenomyosis",
+"Cervical ectropion"
+],
+"ok": 1,
+"topic": "Abnormal uterine bleeding",
+"n": 8
+},
+{
+"img": "calendar",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-four year old woman has irregular periods, every two to four months, which are heavy and prolonged when they come.",
+"She has acne, and excess facial hair.",
+"Her body mass index is thirty-three. Pregnancy test is negative.",
+"What is the most likely cause of her bleeding?"
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Endometrial polyp.",
+"B. Ovulatory dysfunction, from polycystic ovary syndrome.",
+"C. Adenomyosis.",
+"D. Cervical ectropion."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · The key clue",
+"big": "Periods every 2–4 months",
+"sub": "An irregular cycle = she is not ovulating regularly"
+},
+"lines": [
+"Let us decode the clues. The key clue: periods only every two to four months.",
+"An irregular cycle means she is not ovulating regularly."
+]
+},
+{
+"img": "heavy_pads",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · Pattern",
+"big": "Heavy when they come",
+"sub": "The lining builds up for months, then sheds heavily"
+},
+"lines": [
+"They are heavy and prolonged when they come.",
+"The lining builds up for months, then sheds all at once."
+]
+},
+{
+"img": "acne",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · Androgens",
+"big": "Acne + hirsutism",
+"sub": "Signs of excess androgen"
+},
+"lines": [
+"She has acne and excess facial hair.",
+"These are signs of too much androgen."
+]
+},
+{
+"img": "gp_woman",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "phrase",
+"p": "p5",
+"lbl": "Clue 4 · Weight",
+"big": "Obesity",
+"sub": "Insulin resistance drives the ovaries to make more androgen"
+},
+"lines": [
+"Her body mass index is thirty-three.",
+"Obesity and insulin resistance push the ovaries to make even more androgen."
+]
+},
+{
+"img": "palm_chart",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "concept",
+"p": "p6",
+"title": "Cause?? → COEIN: non-structural causes",
+"rows": [
+[
+"Coagulopathy",
+"von Willebrand disease"
+],
+[
+"Ovulatory",
+"PCOS, thyroid, adolescence, perimenopause"
+],
+[
+"Endometrial",
+"primary lining disorder"
+],
+[
+"Iatrogenic",
+"anticoagulants, hormones, IUD"
+],
+[
+"Not classified",
+"rare causes"
+]
+],
+"hi": [
+1
+]
+},
+"lines": [
+"The question asks for the cause. Look at the non-structural causes, coein.",
+"O is ovulatory dysfunction: polycystic ovary syndrome, thyroid disease, the teenage years, and the perimenopause."
+]
+},
+{
+"img": "anovul",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p6",
+"lbl": "Why no ovulation → heavy bleeding",
+"big": "No progesterone → the lining overgrows",
+"sub": "No ovulation → no corpus luteum → oestrogen unopposed → thick lining sheds irregularly"
+},
+"lines": [
+"Why does no ovulation cause heavy bleeding? Without ovulation there is no corpus luteum, and no progesterone.",
+"Oestrogen alone keeps thickening the lining, until it breaks down irregularly and heavily. Over years, this risks endometrial hyperplasia."
+]
+},
+{
+"img": "pcos_ovary",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3",
+"p4",
+"p5"
+],
+"big": "B · Ovulatory dysfunction (PCOS)",
+"sub": "Irregular heavy periods + hyperandrogenism + obesity → anovulatory bleeding from PCOS; weight loss + combined pill or cyclical progestogen"
+},
+"lines": [
+"So the answer is B, ovulatory dysfunction, from polycystic ovary syndrome.",
+"Treat with weight loss, and the combined pill or a cyclical progestogen, to protect the lining."
+]
+},
+{
+"img": "hysteroscopy",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p2",
+"big": "Polyp: bleeding between periods",
+"sub": "It does not stop ovulation or cause hirsutism"
+},
+"lines": [
+"Now, why are the others wrong? A, endometrial polyp.",
+"A polyp causes bleeding between periods. It does not stop ovulation, or cause excess hair."
+]
+},
+{
+"img": "adeno_fibroid",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p1",
+"big": "Adenomyosis: older women, painful periods",
+"sub": "Her cycle problem is ovulation, not the muscle"
+},
+"lines": [
+"C, adenomyosis.",
+"This usually affects older women who have had children, with painful periods. It does not make the cycle irregular."
+]
+},
+{
+"img": "colposcope",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p2",
+"big": "Ectropion: spotting after intercourse",
+"sub": "It does not make periods irregular"
+},
+"lines": [
+"D, cervical ectropion.",
+"It causes spotting after intercourse. It does not make periods irregular."
+]
+},
+{
+"img": "pcos_ovary",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Irregular + heavy",
+"ANOVULATION",
+"#f59e0b"
+],
+[
+"+ acne, hirsutism",
+"PCOS",
+"#8b5cf6"
+],
+[
+"Protect the lining",
+"PILL / PROGESTOGEN",
+"#10b981"
+]
+],
+"note": "Fewer than 4 bleeds a year → protect the endometrium"
+},
+"lines": [
+"Remember it like this. Irregular and heavy: anovulation. With acne and hirsutism: polycystic ovary syndrome. Treatment: the pill or a progestogen, to protect the lining.",
+"If she has fewer than four bleeds a year, she needs that protection."
+]
+},
+{
+"img": "pcos_ovary",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q9 · Irregular bleeding: the first test"
+},
+"lines": [
+"Next: question nine."
+]
+}
+]

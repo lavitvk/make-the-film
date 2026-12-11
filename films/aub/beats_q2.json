@@ -1,0 +1,448 @@
+[
+{
+"img": "heavy_pads",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Heavy periods, wants contraception"
+},
+"lines": [
+"Abnormal uterine bleeding. Question two. Heavy periods, wants contraception."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"38-year-old woman, P3",
+"p1",
+0
+],
+[
+", has ",
+null,
+0
+],
+[
+"heavy, regular periods",
+"p2",
+0
+],
+[
+" that affect her work. ",
+null,
+0
+],
+[
+"Pelvic ultrasound shows ",
+null,
+1
+],
+[
+"a normal-sized uterus with no fibroids or polyps",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"She ",
+null,
+2
+],
+[
+"has completed her family",
+"p4",
+2
+],
+[
+" and ",
+null,
+2
+],
+[
+"wants long-term contraception",
+"p5",
+2
+],
+[
+". ",
+null,
+2
+],
+[
+"What is the most appropriate ",
+null,
+3
+],
+[
+"first-line treatment",
+"p6",
+3
+],
+[
+"? ",
+null,
+3
+]
+],
+"opts": [
+"Tranexamic acid",
+"Levonorgestrel intrauterine system",
+"Endometrial ablation",
+"Hysterectomy"
+],
+"ok": 1,
+"topic": "Abnormal uterine bleeding",
+"n": 2
+},
+{
+"img": "heavy_pads",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty-eight year old woman, para three, has heavy, regular periods that affect her work.",
+"Pelvic ultrasound shows a normal-sized uterus, with no fibroids or polyps.",
+"She has completed her family, and wants long-term contraception.",
+"What is the most appropriate first-line treatment?"
+]
+},
+{
+"img": "heavy_pads",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Tranexamic acid.",
+"B. Levonorgestrel intrauterine system.",
+"C. Endometrial ablation.",
+"D. Hysterectomy."
+]
+},
+{
+"img": "heavy_pads",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · Symptom",
+"big": "Heavy, regular periods",
+"sub": "Regular cycle → ovulatory heavy menstrual bleeding"
+},
+"lines": [
+"Let us decode the clues. Heavy, regular periods.",
+"A regular cycle means she ovulates. So this is ovulatory heavy menstrual bleeding."
+]
+},
+{
+"img": "tvus_endometrium",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · Scan",
+"big": "Normal uterus",
+"sub": "No fibroid, no polyp → no structural cause"
+},
+"lines": [
+"The ultrasound is normal.",
+"No fibroid and no polyp, so there is no structural cause."
+]
+},
+{
+"img": "couple_plan",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · Plans",
+"big": "Family complete",
+"sub": "She does not want more children"
+},
+"lines": [
+"She has completed her family.",
+"She does not plan more pregnancies."
+]
+},
+{
+"img": "contraception",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "phrase",
+"p": "p5",
+"lbl": "Clue 4 · The key clue",
+"big": "Wants contraception",
+"sub": "Choose one treatment that does both jobs"
+},
+"lines": [
+"The key clue: she wants long-term contraception.",
+"So the best choice is one treatment that does both jobs: lighter periods, and contraception."
+]
+},
+{
+"img": "treat_ladder",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "concept",
+"p": "p6",
+"title": "First-line treatment?? → heavy bleeding ladder",
+"rows": [
+[
+"LNG-IUS",
+"1st line when no structural cause"
+],
+[
+"Tranexamic / mefenamic acid",
+"non-hormonal, only on bleeding days"
+],
+[
+"Combined pill / progestogen",
+"hormonal tablets"
+],
+[
+"Surgery",
+"ablation, myomectomy, hysterectomy"
+]
+],
+"hi": [
+0
+]
+},
+"lines": [
+"The question asks for the first-line treatment. Here is the treatment ladder.",
+"First line, when there is no structural cause: the levonorgestrel intrauterine system. If she declines it: tranexamic acid or mefenamic acid, or the combined pill, or a progestogen. Surgery comes last."
+]
+},
+{
+"img": "lng_ius",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p6",
+"lbl": "How it works",
+"big": "Releases progestogen → thins the lining",
+"sub": "A thin lining means much lighter periods, and it is contraception for years"
+},
+"lines": [
+"How does it work? The device slowly releases a progestogen inside the uterus.",
+"This keeps the lining thin, so periods become much lighter. And it is reliable contraception for years."
+]
+},
+{
+"img": "lng_ius",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3",
+"p5"
+],
+"big": "B · Levonorgestrel intrauterine system",
+"sub": "Heavy periods + normal uterus + wants contraception → levonorgestrel intrauterine system (LNG-IUS), first line"
+},
+"lines": [
+"So the answer is B, the levonorgestrel intrauterine system.",
+"Heavy periods, a normal uterus, and a wish for contraception. Tell her it can take up to six months to settle, with irregular spotting at first."
+]
+},
+{
+"img": "txa_vial",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p5",
+"big": "Tranexamic acid: no contraception",
+"sub": "It is second line, if she declines the IUS"
+},
+"lines": [
+"Now, why are the others wrong? A, tranexamic acid.",
+"It reduces bleeding, but it is not a contraceptive. It is second line, if she declines the device."
+]
+},
+{
+"img": "theatre",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p3",
+"big": "Ablation: after medical treatment fails",
+"sub": "And it is not contraception"
+},
+"lines": [
+"C, endometrial ablation.",
+"Ablation is considered after medical treatment fails. It is not contraception either."
+]
+},
+{
+"img": "theatre",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "Hysterectomy: the last resort",
+"sub": "Major surgery for a uterus that is normal"
+},
+"lines": [
+"D, hysterectomy.",
+"This is major surgery, and her uterus is normal. Try medical treatment first."
+]
+},
+{
+"img": "lng_ius",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"No structural cause",
+"LNG-IUS",
+"#10b981"
+],
+[
+"Declines the IUS",
+"TRANEXAMIC",
+"#f59e0b"
+],
+[
+"Medical Rx fails",
+"SURGERY",
+"#8b5cf6"
+]
+],
+"note": "Give the IUS up to six months to work"
+},
+"lines": [
+"Remember it like this. No structural cause: the levonorgestrel intrauterine system. If declined: tranexamic acid. If medical treatment fails: surgery.",
+"And give the device up to six months to work."
+]
+},
+{
+"img": "lng_ius",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q3 · Heavy periods, trying to conceive"
+},
+"lines": [
+"Next: question three."
+]
+}
+]

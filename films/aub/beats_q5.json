@@ -1,0 +1,400 @@
+[
+{
+"img": "older_woman_gp",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Postmenopausal bleeding"
+},
+"lines": [
+"Abnormal uterine bleeding. Question five. Postmenopausal bleeding."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"58-year-old woman",
+"p1",
+0
+],
+[
+" presents with ",
+null,
+0
+],
+[
+"vaginal bleeding for one week",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"Her ",
+null,
+1
+],
+[
+"last menstrual period was 6 years ago",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"She is ",
+null,
+2
+],
+[
+"obese and has type 2 diabetes",
+"p4",
+2
+],
+[
+". She is not on HRT. ",
+null,
+2
+],
+[
+"Speculum examination shows a normal cervix. ",
+null,
+3
+],
+[
+"What is the most appropriate ",
+null,
+4
+],
+[
+"next step",
+"p5",
+4
+],
+[
+"? ",
+null,
+4
+]
+],
+"opts": [
+"Reassure: atrophic vaginitis",
+"Transvaginal ultrasound",
+"Start hormone replacement therapy",
+"Serum CA-125"
+],
+"ok": 1,
+"topic": "Abnormal uterine bleeding",
+"n": 5
+},
+{
+"img": "older_woman_gp",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A fifty-eight year old woman presents with vaginal bleeding for one week.",
+"Her last menstrual period was six years ago.",
+"She is obese, and has type two diabetes. She is not on hormone replacement therapy.",
+"Speculum examination shows a normal cervix.",
+"What is the most appropriate next step?"
+]
+},
+{
+"img": "older_woman_gp",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Reassure: atrophic vaginitis.",
+"B. Transvaginal ultrasound.",
+"C. Start hormone replacement therapy.",
+"D. Serum C A one twenty-five."
+]
+},
+{
+"img": "older_woman_gp",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · Symptom",
+"big": "Any bleeding counts",
+"sub": "Even one episode of spotting after the menopause needs investigation"
+},
+"lines": [
+"Let us decode the clues. Vaginal bleeding for one week.",
+"After the menopause, any bleeding counts. Even one spot needs investigation."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · The key clue",
+"big": "No period for 6 years",
+"sub": "Bleeding more than 12 months after the last period = postmenopausal bleeding"
+},
+"lines": [
+"The key clue: her last period was six years ago.",
+"Bleeding more than twelve months after the last period is postmenopausal bleeding. Think endometrial cancer, until proven otherwise."
+]
+},
+{
+"img": "endo_cancer",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · Risk",
+"big": "Obesity + diabetes",
+"sub": "Fat tissue makes oestrogen → unopposed oestrogen → endometrial cancer"
+},
+"lines": [
+"She is obese, with diabetes.",
+"Fat tissue makes oestrogen. Unopposed oestrogen thickens the lining, and raises the risk of endometrial cancer."
+]
+},
+{
+"img": "tvus_endometrium",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p5",
+"title": "Next step?? → postmenopausal bleeding pathway",
+"rows": [
+[
+"Any PMB",
+"cancer until proven otherwise"
+],
+[
+"Transvaginal US",
+"measure endometrial thickness"
+],
+[
+"≤ 4 mm",
+"low risk"
+],
+[
+"> 4 mm",
+"biopsy / hysteroscopy"
+]
+],
+"hi": [
+1
+]
+},
+"lines": [
+"The question asks for the next step. Here is the pathway.",
+"Any postmenopausal bleeding is cancer until proven otherwise. First, transvaginal ultrasound to measure the endometrial thickness. Four millimetres or less is low risk. More than four millimetres needs a biopsy or hysteroscopy."
+]
+},
+{
+"img": "tvus_endometrium",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3",
+"p4"
+],
+"big": "B · Transvaginal ultrasound",
+"sub": "Postmenopausal bleeding → urgent referral; transvaginal ultrasound first: endometrium > 4 mm → biopsy"
+},
+"lines": [
+"So the answer is B, transvaginal ultrasound.",
+"Refer her urgently. The scan measures the endometrium; if it is thicker than four millimetres, she needs a biopsy."
+]
+},
+{
+"img": "older_woman_gp",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "Never assume atrophy first",
+"sub": "Cancer must be excluded before reassurance"
+},
+"lines": [
+"Now, why are the others wrong? A, reassure for atrophic vaginitis.",
+"Atrophy is common, but you can only say so after cancer is excluded."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p4",
+"big": "HRT before a diagnosis is wrong",
+"sub": "Oestrogen could feed an endometrial cancer"
+},
+"lines": [
+"C, start hormone replacement therapy.",
+"Never start hormones before a diagnosis. Oestrogen could feed an endometrial cancer."
+]
+},
+{
+"img": "endo_cancer",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": null,
+"big": "CA-125 is an ovarian marker",
+"sub": "It does not assess the endometrium"
+},
+"lines": [
+"D, C A one twenty-five.",
+"This is a marker for ovarian cancer. It does not assess the endometrium."
+]
+},
+{
+"img": "endo_cancer",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Bleeding after menopause",
+"URGENT",
+"#ef4444"
+],
+[
+"Endometrium ≤4 mm",
+"LOW RISK",
+"#10b981"
+],
+[
+"Endometrium >4 mm",
+"BIOPSY",
+"#8b5cf6"
+]
+],
+"note": "Bleeding keeps coming back → hysteroscopy, even if thin"
+},
+"lines": [
+"Remember it like this. Bleeding after the menopause: urgent referral. Endometrium four millimetres or less: low risk. More than four millimetres: biopsy.",
+"And if the bleeding keeps coming back, investigate further, even if the lining is thin."
+]
+},
+{
+"img": "endo_cancer",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q6 · Bleeding after intercourse"
+},
+"lines": [
+"Next: question six."
+]
+}
+]
