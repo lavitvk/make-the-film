@@ -108,11 +108,11 @@ function render(t){
     fx+=ring(rs,'#ffd166',dr(0.15));
     if(last) fx+=arrow(Math.min(last.right+8,548),last.top+last.height/2,pic.x-6,pic.y+pic.h*0.45,'#ffd166',dr(0.15+DRAW*0.8));
     const n=o.rows.length, t1=at(1), span=Math.max(2,(S.lines.length>1?(TL.segs[k].end_audio-S.lines[1]):3)*0.8), fs=n>4?20:22;
-    h=`<div style="padding:4px 6px;opacity:${a(0.2)}"><div class="big" style="font-size:27px;color:#ffb3c7">${o.title}</div>`+
+    h=`<div style="padding:4px 6px;opacity:${a(0.2)}"><div class="big" style="font-size:22px;color:#ffb3c7;white-space:nowrap">${o.title}</div>`+
       o.rows.map(([nm,d],i)=>{const t0=t1+i*span/n, on=o.hi.includes(i), g=on?ease(cl((lt-t0-0.8)/0.5)):0;
-        return `<div style="display:flex;align-items:center;gap:14px;margin-top:${n>4?7:10}px;padding:${n>4?5:8}px 12px;border-radius:12px;background:rgba(16,185,129,${0.85*g});border:1px solid rgba(255,255,255,${on?0.25:0.08});opacity:${a(t0)};transform:translateX(${(1-a(t0))*-24}px)">
-          <div style="width:${n>4?160:250}px;font-size:${fs+2}px;font-weight:800">${on&&g>.5?'✓ ':''}${nm}</div>
-          <div style="font-size:${fs}px;font-weight:600;color:#e2e8f8">${d}</div></div>`;}).join('')+`</div>`; break; }
+        return `<div style="display:flex;align-items:center;gap:14px;margin-top:${n>4?6:8}px;padding:${n>4?5:7}px 12px;border-radius:12px;background:rgba(16,185,129,${0.85*g});border:1px solid rgba(255,255,255,${on?0.25:0.08});opacity:${a(t0)};transform:translateX(${(1-a(t0))*-24}px)">
+          <div style="flex:0 0 ${n>4?160:300}px;font-size:${fs+1}px;font-weight:800;line-height:1.15">${on&&g>.5?'✓ ':''}${nm}</div>
+          <div style="font-size:${fs-2}px;font-weight:600;color:#e2e8f8;line-height:1.2">${d}</div></div>`;}).join('')+`</div>`; break; }
    case 'answer': {
     o.rings.forEach((pid,i)=>fx+=ring(rectsOf(pid),'#34d399',dr(0.3+i*0.5)));
     h=`<div style="padding:16px 6px;opacity:${a(0.2)};transform:scale(${P(0.2)});transform-origin:left center">
