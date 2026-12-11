@@ -1,0 +1,389 @@
+[
+{
+"img": "endometriosis_pelvis",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "First-line treatment"
+},
+"lines": [
+"Endometriosis. Question three. First-line treatment."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"24-year-old woman",
+"p1",
+0
+],
+[
+" has ",
+null,
+0
+],
+[
+"suspected endometriosis",
+"p2",
+0
+],
+[
+" with ",
+null,
+0
+],
+[
+"painful periods",
+"p3",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"Pelvic ultrasound is normal. She ",
+null,
+1
+],
+[
+"does not want pregnancy now",
+"p4",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the most appropriate ",
+null,
+2
+],
+[
+"initial management",
+"p5",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"NSAIDs + combined pill",
+"Laparoscopy before any treatment",
+"Hysterectomy",
+"Long-term opioids"
+],
+"ok": 0,
+"topic": "Endometriosis",
+"n": 3
+},
+{
+"img": "endometriosis_pelvis",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-four year old woman has suspected endometriosis, with painful periods.",
+"Pelvic ultrasound is normal. She does not want pregnancy now.",
+"What is the most appropriate initial management?"
+]
+},
+{
+"img": "endometriosis_pelvis",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Anti-inflammatory painkillers, and the combined pill.",
+"B. Laparoscopy before any treatment.",
+"C. Hysterectomy.",
+"D. Long-term opioids."
+]
+},
+{
+"img": "endometriosis_pelvis",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · Diagnosis",
+"big": "Suspected endometriosis",
+"sub": "Clinical diagnosis is enough to treat"
+},
+"lines": [
+"Let us decode the clues. Suspected endometriosis.",
+"A clinical diagnosis is enough to start treatment."
+]
+},
+{
+"img": "cox_block",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · Symptom",
+"big": "Painful periods",
+"sub": "Prostaglandins → NSAIDs help"
+},
+"lines": [
+"Painful periods.",
+"Prostaglandins drive the pain, so anti-inflammatory painkillers help."
+]
+},
+{
+"img": "cocp_suppress",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · The key clue",
+"big": "No pregnancy wanted",
+"sub": "Hormones can suppress the disease"
+},
+"lines": [
+"The key clue: she does not want pregnancy now.",
+"So hormones can be used, to suppress the disease."
+]
+},
+{
+"img": "cocp_suppress",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p5",
+"title": "Initial management?? → the pain ladder",
+"rows": [
+[
+"Step 1",
+"NSAIDs + paracetamol"
+],
+[
+"Step 2",
+"COCP or progestogen (or LNG-IUS)"
+],
+[
+"Step 3",
+"GnRH analogue + add-back HRT"
+],
+[
+"Surgery",
+"laparoscopic excision or ablation"
+]
+],
+"hi": [
+0,
+1
+]
+},
+"lines": [
+"The question asks for initial management. Here is the pain ladder.",
+"Step one: anti-inflammatory painkillers, and paracetamol. Step two: the combined pill, or a progestogen, or the hormonal coil. Step three: a G n R H analogue, with add-back hormone replacement. And surgery: laparoscopic excision, or ablation."
+]
+},
+{
+"img": "cocp_suppress",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3",
+"p4"
+],
+"big": "A · NSAIDs + combined pill",
+"sub": "Suspected endometriosis + no pregnancy wish → NSAIDs + hormonal treatment (COCP / progestogen) empirically"
+},
+"lines": [
+"So the answer is A. Anti-inflammatory painkillers, and the combined pill.",
+"Treatment can start without a laparoscopy."
+]
+},
+{
+"img": "laparoscopy_tower",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p2",
+"big": "Laparoscopy first: not needed",
+"sub": "Treat empirically first"
+},
+"lines": [
+"Now, why are the others wrong? B, laparoscopy before any treatment.",
+"Not needed. We can treat first, and operate if treatment fails."
+]
+},
+{
+"img": "theatre",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p1",
+"big": "Hysterectomy: at 24?",
+"sub": "Last resort, family complete"
+},
+"lines": [
+"C, hysterectomy.",
+"A last resort, when the family is complete. Not at twenty-four."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "Opioids: avoid long term",
+"sub": "Dependence; do not treat the disease"
+},
+"lines": [
+"D, long-term opioids.",
+"They risk dependence, and do not treat the disease."
+]
+},
+{
+"img": "cocp_suppress",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"First line",
+"NSAIDs",
+"#f59e0b"
+],
+[
+"Plus",
+"PILL / PROGESTIN",
+"#10b981"
+],
+[
+"If fails",
+"GnRH OR SURGERY",
+"#3b82f6"
+]
+],
+"note": "Treat empirically: no laparoscopy needed first"
+},
+"lines": [
+"Remember it like this. First line: anti-inflammatory painkillers. Add the combined pill, or a progestogen. If that fails: a G n R H analogue, or surgery.",
+"Treat empirically. No laparoscopy needed first."
+]
+},
+{
+"img": "cocp_suppress",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q4 · The chocolate cyst"
+},
+"lines": [
+"Next: question four."
+]
+}
+]

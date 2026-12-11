@@ -1,0 +1,372 @@
+[
+{
+"img": "pain_couple",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "The gold standard"
+},
+"lines": [
+"Endometriosis. Question two. The gold standard."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"27-year-old woman",
+"p1",
+0
+],
+[
+" has ",
+null,
+0
+],
+[
+"cyclical pelvic pain and deep dyspareunia",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"Transvaginal ultrasound is normal",
+"p3",
+1
+],
+[
+". Symptoms persist despite treatment. ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"gold-standard investigation",
+"p4",
+2
+],
+[
+" to confirm endometriosis? ",
+null,
+2
+]
+],
+"opts": [
+"Repeat pelvic ultrasound",
+"Serum CA-125",
+"MRI pelvis",
+"Diagnostic laparoscopy"
+],
+"ok": 3,
+"topic": "Endometriosis",
+"n": 2
+},
+{
+"img": "pain_couple",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-seven year old woman has cyclical pelvic pain, and deep pain during intercourse.",
+"Transvaginal ultrasound is normal. Symptoms persist despite treatment.",
+"What is the gold-standard investigation to confirm endometriosis?"
+]
+},
+{
+"img": "pain_couple",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Repeat pelvic ultrasound.",
+"B. Serum C A one twenty-five.",
+"C. M R I of the pelvis.",
+"D. Diagnostic laparoscopy."
+]
+},
+{
+"img": "pain_couple",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · Symptoms",
+"big": "Cyclical pain + dyspareunia",
+"sub": "Strongly suggests endometriosis"
+},
+"lines": [
+"Let us decode the clues. Cyclical pain, and deep pain with sex.",
+"This strongly suggests endometriosis."
+]
+},
+{
+"img": "tvus_endometrium",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · The key clue",
+"big": "Ultrasound normal",
+"sub": "Small surface deposits are invisible"
+},
+"lines": [
+"The key clue: the ultrasound is normal.",
+"Small surface deposits cannot be seen on a scan. A normal scan does not exclude it."
+]
+},
+{
+"img": "lap_view",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · Question",
+"big": "Gold standard",
+"sub": "Seeing it directly + biopsy"
+},
+"lines": [
+"The question asks for the gold standard.",
+"That means seeing it directly, and taking a biopsy."
+]
+},
+{
+"img": "lap_view",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Gold standard?? → investigating endometriosis",
+"rows": [
+[
+"Ultrasound",
+"first: endometrioma, deep nodules"
+],
+[
+"CA-125",
+"may rise: not diagnostic"
+],
+[
+"MRI",
+"maps deep disease before surgery"
+],
+[
+"Laparoscopy",
+"gold standard: see it + biopsy"
+]
+],
+"hi": [
+3
+]
+},
+"lines": [
+"Here is how we investigate endometriosis.",
+"Ultrasound first: it finds endometriomas, and deep nodules. C A one twenty-five may rise, but it is not diagnostic. M R I maps deep disease before surgery. And laparoscopy is the gold standard: we see it, and we biopsy it."
+]
+},
+{
+"img": "lap_view",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p3",
+"p4"
+],
+"big": "D · Diagnostic laparoscopy",
+"sub": "Normal imaging does not exclude it → diagnostic laparoscopy (± biopsy) is the gold standard"
+},
+"lines": [
+"So the answer is D, diagnostic laparoscopy.",
+"It shows the lesions directly, allows a biopsy, and lesions can be treated at the same time."
+]
+},
+{
+"img": "tvus_endometrium",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "Repeat scan: same result",
+"sub": "Misses superficial disease"
+},
+"lines": [
+"Now, why are the others wrong? A, repeat the ultrasound.",
+"It will miss the small surface deposits again."
+]
+},
+{
+"img": "urine_dip",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p4",
+"big": "CA-125: not diagnostic",
+"sub": "Raised in many benign conditions"
+},
+"lines": [
+"B, C A one twenty-five.",
+"It may be raised, but it is not specific. It cannot confirm the diagnosis."
+]
+},
+{
+"img": "us_long",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p4",
+"big": "MRI: maps deep disease",
+"sub": "Misses small surface lesions"
+},
+"lines": [
+"C, M R I.",
+"It helps map deep disease, but misses small surface lesions."
+]
+},
+{
+"img": "lap_view",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Suspected endo",
+"ULTRASOUND FIRST",
+"#f59e0b"
+],
+[
+"Normal scan",
+"DOES NOT EXCLUDE",
+"#ef4444"
+],
+[
+"Gold standard",
+"LAPAROSCOPY",
+"#10b981"
+]
+],
+"note": "Do not wait for laparoscopy to start treatment"
+},
+"lines": [
+"Remember it like this. Suspected endometriosis: ultrasound first. A normal scan does not exclude it. Gold standard: laparoscopy.",
+"And do not wait for a laparoscopy to start treating the pain."
+]
+},
+{
+"img": "lap_view",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q3 · First-line treatment"
+},
+"lines": [
+"Next: question three."
+]
+}
+]

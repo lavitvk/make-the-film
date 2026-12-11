@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Endometriosis — stem-decode MCQ video</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1280px;height:720px;overflow:hidden;background:#0b1430;font-family:Inter,sans-serif;color:#fff}
+#left{position:absolute;left:0;top:0;width:560px;height:720px;background:linear-gradient(180deg,#0f1b3f,#0b1430);border-right:1px solid rgba(255,255,255,.08);z-index:3}
+#hdr{position:absolute;left:34px;top:24px;font-size:14px;letter-spacing:.18em;text-transform:uppercase;color:#ffb3c7;font-weight:800}
+#stem{position:absolute;left:34px;top:56px;width:496px;font-size:21px;line-height:1.58;font-weight:500;color:#e8edfb}
+#stem span{transition:none;border-radius:6px}
+#stem .q{font-weight:800;color:#fff}
+#opts{position:absolute;left:34px;width:496px}
+.opt{display:flex;align-items:center;gap:14px;border-radius:12px;padding:8px 12px;margin-bottom:8px;font-size:20px;font-weight:700;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1)}
+.opt .l{min-width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-size:16px;font-weight:800;background:#1e2a55}
+#pic{position:absolute;left:592px;top:28px;width:660px;height:372px;border-radius:18px;overflow:hidden;box-shadow:0 14px 40px rgba(0,0,0,.45);z-index:2;background:#0f1b3f}
+#pic img{position:absolute;left:0;top:0;width:660px;height:372px;object-fit:cover;transform-origin:center;display:none}
+#card{position:absolute;left:592px;top:418px;width:660px;height:276px;z-index:2}
+#fx{position:absolute;inset:0;z-index:5;pointer-events:none}
+.lbl{font-size:15px;letter-spacing:.16em;font-weight:800;text-transform:uppercase}
+.big{font-weight:800;line-height:1.12;letter-spacing:-.01em}
+.sub{color:#d5ddf3;font-weight:600;line-height:1.35}
+.pill{display:inline-block;border-radius:10px;padding:6px 14px}
+</style></head>
+<body>
+<div id="left"><div id="hdr"></div><div id="stem"></div><div id="opts"></div></div>
+<div id="pic"></div><div id="card"></div><svg id="fx" width="1280" height="720"></svg>
+<script>
+let TL=null,B=null; const QN=new URLSearchParams(location.search).get('q')||'1';
+const SP=0.6; // picture speed
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), ease=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const lerp=(a,b,p)=>a+(b-a)*p, pop=x=>{x=cl(x);const c=1.2;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const FADE=0.35/SP, POP=0.45/SP, XF=0.7/SP, DRAW=0.6/SP;
+const IMGS={}; const PAL=['#a5b4fc','#fbbf24','#c4b5fd','#fca5a5','#6ee7b7','#7dd3fc','#ffb3c7','#fdba74','#d8b4fe']; const COL=new Proxy({},{get:(o,p)=>PAL[(parseInt(String(p).slice(1))-1)%PAL.length]});
+function seg(t){let k=0;for(let i=0;i<TL.segs.length;i++) if(t>=TL.segs[i].start) k=i; return k;}
+function segEnd(k){return TL.segs[k+1]?TL.segs[k+1].start:TL.total;}
+function camOf(k,t){const c=B[k].cam,S=TL.segs[k],p=ease(cl((t-S.start)/(segEnd(k)-S.start)));
+  return `translate(${lerp(c[2],c[3],p)}px,${lerp(c[4],c[5],p)}px) scale(${lerp(c[0],c[1],p)})`;}
+function bg(t,k){
+  for(const n in IMGS) IMGS[n].style.display='none';
+  const show=(n,op,tr,z)=>{const im=IMGS[n];im.style.display='block';im.style.opacity=op;im.style.transform=tr;im.style.zIndex=z;};
+  const fin=k>0?cl((t-TL.segs[k].start)/XF):1;
+  if(k>0&&fin<1) show(B[k-1].img,1,camOf(k-1,t),1);
+  show(B[k].img,ease(fin),camOf(k,t),2);
+}
+// stem phrases whose meaning has already been explained (before beat k)
+function doneBefore(k){const s=new Set();for(let i=0;i<k;i++){const o=B[i].ov;if(o.type==='phrase'||o.type==='concept') s.add(o.p);}return s;}
+function rectsOf(pid){const el=document.querySelector(`#stem [data-p="${pid}"]`);return el?[...el.getClientRects()]:[];}
+function ring(rs,col,g,wid=3){ // hand-drawn style ring around each line-box of a phrase, drawn on with g in 0..1
+  return rs.map((r,i)=>{const x=r.left-6,y=r.top-3,w=r.width+12,h=r.height+6,rx=h/2,L=2*(w+h);
+    return `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" fill="none" stroke="${col}" stroke-width="${wid}" stroke-linecap="round"
+      stroke-dasharray="${L}" stroke-dashoffset="${L*(1-cl(g*rs.length-i))}" transform="rotate(${i%2?0.6:-0.6} ${x+w/2} ${y+h/2})"/>`;}).join('');}
+function arrow(x0,y0,x1,y1,col,g){ if(g<=0) return '';
+  const cx=(x0+x1)/2+40, cy=Math.min(y0,y1)-60, d=`M${x0},${y0} Q${cx},${cy} ${x1},${y1}`, L=Math.hypot(x1-x0,y1-y0)*1.25;
+  const ang=Math.atan2(y1-cy,x1-cx), hx=(a)=>x1-16*Math.cos(ang+a), hy=(a)=>y1-16*Math.sin(ang+a);
+  return `<path d="${d}" fill="none" stroke="#0b1430" stroke-width="8" stroke-linecap="round" stroke-dasharray="${L}" stroke-dashoffset="${L*(1-g)}"/>
+   <path d="${d}" fill="none" stroke="${col}" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="${L}" stroke-dashoffset="${L*(1-g)}"/>
+   ${g>0.95?`<path d="M${hx(0.45)},${hy(0.45)} L${x1},${y1} L${hx(-0.45)},${hy(-0.45)}" fill="none" stroke="${col}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>`:''}`;}
+function render(t){
+  if(!TL) return; t=Math.min(t,TL.total-0.01);
+  const k=seg(t), b=B[k], o=b.ov, S=TL.segs[k], lt=t-S.start;
+  const at=(l,d=0)=>(S.lines[l]??S.lines[0])-S.start+d-0.15, a=x=>ease(cl((lt-x)/FADE)), P=x=>pop((lt-x)/POP), dr=x=>ease(cl((lt-x)/DRAW));
+  const out=1-ease(cl((lt-(segEnd(k)-S.start-0.45))/0.45));
+  bg(t,k);
+  // ---- stem: progressive reveal while being read, then persistent with highlights
+  const ty=o.type, kRead=B.findIndex(x=>x.ov.type==='read'), done=doneBefore(k);
+  const readK=TL.segs[kRead];
+  document.querySelectorAll('#stem span').forEach(sp=>{
+    const si=+sp.dataset.s, pid=sp.dataset.p; let op=1, bgc='transparent', col='', ul='none';
+    if(k<kRead) op=0; else if(k===kRead) op=t>=readK.lines[si]-0.2?lerp(0.25,1,ease(cl((t-readK.lines[si]+0.2)/FADE))):0.25;
+    if(pid&&done.has(pid)){ul=`2px solid ${COL[pid]}`;}
+    if(pid&&(o.p===pid&&(ty==='phrase'||ty==='concept'||ty==='wrong'))){bgc=ty==='wrong'?'rgba(239,68,68,.22)':'rgba(255,209,102,.20)';col='#fff';}
+    if(ty==='answer'&&o.rings.includes(pid)){bgc='rgba(16,185,129,.20)';col='#fff';}
+    sp.style.opacity=op; sp.style.background=bgc; sp.style.color=col; sp.style.borderBottom=ul;});
+  // ---- options
+  const od=document.getElementById('opts'); od.style.top=(document.getElementById('stem').offsetTop+document.getElementById('stem').offsetHeight+18)+'px';
+  const kOpt=B.findIndex(x=>x.ov.type==='opts'), kAns=B.findIndex(x=>x.ov.type==='answer');
+  [...od.children].forEach((e,i)=>{let op=k<kOpt?0:1, bgc='rgba(255,255,255,.06)', lc='#1e2a55', mark='ABCD'[i], tc='#fff', bd='rgba(255,255,255,.1)';
+    if(k===kOpt) op=a(at(i));
+    if(i>=B[0].opts.length){op=0;} if(k>=kAns&&i===B[0].ok){const g=k===kAns?ease(cl((lt-0.2)/(0.6/SP))):1; bgc=`rgba(16,185,129,${0.06+0.8*g})`;lc=g>.5?'#065f46':lc;mark=g>.5?'✓':mark;bd='#10b981';}
+    B.forEach((x,j)=>{if(x.ov.type==='wrong'&&x.ov.o===i&&k>=j){const g=k===j?ease(cl((lt-0.2)/(0.6/SP))):1;
+      bgc=`rgba(239,68,68,${0.06+0.55*g})`;lc=g>.5?'#7f1d1d':lc;mark=g>.5?'✕':mark;bd='#ef4444';if(k>j) {tc='rgba(255,255,255,.55)';}}});
+    e.style.opacity=op;e.style.background=bgc;e.style.borderColor=bd;e.style.color=tc;e.children[0].style.background=lc;e.children[0].textContent=mark;});
+  // ---- right card + svg annotations
+  let h='', fx='';
+  const pic={x:592,y:28,w:660,h:372};
+  switch(ty){
+   case 'title':
+    h=`<div style="opacity:${a(0.2)};transform:translateY(${(1-a(0.2))*20}px);padding:22px 6px">
+      <div class="lbl" style="color:#ffb3c7">SMLE · General Practice · ${B[0].topic}</div>
+      <div class="big" style="font-size:62px;margin-top:12px">Question ${B[0].n}</div>
+      <div class="sub" style="font-size:26px;margin-top:12px">${o.sub}</div></div>`; break;
+   case 'read':
+    h=`<div style="opacity:${a(0.2)};padding:22px 6px"><div class="lbl" style="color:#ffb3c7">Step 1</div>
+      <div class="big" style="font-size:44px;margin-top:12px">Read the stem</div><div class="sub" style="font-size:24px;margin-top:12px">Every phrase is there for a reason.</div></div>`; break;
+   case 'opts':
+    h=`<div style="opacity:${a(0.2)};padding:22px 6px"><div class="lbl" style="color:#ffb3c7">Step 2</div>
+      <div class="big" style="font-size:44px;margin-top:12px">Four options</div><div class="sub" style="font-size:24px;margin-top:12px">Don't guess yet. Decode the clues first.</div></div>`; break;
+   case 'phrase': {
+    const rs=rectsOf(o.p), last=rs[rs.length-1], c=COL[o.p];
+    fx+=ring(rs,'#ffd166',dr(0.15));
+    if(last) fx+=arrow(Math.min(last.right+8,548),last.top+last.height/2,pic.x-6,pic.y+pic.h*0.45,'#ffd166',dr(0.15+DRAW*0.8));
+    const t1=S.lines.length>1?at(1):1.6;
+    h=`<div style="opacity:${a(0.3)};transform:translateY(${(1-a(0.3))*16}px);padding:16px 6px">
+      <span class="lbl pill" style="background:${c};color:#0b1430">${o.lbl}</span>
+      <div class="big" style="font-size:${o.big.length>30?34:40}px;margin-top:14px">${o.big}</div>
+      <div class="sub" style="font-size:23px;margin-top:12px;opacity:${a(t1)}">→ ${o.sub}</div></div>`; break; }
+   case 'concept': {
+    const rs=rectsOf(o.p), last=rs[rs.length-1];
+    fx+=ring(rs,'#ffd166',dr(0.15));
+    if(last) fx+=arrow(Math.min(last.right+8,548),last.top+last.height/2,pic.x-6,pic.y+pic.h*0.45,'#ffd166',dr(0.15+DRAW*0.8));
+    const n=o.rows.length, t1=at(1), span=Math.max(2,(S.lines.length>1?(TL.segs[k].end_audio-S.lines[1]):3)*0.8), fs=n>3?19:22;
+    h=`<div style="padding:4px 6px;opacity:${a(0.2)}"><div class="big" style="font-size:22px;color:#ffb3c7;white-space:nowrap">${o.title}</div>`+
+      o.rows.map(([nm,d],i)=>{const t0=t1+i*span/n, on=o.hi.includes(i), g=on?ease(cl((lt-t0-0.8)/0.5)):0;
+        return `<div style="display:flex;align-items:center;gap:14px;margin-top:${n>3?6:8}px;padding:${n>3?5:7}px 12px;border-radius:12px;background:rgba(16,185,129,${0.85*g});border:1px solid rgba(255,255,255,${on?0.25:0.08});opacity:${a(t0)};transform:translateX(${(1-a(t0))*-24}px)">
+          <div style="flex:0 0 ${n>3?215:300}px;font-size:${fs+1}px;font-weight:800;line-height:1.15;${n>3?"white-space:nowrap":""}">${on&&g>.5?'✓ ':''}${nm}</div>
+          <div style="font-size:${fs-2}px;font-weight:600;color:#e2e8f8;line-height:1.2">${d}</div></div>`;}).join('')+`</div>`; break; }
+   case 'answer': {
+    o.rings.forEach((pid,i)=>fx+=ring(rectsOf(pid),'#34d399',dr(0.3+i*0.5)));
+    h=`<div style="padding:16px 6px;opacity:${a(0.2)};transform:scale(${P(0.2)});transform-origin:left center">
+      <span class="lbl pill" style="background:#10b981">✓ Correct answer</span>
+      <div class="big" style="font-size:46px;margin-top:14px">${o.big}</div>
+      <div class="sub" style="font-size:23px;margin-top:12px;opacity:${a(at(1))}">${o.sub}</div></div>`; break; }
+   case 'wrong': {
+    const oe=document.getElementById('opts').children[o.o].getBoundingClientRect();
+    fx+=arrow(oe.right-4,oe.top+oe.height/2,pic.x-6,pic.y+pic.h*0.55,'#fca5a5',dr(0.3));
+    if(o.p){const rs=rectsOf(o.p); fx+=ring(rs,'#f87171',dr(at(1)));}
+    h=`<div style="padding:16px 6px;opacity:${a(0.2)};transform:translateY(${(1-a(0.2))*16}px)">
+      <span class="lbl pill" style="background:#ef4444">✕ ${'ABCD'[o.o]} · ${B[0].opts[o.o]}</span>
+      <div class="big" style="font-size:${o.big.length>30?34:40}px;margin-top:14px">${o.big}</div>
+      <div class="sub" style="font-size:22px;margin-top:12px;opacity:${a(at(1))}">→ ${o.sub}</div></div>`; break; }
+   case 'rule':
+    h=`<div style="padding:4px 6px"><div class="lbl" style="color:#ffb3c7;opacity:${a(0.1)}">Remember</div>`+
+      o.items.map(([s,r,c],i)=>{const t0=0.4+i*(at(1)-0.6)/o.items.length;return `<div style="display:flex;align-items:center;gap:12px;margin-top:9px;opacity:${a(t0)};transform:scale(${P(t0)});transform-origin:left center">
+        <div style="width:330px;font-size:22px;font-weight:700">${s}</div><div style="font-size:24px;font-weight:800">→</div>
+        <div class="pill" style="background:${c};font-weight:800;font-size:${r.length>12?17:21}px;min-width:150px;text-align:center;white-space:nowrap">${r}</div></div>`}).join('')+
+      `<div class="sub" style="font-size:22px;margin-top:14px;color:#fff;opacity:${a(at(1))}">${o.note}</div></div>`; break;
+   case 'outro':
+    h=`<div style="padding:22px 6px;opacity:${a(0.2)}"><div class="lbl" style="color:#ffb3c7">${o.big}</div>
+      <div class="big" style="font-size:${o.acc.length>24?40:56}px;margin-top:12px;color:#6ee7b7">${o.acc}</div></div>`; break;
+  }
+  const cd=document.getElementById('card'); cd.innerHTML=h; cd.style.opacity=ty==='outro'?1:out;
+  const f=document.getElementById('fx'); f.innerHTML=fx; f.style.opacity=out;
+  document.body.style.opacity=Math.max(0,Math.min(t/0.8,(TL.total-t)/1.5,1));
+}
+window.render=render;
+window.ready=Promise.all([fetch('timeline_q'+QN+'.json').then(r=>r.json()),fetch('beats_q'+QN+'.json').then(r=>r.json())]).then(([tl,b])=>{TL=tl;B=b;window.TOTAL=tl.total;
+  document.getElementById('hdr').textContent=`${b[0].topic} · Question ${QN} of 10`;
+  document.getElementById('stem').innerHTML=b[0].stem.map(([s,p,si])=>`<span data-s="${si}"${p?` data-p="${p}"`:''}${si===5?' class="q"':''}>${s}</span>`).join('');
+  document.getElementById('opts').innerHTML=b[0].opts.map(s=>`<div class="opt"><div class="l"></div><div>${s}</div></div>`).join('');
+  // consecutive beats on the same picture: alternate twin element so the crossfade never fades an image over itself
+  for(let k=1;k<b.length;k++){const p=b[k-1].img; if(b[k].img.replace(/~$/,'')===p.replace(/~$/,'')) b[k].img=p.endsWith('~')?p.slice(0,-1):p+'~';}
+  const names=[...new Set(b.map(x=>x.img))], pd=document.getElementById('pic');
+  return Promise.all(names.map(n=>new Promise(r=>{const i=new Image();i.onload=()=>i.decode().then(r,r);i.onerror=r;i.src='jpg/'+n.replace(/~$/,'')+'.jpg';IMGS[n]=i;pd.appendChild(i);})));});
+</script></body></html>

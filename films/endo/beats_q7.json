@@ -1,0 +1,387 @@
+[
+{
+"img": "cramp_teen",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Pain on opening the bowels"
+},
+"lines": [
+"Endometriosis. Question seven. Pain on opening the bowels."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"33-year-old woman",
+"p1",
+0
+],
+[
+" has ",
+null,
+0
+],
+[
+"painful bowel movements during her periods",
+"p2",
+0
+],
+[
+" ",
+null,
+0
+],
+[
+"and ",
+null,
+1
+],
+[
+"deep dyspareunia",
+"p3",
+1
+],
+[
+". Vaginal examination reveals a ",
+null,
+1
+],
+[
+"tender nodule in the posterior fornix",
+"p4",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"Where is the ",
+null,
+2
+],
+[
+"most likely site",
+"p5",
+2
+],
+[
+" of her endometriosis? ",
+null,
+2
+]
+],
+"opts": [
+"Ovary",
+"Bladder",
+"Rectovaginal septum",
+"Fallopian tube"
+],
+"ok": 2,
+"topic": "Endometriosis",
+"n": 7
+},
+{
+"img": "cramp_teen",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty-three year old woman has painful bowel movements during her periods,",
+"and deep pain during intercourse. Vaginal examination reveals a tender nodule in the posterior fornix.",
+"Where is the most likely site of her endometriosis?"
+]
+},
+{
+"img": "cramp_teen",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Ovary.",
+"B. Bladder.",
+"C. Rectovaginal septum.",
+"D. Fallopian tube."
+]
+},
+{
+"img": "cramp_teen",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · The key clue",
+"big": "Painful bowel motions",
+"sub": "Cyclical dyschezia → near the rectum"
+},
+"lines": [
+"Let us decode the clues. The key clue: painful bowel movements during her periods.",
+"Cyclical dyschezia. The disease is near the rectum."
+]
+},
+{
+"img": "pain_couple",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · Deep pain",
+"big": "Deep dyspareunia",
+"sub": "Deep deposits behind the vagina"
+},
+"lines": [
+"Deep pain during intercourse.",
+"Deep deposits behind the vagina are pressed."
+]
+},
+{
+"img": "endometriosis_pelvis",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · Sign",
+"big": "Posterior fornix nodule",
+"sub": "Between vagina and rectum"
+},
+"lines": [
+"A tender nodule in the posterior fornix.",
+"It lies between the vagina and the rectum."
+]
+},
+{
+"img": "endometriosis_pelvis",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p5",
+"title": "Site?? → symptoms by site",
+"rows": [
+[
+"Ovary",
+"endometrioma: chocolate cyst"
+],
+[
+"Uterosacral",
+"deep dyspareunia, nodularity"
+],
+[
+"Rectovaginal",
+"dyschezia, cyclical rectal pain"
+],
+[
+"Bladder",
+"cyclical dysuria, haematuria"
+]
+],
+"hi": [
+2
+]
+},
+"lines": [
+"The question asks for the site. Symptoms depend on where the deposits are.",
+"Ovary: an endometrioma. Uterosacral ligaments: deep dyspareunia, and nodules. Rectovaginal: painful bowel movements, and cyclical rectal pain. Bladder: cyclical pain passing urine, and blood in the urine."
+]
+},
+{
+"img": "endometriosis_pelvis",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p4"
+],
+"big": "C · Rectovaginal septum",
+"sub": "Cyclical dyschezia + deep dyspareunia + posterior fornix nodule → rectovaginal (deep) endometriosis"
+},
+"lines": [
+"So the answer is C, the rectovaginal septum.",
+"This is deep endometriosis. M R I maps it before surgery."
+]
+},
+{
+"img": "endometrioma",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p2",
+"big": "Ovary: cyst, not bowel pain",
+"sub": "Gives an endometrioma"
+},
+"lines": [
+"Now, why are the others wrong? A, the ovary.",
+"Ovarian disease gives a cyst, not painful bowel movements."
+]
+},
+{
+"img": "urine_dip",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p2",
+"big": "Bladder: urinary symptoms",
+"sub": "Cyclical dysuria, haematuria"
+},
+"lines": [
+"B, the bladder.",
+"Bladder disease gives cyclical urinary symptoms."
+]
+},
+{
+"img": "pid_tubes",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p4",
+"big": "Tube: subfertility",
+"sub": "No fornix nodule"
+},
+"lines": [
+"D, the fallopian tube.",
+"Tubal disease affects fertility. It does not give a nodule in the fornix."
+]
+},
+{
+"img": "endometriosis_pelvis",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Cyclical dyschezia",
+"RECTOVAGINAL",
+"#ef4444"
+],
+[
+"Cyclical haematuria",
+"BLADDER",
+"#f59e0b"
+],
+[
+"Ovarian cyst",
+"ENDOMETRIOMA",
+"#3b82f6"
+]
+],
+"note": "Deep disease: MRI before surgery"
+},
+"lines": [
+"Remember it like this. Cyclical painful bowel movements: rectovaginal. Cyclical blood in the urine: bladder. Ovarian cyst: endometrioma.",
+"And for deep disease: M R I before surgery."
+]
+},
+{
+"img": "endometriosis_pelvis",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q8 · Endometriosis or adenomyosis?"
+},
+"lines": [
+"Next: question eight."
+]
+}
+]

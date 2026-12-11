@@ -1,0 +1,383 @@
+[
+{
+"img": "gnrh_shrink",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Hot flushes on treatment"
+},
+"lines": [
+"Endometriosis. Question six. Hot flushes on treatment."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"35-year-old woman",
+"p1",
+0
+],
+[
+" with ",
+null,
+0
+],
+[
+"severe endometriosis",
+"p2",
+0
+],
+[
+" started a ",
+null,
+0
+],
+[
+"GnRH agonist three months ago",
+"p3",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"Her pain is better, but she has ",
+null,
+1
+],
+[
+"troublesome hot flushes",
+"p4",
+1
+],
+[
+" and treatment is planned for ",
+null,
+1
+],
+[
+"longer than six months",
+"p5",
+2
+],
+[
+". What should be added? ",
+null,
+2
+]
+],
+"opts": [
+"Calcium alone",
+"Bisphosphonate",
+"Stop the treatment",
+"Add-back HRT"
+],
+"ok": 3,
+"topic": "Endometriosis",
+"n": 6
+},
+{
+"img": "gnrh_shrink",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty-five year old woman with severe endometriosis started a G n R H agonist three months ago.",
+"Her pain is better, but she has troublesome hot flushes, and treatment is planned for",
+"longer than six months. What should be added?"
+]
+},
+{
+"img": "gnrh_shrink",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Calcium alone.",
+"B. Bisphosphonate.",
+"C. Stop the treatment.",
+"D. Add-back hormone replacement."
+]
+},
+{
+"img": "gnrh_shrink",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 1 · Drug",
+"big": "GnRH agonist",
+"sub": "A medical menopause"
+},
+"lines": [
+"Let us decode the clues. A G n R H agonist.",
+"It switches off the ovaries: a medical menopause."
+]
+},
+{
+"img": "fever_woman",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 2 · Side effect",
+"big": "Hot flushes",
+"sub": "Low oestrogen"
+},
+"lines": [
+"Troublesome hot flushes.",
+"Caused by the very low oestrogen."
+]
+},
+{
+"img": "bone_thin",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p5",
+"lbl": "Clue 3 · The key clue",
+"big": "Over 6 months",
+"sub": "Bone density loss"
+},
+"lines": [
+"The key clue: treatment for longer than six months.",
+"Long-term low oestrogen thins the bones."
+]
+},
+{
+"img": "addback",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p5",
+"title": "Add what?? → GnRH analogues",
+"rows": [
+[
+"Action",
+"switches off the ovaries"
+],
+[
+"Side effects",
+"hot flushes, bone density loss"
+],
+[
+"Add-back HRT",
+"protects bone, eases flushes"
+],
+[
+"Duration",
+"over 6 months needs add-back"
+]
+],
+"hi": [
+2
+]
+},
+"lines": [
+"The question asks what to add. Here are G n R H analogues.",
+"They switch off the ovaries. Side effects: hot flushes, and bone density loss. Add-back hormone replacement protects bone, and eases the flushes. And beyond six months, add-back is needed."
+]
+},
+{
+"img": "addback",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p3",
+"p4",
+"p5"
+],
+"big": "D · Add-back HRT",
+"sub": "GnRH agonist + menopausal symptoms + long-term → add-back HRT (protects bone, relieves flushes, keeps efficacy)"
+},
+"lines": [
+"So the answer is D, add-back hormone replacement.",
+"A small dose of hormones protects the bones, and relieves the flushes, without bringing the disease back."
+]
+},
+{
+"img": "bone_thin",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p4",
+"big": "Calcium alone: not enough",
+"sub": "Does not stop flushes or bone loss"
+},
+"lines": [
+"Now, why are the others wrong? A, calcium alone.",
+"It does not stop the flushes, or the bone loss."
+]
+},
+{
+"img": "bone_thin",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p1",
+"big": "Bisphosphonate: not first line",
+"sub": "Not for a young woman here"
+},
+"lines": [
+"B, a bisphosphonate.",
+"Not first line in a young woman. Add-back is the answer."
+]
+},
+{
+"img": "gnrh_shrink",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p3",
+"big": "Stopping: pain returns",
+"sub": "The treatment is working"
+},
+"lines": [
+"C, stop the treatment.",
+"It is working. Stopping brings the pain back."
+]
+},
+{
+"img": "addback",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"GnRH analogue",
+"MENOPAUSE STATE",
+"#3b82f6"
+],
+[
+"Over 6 months",
+"ADD-BACK HRT",
+"#10b981"
+],
+[
+"Watch for",
+"BONE LOSS",
+"#ef4444"
+]
+],
+"note": "Add-back does not reduce the benefit"
+},
+"lines": [
+"Remember it like this. A G n R H analogue causes a medical menopause. Beyond six months: add-back hormone replacement. Watch for bone loss.",
+"And add-back does not reduce the benefit."
+]
+},
+{
+"img": "addback",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q7 · Pain on opening the bowels"
+},
+"lines": [
+"Next: question seven."
+]
+}
+]

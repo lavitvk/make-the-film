@@ -1,0 +1,396 @@
+[
+{
+"img": "pain_couple",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Family complete, pain persists"
+},
+"lines": [
+"Endometriosis. Question ten. Family complete, pain persists."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"42-year-old woman, para 3",
+"p1",
+0
+],
+[
+", has ",
+null,
+0
+],
+[
+"severe endometriosis",
+"p2",
+0
+],
+[
+" with ",
+null,
+0
+],
+[
+"persistent pain",
+"p3",
+0
+],
+[
+" ",
+null,
+0
+],
+[
+"despite ",
+null,
+1
+],
+[
+"hormonal treatment and two laparoscopic excisions",
+"p4",
+1
+],
+[
+". Her ",
+null,
+1
+],
+[
+"family is complete",
+"p5",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the most appropriate ",
+null,
+2
+],
+[
+"definitive management",
+"p6",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Repeat laparoscopic excision",
+"Long-term GnRH without add-back",
+"Hysterectomy + excision of disease",
+"Switch to the combined pill"
+],
+"ok": 2,
+"topic": "Endometriosis",
+"n": 10
+},
+{
+"img": "pain_couple",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A forty-two year old woman, para three, has severe endometriosis, with persistent pain,",
+"despite hormonal treatment, and two laparoscopic excisions. Her family is complete.",
+"What is the most appropriate definitive management?"
+]
+},
+{
+"img": "pain_couple",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Repeat laparoscopic excision.",
+"B. Long-term G n R H without add-back.",
+"C. Hysterectomy, with excision of the disease.",
+"D. Switch to the combined pill."
+]
+},
+{
+"img": "pain_couple",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 1 · Problem",
+"big": "Persistent pain",
+"sub": "Severe, ongoing disease"
+},
+"lines": [
+"Let us decode the clues. Persistent, severe pain."
+]
+},
+{
+"img": "lap_excise",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 2 · History",
+"big": "Hormones + 2 surgeries failed",
+"sub": "Conservative options used up"
+},
+"lines": [
+"Hormones, and two operations, have failed.",
+"The conservative options are used up."
+]
+},
+{
+"img": "couple_plan",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p5",
+"lbl": "Clue 3 · The key clue",
+"big": "Family complete",
+"sub": "Fertility no longer needed"
+},
+"lines": [
+"The key clue: her family is complete.",
+"Fertility no longer needs to be kept."
+]
+},
+{
+"img": "theatre",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p6",
+"title": "Definitive?? → when treatment fails",
+"rows": [
+[
+"Medical fails",
+"pain persists on hormones"
+],
+[
+"Fertility wanted",
+"conservative excision"
+],
+[
+"Family complete",
+"hysterectomy + excise disease"
+],
+[
+"Ovaries",
+"BSO lowers recurrence: discuss"
+]
+],
+"hi": [
+2
+]
+},
+"lines": [
+"The question asks for definitive management.",
+"If medical treatment fails, and fertility is still wanted: conservative excision. If the family is complete: hysterectomy, with excision of all the disease. Removing both ovaries lowers recurrence, but this must be discussed, as it causes menopause."
+]
+},
+{
+"img": "theatre",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p4",
+"p5"
+],
+"big": "C · Hysterectomy + excision of disease",
+"sub": "Refractory severe endometriosis + family complete → hysterectomy with excision of all visible disease (± BSO after counselling)"
+},
+"lines": [
+"So the answer is C, hysterectomy, with excision of the disease.",
+"All visible deposits must be removed too, or pain can persist."
+]
+},
+{
+"img": "lap_excise",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p4",
+"big": "Repeat excision: already failed twice",
+"sub": "Not definitive"
+},
+"lines": [
+"Now, why are the others wrong? A, repeat excision.",
+"It has failed twice. It is not definitive."
+]
+},
+{
+"img": "bone_thin",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p2",
+"big": "GnRH without add-back: bone loss",
+"sub": "Never long term alone"
+},
+"lines": [
+"B, long-term G n R H without add-back.",
+"This causes serious bone loss. Never long term alone."
+]
+},
+{
+"img": "cocp_suppress",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p4",
+"big": "Combined pill: already failed",
+"sub": "Step backwards"
+},
+"lines": [
+"D, the combined pill.",
+"Hormones have already failed. This is a step backwards."
+]
+},
+{
+"img": "theatre",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Fails all treatment",
+"DEFINITIVE",
+"#ef4444"
+],
+[
+"Family complete",
+"HYSTERECTOMY",
+"#10b981"
+],
+[
+"Plus",
+"EXCISE ALL",
+"#3b82f6"
+]
+],
+"note": "Discuss removing the ovaries: lower recurrence, but menopause"
+},
+"lines": [
+"Remember it like this. Fails all treatment: definitive surgery. Family complete: hysterectomy. Plus excision of all the disease.",
+"And discuss removing the ovaries: lower recurrence, but menopause."
+]
+},
+{
+"img": "theatre",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Topic complete",
+"acc": "Laparoscopy = gold standard · Hormones treat pain, not fertility · GnRH needs add-back"
+},
+"lines": [
+"That completes endometriosis. Remember: progressive painful periods, deep pain with intercourse, and subfertility suggest it; laparoscopy is the gold standard; treat pain with anti-inflammatories and hormones, but hormones do not improve fertility; and give add-back hormone replacement with long-term G n R H analogues."
+]
+}
+]

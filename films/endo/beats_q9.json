@@ -1,0 +1,388 @@
+[
+{
+"img": "cramp_teen",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "The teenager missing school"
+},
+"lines": [
+"Endometriosis. Question nine. The teenager missing school."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"17-year-old girl",
+"p1",
+0
+],
+[
+" has ",
+null,
+0
+],
+[
+"severe period pain making her miss school every month",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"She has taken ",
+null,
+1
+],
+[
+"regular NSAIDs and the combined pill for six months",
+"p3",
+1
+],
+[
+" ",
+null,
+1
+],
+[
+"without improvement",
+"p4",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"Examination and ultrasound are normal. What is the most appropriate ",
+null,
+2
+],
+[
+"next step",
+"p5",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Refer to gynaecology",
+"Increase the NSAID dose",
+"Reassure; it is normal",
+"Start opioids"
+],
+"ok": 0,
+"topic": "Endometriosis",
+"n": 9
+},
+{
+"img": "cramp_teen",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A seventeen year old girl has severe period pain, making her miss school every month.",
+"She has taken regular anti-inflammatory painkillers, and the combined pill, for six months, without improvement.",
+"Examination, and ultrasound, are normal. What is the most appropriate next step?"
+]
+},
+{
+"img": "cramp_teen",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Refer to gynaecology.",
+"B. Increase the anti-inflammatory dose.",
+"C. Reassure; it is normal.",
+"D. Start opioids."
+]
+},
+{
+"img": "cramp_teen",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · Impact",
+"big": "Misses school",
+"sub": "Pain that disrupts life is not normal"
+},
+"lines": [
+"Let us decode the clues. She misses school every month.",
+"Pain that disrupts life is not normal."
+]
+},
+{
+"img": "cocp_suppress",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · Treatment",
+"big": "NSAIDs + pill, 6 months",
+"sub": "First-line treatment given properly"
+},
+"lines": [
+"She has taken anti-inflammatories, and the combined pill, for six months.",
+"First-line treatment, given properly."
+]
+},
+{
+"img": "teen_mum_gp",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · The key clue",
+"big": "No improvement",
+"sub": "Primary dysmenorrhoea should respond"
+},
+"lines": [
+"The key clue: no improvement.",
+"Primary dysmenorrhoea usually responds. This suggests endometriosis."
+]
+},
+{
+"img": "teen_mum_gp",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p5",
+"title": "Next step?? → teenage period pain",
+"rows": [
+[
+"Normal",
+"pain eased by NSAIDs + pill"
+],
+[
+"Red flag",
+"misses school despite treatment"
+],
+[
+"Next",
+"refer to gynaecology"
+],
+[
+"Delay",
+"diagnosis often late by years"
+]
+],
+"hi": [
+2
+]
+},
+"lines": [
+"The question asks for the next step.",
+"Normal period pain eases with anti-inflammatories, and the pill. A red flag: missing school despite treatment. Next: refer to gynaecology. Diagnosis of endometriosis is often delayed by years."
+]
+},
+{
+"img": "teen_mum_gp",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3",
+"p4"
+],
+"big": "A · Refer to gynaecology",
+"sub": "Severe dysmenorrhoea not responding to 3–6 months of NSAIDs + COCP → refer to gynaecology (? endometriosis)"
+},
+"lines": [
+"So the answer is A, refer to gynaecology.",
+"She may need a laparoscopy, or other hormonal treatment."
+]
+},
+{
+"img": "cox_block",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p3",
+"big": "More NSAID: already failed",
+"sub": "Risk without benefit"
+},
+"lines": [
+"Now, why are the others wrong? B, increase the dose.",
+"It has already failed. More only adds risk."
+]
+},
+{
+"img": "gp_woman",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p2",
+"big": "Reassure: dismisses her",
+"sub": "Leads to years of delay"
+},
+"lines": [
+"C, reassure.",
+"This dismisses her, and leads to years of delayed diagnosis."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p2",
+"big": "Opioids: not in a teenager",
+"sub": "Dependence; no diagnosis"
+},
+"lines": [
+"D, opioids.",
+"They risk dependence, and do not find the cause."
+]
+},
+{
+"img": "teen_mum_gp",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Pain + misses school",
+"NOT NORMAL",
+"#ef4444"
+],
+[
+"Fails NSAID + pill",
+"REFER",
+"#10b981"
+],
+[
+"Normal scan",
+"DOES NOT EXCLUDE",
+"#f59e0b"
+]
+],
+"note": "Listen: diagnosis is often years late"
+},
+"lines": [
+"Remember it like this. Period pain that makes her miss school is not normal. Fails anti-inflammatories and the pill: refer. A normal scan does not exclude endometriosis.",
+"Listen to her. The diagnosis is often years late."
+]
+},
+{
+"img": "teen_mum_gp",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q10 · Family complete, pain persists"
+},
+"lines": [
+"Next: question ten."
+]
+}
+]

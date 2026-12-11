@@ -1,0 +1,383 @@
+[
+{
+"img": "pain_couple",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "The chocolate cyst"
+},
+"lines": [
+"Endometriosis. Question four. The chocolate cyst."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"31-year-old woman",
+"p1",
+0
+],
+[
+" with ",
+null,
+0
+],
+[
+"cyclical pelvic pain",
+"p2",
+0
+],
+[
+" has a pelvic ultrasound. ",
+null,
+0
+],
+[
+"It shows a ",
+null,
+1
+],
+[
+"5 cm left ovarian cyst with uniform ground-glass echoes",
+"p3",
+1
+],
+[
+", ",
+null,
+1
+],
+[
+"unchanged after two menstrual cycles",
+"p4",
+2
+],
+[
+". What is the ",
+null,
+2
+],
+[
+"most likely diagnosis",
+"p5",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Dermoid cyst",
+"Corpus luteum cyst",
+"Endometrioma",
+"Simple follicular cyst"
+],
+"ok": 2,
+"topic": "Endometriosis",
+"n": 4
+},
+{
+"img": "pain_couple",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty-one year old woman with cyclical pelvic pain has a pelvic ultrasound.",
+"It shows a five centimetre left ovarian cyst, with uniform ground-glass echoes,",
+"unchanged after two menstrual cycles. What is the most likely diagnosis?"
+]
+},
+{
+"img": "pain_couple",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Dermoid cyst.",
+"B. Corpus luteum cyst.",
+"C. Endometrioma.",
+"D. Simple follicular cyst."
+]
+},
+{
+"img": "pain_couple",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · Symptom",
+"big": "Cyclical pelvic pain",
+"sub": "Points to endometriosis"
+},
+"lines": [
+"Let us decode the clues. Cyclical pelvic pain.",
+"This points to endometriosis."
+]
+},
+{
+"img": "gg_us",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · The key clue",
+"big": "Ground-glass echoes",
+"sub": "Old blood → uniform low-level echoes"
+},
+"lines": [
+"The key clue: uniform ground-glass echoes.",
+"Old blood inside the cyst gives this fine, even pattern."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · Behaviour",
+"big": "Persists over 2 cycles",
+"sub": "Not a functional cyst"
+},
+"lines": [
+"It is unchanged after two cycles.",
+"So it is not a functional cyst, which would resolve."
+]
+},
+{
+"img": "endometrioma",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p5",
+"title": "Diagnosis?? → ovarian cysts on scan",
+"rows": [
+[
+"Endometrioma",
+"ground-glass echoes: chocolate cyst"
+],
+[
+"Dermoid",
+"fat, hair, teeth: bright echoes"
+],
+[
+"Corpus luteum",
+"resolves within 1 to 2 cycles"
+],
+[
+"Simple cyst",
+"clear fluid, thin wall"
+]
+],
+"hi": [
+0
+]
+},
+"lines": [
+"The question asks for the diagnosis. Here is how ovarian cysts look on a scan.",
+"Endometrioma: ground-glass echoes, the chocolate cyst. Dermoid: fat, hair and teeth, with bright echoes. Corpus luteum: resolves within one to two cycles. Simple cyst: clear fluid, and a thin wall."
+]
+},
+{
+"img": "endometrioma",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3",
+"p4"
+],
+"big": "C · Endometrioma",
+"sub": "Cyclical pain + persistent cyst with ground-glass echoes → endometrioma (\"chocolate cyst\")"
+},
+"lines": [
+"So the answer is C, endometrioma.",
+"A chocolate cyst, full of old, dark blood."
+]
+},
+{
+"img": "dermoid",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "Dermoid: fat, hair, teeth",
+"sub": "Bright echoes and shadowing"
+},
+"lines": [
+"Now, why are the others wrong? A, dermoid cyst.",
+"It contains fat, hair, and teeth, with bright echoes. Not ground glass."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p4",
+"big": "Corpus luteum: resolves",
+"sub": "Gone within 1 to 2 cycles"
+},
+"lines": [
+"B, corpus luteum cyst.",
+"It resolves within one or two cycles. This one persists."
+]
+},
+{
+"img": "empty_uterus_us",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "Simple cyst: clear fluid",
+"sub": "No internal echoes"
+},
+"lines": [
+"D, simple follicular cyst.",
+"It has clear fluid, with no echoes inside."
+]
+},
+{
+"img": "endometrioma",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Ground-glass cyst",
+"ENDOMETRIOMA",
+"#ef4444"
+],
+[
+"Fat, hair, teeth",
+"DERMOID",
+"#f59e0b"
+],
+[
+"Resolves",
+"FUNCTIONAL",
+"#10b981"
+]
+],
+"note": "Rescan after 6 to 8 weeks to tell functional cysts apart"
+},
+"lines": [
+"Remember it like this. Ground-glass cyst: endometrioma. Fat, hair and teeth: dermoid. A cyst that resolves: functional.",
+"Rescan after six to eight weeks to tell them apart."
+]
+},
+{
+"img": "endometrioma",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q5 · Endometriosis and fertility"
+},
+"lines": [
+"Next: question five."
+]
+}
+]

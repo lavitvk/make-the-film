@@ -1,0 +1,416 @@
+[
+{
+"img": "cramp_teen",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Pain, sex and subfertility"
+},
+"lines": [
+"Endometriosis. Question one. Pain, sex and subfertility."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"29-year-old woman",
+"p1",
+0
+],
+[
+" has ",
+null,
+0
+],
+[
+"painful periods that have worsened over three years",
+"p2",
+0
+],
+[
+", ",
+null,
+0
+],
+[
+"deep pain during intercourse",
+"p3",
+1
+],
+[
+", and has been ",
+null,
+1
+],
+[
+"unable to conceive for two years",
+"p4",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"Examination shows a ",
+null,
+2
+],
+[
+"fixed, retroverted uterus with tender nodules behind it",
+"p5",
+2
+],
+[
+". What is the ",
+null,
+2
+],
+[
+"most likely diagnosis",
+"p6",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Pelvic inflammatory disease",
+"Endometriosis",
+"Adenomyosis",
+"Ovarian cancer"
+],
+"ok": 1,
+"topic": "Endometriosis",
+"n": 1
+},
+{
+"img": "cramp_teen",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-nine year old woman has painful periods that have worsened over three years,",
+"deep pain during intercourse, and has been unable to conceive for two years.",
+"Examination shows a fixed, retroverted uterus, with tender nodules behind it. What is the most likely diagnosis?"
+]
+},
+{
+"img": "cramp_teen",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Pelvic inflammatory disease.",
+"B. Endometriosis.",
+"C. Adenomyosis.",
+"D. Ovarian cancer."
+]
+},
+{
+"img": "cramp_teen",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · Pain",
+"big": "Worsening painful periods",
+"sub": "Secondary, progressive dysmenorrhoea"
+},
+"lines": [
+"Let us decode the clues. Painful periods that get worse each year.",
+"This is secondary, progressive dysmenorrhoea."
+]
+},
+{
+"img": "pain_couple",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · Deep pain",
+"big": "Deep dyspareunia",
+"sub": "Deposits behind the uterus are pressed"
+},
+"lines": [
+"Deep pain during intercourse.",
+"Deposits behind the uterus are pressed during sex."
+]
+},
+{
+"img": "ttc_couple",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · Fertility",
+"big": "Subfertility",
+"sub": "Adhesions distort tubes and ovaries"
+},
+"lines": [
+"Unable to conceive for two years.",
+"Adhesions distort the tubes and ovaries."
+]
+},
+{
+"img": "endometriosis_pelvis",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "phrase",
+"p": "p5",
+"lbl": "Clue 4 · The key clue",
+"big": "Fixed uterus + nodules",
+"sub": "Adhesions + uterosacral deposits"
+},
+"lines": [
+"The key clue: a fixed, retroverted uterus, with tender nodules behind it.",
+"Adhesions fix the uterus, and the nodules are deposits on the uterosacral ligaments."
+]
+},
+{
+"img": "retro_menses",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "concept",
+"p": "p6",
+"title": "Diagnosis?? → what is endometriosis?",
+"rows": [
+[
+"Definition",
+"endometrium-like tissue outside uterus"
+],
+[
+"Cause",
+"retrograde menstruation (theory)"
+],
+[
+"Driven by",
+"oestrogen: bleeds every cycle"
+],
+[
+"Classic triad",
+"pain, deep dyspareunia, subfertility"
+]
+],
+"hi": [
+3
+]
+},
+"lines": [
+"The question asks for the diagnosis. What is endometriosis?",
+"Tissue like the lining of the womb, growing outside it. The main theory is retrograde menstruation: blood flows back through the tubes. It is driven by oestrogen, so it bleeds every cycle. And the classic triad: painful periods, deep pain with intercourse, and subfertility."
+]
+},
+{
+"img": "endometriosis_pelvis",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3",
+"p4",
+"p5"
+],
+"big": "B · Endometriosis",
+"sub": "Progressive dysmenorrhoea + deep dyspareunia + subfertility + fixed uterus with nodules → endometriosis"
+},
+"lines": [
+"So the answer is B, endometriosis.",
+"Progressive painful periods, deep pain with sex, subfertility, and a fixed uterus with nodules."
+]
+},
+{
+"img": "pid_tubes",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p2",
+"big": "PID: fever, discharge, acute",
+"sub": "Pain is not cyclical or progressive"
+},
+"lines": [
+"Now, why are the others wrong? A, pelvic inflammatory disease.",
+"It gives fever, discharge, and acute pain. Not years of worsening periods."
+]
+},
+{
+"img": "adeno_fibroid",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p5",
+"big": "Adenomyosis: bulky, boggy uterus",
+"sub": "Older, parous; no nodules behind"
+},
+"lines": [
+"C, adenomyosis.",
+"It gives a bulky, boggy uterus, in older women who have had children. Not nodules behind the uterus."
+]
+},
+{
+"img": "older_woman_gp",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p1",
+"big": "Ovarian cancer: older women",
+"sub": "Bloating, mass; not cyclical pain"
+},
+"lines": [
+"D, ovarian cancer.",
+"It affects older women, with bloating and a mass. Not cyclical pain at twenty-nine."
+]
+},
+{
+"img": "endometriosis_pelvis",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Progressive period pain",
+"THINK ENDO",
+"#ef4444"
+],
+[
+"+ Deep dyspareunia",
+"THINK ENDO",
+"#ef4444"
+],
+[
+"+ Subfertility",
+"CLASSIC TRIAD",
+"#10b981"
+]
+],
+"note": "A fixed retroverted uterus with nodules is the classic sign"
+},
+"lines": [
+"Remember it like this. Progressive period pain, deep pain with sex, and subfertility: the classic triad of endometriosis.",
+"And a fixed, retroverted uterus with nodules is the classic sign."
+]
+},
+{
+"img": "endometriosis_pelvis",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q2 · The gold standard"
+},
+"lines": [
+"Next: question two."
+]
+}
+]

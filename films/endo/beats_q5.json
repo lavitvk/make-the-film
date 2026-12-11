@@ -1,0 +1,377 @@
+[
+{
+"img": "lap_view",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Endometriosis and fertility"
+},
+"lines": [
+"Endometriosis. Question five. Endometriosis and fertility."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"30-year-old woman",
+"p1",
+0
+],
+[
+" with ",
+null,
+0
+],
+[
+"laparoscopically confirmed mild endometriosis",
+"p2",
+0
+],
+[
+" ",
+null,
+0
+],
+[
+"has been ",
+null,
+1
+],
+[
+"trying to conceive for 18 months",
+"p3",
+1
+],
+[
+". Her partner's semen analysis and her tubes are normal. ",
+null,
+1
+],
+[
+"What is the most appropriate ",
+null,
+2
+],
+[
+"management to improve fertility",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"GnRH agonist for 6 months",
+"Laparoscopic excision/ablation",
+"Combined pill for 6 months",
+"Continuous progestogen"
+],
+"ok": 1,
+"topic": "Endometriosis",
+"n": 5
+},
+{
+"img": "lap_view",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty year old woman, with mild endometriosis confirmed at laparoscopy,",
+"has been trying to conceive for eighteen months. Her partner's semen analysis, and her tubes, are normal.",
+"What is the most appropriate management to improve fertility?"
+]
+},
+{
+"img": "lap_view",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. G n R H agonist for six months.",
+"B. Laparoscopic excision, or ablation.",
+"C. Combined pill for six months.",
+"D. Continuous progestogen."
+]
+},
+{
+"img": "lap_view",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · Stage",
+"big": "Mild endometriosis",
+"sub": "Surface deposits, few adhesions"
+},
+"lines": [
+"Let us decode the clues. Mild endometriosis, confirmed at laparoscopy.",
+"Surface deposits, with few adhesions."
+]
+},
+{
+"img": "ttc_couple",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · The key clue",
+"big": "Trying to conceive",
+"sub": "Any treatment must allow ovulation"
+},
+"lines": [
+"The key clue: she is trying to conceive.",
+"So any treatment must still allow ovulation."
+]
+},
+{
+"img": "cocp_suppress",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · Trap",
+"big": "Hormones stop ovulation",
+"sub": "They are contraceptive"
+},
+"lines": [
+"Watch for the trap.",
+"Hormonal treatments stop ovulation. They are contraceptive."
+]
+},
+{
+"img": "lap_excise",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Improve fertility?? → endo + subfertility",
+"rows": [
+[
+"Hormones",
+"suppress ovulation: do not help"
+],
+[
+"Surgery",
+"excision/ablation improves chances"
+],
+[
+"Endometrioma",
+"surgery may reduce ovarian reserve"
+],
+[
+"IVF",
+"if surgery fails or severe disease"
+]
+],
+"hi": [
+1
+]
+},
+"lines": [
+"The question asks how to improve fertility.",
+"Hormones suppress ovulation, so they do not help. Surgery, excision or ablation, improves the chances. With an endometrioma, surgery may reduce ovarian reserve. And I V F, if surgery fails, or the disease is severe."
+]
+},
+{
+"img": "lap_excise",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3"
+],
+"big": "B · Laparoscopic excision/ablation",
+"sub": "Endometriosis + wants pregnancy → laparoscopic excision/ablation improves spontaneous pregnancy rates; hormones do not"
+},
+"lines": [
+"So the answer is B, laparoscopic excision, or ablation.",
+"Removing the deposits improves her chance of natural pregnancy."
+]
+},
+{
+"img": "gnrh_shrink",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "GnRH: stops ovulation",
+"sub": "Does not improve fertility"
+},
+"lines": [
+"Now, why are the others wrong? A, a G n R H agonist.",
+"It switches off the ovaries. It does not improve fertility, and delays pregnancy."
+]
+},
+{
+"img": "cocp_suppress",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p3",
+"big": "Combined pill: contraceptive",
+"sub": "Delays pregnancy"
+},
+"lines": [
+"C, the combined pill.",
+"It is a contraceptive. It delays pregnancy."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "Progestogen: suppresses ovulation",
+"sub": "No fertility benefit"
+},
+"lines": [
+"D, continuous progestogen.",
+"It also suppresses ovulation, with no fertility benefit."
+]
+},
+{
+"img": "lap_excise",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Pain only",
+"HORMONES",
+"#f59e0b"
+],
+[
+"Wants pregnancy",
+"SURGERY",
+"#10b981"
+],
+[
+"Severe or fails",
+"IVF",
+"#3b82f6"
+]
+],
+"note": "Hormones never improve fertility in endometriosis"
+},
+"lines": [
+"Remember it like this. Pain only: hormones. Wants pregnancy: surgery. Severe disease, or surgery fails: I V F.",
+"Hormones never improve fertility in endometriosis."
+]
+},
+{
+"img": "lap_excise",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q6 · Hot flushes on treatment"
+},
+"lines": [
+"Next: question six."
+]
+}
+]

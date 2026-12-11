@@ -1,0 +1,388 @@
+[
+{
+"img": "older_woman_gp",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Endometriosis or adenomyosis?"
+},
+"lines": [
+"Endometriosis. Question eight. Endometriosis or adenomyosis?."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"44-year-old woman, para 4",
+"p1",
+0
+],
+[
+", has ",
+null,
+0
+],
+[
+"heavy, painful periods",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"Examination shows a ",
+null,
+1
+],
+[
+"uniformly enlarged, soft, tender uterus, about 12 weeks size",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"There are ",
+null,
+2
+],
+[
+"no adnexal masses and no nodules",
+"p4",
+2
+],
+[
+". What is the ",
+null,
+2
+],
+[
+"most likely diagnosis",
+"p5",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Endometriosis",
+"Adenomyosis",
+"Uterine fibroids",
+"Endometrial cancer"
+],
+"ok": 1,
+"topic": "Endometriosis",
+"n": 8
+},
+{
+"img": "older_woman_gp",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A forty-four year old woman, para four, has heavy, painful periods.",
+"Examination shows a uniformly enlarged, soft, tender uterus, about twelve weeks size.",
+"There are no adnexal masses, and no nodules. What is the most likely diagnosis?"
+]
+},
+{
+"img": "older_woman_gp",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Endometriosis.",
+"B. Adenomyosis.",
+"C. Uterine fibroids.",
+"D. Endometrial cancer."
+]
+},
+{
+"img": "older_woman_gp",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Patient",
+"big": "Older, multiparous",
+"sub": "Typical for adenomyosis"
+},
+"lines": [
+"Let us decode the clues. Forty-four, with four children.",
+"Typical for adenomyosis."
+]
+},
+{
+"img": "heavy_pads",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Symptoms",
+"big": "Heavy + painful periods",
+"sub": "Both together"
+},
+"lines": [
+"Heavy, and painful periods together."
+]
+},
+{
+"img": "adeno_fibroid",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Soft, uniform, tender",
+"sub": "The \"boggy\" uterus"
+},
+"lines": [
+"The key clue: a uniformly enlarged, soft, tender uterus.",
+"The classic boggy uterus."
+]
+},
+{
+"img": "adeno_fibroid",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p5",
+"title": "Diagnosis?? → endometriosis vs adenomyosis",
+"rows": [
+[
+"Endometriosis",
+"outside the uterus; younger"
+],
+[
+"Adenomyosis",
+"inside the myometrium; older, parous"
+],
+[
+"Uterus",
+"adenomyosis: bulky, boggy, tender"
+],
+[
+"Shared",
+"painful periods; oestrogen driven"
+]
+],
+"hi": [
+1,
+2
+]
+},
+"lines": [
+"The question asks for the diagnosis. Compare the two.",
+"Endometriosis: outside the uterus, in younger women. Adenomyosis: inside the muscle of the uterus, in older women who have had children. In adenomyosis, the uterus is bulky, boggy, and tender. Both cause painful periods, and both are driven by oestrogen."
+]
+},
+{
+"img": "adeno_fibroid",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "B · Adenomyosis",
+"sub": "Older parous woman + heavy painful periods + bulky, boggy, tender uterus → adenomyosis"
+},
+"lines": [
+"So the answer is B, adenomyosis.",
+"Ultrasound or M R I can support it. Hysterectomy is the definitive treatment."
+]
+},
+{
+"img": "endometriosis_pelvis",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p4",
+"big": "Endometriosis: nodules, fixed",
+"sub": "Younger; uterus normal size"
+},
+"lines": [
+"Now, why are the others wrong? A, endometriosis.",
+"It gives nodules, and a fixed uterus of normal size, usually in younger women."
+]
+},
+{
+"img": "fibroid_uterus",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p3",
+"big": "Fibroids: firm, irregular",
+"sub": "Usually not tender"
+},
+"lines": [
+"C, uterine fibroids.",
+"Fibroids give a firm, irregular, non-tender uterus."
+]
+},
+{
+"img": "endo_cancer",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p1",
+"big": "Cancer: postmenopausal bleeding",
+"sub": "Uterus usually normal"
+},
+"lines": [
+"D, endometrial cancer.",
+"It usually presents with bleeding after the menopause."
+]
+},
+{
+"img": "adeno_fibroid",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Outside the uterus",
+"ENDOMETRIOSIS",
+"#ef4444"
+],
+[
+"In the muscle",
+"ADENOMYOSIS",
+"#8b5cf6"
+],
+[
+"Boggy + tender",
+"ADENOMYOSIS",
+"#8b5cf6"
+]
+],
+"note": "Firm and knobbly = fibroids"
+},
+"lines": [
+"Remember it like this. Outside the uterus: endometriosis. In the muscle: adenomyosis. A boggy, tender uterus: adenomyosis.",
+"And firm and knobbly: fibroids."
+]
+},
+{
+"img": "adeno_fibroid",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q9 · The teenager missing school"
+},
+"lines": [
+"Next: question nine."
+]
+}
+]
