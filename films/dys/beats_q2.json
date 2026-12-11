@@ -1,0 +1,393 @@
+[
+{
+"img": "cramp_teen",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Why do periods hurt?"
+},
+"lines": [
+"Dysmenorrhea. Question two. Why do periods hurt?."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"16-year-old girl",
+"p1",
+0
+],
+[
+" has ",
+null,
+0
+],
+[
+"severe cramping pain on the first day of each period",
+"p2",
+0
+],
+[
+", ",
+null,
+0
+],
+[
+"with ",
+null,
+1
+],
+[
+"nausea and loose stools",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"Examination is normal. Her doctor explains that the pain is caused by ",
+null,
+2
+],
+[
+"excess production of a substance in the endometrium",
+"p4",
+2
+],
+[
+". ",
+null,
+2
+],
+[
+"Which substance is ",
+null,
+3
+],
+[
+"mainly responsible",
+"p5",
+3
+],
+[
+"? ",
+null,
+3
+]
+],
+"opts": [
+"Oestrogen",
+"Prostaglandin F two alpha",
+"Progesterone",
+"Oxytocin"
+],
+"ok": 1,
+"topic": "Dysmenorrhea",
+"n": 2
+},
+{
+"img": "cramp_teen",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A sixteen year old girl has severe cramping pain on the first day of each period, with nausea and loose stools.",
+"Examination is normal. Her doctor explains that the pain is caused by excess production of a substance in the endometrium.",
+"Which substance is mainly responsible?"
+]
+},
+{
+"img": "cramp_teen",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Oestrogen.",
+"B. Prostaglandin F two alpha.",
+"C. Progesterone.",
+"D. Oxytocin."
+]
+},
+{
+"img": "cramp_teen",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · Symptom",
+"big": "Cramps on day one",
+"sub": "Pain is worst when the lining sheds"
+},
+"lines": [
+"Let us decode the clues. Severe cramping pain on the first day.",
+"The pain is worst when the lining is shedding."
+]
+},
+{
+"img": "pg_uterus",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · The key clue",
+"big": "Nausea + loose stools",
+"sub": "The same substance also contracts the gut"
+},
+"lines": [
+"The key clue: nausea and loose stools.",
+"The same chemical that squeezes the uterus also squeezes the bowel. That is why she has diarrhoea."
+]
+},
+{
+"img": "pg_uterus",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · Source",
+"big": "Made in the endometrium",
+"sub": "Released as the lining breaks down after progesterone falls"
+},
+"lines": [
+"It is made in the endometrium.",
+"When progesterone falls at the end of the cycle, the lining breaks down, and releases this chemical."
+]
+},
+{
+"img": "pg_uterus",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p5",
+"title": "Mainly responsible?? → prostaglandins",
+"rows": [
+[
+"PGF2α",
+"strong uterine contractions"
+],
+[
+"Ischaemia",
+"squeezed vessels → pain"
+],
+[
+"Gut",
+"nausea, vomiting, diarrhoea"
+],
+[
+"Blocked by",
+"NSAIDs (COX inhibitors)"
+]
+],
+"hi": [
+0
+]
+},
+"lines": [
+"The question asks which substance is responsible. The answer is prostaglandins.",
+"Prostaglandin F two alpha makes the uterus contract hard. The contractions squeeze the blood vessels, so the muscle becomes short of oxygen, and that hurts. It also acts on the gut, causing nausea and diarrhoea. And anti-inflammatory drugs block its production."
+]
+},
+{
+"img": "pg_uterus",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3",
+"p4"
+],
+"big": "B · Prostaglandin F two alpha",
+"sub": "Excess endometrial prostaglandin F2α → strong contractions + ischaemia → pain; gut effects → nausea, diarrhoea"
+},
+"lines": [
+"So the answer is B, prostaglandin F two alpha.",
+"Too much prostaglandin from the endometrium causes strong contractions, a short supply of oxygen to the muscle, and pain."
+]
+},
+{
+"img": "anovul",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p4",
+"big": "Oestrogen builds the lining",
+"sub": "It does not cause the cramp itself"
+},
+"lines": [
+"Now, why are the others wrong? A, oestrogen.",
+"Oestrogen builds the lining. It does not cause the cramps."
+]
+},
+{
+"img": "cocp_suppress",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p4",
+"big": "Progesterone withdrawal is the trigger",
+"sub": "The falling level starts the process; it is not the painful substance"
+},
+"lines": [
+"C, progesterone.",
+"It is the fall in progesterone that triggers the process. Progesterone itself is not the painful substance."
+]
+},
+{
+"img": "pg_uterus",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p2",
+"big": "Oxytocin: labour and milk",
+"sub": "Not the main cause of period pain"
+},
+"lines": [
+"D, oxytocin.",
+"Oxytocin matters in labour, and for milk let-down. It is not the main cause of period pain."
+]
+},
+{
+"img": "cox_block",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Progesterone falls",
+"LINING SHEDS",
+"#f59e0b"
+],
+[
+"Lining releases",
+"PROSTAGLANDIN",
+"#ef4444"
+],
+[
+"NSAID",
+"BLOCKS IT",
+"#10b981"
+]
+],
+"note": "Prostaglandins also cause nausea, vomiting and diarrhoea"
+},
+"lines": [
+"Remember it like this. Progesterone falls, the lining sheds, and releases prostaglandin. An anti-inflammatory drug blocks it.",
+"And prostaglandins also explain the nausea, vomiting, and diarrhoea."
+]
+},
+{
+"img": "cox_block",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q3 · First-line treatment"
+},
+"lines": [
+"Next: question three."
+]
+}
+]

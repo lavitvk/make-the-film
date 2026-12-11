@@ -1,0 +1,426 @@
+[
+{
+"img": "calendar",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Cyclical pain, no periods"
+},
+"lines": [
+"Dysmenorrhea. Question nine. Cyclical pain, no periods."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"13-year-old girl",
+"p1",
+0
+],
+[
+" has ",
+null,
+0
+],
+[
+"monthly lower abdominal pain for six months",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"She has ",
+null,
+1
+],
+[
+"never had a period",
+"p3",
+1
+],
+[
+", but her ",
+null,
+1
+],
+[
+"breasts and pubic hair are well developed",
+"p4",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"Examination shows a ",
+null,
+2
+],
+[
+"tender lower abdominal mass and a bulging, bluish membrane at the vaginal opening",
+"p5",
+2
+],
+[
+". ",
+null,
+2
+],
+[
+"What is the ",
+null,
+3
+],
+[
+"most likely diagnosis",
+"p6",
+3
+],
+[
+"? ",
+null,
+3
+]
+],
+"opts": [
+"Primary dysmenorrhea",
+"Imperforate hymen",
+"Ovarian cyst",
+"Pregnancy"
+],
+"ok": 1,
+"topic": "Dysmenorrhea",
+"n": 9
+},
+{
+"img": "calendar",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirteen year old girl has monthly lower abdominal pain for six months.",
+"She has never had a period, but her breasts and pubic hair are well developed.",
+"Examination shows a tender lower abdominal mass, and a bulging, bluish membrane at the vaginal opening.",
+"What is the most likely diagnosis?"
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Primary dysmenorrhea.",
+"B. Imperforate hymen.",
+"C. Ovarian cyst.",
+"D. Pregnancy."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · Pattern",
+"big": "Monthly pain",
+"sub": "She is cycling: the ovaries and uterus work"
+},
+"lines": [
+"Let us decode the clues. Monthly pain for six months.",
+"She is cycling. Her ovaries and uterus are working."
+]
+},
+{
+"img": "cramp_teen",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · Contradiction",
+"big": "But no periods",
+"sub": "Blood is made but cannot get out → obstruction"
+},
+"lines": [
+"But she has never had a period.",
+"Blood is being made each month, but it cannot get out. Think obstruction."
+]
+},
+{
+"img": "teen_mum_gp",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · Puberty",
+"big": "Normal breasts + pubic hair",
+"sub": "Hormones are normal: the problem is the outflow"
+},
+"lines": [
+"Her breasts and pubic hair are well developed.",
+"So her hormones are normal. The problem is the outflow tract."
+]
+},
+{
+"img": "abscess_us",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "phrase",
+"p": "p5",
+"lbl": "Clue 4 · The key clue",
+"big": "Bulging bluish membrane + mass",
+"sub": "Trapped blood fills the vagina (haematocolpos)"
+},
+"lines": [
+"The key clue: a bulging, bluish membrane, and a lower abdominal mass.",
+"Months of trapped blood fill and stretch the vagina. This is called haematocolpos."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "concept",
+"p": "p6",
+"title": "Diagnosis?? → causes of secondary pain",
+"rows": [
+[
+"Endometriosis",
+"nodules, fixed uterus, subfertility"
+],
+[
+"Adenomyosis",
+"older, parous, bulky tender uterus"
+],
+[
+"PID",
+"fever, discharge, cervical excitation"
+],
+[
+"Obstruction",
+"young, no periods, cyclical pain"
+]
+],
+"hi": [
+3
+]
+},
+"lines": [
+"The question asks for the diagnosis. Back to the causes of secondary pain.",
+"Endometriosis, adenomyosis, and infection are for older women. In a young girl with cyclical pain and no periods, think of an obstruction to the outflow."
+]
+},
+{
+"img": "theatre",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3",
+"p5"
+],
+"big": "B · Imperforate hymen",
+"sub": "Cyclical pain + primary amenorrhoea + normal puberty + bulging bluish membrane → imperforate hymen"
+},
+"lines": [
+"So the answer is B, imperforate hymen.",
+"Treatment is a simple surgical incision of the hymen, to let the blood drain."
+]
+},
+{
+"img": "cramp_teen",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "Primary dysmenorrhea needs periods",
+"sub": "She has never bled"
+},
+"lines": [
+"Now, why are the others wrong? A, primary dysmenorrhea.",
+"Primary dysmenorrhea comes with periods. She has never bled."
+]
+},
+{
+"img": "tvus_endometrium",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p5",
+"big": "Ovarian cyst: no vaginal membrane",
+"sub": "Does not explain the bulging hymen"
+},
+"lines": [
+"C, ovarian cyst.",
+"A cyst does not explain the bulging membrane at the vaginal opening."
+]
+},
+{
+"img": "preg_test",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p5",
+"big": "Pregnancy: always check",
+"sub": "But it does not cause a bulging membrane"
+},
+"lines": [
+"D, pregnancy.",
+"Always check a pregnancy test in a girl with amenorrhoea. But pregnancy does not cause a bulging membrane."
+]
+},
+{
+"img": "theatre",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Cyclical pain",
+"NO PERIODS",
+"#f59e0b"
+],
+[
+"Normal puberty",
+"OUTFLOW PROBLEM",
+"#8b5cf6"
+],
+[
+"Bulging membrane",
+"INCISION",
+"#10b981"
+]
+],
+"note": "Always examine the genitalia in primary amenorrhoea with pain"
+},
+"lines": [
+"Remember it like this. Cyclical pain with no periods. Normal puberty: an outflow problem. A bulging membrane: a simple incision.",
+"And always examine the genitalia in a girl with no periods and cyclical pain."
+]
+},
+{
+"img": "theatre",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q10 · Treating endometriosis"
+},
+"lines": [
+"Next: question ten."
+]
+}
+]

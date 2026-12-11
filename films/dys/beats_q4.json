@@ -1,0 +1,448 @@
+[
+{
+"img": "pills",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "When the first drug fails"
+},
+"lines": [
+"Dysmenorrhea. Question four. When the first drug fails."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"20-year-old woman",
+"p1",
+0
+],
+[
+" with primary dysmenorrhea has taken ",
+null,
+0
+],
+[
+"regular mefenamic acid for three cycles",
+"p2",
+0
+],
+[
+", ",
+null,
+0
+],
+[
+"but the ",
+null,
+1
+],
+[
+"pain still stops her working",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"She is ",
+null,
+2
+],
+[
+"sexually active and would like contraception",
+"p4",
+2
+],
+[
+". ",
+null,
+2
+],
+[
+"Examination is normal",
+"p5",
+2
+],
+[
+". ",
+null,
+2
+],
+[
+"What is the most appropriate ",
+null,
+3
+],
+[
+"next step",
+"p6",
+3
+],
+[
+"? ",
+null,
+3
+]
+],
+"opts": [
+"Add codeine",
+"Diagnostic laparoscopy",
+"Hysterectomy",
+"Combined oral contraceptive pill"
+],
+"ok": 3,
+"topic": "Dysmenorrhea",
+"n": 4
+},
+{
+"img": "pills",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty year old woman with primary dysmenorrhea has taken regular mefenamic acid for three cycles,",
+"but the pain still stops her working.",
+"She is sexually active, and would like contraception. Examination is normal.",
+"What is the most appropriate next step?"
+]
+},
+{
+"img": "pills",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Add codeine.",
+"B. Diagnostic laparoscopy.",
+"C. Hysterectomy.",
+"D. Combined oral contraceptive pill."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · History",
+"big": "NSAID for three cycles",
+"sub": "A fair trial of first-line treatment"
+},
+"lines": [
+"Let us decode the clues. Regular mefenamic acid for three cycles.",
+"That is a fair trial of first-line treatment."
+]
+},
+{
+"img": "cramp_teen",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · Problem",
+"big": "Still in pain",
+"sub": "First line has failed → move up the ladder"
+},
+"lines": [
+"The pain still stops her working.",
+"First line has failed, so we move up the ladder."
+]
+},
+{
+"img": "contraception",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · The key clue",
+"big": "Wants contraception",
+"sub": "One treatment for both jobs"
+},
+"lines": [
+"The key clue: she would like contraception.",
+"So choose one treatment that does both jobs."
+]
+},
+{
+"img": "primary_secondary",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "phrase",
+"p": "p5",
+"lbl": "Clue 4 · Examination",
+"big": "Normal examination",
+"sub": "Still primary → no surgery yet"
+},
+"lines": [
+"Her examination is normal.",
+"This is still primary dysmenorrhea, so surgery is not needed yet."
+]
+},
+{
+"img": "treat_ladder",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "concept",
+"p": "p6",
+"title": "Next step?? → move up the ladder",
+"rows": [
+[
+"NSAID",
+"first line, start before the pain"
+],
+[
+"Combined pill",
+"if NSAIDs fail or wants contraception"
+],
+[
+"Progestogen / IUS",
+"if the pill is unsuitable"
+],
+[
+"Refer",
+"fails 3–6 months → look for a cause"
+]
+],
+"hi": [
+1
+]
+},
+"lines": [
+"The question asks for the next step. Back to the ladder.",
+"An anti-inflammatory drug first. If that fails, or she wants contraception: the combined pill. A progestogen, or the hormonal coil, if the pill is unsuitable. And if nothing works after three to six months, look for a cause."
+]
+},
+{
+"img": "cocp_suppress",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p6",
+"lbl": "How it works",
+"big": "Stops ovulation, thins the lining",
+"sub": "Thin lining → less prostaglandin → less pain"
+},
+"lines": [
+"How does the pill help? It stops ovulation, and keeps the lining thin.",
+"A thin lining makes less prostaglandin, so the periods are lighter and less painful. It can also be taken back to back, to skip periods."
+]
+},
+{
+"img": "cocp_suppress",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3",
+"p4"
+],
+"big": "D · Combined oral contraceptive pill",
+"sub": "NSAID failed + wants contraception → combined oral contraceptive pill (can be used with the NSAID)"
+},
+"lines": [
+"So the answer is D, the combined oral contraceptive pill.",
+"The anti-inflammatory drug failed, and she wants contraception. She can keep taking both together."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p4",
+"big": "Codeine: not the next step",
+"sub": "No contraception, and risk of dependence"
+},
+"lines": [
+"Now, why are the others wrong? A, adding codeine.",
+"Opioids are not the next step. They give no contraception, and carry a risk of dependence."
+]
+},
+{
+"img": "laparoscopy_tower",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p5",
+"big": "Laparoscopy: after hormones fail",
+"sub": "Normal exam → try the pill first"
+},
+"lines": [
+"B, diagnostic laparoscopy.",
+"Laparoscopy comes when hormonal treatment also fails. Her examination is normal, so try the pill first."
+]
+},
+{
+"img": "theatre",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p1",
+"big": "Hysterectomy: never for her",
+"sub": "A 20-year-old with primary dysmenorrhea"
+},
+"lines": [
+"C, hysterectomy.",
+"Never for a twenty year old with primary dysmenorrhea."
+]
+},
+{
+"img": "cocp_suppress",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"First line",
+"NSAID",
+"#10b981"
+],
+[
+"Fails or wants contraception",
+"COMBINED PILL",
+"#3b82f6"
+],
+[
+"Still failing",
+"LOOK FOR A CAUSE",
+"#ef4444"
+]
+],
+"note": "No response to both → think endometriosis"
+},
+"lines": [
+"Remember it like this. First line: an anti-inflammatory drug. If that fails, or she wants contraception: the combined pill. Still failing: look for a cause.",
+"No response to both? Think endometriosis."
+]
+},
+{
+"img": "cocp_suppress",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q5 · Secondary dysmenorrhea"
+},
+"lines": [
+"Next: question five."
+]
+}
+]

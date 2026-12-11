@@ -1,0 +1,427 @@
+[
+{
+"img": "cramp_teen",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Painful periods in a teenager"
+},
+"lines": [
+"Dysmenorrhea. Question one. Painful periods in a teenager."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"17-year-old girl",
+"p1",
+0
+],
+[
+" has ",
+null,
+0
+],
+[
+"crampy lower abdominal pain that starts with her periods",
+"p2",
+0
+],
+[
+" and lasts ",
+null,
+0
+],
+[
+"one to two days",
+"p3",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"The pain ",
+null,
+1
+],
+[
+"began about a year after menarche",
+"p4",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"She is not sexually active, and ",
+null,
+2
+],
+[
+"abdominal examination is normal",
+"p5",
+2
+],
+[
+". ",
+null,
+2
+],
+[
+"What is the ",
+null,
+3
+],
+[
+"most likely diagnosis",
+"p6",
+3
+],
+[
+"? ",
+null,
+3
+]
+],
+"opts": [
+"Primary dysmenorrhea",
+"Endometriosis",
+"Pelvic inflammatory disease",
+"Ovarian torsion"
+],
+"ok": 0,
+"topic": "Dysmenorrhea",
+"n": 1
+},
+{
+"img": "cramp_teen",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A seventeen year old girl has crampy lower abdominal pain that starts with her periods, and lasts one to two days.",
+"The pain began about a year after menarche.",
+"She is not sexually active, and abdominal examination is normal.",
+"What is the most likely diagnosis?"
+]
+},
+{
+"img": "cramp_teen",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Primary dysmenorrhea.",
+"B. Endometriosis.",
+"C. Pelvic inflammatory disease.",
+"D. Ovarian torsion."
+]
+},
+{
+"img": "cramp_teen",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · Timing",
+"big": "Pain starts with the flow",
+"sub": "Crampy, suprapubic, begins as bleeding begins"
+},
+"lines": [
+"Let us decode the clues. Crampy pain that starts with her periods.",
+"Primary dysmenorrhea pain begins as the bleeding begins. It is crampy, low, in the middle of the abdomen."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · Duration",
+"big": "Lasts 1–2 days",
+"sub": "Short and predictable, every cycle"
+},
+"lines": [
+"It lasts one to two days.",
+"Short, predictable, the same every cycle. That fits primary dysmenorrhea."
+]
+},
+{
+"img": "anovul",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · The key clue",
+"big": "≈1 year after menarche",
+"sub": "Pain needs ovulatory cycles, which start 6–12 months after menarche"
+},
+"lines": [
+"The key clue: it began about a year after menarche.",
+"Primary dysmenorrhea needs ovulatory cycles, and these usually start six to twelve months after the first period."
+]
+},
+{
+"img": "primary_secondary",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "phrase",
+"p": "p5",
+"lbl": "Clue 4 · Examination",
+"big": "Normal examination",
+"sub": "No pelvic disease → primary"
+},
+"lines": [
+"Her examination is normal.",
+"No pelvic disease is found. That makes this primary dysmenorrhea."
+]
+},
+{
+"img": "primary_secondary",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "concept",
+"p": "p6",
+"title": "Diagnosis?? → primary or secondary?",
+"rows": [
+[
+"Primary",
+"starts 6–12 months after menarche"
+],
+[
+"Primary",
+"pain with flow, 1–3 days, normal exam"
+],
+[
+"Secondary",
+"starts later, often after 25 years"
+],
+[
+"Secondary",
+"pain pre-menses, dyspareunia, abnormal exam"
+]
+],
+"hi": [
+0,
+1
+]
+},
+"lines": [
+"The question asks for the diagnosis. First decide: primary or secondary?",
+"Primary dysmenorrhea starts six to twelve months after menarche, the pain comes with the flow, lasts one to three days, and the examination is normal. Secondary dysmenorrhea starts later, often after twenty-five, the pain may start before the period, with pain during sex, and the examination may be abnormal."
+]
+},
+{
+"img": "cramp_teen",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p4",
+"p5"
+],
+"big": "A · Primary dysmenorrhea",
+"sub": "Young + pain with the flow + began after ovulatory cycles + normal exam → primary dysmenorrhea"
+},
+"lines": [
+"So the answer is A, primary dysmenorrhea.",
+"A young girl, pain with the flow, starting once ovulation begins, and a normal examination."
+]
+},
+{
+"img": "endometriosis_pelvis",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p5",
+"big": "Endometriosis: progressive, older",
+"sub": "Pain before menses, dyspareunia, abnormal exam"
+},
+"lines": [
+"Now, why are the others wrong? B, endometriosis.",
+"Endometriosis usually gives progressive pain in an older woman, starting before the period, with pain during sex."
+]
+},
+{
+"img": "pid_tubes",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p5",
+"big": "PID: fever, discharge",
+"sub": "Needs infection; she is not sexually active"
+},
+"lines": [
+"C, pelvic inflammatory disease.",
+"This needs infection, with fever, discharge, and cervical tenderness. She is not sexually active."
+]
+},
+{
+"img": "twisted_ovary",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p2",
+"big": "Torsion: sudden, one-sided",
+"sub": "Severe pain with vomiting, not cyclical"
+},
+"lines": [
+"D, ovarian torsion.",
+"Torsion gives sudden, severe, one-sided pain, often with vomiting. It is not monthly."
+]
+},
+{
+"img": "primary_secondary",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Young + normal exam",
+"PRIMARY",
+"#10b981"
+],
+[
+"Pain with the flow",
+"1–3 DAYS",
+"#f59e0b"
+],
+[
+"Abnormal exam or older",
+"SECONDARY",
+"#ef4444"
+]
+],
+"note": "Primary needs ovulation: it rarely starts with the first period"
+},
+"lines": [
+"Remember it like this. Young with a normal examination: primary. Pain with the flow, one to three days.",
+"Older, or an abnormal examination: think secondary. And primary pain needs ovulation, so it rarely starts with the very first period."
+]
+},
+{
+"img": "primary_secondary",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q2 · Why do periods hurt?"
+},
+"lines": [
+"Next: question two."
+]
+}
+]

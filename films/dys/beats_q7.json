@@ -1,0 +1,411 @@
+[
+{
+"img": "older_woman_gp",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Older woman, bulky uterus"
+},
+"lines": [
+"Dysmenorrhea. Question seven. Older woman, bulky uterus."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"44-year-old woman, para four",
+"p1",
+0
+],
+[
+", has ",
+null,
+0
+],
+[
+"progressively painful and heavy periods",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"On examination, the ",
+null,
+1
+],
+[
+"uterus is uniformly enlarged, globular, soft and tender",
+"p3",
+1
+],
+[
+", about 12 weeks size. ",
+null,
+1
+],
+[
+"Pregnancy test is negative",
+"p4",
+2
+],
+[
+". ",
+null,
+2
+],
+[
+"What is the ",
+null,
+3
+],
+[
+"most likely diagnosis",
+"p5",
+3
+],
+[
+"? ",
+null,
+3
+]
+],
+"opts": [
+"Leiomyoma",
+"Adenomyosis",
+"Endometrial cancer",
+"Endometriosis"
+],
+"ok": 1,
+"topic": "Dysmenorrhea",
+"n": 7
+},
+{
+"img": "older_woman_gp",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A forty-four year old woman, para four, has progressively painful and heavy periods.",
+"On examination, the uterus is uniformly enlarged, globular, soft, and tender, about twelve weeks size.",
+"Pregnancy test is negative.",
+"What is the most likely diagnosis?"
+]
+},
+{
+"img": "older_woman_gp",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Leiomyoma.",
+"B. Adenomyosis.",
+"C. Endometrial cancer.",
+"D. Endometriosis."
+]
+},
+{
+"img": "older_woman_gp",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Patient",
+"big": "Forties, multiparous",
+"sub": "Typical woman for adenomyosis"
+},
+"lines": [
+"Let us decode the clues. A woman in her forties who has had four children.",
+"This is the typical patient for adenomyosis."
+]
+},
+{
+"img": "heavy_pads",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Symptoms",
+"big": "Painful + heavy periods",
+"sub": "Secondary dysmenorrhea with heavy bleeding"
+},
+"lines": [
+"Progressively painful, and heavy periods.",
+"Secondary dysmenorrhea together with heavy bleeding."
+]
+},
+{
+"img": "adeno_fibroid",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Uniform, globular, soft, tender",
+"sub": "Endometrium inside the muscle → bulky, boggy uterus"
+},
+"lines": [
+"The key clue: a uniformly enlarged, globular, soft, tender uterus.",
+"Endometrial tissue grows inside the muscle wall. The whole uterus becomes bulky, soft, and tender."
+]
+},
+{
+"img": "preg_test",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 4 · Test",
+"big": "Not pregnant",
+"sub": "Pregnancy excluded as the cause of the enlarged uterus"
+},
+"lines": [
+"The pregnancy test is negative.",
+"So pregnancy is not the cause of the enlarged uterus."
+]
+},
+{
+"img": "adeno_fibroid",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "concept",
+"p": "p5",
+"title": "Diagnosis?? → causes of secondary pain",
+"rows": [
+[
+"Endometriosis",
+"nodules, fixed uterus, subfertility"
+],
+[
+"Adenomyosis",
+"older, parous, bulky tender uterus"
+],
+[
+"PID",
+"fever, discharge, cervical excitation"
+],
+[
+"Obstruction",
+"young, no periods, cyclical pain"
+]
+],
+"hi": [
+1
+]
+},
+"lines": [
+"The question asks for the diagnosis. Back to the causes of secondary dysmenorrhea.",
+"Endometriosis: nodules, and a fixed uterus. Adenomyosis: an older woman who has had children, with a bulky, tender uterus. Pelvic inflammatory disease: fever and discharge. And obstruction in a young girl."
+]
+},
+{
+"img": "adeno_fibroid",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "B · Adenomyosis",
+"sub": "Multiparous 40s + painful heavy periods + uniformly bulky tender uterus → adenomyosis"
+},
+"lines": [
+"So the answer is B, adenomyosis.",
+"A woman in her forties with children, painful heavy periods, and a uniformly bulky, tender uterus. Ultrasound or M R I supports it."
+]
+},
+{
+"img": "fibroid_uterus",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "Fibroids: firm, irregular, non-tender",
+"sub": "Uterus is knobbly, not uniformly soft"
+},
+"lines": [
+"Now, why are the others wrong? A, leiomyoma.",
+"Fibroids make the uterus firm, irregular, and usually not tender."
+]
+},
+{
+"img": "endo_cancer",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p2",
+"big": "Cancer: postmenopausal bleeding",
+"sub": "Pain is not the main feature"
+},
+"lines": [
+"C, endometrial cancer.",
+"This usually presents with bleeding after the menopause. Pain is not the main feature."
+]
+},
+{
+"img": "endometriosis_pelvis",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "Endometriosis: fixed uterus, nodules",
+"sub": "Uterus is not uniformly enlarged"
+},
+"lines": [
+"D, endometriosis.",
+"Endometriosis gives a fixed uterus with nodules, not a uniformly enlarged, soft one."
+]
+},
+{
+"img": "adeno_fibroid",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Bulky, soft, tender",
+"ADENOMYOSIS",
+"#8b5cf6"
+],
+[
+"Firm, irregular",
+"FIBROIDS",
+"#f59e0b"
+],
+[
+"Fixed + nodules",
+"ENDOMETRIOSIS",
+"#ef4444"
+]
+],
+"note": "Hysterectomy is the definitive cure when the family is complete"
+},
+"lines": [
+"Remember it like this. Bulky, soft, tender uterus: adenomyosis. Firm and irregular: fibroids. Fixed with nodules: endometriosis.",
+"And for adenomyosis, hysterectomy is the definitive cure when the family is complete."
+]
+},
+{
+"img": "adeno_fibroid",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q8 · Pelvic pain with fever"
+},
+"lines": [
+"Next: question eight."
+]
+}
+]

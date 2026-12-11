@@ -1,0 +1,410 @@
+[
+{
+"img": "pain_couple",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Confirming endometriosis"
+},
+"lines": [
+"Dysmenorrhea. Question six. Confirming endometriosis."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"30-year-old woman",
+"p1",
+0
+],
+[
+" has ",
+null,
+0
+],
+[
+"cyclical pelvic pain and deep dyspareunia",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"Transvaginal ultrasound shows a ",
+null,
+1
+],
+[
+"left ovarian cyst with uniform ground-glass contents",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"Serum CA-125 is mildly raised",
+"p4",
+2
+],
+[
+". ",
+null,
+2
+],
+[
+"What is the ",
+null,
+3
+],
+[
+"gold-standard investigation to confirm",
+"p5",
+3
+],
+[
+" the diagnosis? ",
+null,
+3
+]
+],
+"opts": [
+"Repeat CA-125",
+"MRI of the pelvis",
+"Laparoscopy with biopsy",
+"CT of the abdomen"
+],
+"ok": 2,
+"topic": "Dysmenorrhea",
+"n": 6
+},
+{
+"img": "pain_couple",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty year old woman has cyclical pelvic pain, and deep pain during intercourse.",
+"Transvaginal ultrasound shows a left ovarian cyst, with uniform ground-glass contents.",
+"Serum C A one twenty-five is mildly raised.",
+"What is the gold-standard investigation to confirm the diagnosis?"
+]
+},
+{
+"img": "pain_couple",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Repeat C A one twenty-five.",
+"B. M R I of the pelvis.",
+"C. Laparoscopy with biopsy.",
+"D. C T of the abdomen."
+]
+},
+{
+"img": "pain_couple",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · Symptoms",
+"big": "Cyclical pain + dyspareunia",
+"sub": "Suspect endometriosis"
+},
+"lines": [
+"Let us decode the clues. Cyclical pelvic pain, and deep pain during sex.",
+"This makes us suspect endometriosis."
+]
+},
+{
+"img": "endometrioma",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · The key clue",
+"big": "Ground-glass ovarian cyst",
+"sub": "Endometrioma: a \"chocolate cyst\" of old blood"
+},
+"lines": [
+"The key clue: an ovarian cyst with uniform ground-glass contents.",
+"This is an endometrioma, a chocolate cyst, filled with old blood."
+]
+},
+{
+"img": "swab_plate",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · Blood test",
+"big": "CA-125 mildly raised",
+"sub": "Non-specific: rises in many benign conditions"
+},
+"lines": [
+"C A one twenty-five is mildly raised.",
+"This is not specific. It rises in many benign conditions, including endometriosis, infection, and even a normal period."
+]
+},
+{
+"img": "laparoscopy_tower",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p5",
+"title": "Gold standard?? → how to confirm",
+"rows": [
+[
+"Ultrasound",
+"first scan; may show endometrioma"
+],
+[
+"MRI",
+"deep disease mapping"
+],
+[
+"CA-125",
+"not diagnostic, not for screening"
+],
+[
+"Laparoscopy",
+"gold standard ± biopsy"
+]
+],
+"hi": [
+3
+]
+},
+"lines": [
+"The question asks for the gold standard to confirm. Here are the tests.",
+"Ultrasound is the first scan, and can show an endometrioma. M R I maps deep disease. C A one twenty-five is not diagnostic, and not for screening. Laparoscopy, ideally with biopsy, is the gold standard."
+]
+},
+{
+"img": "laparoscopy_tower",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p5",
+"lbl": "Why laparoscopy?",
+"big": "Directly see the deposits",
+"sub": "Biopsy confirms it, and lesions can be treated at the same time"
+},
+"lines": [
+"Why laparoscopy? It lets us see the deposits directly.",
+"A biopsy confirms the diagnosis, and the lesions can be removed at the same operation. A normal scan does not exclude endometriosis."
+]
+},
+{
+"img": "laparoscopy_tower",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3"
+],
+"big": "C · Laparoscopy with biopsy",
+"sub": "Suspected endometriosis → laparoscopy (± biopsy) is the gold standard for diagnosis"
+},
+"lines": [
+"So the answer is C, laparoscopy with biopsy.",
+"It is the gold standard. It sees the disease, confirms it, and can treat it."
+]
+},
+{
+"img": "swab_plate",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p4",
+"big": "CA-125 is non-specific",
+"sub": "Never used to diagnose endometriosis"
+},
+"lines": [
+"Now, why are the others wrong? A, repeating C A one twenty-five.",
+"It is non-specific, and it is never used to diagnose endometriosis."
+]
+},
+{
+"img": "tvus_endometrium",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p3",
+"big": "MRI: maps deep disease",
+"sub": "Helpful, but cannot exclude it or confirm it"
+},
+"lines": [
+"B, M R I of the pelvis.",
+"It helps map deep disease before surgery, but it cannot confirm it, or exclude it."
+]
+},
+{
+"img": "tvus_endometrium",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "CT: poor for pelvic organs",
+"sub": "Radiation, and misses small deposits"
+},
+"lines": [
+"D, C T of the abdomen.",
+"It shows pelvic organs poorly, misses small deposits, and gives radiation."
+]
+},
+{
+"img": "laparoscopy_tower",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"First scan",
+"ULTRASOUND",
+"#f59e0b"
+],
+[
+"Deep disease map",
+"MRI",
+"#3b82f6"
+],
+[
+"Confirm",
+"LAPAROSCOPY",
+"#10b981"
+]
+],
+"note": "A normal scan does not exclude endometriosis"
+},
+"lines": [
+"Remember it like this. First scan: ultrasound. Mapping deep disease: M R I. To confirm: laparoscopy.",
+"And a normal scan does not exclude endometriosis."
+]
+},
+{
+"img": "laparoscopy_tower",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q7 · Older woman, bulky uterus"
+},
+"lines": [
+"Next: question seven."
+]
+}
+]

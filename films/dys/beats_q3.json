@@ -1,0 +1,426 @@
+[
+{
+"img": "cramp_teen",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "First-line treatment"
+},
+"lines": [
+"Dysmenorrhea. Question three. First-line treatment."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"19-year-old university student",
+"p1",
+0
+],
+[
+" has ",
+null,
+0
+],
+[
+"painful periods",
+"p2",
+0
+],
+[
+" that make her ",
+null,
+0
+],
+[
+"miss lectures every month",
+"p3",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"Her cycles are regular and ",
+null,
+1
+],
+[
+"pelvic examination is normal",
+"p4",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"She has ",
+null,
+2
+],
+[
+"no history of asthma or stomach ulcer",
+"p5",
+2
+],
+[
+". ",
+null,
+2
+],
+[
+"What is the most appropriate ",
+null,
+3
+],
+[
+"first-line treatment",
+"p6",
+3
+],
+[
+"? ",
+null,
+3
+]
+],
+"opts": [
+"Codeine",
+"Diagnostic laparoscopy",
+"Mefenamic acid",
+"Antibiotics"
+],
+"ok": 2,
+"topic": "Dysmenorrhea",
+"n": 3
+},
+{
+"img": "cramp_teen",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A nineteen year old university student has painful periods that make her miss lectures every month.",
+"Her cycles are regular, and pelvic examination is normal.",
+"She has no history of asthma, or stomach ulcer.",
+"What is the most appropriate first-line treatment?"
+]
+},
+{
+"img": "cramp_teen",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Codeine.",
+"B. Diagnostic laparoscopy.",
+"C. Mefenamic acid.",
+"D. Antibiotics."
+]
+},
+{
+"img": "cramp_teen",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · Symptom",
+"big": "Painful periods",
+"sub": "Young, regular cycles"
+},
+"lines": [
+"Let us decode the clues. Painful periods in a young woman.",
+"Regular cycles, so she is ovulating."
+]
+},
+{
+"img": "primary_secondary",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 2 · Examination",
+"big": "Normal pelvis",
+"sub": "Primary dysmenorrhea → treat, no tests needed"
+},
+"lines": [
+"Her pelvic examination is normal.",
+"So this is primary dysmenorrhea. We can treat without tests."
+]
+},
+{
+"img": "cox_block",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p5",
+"lbl": "Clue 3 · The key clue",
+"big": "No asthma, no ulcer",
+"sub": "Safe to use an NSAID"
+},
+"lines": [
+"The key clue: no asthma, and no stomach ulcer.",
+"These are the main reasons to avoid anti-inflammatory drugs. She has neither, so they are safe."
+]
+},
+{
+"img": "treat_ladder",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p6",
+"title": "First-line treatment?? → the ladder",
+"rows": [
+[
+"NSAID",
+"first line, start before the pain"
+],
+[
+"Combined pill",
+"if NSAIDs fail or wants contraception"
+],
+[
+"Progestogen / IUS",
+"if the pill is unsuitable"
+],
+[
+"Refer",
+"fails 3–6 months → look for a cause"
+]
+],
+"hi": [
+0
+]
+},
+"lines": [
+"The question asks for first-line treatment. Here is the ladder.",
+"First: an anti-inflammatory drug, such as mefenamic acid or ibuprofen, started just before or at the start of the period. Second: the combined pill, if that fails or she wants contraception. A progestogen, or the hormonal coil, if the pill is unsuitable. And if there is no response after three to six months, look for a cause."
+]
+},
+{
+"img": "cox_block",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p6",
+"lbl": "How it works",
+"big": "Blocks the COX enzyme",
+"sub": "Less prostaglandin → weaker contractions → less pain"
+},
+"lines": [
+"How does it work? The drug blocks the enzyme that makes prostaglandins.",
+"Less prostaglandin means weaker contractions, and less pain. Start it a day before, or as soon as bleeding starts, and take it regularly."
+]
+},
+{
+"img": "cox_block",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p4",
+"p5"
+],
+"big": "C · Mefenamic acid",
+"sub": "Primary dysmenorrhea → NSAID (mefenamic acid / ibuprofen) first line, started at or before onset"
+},
+"lines": [
+"So the answer is C, mefenamic acid.",
+"An anti-inflammatory drug is first line for primary dysmenorrhea."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p6",
+"big": "Codeine: not first line",
+"sub": "Causes constipation and dependence; does not treat the cause"
+},
+"lines": [
+"Now, why are the others wrong? A, codeine.",
+"Opioids are not first line. They cause constipation and dependence, and do not block prostaglandins."
+]
+},
+{
+"img": "laparoscopy_tower",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p4",
+"big": "Laparoscopy: only if treatment fails",
+"sub": "Her exam is normal; no surgery first"
+},
+"lines": [
+"B, diagnostic laparoscopy.",
+"Surgery is only for pain that fails treatment, or when endometriosis is suspected. Her examination is normal."
+]
+},
+{
+"img": "antibiotics",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p4",
+"big": "Antibiotics: no infection",
+"sub": "No fever, no discharge, no tenderness"
+},
+"lines": [
+"D, antibiotics.",
+"There is no infection here. No fever, no discharge, and no tenderness."
+]
+},
+{
+"img": "cox_block",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Primary dysmenorrhea",
+"NSAID",
+"#10b981"
+],
+[
+"Start",
+"BEFORE THE PAIN",
+"#f59e0b"
+],
+[
+"Asthma or ulcer",
+"AVOID NSAID",
+"#ef4444"
+]
+],
+"note": "Paracetamol if NSAIDs cannot be used"
+},
+"lines": [
+"Remember it like this. Primary dysmenorrhea: an anti-inflammatory drug. Start it before the pain builds. Avoid it in asthma, or a stomach ulcer.",
+"And use paracetamol if anti-inflammatory drugs cannot be used."
+]
+},
+{
+"img": "cox_block",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q4 · When the first drug fails"
+},
+"lines": [
+"Next: question four."
+]
+}
+]

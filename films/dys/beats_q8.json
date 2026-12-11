@@ -1,0 +1,426 @@
+[
+{
+"img": "couple_plan",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Pelvic pain with fever"
+},
+"lines": [
+"Dysmenorrhea. Question eight. Pelvic pain with fever."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"22-year-old woman",
+"p1",
+0
+],
+[
+" has ",
+null,
+0
+],
+[
+"lower abdominal pain and deep dyspareunia for one week",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"She has ",
+null,
+1
+],
+[
+"a new sexual partner",
+"p3",
+1
+],
+[
+" and ",
+null,
+1
+],
+[
+"purulent vaginal discharge",
+"p4",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"Temperature is 38.4 °C, and there is ",
+null,
+2
+],
+[
+"cervical motion tenderness",
+"p5",
+2
+],
+[
+". ",
+null,
+2
+],
+[
+"What is the ",
+null,
+3
+],
+[
+"most likely diagnosis",
+"p6",
+3
+],
+[
+"? ",
+null,
+3
+]
+],
+"opts": [
+"Endometriosis",
+"Primary dysmenorrhea",
+"Ectopic pregnancy",
+"Pelvic inflammatory disease"
+],
+"ok": 3,
+"topic": "Dysmenorrhea",
+"n": 8
+},
+{
+"img": "couple_plan",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-two year old woman has lower abdominal pain, and deep pain during intercourse, for one week.",
+"She has a new sexual partner, and purulent vaginal discharge.",
+"Her temperature is thirty-eight point four degrees, and there is cervical motion tenderness.",
+"What is the most likely diagnosis?"
+]
+},
+{
+"img": "couple_plan",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Endometriosis.",
+"B. Primary dysmenorrhea.",
+"C. Ectopic pregnancy.",
+"D. Pelvic inflammatory disease."
+]
+},
+{
+"img": "couple_plan",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 1 · Risk",
+"big": "New sexual partner",
+"sub": "Risk of chlamydia and gonorrhoea"
+},
+"lines": [
+"Let us decode the clues. A new sexual partner.",
+"This raises the risk of chlamydia and gonorrhoea."
+]
+},
+{
+"img": "swab_plate",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 2 · Sign",
+"big": "Purulent discharge",
+"sub": "Infection of the cervix spreading upwards"
+},
+"lines": [
+"Purulent vaginal discharge.",
+"Infection of the cervix, spreading upwards."
+]
+},
+{
+"img": "pid_tubes",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p5",
+"lbl": "Clue 3 · The key clue",
+"big": "Fever + cervical motion tenderness",
+"sub": "Inflamed tubes hurt when the cervix moves"
+},
+"lines": [
+"The key clue: fever, and cervical motion tenderness.",
+"Inflamed tubes and ovaries hurt when the cervix is moved."
+]
+},
+{
+"img": "fever_woman",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 4 · Timing",
+"big": "Acute, one week",
+"sub": "Not a long cyclical history"
+},
+"lines": [
+"The pain is acute, over one week.",
+"Not a long, cyclical history."
+]
+},
+{
+"img": "pid_tubes",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "concept",
+"p": "p6",
+"title": "Diagnosis?? → causes of secondary pain",
+"rows": [
+[
+"Endometriosis",
+"nodules, fixed uterus, subfertility"
+],
+[
+"Adenomyosis",
+"older, parous, bulky tender uterus"
+],
+[
+"PID",
+"fever, discharge, cervical excitation"
+],
+[
+"Obstruction",
+"young, no periods, cyclical pain"
+]
+],
+"hi": [
+2
+]
+},
+"lines": [
+"The question asks for the diagnosis. Back to the causes of secondary pain.",
+"Endometriosis: nodules and a fixed uterus. Adenomyosis: an older woman with a bulky uterus. Pelvic inflammatory disease: fever, discharge, and cervical tenderness. And obstruction in a young girl."
+]
+},
+{
+"img": "pid_tubes",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p3",
+"p4",
+"p5"
+],
+"big": "D · Pelvic inflammatory disease",
+"sub": "New partner + purulent discharge + fever + cervical motion tenderness → PID"
+},
+"lines": [
+"So the answer is D, pelvic inflammatory disease.",
+"Do a pregnancy test and swabs, and start antibiotics straight away, without waiting for results. Treat and test her partner too."
+]
+},
+{
+"img": "endometriosis_pelvis",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p5",
+"big": "Endometriosis: no fever",
+"sub": "Chronic, cyclical, no discharge"
+},
+"lines": [
+"Now, why are the others wrong? A, endometriosis.",
+"Endometriosis is chronic and cyclical, with no fever, and no discharge."
+]
+},
+{
+"img": "cramp_teen",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p5",
+"big": "Primary: normal examination",
+"sub": "No fever, no tenderness"
+},
+"lines": [
+"B, primary dysmenorrhea.",
+"In primary dysmenorrhea the examination is normal. No fever, and no tenderness."
+]
+},
+{
+"img": "ectopic_pain",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p4",
+"big": "Ectopic: always exclude",
+"sub": "But fever and pus point to infection"
+},
+"lines": [
+"C, ectopic pregnancy.",
+"Always exclude it with a pregnancy test. But fever and purulent discharge point to infection."
+]
+},
+{
+"img": "pid_tubes",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Fever + discharge",
+"PID",
+"#ef4444"
+],
+[
+"Always",
+"PREGNANCY TEST",
+"#f59e0b"
+],
+[
+"Treat early",
+"ANTIBIOTICS + PARTNER",
+"#10b981"
+]
+],
+"note": "Untreated PID → infertility, ectopic pregnancy, chronic pain"
+},
+"lines": [
+"Remember it like this. Pelvic pain with fever and discharge: pelvic inflammatory disease. Always do a pregnancy test. Treat early, and treat the partner.",
+"Untreated, it leads to infertility, ectopic pregnancy, and chronic pelvic pain."
+]
+},
+{
+"img": "pid_tubes",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q9 · Cyclical pain, no periods"
+},
+"lines": [
+"Next: question nine."
+]
+}
+]
