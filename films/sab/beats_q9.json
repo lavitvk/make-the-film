@@ -1,0 +1,449 @@
+[
+{
+"img": "grief_couple",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Antiphospholipid syndrome in pregnancy"
+},
+"lines": [
+"Spontaneous abortion. Question nine. Antiphospholipid syndrome in pregnancy."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"29-year-old woman",
+"p1",
+0
+],
+[
+" with ",
+null,
+0
+],
+[
+"three previous early miscarriages",
+"p2",
+0
+],
+[
+" has ",
+null,
+0
+],
+[
+"lupus anticoagulant positive on two tests 12 weeks apart",
+"p3",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"She has ",
+null,
+1
+],
+[
+"no history of thrombosis",
+"p4",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"She is now ",
+null,
+2
+],
+[
+"6 weeks pregnant, with a live intrauterine pregnancy",
+"p5",
+2
+],
+[
+". ",
+null,
+2
+],
+[
+"What is the most appropriate ",
+null,
+3
+],
+[
+"management",
+"p6",
+3
+],
+[
+"? ",
+null,
+3
+]
+],
+"opts": [
+"No treatment, reassure",
+"Low-dose aspirin + prophylactic LMWH",
+"Warfarin",
+"Prednisolone"
+],
+"ok": 1,
+"topic": "Spontaneous abortion",
+"n": 9
+},
+{
+"img": "grief_couple",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-nine year old woman with three previous early miscarriages has lupus anticoagulant positive on two tests, twelve weeks apart.",
+"She has no history of thrombosis.",
+"She is now six weeks pregnant, with a live intrauterine pregnancy.",
+"What is the most appropriate management?"
+]
+},
+{
+"img": "grief_couple",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. No treatment, reassure.",
+"B. Low dose aspirin, plus prophylactic low molecular weight heparin.",
+"C. Warfarin.",
+"D. Prednisolone."
+]
+},
+{
+"img": "grief_couple",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · History",
+"big": "Three early losses = recurrent",
+"sub": "Recurrent miscarriage → look for APS"
+},
+"lines": [
+"Let us decode the clues. Three previous early miscarriages.",
+"That is recurrent miscarriage, so we look for antiphospholipid syndrome."
+]
+},
+{
+"img": "aps_antibody",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · The key clue",
+"big": "Positive twice, 12 weeks apart = APS",
+"sub": "Recurrent loss + persistent antiphospholipid antibody = obstetric antiphospholipid syndrome"
+},
+"lines": [
+"Lupus anticoagulant positive on two tests, twelve weeks apart.",
+"Recurrent loss with a persistent antibody confirms obstetric antiphospholipid syndrome."
+]
+},
+{
+"img": "clot_mesh",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · No thrombosis",
+"big": "No previous clot",
+"sub": "Obstetric APS only → prophylactic (not full treatment) dose of heparin"
+},
+"lines": [
+"She has no history of thrombosis.",
+"So she needs a prophylactic dose of heparin, not a full treatment dose."
+]
+},
+{
+"img": "us_heartbeat",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "phrase",
+"p": "p5",
+"lbl": "Clue 4 · Now",
+"big": "Live pregnancy at 6 weeks",
+"sub": "Start treatment now, early in pregnancy"
+},
+"lines": [
+"She is now six weeks pregnant, with a live intrauterine pregnancy.",
+"Treatment should start now, early in the pregnancy."
+]
+},
+{
+"img": "lmwh",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "concept",
+"p": "p6",
+"title": "Management?? → APS in pregnancy",
+"rows": [
+[
+"Low-dose aspirin",
+"daily, start now"
+],
+[
+"LMWH",
+"prophylactic dose, daily injection"
+],
+[
+"Duration",
+"through the pregnancy"
+],
+[
+"Avoid",
+"warfarin in early pregnancy"
+]
+],
+"hi": [
+0,
+1
+]
+},
+"lines": [
+"The question asks for management. Treat obstetric antiphospholipid syndrome with two drugs.",
+"Low dose aspirin daily, and a daily injection of prophylactic low molecular weight heparin, continued through the pregnancy. And avoid warfarin in early pregnancy."
+]
+},
+{
+"img": "clot_mesh",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p6",
+"lbl": "How they help",
+"big": "Aspirin + heparin protect the placenta",
+"sub": "Aspirin stops platelets sticking; heparin stops clots forming in placental vessels"
+},
+"lines": [
+"How do they help?",
+"Aspirin stops platelets sticking together. Heparin stops clots forming in the placental vessels. Together they improve the chance of a live birth."
+]
+},
+{
+"img": "lmwh",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3",
+"p5"
+],
+"big": "B · Low-dose aspirin + prophylactic LMWH",
+"sub": "Obstetric APS + live pregnancy → low-dose aspirin + prophylactic LMWH"
+},
+"lines": [
+"So the answer is B, low dose aspirin, plus prophylactic low molecular weight heparin.",
+"Recurrent loss, confirmed antiphospholipid syndrome, and a live pregnancy. Aspirin and heparin together."
+]
+},
+{
+"img": "grief_couple",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "No treatment: high risk of another loss",
+"sub": "Confirmed APS needs treatment"
+},
+"lines": [
+"Now, why are the others wrong? A, no treatment.",
+"With confirmed antiphospholipid syndrome, the risk of another loss is high without treatment."
+]
+},
+{
+"img": "warfarin_emb",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p5",
+"big": "Warfarin is teratogenic",
+"sub": "Warfarin embryopathy, especially at 6–12 weeks"
+},
+"lines": [
+"C, warfarin.",
+"Warfarin crosses the placenta and causes warfarin embryopathy, especially between six and twelve weeks."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": null,
+"big": "Prednisolone: no benefit",
+"sub": "Steroids add risks such as diabetes and hypertension"
+},
+"lines": [
+"D, prednisolone.",
+"Steroids give no benefit, and add risks such as diabetes and high blood pressure."
+]
+},
+{
+"img": "lmwh",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"APS + pregnancy",
+"ASPIRIN + LMWH",
+"#10b981"
+],
+[
+"Warfarin, early pregnancy",
+"NEVER",
+"#ef4444"
+],
+[
+"Steroids",
+"NO BENEFIT",
+"#f59e0b"
+]
+],
+"note": "APS needs 2 positive tests, at least 12 weeks apart"
+},
+"lines": [
+"Remember. Antiphospholipid syndrome in pregnancy: aspirin plus heparin. Warfarin in early pregnancy: never. Steroids: no benefit.",
+"And the diagnosis needs two positive tests, at least twelve weeks apart."
+]
+},
+{
+"img": "lmwh",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q10 · Rhesus-negative after surgical evacuation"
+},
+"lines": [
+"Next: question ten."
+]
+}
+]

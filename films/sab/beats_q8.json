@@ -1,0 +1,447 @@
+[
+{
+"img": "grief_couple",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Three miscarriages — what to test"
+},
+"lines": [
+"Spontaneous abortion. Question eight. Three miscarriages — what to test."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"32-year-old woman",
+"p1",
+0
+],
+[
+" has had ",
+null,
+0
+],
+[
+"three consecutive miscarriages",
+"p2",
+0
+],
+[
+", ",
+null,
+0
+],
+[
+"all before 10 weeks",
+"p3",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"She has ",
+null,
+1
+],
+[
+"no living children",
+"p4",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"Examination and ",
+null,
+2
+],
+[
+"pelvic ultrasound are normal",
+"p5",
+2
+],
+[
+". ",
+null,
+2
+],
+[
+"Which ",
+null,
+3
+],
+[
+"investigation",
+"p6",
+3
+],
+[
+" is most important to identify a treatable cause? ",
+null,
+3
+]
+],
+"opts": [
+"Antiphospholipid antibodies",
+"Serum progesterone",
+"TORCH screen",
+"Hysterosalpingography"
+],
+"ok": 0,
+"topic": "Spontaneous abortion",
+"n": 8
+},
+{
+"img": "grief_couple",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty-two year old woman has had three consecutive miscarriages, all before ten weeks.",
+"She has no living children.",
+"Examination and pelvic ultrasound are normal.",
+"Which investigation is most important to identify a treatable cause?"
+]
+},
+{
+"img": "grief_couple",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Antiphospholipid antibodies.",
+"B. Serum progesterone.",
+"C. Torch screen.",
+"D. Hysterosalpingography."
+]
+},
+{
+"img": "grief_couple",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · The key clue",
+"big": "3 in a row = recurrent miscarriage",
+"sub": "Recurrent miscarriage = 3 or more consecutive losses (newer guidelines: 2 or more)"
+},
+"lines": [
+"Let us decode the clues. Three consecutive miscarriages.",
+"Three or more losses in a row is recurrent miscarriage. Newer guidelines investigate after two."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · Timing",
+"big": "All early (<10 weeks)",
+"sub": "Early recurrent losses: think antiphospholipid syndrome and chromosome problems"
+},
+"lines": [
+"All before ten weeks.",
+"Early recurrent losses: think of antiphospholipid syndrome, and chromosome problems."
+]
+},
+{
+"img": "bad_news_room",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · Impact",
+"big": "No living children",
+"sub": "Very distressing → needs a full, organised work-up and emotional support"
+},
+"lines": [
+"She has no living children.",
+"This is very distressing. She deserves a full work-up, and emotional support."
+]
+},
+{
+"img": "tvus_endometrium",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "phrase",
+"p": "p5",
+"lbl": "Clue 4 · Scan",
+"big": "Pelvic ultrasound normal",
+"sub": "No obvious structural problem of the uterus"
+},
+"lines": [
+"Her pelvic ultrasound is normal.",
+"So there is no obvious structural problem of the uterus."
+]
+},
+{
+"img": "aps_antibody",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "concept",
+"p": "p6",
+"title": "Investigation?? → causes of recurrent miscarriage",
+"rows": [
+[
+"Antiphospholipid syndrome",
+"most important treatable cause"
+],
+[
+"Chromosomes",
+"karyotype of pregnancy tissue"
+],
+[
+"Uterine anomaly",
+"3D ultrasound"
+],
+[
+"Endocrine",
+"thyroid, diabetes"
+]
+],
+"hi": [
+0
+]
+},
+"lines": [
+"The question asks for the most important investigation. Think of the causes of recurrent miscarriage.",
+"Antiphospholipid syndrome, the most important treatable cause. Chromosome problems. Uterine anomalies. And endocrine causes, like thyroid disease and diabetes."
+]
+},
+{
+"img": "placenta_vessels",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p6",
+"lbl": "Why APS causes miscarriage",
+"big": "Antibodies → clots in the placenta",
+"sub": "Antiphospholipid antibodies make blood clot in placental vessels → the placenta fails"
+},
+"lines": [
+"Why does antiphospholipid syndrome cause miscarriage?",
+"The antibodies make blood clot in the small vessels of the developing placenta, so the placenta fails."
+]
+},
+{
+"img": "aps_antibody",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3"
+],
+"big": "A · Antiphospholipid antibodies",
+"sub": "Lupus anticoagulant + anticardiolipin antibodies — positive twice, at least 12 weeks apart"
+},
+"lines": [
+"So the answer is A, antiphospholipid antibodies.",
+"Test for lupus anticoagulant and anticardiolipin antibodies. The diagnosis needs two positive tests, at least twelve weeks apart."
+]
+},
+{
+"img": "hcg_trend",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": null,
+"big": "Progesterone does not explain recurrent loss",
+"sub": "A low level is a result of a failing pregnancy, not the cause"
+},
+"lines": [
+"Now, why are the others wrong? B, serum progesterone.",
+"A low progesterone is the result of a failing pregnancy, not its cause. It is not a recommended test."
+]
+},
+{
+"img": "swab_plate",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p2",
+"big": "TORCH: infections cause one-off losses",
+"sub": "Infection does not cause miscarriage again and again"
+},
+"lines": [
+"C, torch screen.",
+"Infections can cause a single miscarriage, but not miscarriage again and again."
+]
+},
+{
+"img": "tvus_endometrium",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p5",
+"big": "HSG checks the tubes",
+"sub": "It is an infertility test; the uterus shape is best seen on 3D ultrasound"
+},
+"lines": [
+"D, hysterosalpingography.",
+"It checks whether the tubes are open, for infertility. She conceives easily. The uterine shape is best seen on three-dimensional ultrasound."
+]
+},
+{
+"img": "grief_couple",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"3 or more losses",
+"RECURRENT",
+"#8b5cf6"
+],
+[
+"Test twice, 12 weeks apart",
+"APL ANTIBODIES",
+"#10b981"
+],
+[
+"Also check",
+"KARYOTYPE, 3D US",
+"#3b82f6"
+]
+],
+"note": "APS positive → aspirin + heparin in the next pregnancy"
+},
+"lines": [
+"Remember. Three or more losses: recurrent miscarriage. Test antiphospholipid antibodies, twice, twelve weeks apart. Also check the karyotype of pregnancy tissue, and do a three-dimensional ultrasound.",
+"If antiphospholipid syndrome is confirmed, she needs aspirin and heparin in the next pregnancy."
+]
+},
+{
+"img": "grief_couple",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q9 · Antiphospholipid syndrome in pregnancy"
+},
+"lines": [
+"Next: question nine."
+]
+}
+]

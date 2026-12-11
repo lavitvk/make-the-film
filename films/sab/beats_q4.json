@@ -1,0 +1,452 @@
+[
+{
+"img": "early_bleed",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "No heartbeat, closed os"
+},
+"lines": [
+"Spontaneous abortion. Question four. No heartbeat, closed os."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"34-year-old woman",
+"p1",
+0
+],
+[
+", ",
+null,
+0
+],
+[
+"9 weeks by her last menstrual period",
+"p2",
+0
+],
+[
+", attends for her first scan. ",
+null,
+0
+],
+[
+"She noticed ",
+null,
+1
+],
+[
+"brown spotting",
+"p3",
+1
+],
+[
+" and says her ",
+null,
+1
+],
+[
+"nausea and breast tenderness have disappeared",
+"p4",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"The ",
+null,
+2
+],
+[
+"cervical os is closed",
+"p5",
+2
+],
+[
+". ",
+null,
+2
+],
+[
+"Transvaginal ultrasound shows ",
+null,
+3
+],
+[
+"an intrauterine gestational sac with a fetal pole of crown–rump length 8 mm and no cardiac activity",
+"p6",
+3
+],
+[
+". ",
+null,
+3
+],
+[
+"What is the most likely ",
+null,
+4
+],
+[
+"diagnosis",
+"p7",
+4
+],
+[
+"? ",
+null,
+4
+]
+],
+"opts": [
+"Threatened miscarriage",
+"Missed miscarriage",
+"Complete miscarriage",
+"Ectopic pregnancy"
+],
+"ok": 1,
+"topic": "Spontaneous abortion",
+"n": 4
+},
+{
+"img": "early_bleed",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty-four year old woman, nine weeks by her last menstrual period, attends for her first scan.",
+"She noticed brown spotting, and says her nausea and breast tenderness have disappeared.",
+"The cervical os is closed.",
+"Transvaginal ultrasound shows an intrauterine gestational sac, with a fetal pole of crown rump length eight millimetres, and no cardiac activity.",
+"What is the most likely diagnosis?"
+]
+},
+{
+"img": "early_bleed",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Threatened miscarriage.",
+"B. Missed miscarriage.",
+"C. Complete miscarriage.",
+"D. Ectopic pregnancy."
+]
+},
+{
+"img": "early_bleed",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 1 · Spotting",
+"big": "Brown spotting = old blood",
+"sub": "Little or no fresh bleeding — typical of missed miscarriage"
+},
+"lines": [
+"Let us decode the clues. Brown spotting.",
+"Brown means old blood. There is little or no fresh bleeding, which is typical of a missed miscarriage."
+]
+},
+{
+"img": "hcg_trend",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 2 · Symptoms gone",
+"big": "Nausea + breast tenderness gone",
+"sub": "Pregnancy hormones are falling because the pregnancy has stopped growing"
+},
+"lines": [
+"Her nausea and breast tenderness have disappeared.",
+"These symptoms come from pregnancy hormones. When they suddenly go, the hormones are falling, because the pregnancy has stopped."
+]
+},
+{
+"img": "spec_tray",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p5",
+"lbl": "Clue 3 · Os",
+"big": "Os closed",
+"sub": "Closed os = threatened, complete or missed"
+},
+"lines": [
+"The cervical os is closed.",
+"Closed means threatened, complete, or missed."
+]
+},
+{
+"img": "us_noheart",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "phrase",
+"p": "p6",
+"lbl": "Clue 4 · The key clue",
+"big": "CRL 8 mm + no heartbeat = embryo has died",
+"sub": "A crown–rump length of 7 mm or more with no heartbeat confirms miscarriage"
+},
+"lines": [
+"The key clue: a fetal pole of eight millimetres with no heartbeat.",
+"When the crown rump length is seven millimetres or more and there is no heartbeat, the embryo has died. Confirm with a second opinion or a repeat scan."
+]
+},
+{
+"img": "types_chart",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "concept",
+"p": "p7",
+"title": "Diagnosis?? → five types of miscarriage",
+"rows": [
+[
+"Threatened",
+"os closed · pregnancy alive"
+],
+[
+"Inevitable",
+"os open · nothing passed yet"
+],
+[
+"Incomplete",
+"os open · some tissue passed"
+],
+[
+"Complete",
+"os closed · uterus empty"
+],
+[
+"Missed",
+"os closed · embryo dead, still inside"
+]
+],
+"hi": [
+4
+]
+},
+"lines": [
+"The question asks for the diagnosis.",
+"A closed os, with a dead embryo still inside the uterus: missed miscarriage. It is also called silent, or delayed miscarriage."
+]
+},
+{
+"img": "us_noheart",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p3",
+"p4",
+"p5",
+"p6"
+],
+"big": "B · Missed miscarriage",
+"sub": "Embryo has died but stays inside; os closed; few symptoms. Confirm before management"
+},
+"lines": [
+"So the answer is B, missed miscarriage.",
+"The embryo has died, but stays inside the uterus. The os is closed, and symptoms are few. Confirm the diagnosis before any management."
+]
+},
+{
+"img": "us_heartbeat",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p6",
+"big": "Threatened: heartbeat PRESENT",
+"sub": "Here there is no heartbeat"
+},
+"lines": [
+"Now, why are the others wrong? A, threatened miscarriage.",
+"Threatened miscarriage needs a live pregnancy with a heartbeat. Here there is none."
+]
+},
+{
+"img": "empty_closed",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p6",
+"big": "Complete: uterus EMPTY",
+"sub": "Here the sac and embryo are still inside"
+},
+"lines": [
+"C, complete miscarriage.",
+"In complete miscarriage the uterus is empty. Here the sac and the embryo are still inside."
+]
+},
+{
+"img": "tubal_ectopic",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p6",
+"big": "Ectopic: pregnancy OUTSIDE the uterus",
+"sub": "Here the sac is inside the uterus"
+},
+"lines": [
+"D, ectopic pregnancy.",
+"An ectopic pregnancy lies outside the uterus. Here the sac is inside."
+]
+},
+{
+"img": "us_noheart",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"CRL ≥7 mm, no heartbeat",
+"MISSED",
+"#ef4444"
+],
+[
+"Sac ≥25 mm, no embryo",
+"MISSED",
+"#ef4444"
+],
+[
+"CRL <7 mm, no heartbeat",
+"RESCAN 7 days",
+"#f59e0b"
+],
+[
+"Heartbeat present",
+"VIABLE",
+"#10b981"
+]
+],
+"note": "Always confirm with a second opinion or repeat scan"
+},
+"lines": [
+"Remember the scan rules. Crown rump length seven millimetres or more with no heartbeat: miscarriage. A sac of twenty-five millimetres or more with no embryo: also miscarriage. Below seven millimetres with no heartbeat: rescan in seven days. A heartbeat present: viable.",
+"Always confirm with a second opinion, or a repeat scan."
+]
+},
+{
+"img": "us_noheart",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q5 · Bleeding settled, empty uterus"
+},
+"lines": [
+"Next: question five."
+]
+}
+]

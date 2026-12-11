@@ -1,0 +1,445 @@
+[
+{
+"img": "us_noheart",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Medical management of missed miscarriage"
+},
+"lines": [
+"Spontaneous abortion. Question seven. Medical management of missed miscarriage."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"31-year-old woman",
+"p1",
+0
+],
+[
+" is diagnosed with ",
+null,
+0
+],
+[
+"a missed miscarriage at 9 weeks",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"She is ",
+null,
+1
+],
+[
+"clinically stable, with no signs of infection",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"She ",
+null,
+2
+],
+[
+"does not want surgery",
+"p4",
+2
+],
+[
+" and ",
+null,
+2
+],
+[
+"prefers not to wait",
+"p5",
+2
+],
+[
+" for the miscarriage to happen naturally. ",
+null,
+2
+],
+[
+"Which ",
+null,
+3
+],
+[
+"medication",
+"p6",
+3
+],
+[
+" is most appropriate? ",
+null,
+3
+]
+],
+"opts": [
+"Methotrexate",
+"Mifepristone followed by misoprostol",
+"Oxytocin infusion",
+"Tranexamic acid"
+],
+"ok": 1,
+"topic": "Spontaneous abortion",
+"n": 7
+},
+{
+"img": "us_noheart",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty-one year old woman is diagnosed with a missed miscarriage at nine weeks.",
+"She is clinically stable, with no signs of infection.",
+"She does not want surgery, and prefers not to wait for the miscarriage to happen naturally.",
+"Which medication is most appropriate?"
+]
+},
+{
+"img": "us_noheart",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Methotrexate.",
+"B. Mifepristone followed by misoprostol.",
+"C. Oxytocin infusion.",
+"D. Tranexamic acid."
+]
+},
+{
+"img": "us_noheart",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · Diagnosis",
+"big": "Missed miscarriage at 9 weeks",
+"sub": "The embryo has died but the uterus has not expelled it — it needs help"
+},
+"lines": [
+"Let us decode the clues. A missed miscarriage at nine weeks.",
+"The embryo has died, but the uterus has not expelled it. It needs help to empty."
+]
+},
+{
+"img": "consent_talk",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · Safe to choose",
+"big": "Stable, no infection",
+"sub": "She can choose expectant, medical or surgical management"
+},
+"lines": [
+"She is stable, with no infection.",
+"So she is free to choose: expectant, medical, or surgical management."
+]
+},
+{
+"img": "theatre",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · Choice",
+"big": "No surgery",
+"sub": "Surgical evacuation is off the table"
+},
+"lines": [
+"She does not want surgery.",
+"That rules out surgical evacuation."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "phrase",
+"p": "p5",
+"lbl": "Clue 4 · Choice",
+"big": "Does not want to wait",
+"sub": "Expectant management (waiting) is off the table"
+},
+"lines": [
+"She prefers not to wait.",
+"That rules out expectant management. What is left is medical management."
+]
+},
+{
+"img": "miso_tabs",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "concept",
+"p": "p6",
+"title": "Medication?? → three ways to empty the uterus",
+"rows": [
+[
+"Expectant",
+"wait for it to pass naturally"
+],
+[
+"Medical",
+"mifepristone, then misoprostol"
+],
+[
+"Surgical",
+"vacuum aspiration / evacuation"
+]
+],
+"hi": [
+1
+]
+},
+"lines": [
+"The question asks for the medication. There are three ways to manage a miscarriage.",
+"Expectant: wait for it to pass. Medical: mifepristone, then misoprostol. Surgical: vacuum aspiration."
+]
+},
+{
+"img": "os_open",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p6",
+"lbl": "How the drugs work",
+"big": "Mifepristone primes · misoprostol expels",
+"sub": "Mifepristone blocks progesterone → pregnancy detaches. Misoprostol softens the cervix and contracts the uterus"
+},
+"lines": [
+"How do they work? Mifepristone blocks progesterone, so the pregnancy detaches.",
+"Forty-eight hours later, misoprostol, a prostaglandin, softens the cervix and makes the uterus contract, to expel the tissue."
+]
+},
+{
+"img": "miso_tabs",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3",
+"p4",
+"p5"
+],
+"big": "B · Mifepristone followed by misoprostol",
+"sub": "Missed miscarriage, stable, no surgery, no waiting → medical management: mifepristone 200 mg, then misoprostol 800 µg 48 h later"
+},
+"lines": [
+"So the answer is B, mifepristone followed by misoprostol.",
+"Mifepristone two hundred milligrams by mouth, then misoprostol eight hundred micrograms forty-eight hours later. Give pain relief, and do a pregnancy test after three weeks."
+]
+},
+{
+"img": "mtx_syringe",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p2",
+"big": "Methotrexate is for ECTOPIC pregnancy",
+"sub": "This pregnancy is inside the uterus and already dead"
+},
+"lines": [
+"Now, why are the others wrong? A, methotrexate.",
+"Methotrexate treats ectopic pregnancy. This pregnancy is inside the uterus, and has already died."
+]
+},
+{
+"img": "oxytocin",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p2",
+"big": "Oxytocin does not work this early",
+"sub": "The first-trimester uterus has very few oxytocin receptors"
+},
+"lines": [
+"C, oxytocin infusion.",
+"The uterus in the first trimester has very few oxytocin receptors, so oxytocin does not work this early."
+]
+},
+{
+"img": "txa_vial",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": null,
+"big": "Tranexamic acid does not empty the uterus",
+"sub": "It only reduces bleeding"
+},
+"lines": [
+"D, tranexamic acid.",
+"It only reduces bleeding. It does not empty the uterus."
+]
+},
+{
+"img": "miso_tabs",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Stable, wants to wait",
+"EXPECTANT",
+"#3b82f6"
+],
+[
+"Stable, no surgery, no waiting",
+"MEDICAL",
+"#10b981"
+],
+[
+"Infection or heavy bleeding",
+"SURGICAL",
+"#ef4444"
+]
+],
+"note": "Pregnancy test 3 weeks later — return if positive"
+},
+"lines": [
+"Remember. Stable and happy to wait: expectant. Stable, no surgery, no waiting: medical. Infection, or heavy bleeding: surgical.",
+"After any of them, do a pregnancy test three weeks later."
+]
+},
+{
+"img": "miso_tabs",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q8 · Three miscarriages — what to test"
+},
+"lines": [
+"Next: question eight."
+]
+}
+]

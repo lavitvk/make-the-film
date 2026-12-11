@@ -1,0 +1,480 @@
+[
+{
+"img": "calendar",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Heavy bleeding, open os, nothing passed"
+},
+"lines": [
+"Spontaneous abortion. Question two. Heavy bleeding, open os, nothing passed."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"30-year-old woman",
+"p1",
+0
+],
+[
+" at ",
+null,
+0
+],
+[
+"10 weeks of gestation",
+"p2",
+0
+],
+[
+" presents with ",
+null,
+0
+],
+[
+"heavy vaginal bleeding and painful cramps",
+"p3",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"She has ",
+null,
+1
+],
+[
+"not passed any tissue",
+"p4",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"Her pulse is 96/min and blood pressure is 118/74 mmHg. ",
+null,
+2
+],
+[
+"Speculum examination shows ",
+null,
+3
+],
+[
+"an open cervical os",
+"p5",
+3
+],
+[
+". ",
+null,
+3
+],
+[
+"Ultrasound shows ",
+null,
+4
+],
+[
+"a gestational sac low in the uterus, near the cervix",
+"p6",
+4
+],
+[
+". ",
+null,
+4
+],
+[
+"What is the most likely ",
+null,
+5
+],
+[
+"diagnosis",
+"p7",
+5
+],
+[
+"? ",
+null,
+5
+]
+],
+"opts": [
+"Threatened miscarriage",
+"Inevitable miscarriage",
+"Incomplete miscarriage",
+"Complete miscarriage"
+],
+"ok": 1,
+"topic": "Spontaneous abortion",
+"n": 2
+},
+{
+"img": "calendar",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty year old woman at ten weeks of gestation presents with heavy vaginal bleeding and painful cramps.",
+"She has not passed any tissue.",
+"Her pulse is ninety-six per minute, and her blood pressure is one hundred and eighteen over seventy-four.",
+"Speculum examination shows an open cervical os.",
+"Ultrasound shows a gestational sac low in the uterus, near the cervix.",
+"What is the most likely diagnosis?"
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Threatened miscarriage.",
+"B. Inevitable miscarriage.",
+"C. Incomplete miscarriage.",
+"D. Complete miscarriage."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · Timing",
+"big": "10 weeks = first trimester",
+"sub": "Bleeding in early pregnancy: always think miscarriage or ectopic"
+},
+"lines": [
+"Let us decode the clues. Ten weeks of gestation.",
+"Bleeding in the first trimester: always think of miscarriage, and always exclude ectopic pregnancy."
+]
+},
+{
+"img": "early_bleed",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · Symptoms",
+"big": "Heavy bleeding + painful cramps",
+"sub": "The uterus is contracting to push the pregnancy out"
+},
+"lines": [
+"Heavy vaginal bleeding with painful cramps.",
+"The cramps are uterine contractions. The uterus is trying to push the pregnancy out."
+]
+},
+{
+"img": "tissue_pot",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · Nothing passed",
+"big": "No tissue passed yet",
+"sub": "The pregnancy is still inside the uterus"
+},
+"lines": [
+"She has not passed any tissue.",
+"So the whole pregnancy is still inside. Keep this clue, it separates inevitable from incomplete."
+]
+},
+{
+"img": "os_open",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "phrase",
+"p": "p5",
+"lbl": "Clue 4 · The key clue",
+"big": "Open os = door is open",
+"sub": "Once the os has opened in a bleeding first-trimester pregnancy, it cannot be saved"
+},
+"lines": [
+"The key clue: the cervical os is open.",
+"Once the os opens in a bleeding first-trimester pregnancy, the pregnancy cannot be saved."
+]
+},
+{
+"img": "retained_us",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p6",
+"lbl": "Clue 5 · Scan",
+"big": "Sac low, near the cervix",
+"sub": "The pregnancy is on its way out"
+},
+"lines": [
+"The sac is low in the uterus, near the cervix.",
+"The pregnancy is already moving down and out."
+]
+},
+{
+"img": "types_chart",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "concept",
+"p": "p7",
+"title": "Diagnosis?? → five types of miscarriage",
+"rows": [
+[
+"Threatened",
+"os closed · pregnancy alive"
+],
+[
+"Inevitable",
+"os open · nothing passed yet"
+],
+[
+"Incomplete",
+"os open · some tissue passed"
+],
+[
+"Complete",
+"os closed · uterus empty"
+],
+[
+"Missed",
+"os closed · embryo dead, still inside"
+]
+],
+"hi": [
+1
+]
+},
+"lines": [
+"The question asks for the diagnosis. Use the os and the contents.",
+"An open os, with nothing passed yet, is inevitable miscarriage."
+]
+},
+{
+"img": "os_open",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p3",
+"p4",
+"p5",
+"p6"
+],
+"big": "B · Inevitable miscarriage",
+"sub": "Heavy bleeding + pain + open os + nothing passed yet → the pregnancy will be lost"
+},
+"lines": [
+"So the answer is B, inevitable miscarriage.",
+"Heavy bleeding and pain, an open os, and nothing passed yet. The pregnancy will be lost. Offer medical or surgical management, and watch her observations closely."
+]
+},
+{
+"img": "spec_tray",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p5",
+"big": "Threatened: os CLOSED",
+"sub": "Here the os is open → the pregnancy cannot continue"
+},
+"lines": [
+"Now, why are the others wrong? A, threatened miscarriage.",
+"In threatened miscarriage the os is closed. Here it is open."
+]
+},
+{
+"img": "tissue_pot",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p4",
+"big": "Incomplete: some tissue ALREADY passed",
+"sub": "She has passed nothing yet"
+},
+"lines": [
+"C, incomplete miscarriage.",
+"Incomplete means some tissue has already been passed. She has passed nothing."
+]
+},
+{
+"img": "empty_closed",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p6",
+"big": "Complete: uterus EMPTY, os closed",
+"sub": "Here the sac is still inside"
+},
+"lines": [
+"D, complete miscarriage.",
+"In complete miscarriage the uterus is empty and the os closes. Here the sac is still inside."
+]
+},
+{
+"img": "types_chart",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Closed os + heartbeat",
+"THREATENED",
+"#10b981"
+],
+[
+"Open os, nothing passed",
+"INEVITABLE",
+"#f59e0b"
+],
+[
+"Open os, tissue passed",
+"INCOMPLETE",
+"#8b5cf6"
+],
+[
+"Closed os, empty uterus",
+"COMPLETE",
+"#3b82f6"
+]
+],
+"note": "Products stuck in the os can cause shock — remove them"
+},
+"lines": [
+"Remember: closed os with a heartbeat, threatened. Open os, nothing passed, inevitable. Open os, tissue passed, incomplete. Closed os and empty uterus, complete.",
+"And if tissue is stuck in the os, it can cause a slow pulse and shock. Remove it with sponge forceps."
+]
+},
+{
+"img": "types_chart",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q3 · Tissue passed, still bleeding"
+},
+"lines": [
+"Next: question three."
+]
+}
+]

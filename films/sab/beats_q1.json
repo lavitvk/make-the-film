@@ -1,0 +1,469 @@
+[
+{
+"img": "consent_talk",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Bleeding, closed os, live pregnancy"
+},
+"lines": [
+"Spontaneous abortion. Question one. Bleeding, closed os, live pregnancy."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"26-year-old woman, G2P1",
+"p1",
+0
+],
+[
+", presents with ",
+null,
+0
+],
+[
+"8 weeks of amenorrhoea",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"She has ",
+null,
+1
+],
+[
+"light vaginal bleeding and mild lower abdominal cramps",
+"p3",
+1
+],
+[
+" since this morning. ",
+null,
+1
+],
+[
+"Her vital signs are normal. ",
+null,
+2
+],
+[
+"Speculum examination shows ",
+null,
+3
+],
+[
+"a closed cervical os",
+"p4",
+3
+],
+[
+" with a small amount of blood. ",
+null,
+3
+],
+[
+"Transvaginal ultrasound shows ",
+null,
+4
+],
+[
+"an intrauterine pregnancy with fetal cardiac activity",
+"p5",
+4
+],
+[
+". ",
+null,
+4
+],
+[
+"What is the most likely ",
+null,
+5
+],
+[
+"diagnosis",
+"p6",
+5
+],
+[
+"? ",
+null,
+5
+]
+],
+"opts": [
+"Threatened miscarriage",
+"Inevitable miscarriage",
+"Incomplete miscarriage",
+"Missed miscarriage"
+],
+"ok": 0,
+"topic": "Spontaneous abortion",
+"n": 1
+},
+{
+"img": "consent_talk",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-six year old woman, gravida two, para one, presents with eight weeks of amenorrhoea.",
+"She has light vaginal bleeding and mild lower abdominal cramps since this morning.",
+"Her vital signs are normal.",
+"Speculum examination shows a closed cervical os, with a small amount of blood.",
+"Transvaginal ultrasound shows an intrauterine pregnancy with fetal cardiac activity.",
+"What is the most likely diagnosis?"
+]
+},
+{
+"img": "consent_talk",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Threatened miscarriage.",
+"B. Inevitable miscarriage.",
+"C. Incomplete miscarriage.",
+"D. Missed miscarriage."
+]
+},
+{
+"img": "consent_talk",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Patient",
+"big": "G2P1 = second pregnancy",
+"sub": "Gravida 2 = pregnant twice (including now); Para 1 = one previous birth"
+},
+"lines": [
+"Now let us decode the clues. Gravida two, para one.",
+"Gravida counts every pregnancy, including this one. Para counts births. So this is her second pregnancy, and she has one child."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Timing",
+"big": "8 weeks = first trimester",
+"sub": "Miscarriage = loss of a pregnancy before 20 weeks (UK: before 24 weeks)"
+},
+"lines": [
+"Eight weeks of amenorrhoea puts her in the first trimester.",
+"Miscarriage, or spontaneous abortion, is the loss of a pregnancy before twenty weeks. Most happen in the first trimester."
+]
+},
+{
+"img": "early_bleed",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · Symptoms",
+"big": "Light bleeding + mild cramps",
+"sub": "Light bleeding and mild pain suggest the pregnancy may still be safe. Heavy bleeding and strong pain suggest it is being lost"
+},
+"lines": [
+"Light bleeding with mild cramps.",
+"Light bleeding and mild pain suggest the pregnancy may still be safe. Heavy bleeding and strong cramps suggest it is being lost."
+]
+},
+{
+"img": "spec_tray",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 4 · The key clue",
+"big": "Closed os = door still shut",
+"sub": "Closed os: threatened, complete or missed. Open os: inevitable or incomplete"
+},
+"lines": [
+"The key clue is a closed cervical os.",
+"Think of the os as the door of the uterus. Closed means threatened, complete or missed. Open means inevitable or incomplete."
+]
+},
+{
+"img": "us_heartbeat",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p5",
+"lbl": "Clue 5 · Scan",
+"big": "Heartbeat seen = pregnancy alive",
+"sub": "A live intrauterine pregnancy rules out missed and complete miscarriage, and ectopic pregnancy"
+},
+"lines": [
+"The scan shows an intrauterine pregnancy with a heartbeat.",
+"The pregnancy is alive and in the right place. That rules out missed miscarriage, complete miscarriage, and ectopic pregnancy."
+]
+},
+{
+"img": "types_chart",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "concept",
+"p": "p6",
+"title": "Diagnosis?? → five types of miscarriage",
+"rows": [
+[
+"Threatened",
+"os closed · pregnancy alive"
+],
+[
+"Inevitable",
+"os open · nothing passed yet"
+],
+[
+"Incomplete",
+"os open · some tissue passed"
+],
+[
+"Complete",
+"os closed · uterus empty"
+],
+[
+"Missed",
+"os closed · embryo dead, still inside"
+]
+],
+"hi": [
+0
+]
+},
+"lines": [
+"The question asks for the diagnosis. Remember the five types of miscarriage, by the os and what is inside the uterus.",
+"Threatened: os closed, pregnancy alive. Inevitable: os open, nothing passed yet. Incomplete: os open, some tissue passed. Complete: os closed, uterus empty. Missed: os closed, embryo dead but still inside."
+]
+},
+{
+"img": "us_heartbeat",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p3",
+"p4",
+"p5"
+],
+"big": "A · Threatened miscarriage",
+"sub": "Bleeding + closed os + live intrauterine pregnancy. Most settle — reassure; return if bleeding gets heavier"
+},
+"lines": [
+"So the answer is A, threatened miscarriage.",
+"Bleeding, a closed os, and a live intrauterine pregnancy. Most threatened miscarriages settle. Reassure her, and ask her to return if the bleeding becomes heavier."
+]
+},
+{
+"img": "os_open",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p4",
+"big": "Inevitable needs an OPEN os",
+"sub": "Here the os is closed → not inevitable"
+},
+"lines": [
+"Now, why are the others wrong? B, inevitable miscarriage.",
+"In inevitable miscarriage the os is open. Here it is closed."
+]
+},
+{
+"img": "retained_diag",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p4",
+"big": "Incomplete: os open + tissue passed",
+"sub": "Nothing has been passed and the os is closed"
+},
+"lines": [
+"C, incomplete miscarriage.",
+"This needs an open os and some tissue already passed. Neither is present here."
+]
+},
+{
+"img": "us_noheart",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p5",
+"big": "Missed: NO heartbeat",
+"sub": "Here the scan shows a heartbeat → the pregnancy is alive"
+},
+"lines": [
+"D, missed miscarriage.",
+"In missed miscarriage the embryo has no heartbeat. Here the heartbeat is present."
+]
+},
+{
+"img": "types_chart",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Closed os + heartbeat",
+"THREATENED",
+"#10b981"
+],
+[
+"Open os, nothing passed",
+"INEVITABLE",
+"#f59e0b"
+],
+[
+"Open os, tissue passed",
+"INCOMPLETE",
+"#8b5cf6"
+],
+[
+"Closed os, empty uterus",
+"COMPLETE",
+"#3b82f6"
+]
+],
+"note": "Threatened: reassure — bed rest does not help"
+},
+"lines": [
+"Remember it like this. Closed os with a heartbeat: threatened. Open os, nothing passed: inevitable. Open os, tissue passed: incomplete. Closed os, empty uterus: complete.",
+"And for threatened miscarriage, reassure. Bed rest does not help."
+]
+},
+{
+"img": "types_chart",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q2 · Heavy bleeding, open os, nothing passed"
+},
+"lines": [
+"Next: question two."
+]
+}
+]

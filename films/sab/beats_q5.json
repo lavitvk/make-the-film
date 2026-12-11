@@ -1,0 +1,492 @@
+[
+{
+"img": "us_heartbeat",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Bleeding settled, empty uterus"
+},
+"lines": [
+"Spontaneous abortion. Question five. Bleeding settled, empty uterus."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"25-year-old woman",
+"p1",
+0
+],
+[
+" had ",
+null,
+0
+],
+[
+"a scan at 7 weeks showing an intrauterine pregnancy",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"At 9 weeks she had ",
+null,
+1
+],
+[
+"heavy bleeding and passed a large clot with tissue",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"Since then, ",
+null,
+2
+],
+[
+"the bleeding and pain have settled",
+"p4",
+2
+],
+[
+". ",
+null,
+2
+],
+[
+"The ",
+null,
+3
+],
+[
+"cervical os is closed",
+"p5",
+3
+],
+[
+", and transvaginal ultrasound shows ",
+null,
+3
+],
+[
+"an empty uterus with a thin endometrium",
+"p6",
+3
+],
+[
+". ",
+null,
+3
+],
+[
+"What is the most likely ",
+null,
+4
+],
+[
+"diagnosis",
+"p7",
+4
+],
+[
+"? ",
+null,
+4
+]
+],
+"opts": [
+"Incomplete miscarriage",
+"Complete miscarriage",
+"Threatened miscarriage",
+"Ectopic pregnancy"
+],
+"ok": 1,
+"topic": "Spontaneous abortion",
+"n": 5
+},
+{
+"img": "us_heartbeat",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-five year old woman had a scan at seven weeks, showing an intrauterine pregnancy.",
+"At nine weeks, she had heavy bleeding, and passed a large clot with tissue.",
+"Since then, the bleeding and pain have settled.",
+"The cervical os is closed, and transvaginal ultrasound shows an empty uterus, with a thin endometrium.",
+"What is the most likely diagnosis?"
+]
+},
+{
+"img": "us_heartbeat",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Incomplete miscarriage.",
+"B. Complete miscarriage.",
+"C. Threatened miscarriage.",
+"D. Ectopic pregnancy."
+]
+},
+{
+"img": "us_heartbeat",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · Earlier scan",
+"big": "Intrauterine pregnancy already proven",
+"sub": "Because an earlier scan showed it inside the uterus, an empty uterus now means it has been passed"
+},
+"lines": [
+"Let us decode the clues. A scan at seven weeks showed an intrauterine pregnancy.",
+"This is very important. Because the pregnancy was proven to be inside the uterus, an empty uterus now means it has been passed."
+]
+},
+{
+"img": "tissue_pot",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · Tissue passed",
+"big": "Large clot with tissue",
+"sub": "The pregnancy has been expelled"
+},
+"lines": [
+"She had heavy bleeding, and passed a large clot with tissue.",
+"The pregnancy has been expelled."
+]
+},
+{
+"img": "consent_talk",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · Settled",
+"big": "Bleeding + pain settled",
+"sub": "Once everything is out, the uterus contracts and the bleeding stops"
+},
+"lines": [
+"Since then, the bleeding and pain have settled.",
+"Once everything is out, the uterus contracts down, and the bleeding stops."
+]
+},
+{
+"img": "spec_tray",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "phrase",
+"p": "p5",
+"lbl": "Clue 4 · Os",
+"big": "Os closed again",
+"sub": "The door has closed because nothing is left to pass"
+},
+"lines": [
+"The cervical os is closed.",
+"The door has closed again, because nothing is left to pass."
+]
+},
+{
+"img": "empty_closed",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p6",
+"lbl": "Clue 5 · The key clue",
+"big": "Empty uterus, thin endometrium",
+"sub": "No retained tissue on the scan"
+},
+"lines": [
+"The key clue: an empty uterus with a thin endometrium.",
+"There is no retained tissue."
+]
+},
+{
+"img": "tubal_ectopic",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Watch out",
+"big": "No earlier scan? → think ectopic",
+"sub": "Empty uterus + positive test, without a proven intrauterine pregnancy = pregnancy of unknown location → serial hCG"
+},
+"lines": [
+"A warning. If there was no earlier scan proving an intrauterine pregnancy, an empty uterus with a positive pregnancy test is a pregnancy of unknown location.",
+"Then you must exclude ectopic pregnancy, with serial serum H C G."
+]
+},
+{
+"img": "types_chart",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "concept",
+"p": "p7",
+"title": "Diagnosis?? → five types of miscarriage",
+"rows": [
+[
+"Threatened",
+"os closed · pregnancy alive"
+],
+[
+"Inevitable",
+"os open · nothing passed yet"
+],
+[
+"Incomplete",
+"os open · some tissue passed"
+],
+[
+"Complete",
+"os closed · uterus empty"
+],
+[
+"Missed",
+"os closed · embryo dead, still inside"
+]
+],
+"hi": [
+3
+]
+},
+"lines": [
+"The question asks for the diagnosis.",
+"A closed os and an empty uterus, after a proven intrauterine pregnancy: complete miscarriage."
+]
+},
+{
+"img": "empty_closed",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3",
+"p4",
+"p5",
+"p6"
+],
+"big": "B · Complete miscarriage",
+"sub": "Proven intrauterine pregnancy + tissue passed + bleeding settled + closed os + empty uterus"
+},
+"lines": [
+"So the answer is B, complete miscarriage.",
+"A proven intrauterine pregnancy, tissue passed, bleeding settled, a closed os, and an empty uterus. No treatment is needed. Do a urine pregnancy test after three weeks."
+]
+},
+{
+"img": "retained_us",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p6",
+"big": "Incomplete: tissue on scan, ongoing bleeding",
+"sub": "Here the uterus is empty and bleeding has settled"
+},
+"lines": [
+"Now, why are the others wrong? A, incomplete miscarriage.",
+"Incomplete means tissue on the scan, and ongoing bleeding. Here the uterus is empty, and the bleeding has settled."
+]
+},
+{
+"img": "us_heartbeat",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p6",
+"big": "Threatened: pregnancy still PRESENT",
+"sub": "Here the uterus is empty"
+},
+"lines": [
+"C, threatened miscarriage.",
+"Threatened means the pregnancy is still present. Here the uterus is empty."
+]
+},
+{
+"img": "tubal_ectopic",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p2",
+"big": "Ectopic: already excluded",
+"sub": "The earlier scan proved the pregnancy was inside the uterus"
+},
+"lines": [
+"D, ectopic pregnancy.",
+"The earlier scan proved the pregnancy was inside the uterus, so ectopic is excluded."
+]
+},
+{
+"img": "empty_closed",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Proven IUP, now empty uterus",
+"COMPLETE",
+"#10b981"
+],
+[
+"No earlier scan, empty uterus",
+"PUL → hCG",
+"#ef4444"
+],
+[
+"Tissue on scan, still bleeding",
+"INCOMPLETE",
+"#8b5cf6"
+]
+],
+"note": "Complete: no treatment — urine pregnancy test after 3 weeks"
+},
+"lines": [
+"Remember. A proven intrauterine pregnancy, now an empty uterus: complete miscarriage. No earlier scan and an empty uterus: pregnancy of unknown location, so check serial H C G. Tissue on the scan and still bleeding: incomplete.",
+"Complete miscarriage needs no treatment. Do a urine pregnancy test after three weeks."
+]
+},
+{
+"img": "empty_closed",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q6 · Fever after miscarriage"
+},
+"lines": [
+"Next: question six."
+]
+}
+]

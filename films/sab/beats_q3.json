@@ -1,0 +1,484 @@
+[
+{
+"img": "early_bleed",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Tissue passed, still bleeding"
+},
+"lines": [
+"Spontaneous abortion. Question three. Tissue passed, still bleeding."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"28-year-old woman",
+"p1",
+0
+],
+[
+" at ",
+null,
+0
+],
+[
+"11 weeks of gestation",
+"p2",
+0
+],
+[
+" has had ",
+null,
+0
+],
+[
+"heavy vaginal bleeding for 2 days",
+"p3",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"She ",
+null,
+1
+],
+[
+"passed some tissue at home",
+"p4",
+1
+],
+[
+", but she is ",
+null,
+1
+],
+[
+"still bleeding with cramping pain",
+"p5",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"Speculum examination shows ",
+null,
+2
+],
+[
+"an open cervical os",
+"p6",
+2
+],
+[
+". ",
+null,
+2
+],
+[
+"Transvaginal ultrasound shows ",
+null,
+3
+],
+[
+"heterogeneous tissue in the uterine cavity",
+"p7",
+3
+],
+[
+". ",
+null,
+3
+],
+[
+"What is the most likely ",
+null,
+4
+],
+[
+"diagnosis",
+"p8",
+4
+],
+[
+"? ",
+null,
+4
+]
+],
+"opts": [
+"Complete miscarriage",
+"Incomplete miscarriage",
+"Inevitable miscarriage",
+"Missed miscarriage"
+],
+"ok": 1,
+"topic": "Spontaneous abortion",
+"n": 3
+},
+{
+"img": "early_bleed",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-eight year old woman at eleven weeks of gestation has had heavy vaginal bleeding for two days.",
+"She passed some tissue at home, but she is still bleeding, with cramping pain.",
+"Speculum examination shows an open cervical os.",
+"Transvaginal ultrasound shows heterogeneous tissue in the uterine cavity.",
+"What is the most likely diagnosis?"
+]
+},
+{
+"img": "early_bleed",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Complete miscarriage.",
+"B. Incomplete miscarriage.",
+"C. Inevitable miscarriage.",
+"D. Missed miscarriage."
+]
+},
+{
+"img": "early_bleed",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 1 · Bleeding",
+"big": "Heavy bleeding for 2 days",
+"sub": "The miscarriage is already happening"
+},
+"lines": [
+"Let us decode the clues. Heavy bleeding for two days.",
+"The miscarriage is already under way."
+]
+},
+{
+"img": "tissue_pot",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 2 · Tissue passed",
+"big": "Some tissue passed = process started",
+"sub": "Ask: has she passed tissue? This separates incomplete from inevitable"
+},
+"lines": [
+"She passed some tissue at home.",
+"Always ask if tissue has been passed. It separates incomplete from inevitable miscarriage."
+]
+},
+{
+"img": "retained_diag",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p5",
+"lbl": "Clue 3 · Still bleeding",
+"big": "Still bleeding = something left inside",
+"sub": "Retained tissue stops the uterus contracting down → bleeding continues"
+},
+"lines": [
+"But she is still bleeding, with cramping pain.",
+"Tissue left inside stops the uterus from contracting down, so the bleeding continues."
+]
+},
+{
+"img": "os_open",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "phrase",
+"p": "p6",
+"lbl": "Clue 4 · Os",
+"big": "Open os",
+"sub": "Open os = inevitable or incomplete"
+},
+"lines": [
+"The cervical os is open.",
+"An open os means inevitable or incomplete miscarriage."
+]
+},
+{
+"img": "retained_us",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p7",
+"lbl": "Clue 5 · The key clue",
+"big": "Heterogeneous tissue = retained products",
+"sub": "Mixed tissue on the scan = products of conception still in the uterus"
+},
+"lines": [
+"The key clue: heterogeneous tissue in the uterine cavity.",
+"This mixed tissue is retained products of conception."
+]
+},
+{
+"img": "types_chart",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "concept",
+"p": "p8",
+"title": "Diagnosis?? → five types of miscarriage",
+"rows": [
+[
+"Threatened",
+"os closed · pregnancy alive"
+],
+[
+"Inevitable",
+"os open · nothing passed yet"
+],
+[
+"Incomplete",
+"os open · some tissue passed"
+],
+[
+"Complete",
+"os closed · uterus empty"
+],
+[
+"Missed",
+"os closed · embryo dead, still inside"
+]
+],
+"hi": [
+2
+]
+},
+"lines": [
+"The question asks for the diagnosis.",
+"Open os, some tissue passed, and some still inside: incomplete miscarriage."
+]
+},
+{
+"img": "retained_diag",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p4",
+"p5",
+"p6",
+"p7"
+],
+"big": "B · Incomplete miscarriage",
+"sub": "Tissue passed + still bleeding + open os + retained products on scan"
+},
+"lines": [
+"So the answer is B, incomplete miscarriage.",
+"Tissue passed, still bleeding, an open os, and retained products on the scan. Offer misoprostol or surgical evacuation, and watch for infection."
+]
+},
+{
+"img": "empty_closed",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p7",
+"big": "Complete: uterus EMPTY, bleeding settles",
+"sub": "Here tissue remains and she is still bleeding"
+},
+"lines": [
+"Now, why are the others wrong? A, complete miscarriage.",
+"In complete miscarriage the uterus is empty and the bleeding settles. Here tissue remains."
+]
+},
+{
+"img": "os_open",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p4",
+"big": "Inevitable: NOTHING passed yet",
+"sub": "She has already passed tissue"
+},
+"lines": [
+"C, inevitable miscarriage.",
+"Inevitable means nothing has been passed yet. She has already passed tissue."
+]
+},
+{
+"img": "us_noheart",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p6",
+"big": "Missed: os CLOSED, often no bleeding",
+"sub": "Here the os is open and she is bleeding heavily"
+},
+"lines": [
+"D, missed miscarriage.",
+"In missed miscarriage the os is closed, and there is often little or no bleeding."
+]
+},
+{
+"img": "types_chart",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Closed os + heartbeat",
+"THREATENED",
+"#10b981"
+],
+[
+"Open os, nothing passed",
+"INEVITABLE",
+"#f59e0b"
+],
+[
+"Open os, tissue passed",
+"INCOMPLETE",
+"#8b5cf6"
+],
+[
+"Closed os, empty uterus",
+"COMPLETE",
+"#3b82f6"
+]
+],
+"note": "Retained tissue → bleeding + infection risk"
+},
+"lines": [
+"Remember: closed os with a heartbeat, threatened. Open os, nothing passed, inevitable. Open os, tissue passed, incomplete. Closed os, empty uterus, complete.",
+"Retained tissue means ongoing bleeding, and a risk of infection."
+]
+},
+{
+"img": "types_chart",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q4 · No heartbeat, closed os"
+},
+"lines": [
+"Next: question four."
+]
+}
+]

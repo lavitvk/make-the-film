@@ -1,0 +1,449 @@
+[
+{
+"img": "rh_cells",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Rhesus-negative after surgical evacuation"
+},
+"lines": [
+"Spontaneous abortion. Question ten. Rhesus-negative after surgical evacuation."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"27-year-old woman",
+"p1",
+0
+],
+[
+", ",
+null,
+0
+],
+[
+"blood group O Rhesus-negative",
+"p2",
+0
+],
+[
+", has ",
+null,
+0
+],
+[
+"an incomplete miscarriage at 13 weeks",
+"p3",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"She undergoes ",
+null,
+1
+],
+[
+"surgical evacuation of the uterus",
+"p4",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"Her ",
+null,
+2
+],
+[
+"partner is Rhesus-positive",
+"p5",
+2
+],
+[
+". ",
+null,
+2
+],
+[
+"What is the most appropriate step regarding ",
+null,
+3
+],
+[
+"anti-D",
+"p6",
+3
+],
+[
+"? ",
+null,
+3
+]
+],
+"opts": [
+"Anti-D 250 IU within 72 hours",
+"No anti-D needed before 20 weeks",
+"Kleihauer test first, then decide",
+"Anti-D only in the next pregnancy"
+],
+"ok": 0,
+"topic": "Spontaneous abortion",
+"n": 10
+},
+{
+"img": "rh_cells",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-seven year old woman, blood group O, rhesus negative, has an incomplete miscarriage at thirteen weeks.",
+"She undergoes surgical evacuation of the uterus.",
+"Her partner is rhesus positive.",
+"What is the most appropriate step regarding anti D?"
+]
+},
+{
+"img": "rh_cells",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Anti D, two hundred and fifty units, within seventy-two hours.",
+"B. No anti D needed before twenty weeks.",
+"C. Kleihauer test first, then decide.",
+"D. Anti D only in the next pregnancy."
+]
+},
+{
+"img": "rh_cells",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · Blood group",
+"big": "Rhesus-negative mother",
+"sub": "If Rhesus-positive fetal cells enter her blood, she can make anti-D antibodies"
+},
+"lines": [
+"Let us decode the clues. She is rhesus negative.",
+"If rhesus positive fetal red cells enter her blood, she can make anti D antibodies."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · Gestation",
+"big": "13 weeks = after 12 weeks",
+"sub": "After 12 weeks, every miscarriage needs anti-D in a Rhesus-negative woman"
+},
+"lines": [
+"Thirteen weeks.",
+"After twelve weeks, a rhesus negative woman needs anti D after any miscarriage."
+]
+},
+{
+"img": "theatre",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · The key clue",
+"big": "Surgical evacuation",
+"sub": "Instrumenting the uterus pushes fetal cells into her blood → anti-D at any gestation"
+},
+"lines": [
+"She had surgical evacuation of the uterus.",
+"Surgery pushes fetal cells into her circulation. Surgical management needs anti D at any gestation."
+]
+},
+{
+"img": "couple_plan",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "phrase",
+"p": "p5",
+"lbl": "Clue 4 · Partner",
+"big": "Partner Rhesus-positive",
+"sub": "The pregnancy may be Rhesus-positive"
+},
+"lines": [
+"Her partner is rhesus positive.",
+"So the pregnancy may be rhesus positive."
+]
+},
+{
+"img": "rh_cells",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Why it matters",
+"big": "Sensitisation harms the NEXT baby",
+"sub": "Her anti-D antibodies cross the placenta and destroy a Rhesus-positive baby's red cells"
+},
+"lines": [
+"Why does it matter?",
+"Once she makes anti D antibodies, they stay for life. In her next pregnancy they cross the placenta and destroy a rhesus positive baby's red cells. That is haemolytic disease of the newborn."
+]
+},
+{
+"img": "anti_d_vial",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "concept",
+"p": "p6",
+"title": "Anti-D?? → when in early pregnancy",
+"rows": [
+[
+"Surgical management",
+"YES — any gestation"
+],
+[
+"Miscarriage ≥12 weeks",
+"YES"
+],
+[
+"Medical management <12 weeks",
+"not needed"
+],
+[
+"Threatened <12 weeks",
+"not needed"
+]
+],
+"hi": [
+0,
+1
+]
+},
+"lines": [
+"The question asks about anti D. Before twenty weeks, give it in these situations.",
+"Surgical management, at any gestation. Any miscarriage at twelve weeks or more. It is not needed for medical management, or threatened miscarriage, before twelve weeks."
+]
+},
+{
+"img": "anti_d_vial",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3",
+"p4"
+],
+"big": "A · Anti-D 250 IU within 72 hours",
+"sub": "Rhesus-negative + 13 weeks + surgical evacuation → anti-D 250 IU IM within 72 hours"
+},
+"lines": [
+"So the answer is A, anti D, two hundred and fifty units, within seventy-two hours.",
+"She is rhesus negative, over twelve weeks, and had surgical evacuation. Give anti D intramuscularly, within seventy-two hours."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p3",
+"big": "Not true: anti-D IS needed before 20 weeks",
+"sub": "She is past 12 weeks and had surgery"
+},
+"lines": [
+"Now, why are the others wrong? B, no anti D before twenty weeks.",
+"Wrong. She is past twelve weeks, and had surgery. She needs it now."
+]
+},
+{
+"img": "hcg_trend",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p3",
+"big": "Kleihauer is needed only from 20 weeks",
+"sub": "Before 20 weeks, a standard 250 IU dose is enough"
+},
+"lines": [
+"C, Kleihauer test first.",
+"The Kleihauer test measures fetal cells to adjust the dose. It is only needed from twenty weeks. Before that, a standard dose is enough."
+]
+},
+{
+"img": "rh_cells",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p2",
+"big": "Next pregnancy is too late",
+"sub": "Sensitisation happens now and the antibodies are permanent"
+},
+"lines": [
+"D, anti D only in the next pregnancy.",
+"Too late. Sensitisation happens now, and the antibodies are permanent."
+]
+},
+{
+"img": "anti_d_vial",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Rh-negative + surgical management",
+"ANTI-D",
+"#10b981"
+],
+[
+"Rh-negative + miscarriage ≥12 wk",
+"ANTI-D",
+"#10b981"
+],
+[
+"Dose before 20 weeks",
+"250 IU",
+"#3b82f6"
+]
+],
+"note": "Give within 72 hours · Kleihauer only from 20 weeks"
+},
+"lines": [
+"Remember. Rhesus negative with surgical management: anti D. Rhesus negative with miscarriage at twelve weeks or more: anti D. Before twenty weeks, the dose is two hundred and fifty units.",
+"Give it within seventy-two hours. The Kleihauer test is only needed from twenty weeks."
+]
+},
+{
+"img": "anti_d_vial",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "outro",
+"big": "Topic complete",
+"acc": "Os · Contents · Ectopic · Infection"
+},
+"lines": [
+"That completes spontaneous abortion. Remember: check the os, check what is inside, and always exclude ectopic and infection."
+]
+}
+]
