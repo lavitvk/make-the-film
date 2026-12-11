@@ -46,7 +46,7 @@ Q.append(dict(n=1, topic='Where to start',
  wrong=[
   (0, 'us_long', 'p4', 'CT: radiation, low yield', 'Poor view of the pelvic organs', ['Now, why are the others wrong? A, C T scan.', 'It gives radiation, and a poor view of the pelvic organs.']),
   (1, 'laparoscopy_tower', 'p4', 'Laparoscopy: second line', 'Invasive; after simple tests', ['B, diagnostic laparoscopy.', 'It is invasive. It comes after the simple tests.']),
-  (3, 'lab_review', 'p1', 'CA-125: not a pain test', 'For ovarian cancer risk', ['D, C A one twenty-five.', 'It is not a test for pelvic pain. It is used when ovarian cancer is suspected.'])],
+  (3, 'older_woman_gp', 'p1', 'CA-125: not a pain test', 'For ovarian cancer risk', ['D, C A one twenty-five.', 'It is not a test for pelvic pain. It is used when ovarian cancer is suspected.'])],
  rule=([['Pain 6 months+', 'CHRONIC', A_], ['First', 'SWABS + SCAN', G], ['Laparoscopy', 'SECOND LINE', P]], 'A normal scan does not exclude endometriosis or adhesions', 'gp_woman',
    ['Remember it like this. Pain for six months or more: chronic pelvic pain. First: swabs and a scan. Laparoscopy: second line.',
     'And a normal scan does not exclude endometriosis, or adhesions.'])))
@@ -189,7 +189,7 @@ Q.append(dict(n=6, topic='Bloating after fifty',
    ['So the answer is A, serum C A one twenty-five.', 'If it is raised, arrange an ultrasound of the abdomen and pelvis.']),
  wrong=[
   (1, 'ibs_gut', 'p1', 'IBS: rarely starts over 50', 'Never assume it here', ['Now, why are the others wrong? B, reassure that it is irritable bowel.', 'Irritable bowel rarely starts after fifty. Never assume it here.']),
-  (2, 'lab_review', 'p2', 'Colonoscopy: bowel change', 'Her bowels are normal', ['C, colonoscopy.', 'It is for change in bowel habit, or bleeding. Her bowels are normal.']),
+  (2, 'gp_woman', 'p2', 'Colonoscopy: bowel change', 'Her bowels are normal', ['C, colonoscopy.', 'It is for change in bowel habit, or bleeding. Her bowels are normal.']),
   (3, 'laparoscopy_tower', 'p4', 'Laparoscopy: not first', 'Blood test + scan first', ['D, diagnostic laparoscopy.', 'It is not a first test. Blood test and scan come first.'])],
  rule=([['New IBS over 50', 'RED FLAG', R], ['First test', 'CA-125', A_], ['If raised', 'ULTRASOUND', G]], 'Persistent bloating in older women is ovarian cancer until proven otherwise', 'ovary_tumour',
    ['Remember it like this. New irritable bowel symptoms over fifty: red flag. First test: C A one twenty-five. If raised: ultrasound.',
