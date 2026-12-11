@@ -44,7 +44,7 @@ Q.append(dict(n=1, topic='Where to start',
  answer=(['p2', 'p3', 'p4'], 'tvus_endometrium', 'Chronic pelvic pain → swabs for infection + transvaginal ultrasound first',
    ['So the answer is C, infection swabs, and a transvaginal ultrasound.', 'They are simple, safe, and pick up the common treatable causes.']),
  wrong=[
-  (0, 'stethoscope', 'p4', 'CT: radiation, low yield', 'Poor view of the pelvic organs', ['Now, why are the others wrong? A, C T scan.', 'It gives radiation, and a poor view of the pelvic organs.']),
+  (0, 'us_long', 'p4', 'CT: radiation, low yield', 'Poor view of the pelvic organs', ['Now, why are the others wrong? A, C T scan.', 'It gives radiation, and a poor view of the pelvic organs.']),
   (1, 'laparoscopy_tower', 'p4', 'Laparoscopy: second line', 'Invasive; after simple tests', ['B, diagnostic laparoscopy.', 'It is invasive. It comes after the simple tests.']),
   (3, 'lab_review', 'p1', 'CA-125: not a pain test', 'For ovarian cancer risk', ['D, C A one twenty-five.', 'It is not a test for pelvic pain. It is used when ovarian cancer is suspected.'])],
  rule=([['Pain 6 months+', 'CHRONIC', A_], ['First', 'SWABS + SCAN', G], ['Laparoscopy', 'SECOND LINE', P]], 'A normal scan does not exclude endometriosis or adhesions', 'gp_woman',
