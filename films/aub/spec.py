@@ -2,8 +2,8 @@
 G, A_, V, R, P = '#10b981', '#f59e0b', '#8b5cf6', '#ef4444', '#3b82f6'
 WORKUP = [['Full blood count', 'every woman with HMB'], ['Pelvic ultrasound', 'big uterus, mass, or failed treatment'], ['Hysteroscopy', 'suspected polyp / submucosal fibroid'],
           ['Biopsy', 'age ≥45 + failed Rx, or persistent IMB'], ['Thyroid, clotting', 'only if signs point there']]
-TREAT = [['LNG-IUS', '1st line when no structural cause'], ['Tranexamic / mefenamic acid', 'non-hormonal, only on bleeding days'],
-         ['Combined pill / progestogen', 'hormonal tablets'], ['Surgery', 'ablation, myomectomy, hysterectomy']]
+TREAT = [['LNG-IUS', '1st line, no structural cause'], ['Tranexamic acid', 'or mefenamic acid; bleeding days only'],
+         ['Pill / progestogen', 'combined pill or oral progestogen'], ['Surgery', 'ablation, myomectomy, hysterectomy']]
 PALM = [['Polyp', 'uterus normal size, intermenstrual bleeding'], ['Adenomyosis', 'bulky, globular, tender, painful periods'],
         ['Leiomyoma', 'firm, irregular, non-tender'], ['Malignancy', 'older, postmenopausal, risk factors']]
 COEIN = [['Coagulopathy', 'von Willebrand disease'], ['Ovulatory', 'PCOS, thyroid, adolescence, perimenopause'], ['Endometrial', 'primary lining disorder'],

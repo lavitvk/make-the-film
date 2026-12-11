@@ -253,15 +253,15 @@ null,
 "rows": [
 [
 "LNG-IUS",
-"1st line when no structural cause"
+"1st line, no structural cause"
 ],
 [
-"Tranexamic / mefenamic acid",
-"non-hormonal, only on bleeding days"
+"Tranexamic acid",
+"or mefenamic acid; bleeding days only"
 ],
 [
-"Combined pill / progestogen",
-"hormonal tablets"
+"Pill / progestogen",
+"combined pill or oral progestogen"
 ],
 [
 "Surgery",
