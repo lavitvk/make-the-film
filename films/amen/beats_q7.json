@@ -1,0 +1,379 @@
+[
+{
+"img": "pit_dark",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "After the bleed"
+},
+"lines": [
+"Amenorrhoea. Question seven. After the bleed."
+],
+"stem": [
+[
+"A 32-year-old woman had a ",
+null,
+0
+],
+[
+"severe postpartum haemorrhage",
+"p1",
+0
+],
+[
+" six months ago. ",
+null,
+0
+],
+[
+"Since then she has been ",
+null,
+1
+],
+[
+"unable to breastfeed",
+"p2",
+1
+],
+[
+", ",
+null,
+1
+],
+[
+"with ",
+null,
+2
+],
+[
+"no periods, tiredness and feeling cold",
+"p3",
+2
+],
+[
+". What is the ",
+null,
+2
+],
+[
+"most likely diagnosis",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Sheehan syndrome",
+"Asherman syndrome",
+"Postnatal depression",
+"Premature ovarian insufficiency"
+],
+"ok": 0,
+"topic": "Amenorrhoea",
+"n": 7
+},
+{
+"img": "pit_dark",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty-two year old woman had a severe postpartum haemorrhage, six months ago.",
+"Since then she has been unable to breastfeed,",
+"with no periods, tiredness, and feeling cold. What is the most likely diagnosis?"
+]
+},
+{
+"img": "pit_dark",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Sheehan syndrome.",
+"B. Asherman syndrome.",
+"C. Postnatal depression.",
+"D. Premature ovarian insufficiency."
+]
+},
+{
+"img": "pit_dark",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · History",
+"big": "Severe PPH",
+"sub": "Low blood pressure starves the pituitary"
+},
+"lines": [
+"Let us decode the clues. A severe postpartum haemorrhage.",
+"Very low blood pressure starves the enlarged pituitary."
+]
+},
+{
+"img": "tired_woman",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The key clue",
+"big": "Cannot breastfeed",
+"sub": "No prolactin"
+},
+"lines": [
+"The key clue: she cannot breastfeed.",
+"No prolactin. The first sign of pituitary failure."
+]
+},
+{
+"img": "tired_woman",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · Symptoms",
+"big": "Tired, cold, no periods",
+"sub": "Thyroid, adrenal, ovary all low"
+},
+"lines": [
+"No periods, tiredness, and feeling cold.",
+"Thyroid, adrenal, and ovarian hormones are all low."
+]
+},
+{
+"img": "pit_dark",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Diagnosis?? → Sheehan syndrome",
+"rows": [
+[
+"Cause",
+"pituitary infarct after big bleed"
+],
+[
+"First sign",
+"cannot breastfeed"
+],
+[
+"Then",
+"no periods, tired, cold"
+],
+[
+"Treat",
+"replace hormones: cortisol first"
+]
+],
+"hi": [
+0,
+1
+]
+},
+"lines": [
+"Here is Sheehan syndrome.",
+"The cause: the pituitary infarcts after a big bleed. The first sign: she cannot breastfeed. Then: no periods, tiredness, and feeling cold. Treat by replacing hormones, with cortisol first."
+]
+},
+{
+"img": "pit_dark",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "A · Sheehan syndrome",
+"sub": "Severe PPH + failure to lactate + hypopituitarism → Sheehan syndrome"
+},
+"lines": [
+"So the answer is A, Sheehan syndrome.",
+"Replace cortisol before thyroxine, or an adrenal crisis can follow."
+]
+},
+{
+"img": "uterus_adhesions",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p2",
+"big": "Asherman: lactation fine",
+"sub": "Hormones normal"
+},
+"lines": [
+"Now, why are the others wrong? B, Asherman syndrome.",
+"Breastfeeding would be normal. Hormones are normal."
+]
+},
+{
+"img": "cbt_session",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p3",
+"big": "Depression: no lactation loss",
+"sub": "Does not stop milk"
+},
+"lines": [
+"C, postnatal depression.",
+"It does not stop milk, or periods."
+]
+},
+{
+"img": "hot_flush",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p2",
+"big": "POI: lactation fine",
+"sub": "Only the ovary fails"
+},
+"lines": [
+"D, premature ovarian insufficiency.",
+"Only the ovary fails. She could still breastfeed."
+]
+},
+{
+"img": "pit_dark",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"PPH + no milk",
+"SHEEHAN",
+"#ef4444"
+],
+[
+"Replace",
+"CORTISOL FIRST",
+"#f59e0b"
+],
+[
+"Then",
+"THYROXINE + HRT",
+"#10b981"
+]
+],
+"note": "Check all pituitary hormones in anyone who cannot lactate after a big bleed"
+},
+"lines": [
+"Remember it like this. Postpartum haemorrhage, then no milk: Sheehan syndrome. Replace cortisol first, then thyroxine, and hormone replacement.",
+"Check all pituitary hormones in anyone who cannot breastfeed after a big bleed."
+]
+},
+{
+"img": "pit_dark",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q8 · Normal breasts, no womb"
+},
+"lines": [
+"Next: question eight."
+]
+}
+]

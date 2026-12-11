@@ -1,0 +1,373 @@
+[
+{
+"img": "runner_thin",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "The runner"
+},
+"lines": [
+"Amenorrhoea. Question four. The runner."
+],
+"stem": [
+[
+"A 19-year-old ",
+null,
+0
+],
+[
+"long-distance runner",
+"p1",
+0
+],
+[
+" has had no period for eight months. ",
+null,
+0
+],
+[
+"Her ",
+null,
+1
+],
+[
+"BMI is 17",
+"p2",
+1
+],
+[
+". Pregnancy test is negative. ",
+null,
+1
+],
+[
+"FSH, LH and oestradiol are all low",
+"p3",
+2
+],
+[
+". What is the most appropriate ",
+null,
+2
+],
+[
+"management",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Combined pill",
+"More calories, less training",
+"Clomifene",
+"Bisphosphonate"
+],
+"ok": 1,
+"topic": "Amenorrhoea",
+"n": 4
+},
+{
+"img": "runner_thin",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A nineteen year old long distance runner has had no period for eight months.",
+"Her body mass index is seventeen. Pregnancy test is negative.",
+"F S H, L H, and oestradiol are all low. What is the most appropriate management?"
+]
+},
+{
+"img": "runner_thin",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Combined pill.",
+"B. More calories, and less training.",
+"C. Clomifene.",
+"D. Bisphosphonate."
+]
+},
+{
+"img": "runner_thin",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Activity",
+"big": "Long-distance runner",
+"sub": "High energy use"
+},
+"lines": [
+"Let us decode the clues. A long distance runner.",
+"She burns a lot of energy."
+]
+},
+{
+"img": "runner_thin",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Weight",
+"big": "BMI 17",
+"sub": "Underweight: low energy available"
+},
+"lines": [
+"Her body mass index is seventeen.",
+"She is underweight, with too little energy available."
+]
+},
+{
+"img": "hpo_axis",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "All hormones low",
+"sub": "The brain has switched off"
+},
+"lines": [
+"The key clue: F S H, L H, and oestradiol are all low.",
+"The brain has switched the ovaries off."
+]
+},
+{
+"img": "runner_thin",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Management?? → hypothalamic amenorrhoea",
+"rows": [
+[
+"Cause",
+"low energy: diet, exercise, stress"
+],
+[
+"Hormones",
+"FSH, LH, oestrogen all low"
+],
+[
+"Risk",
+"bone loss: osteoporosis"
+],
+[
+"Treat",
+"restore weight + energy balance"
+]
+],
+"hi": [
+3
+]
+},
+"lines": [
+"Here is functional hypothalamic amenorrhoea.",
+"The cause is low energy: diet, exercise, or stress. The hormones are all low. The risk is bone loss, and osteoporosis. Treat by restoring weight, and energy balance."
+]
+},
+{
+"img": "healthy_meal",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "B · More calories, less training",
+"sub": "Athlete + low BMI + all hormones low → restore energy: eat more, train less"
+},
+"lines": [
+"So the answer is B, more calories, and less training.",
+"Periods return when energy balance is restored. A dietitian helps."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "Pill: false reassurance",
+"sub": "Bleeds but bone still lost"
+},
+"lines": [
+"Now, why are the others wrong? A, the combined pill.",
+"It gives a bleed, but does not protect bone. False reassurance."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p3",
+"big": "Clomifene: wrong goal",
+"sub": "For fertility, not health"
+},
+"lines": [
+"C, clomifene.",
+"It is for fertility, and does not fix the cause."
+]
+},
+{
+"img": "bone_age",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p2",
+"big": "Bisphosphonate: not first",
+"sub": "Fix the cause first"
+},
+"lines": [
+"D, a bisphosphonate.",
+"Not first line in a young woman. Fix the cause first."
+]
+},
+{
+"img": "runner_thin",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Low BMI + sport",
+"ENERGY DEFICIT",
+"#f59e0b"
+],
+[
+"All low",
+"BRAIN CAUSE",
+"#3b82f6"
+],
+[
+"Treat",
+"EAT MORE",
+"#10b981"
+]
+],
+"note": "Ask about eating disorders and check bone density"
+},
+"lines": [
+"Remember it like this. Low weight plus sport: energy deficit. All hormones low: a brain cause. Treat: eat more, train less.",
+"Ask about eating disorders, and check bone density."
+]
+},
+{
+"img": "runner_thin",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q5 · Too early to stop"
+},
+"lines": [
+"Next: question five."
+]
+}
+]

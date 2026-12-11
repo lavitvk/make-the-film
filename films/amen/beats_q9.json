@@ -1,0 +1,377 @@
+[
+{
+"img": "teen_calendar",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Lumps in the groin"
+},
+"lines": [
+"Amenorrhoea. Question nine. Lumps in the groin."
+],
+"stem": [
+[
+"A 17-year-old girl has ",
+null,
+0
+],
+[
+"never had a period",
+"p1",
+0
+],
+[
+". She has ",
+null,
+0
+],
+[
+"well-developed breasts but scant pubic hair",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"There are ",
+null,
+1
+],
+[
+"bilateral inguinal lumps",
+"p3",
+1
+],
+[
+", a short blind vagina, and no uterus. ",
+null,
+1
+],
+[
+"What is the most appropriate ",
+null,
+2
+],
+[
+"investigation",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Karyotype",
+"Serum FSH",
+"Serum prolactin",
+"Diagnostic laparoscopy"
+],
+"ok": 0,
+"topic": "Amenorrhoea",
+"n": 9
+},
+{
+"img": "teen_calendar",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A seventeen year old girl has never had a period. She has well developed breasts, but scant pubic hair.",
+"There are bilateral inguinal lumps, a short blind vagina, and no uterus.",
+"What is the most appropriate investigation?"
+]
+},
+{
+"img": "teen_calendar",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Karyotype.",
+"B. Serum F S H.",
+"C. Serum prolactin.",
+"D. Diagnostic laparoscopy."
+]
+},
+{
+"img": "teen_calendar",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Periods",
+"big": "Never had one",
+"sub": "Primary amenorrhoea"
+},
+"lines": [
+"Let us decode the clues. She has never had a period.",
+"Primary amenorrhoea."
+]
+},
+{
+"img": "girl_gp",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Development",
+"big": "Breasts but scant hair",
+"sub": "Androgens are ignored"
+},
+"lines": [
+"Well developed breasts, but scant pubic hair.",
+"The body is ignoring androgens."
+]
+},
+{
+"img": "xy_karyotype",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Inguinal lumps",
+"sub": "Undescended testes"
+},
+"lines": [
+"The key clue: bilateral inguinal lumps.",
+"These are undescended testes."
+]
+},
+{
+"img": "xy_karyotype",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Investigation?? → androgen insensitivity",
+"rows": [
+[
+"Karyotype",
+"46,XY: testes present"
+],
+[
+"Breasts",
+"yes: testosterone → oestrogen"
+],
+[
+"Body hair",
+"scant: androgens ignored"
+],
+[
+"Gonads",
+"remove later: cancer risk"
+]
+],
+"hi": [
+0
+]
+},
+"lines": [
+"Here is complete androgen insensitivity syndrome.",
+"Karyotype forty-six X Y, with testes present. Breasts develop, because testosterone is converted to oestrogen. Body hair is scant, because androgens are ignored. And the gonads are removed later, because of cancer risk."
+]
+},
+{
+"img": "xy_karyotype",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3"
+],
+"big": "A · Karyotype",
+"sub": "Breasts + scant hair + inguinal lumps + no uterus → karyotype (46,XY)"
+},
+"lines": [
+"So the answer is A, karyotype.",
+"It confirms forty-six X Y. She is raised and remains female."
+]
+},
+{
+"img": "hpo_axis",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p3",
+"big": "FSH: not diagnostic",
+"sub": "Does not explain the lumps"
+},
+"lines": [
+"Now, why are the others wrong? B, serum F S H.",
+"It does not explain the lumps."
+]
+},
+{
+"img": "pit_tumour",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p2",
+"big": "Prolactin: irrelevant",
+"sub": "No discharge, no headache"
+},
+"lines": [
+"C, serum prolactin.",
+"It is irrelevant here."
+]
+},
+{
+"img": "laparoscopy_tower",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "Laparoscopy: not first",
+"sub": "A blood test answers it"
+},
+"lines": [
+"D, diagnostic laparoscopy.",
+"Not first. A blood test answers it."
+]
+},
+{
+"img": "xy_karyotype",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Breasts, no hair",
+"THINK AIS",
+"#8b5cf6"
+],
+[
+"Groin lumps",
+"TESTES",
+"#f59e0b"
+],
+[
+"Test",
+"KARYOTYPE",
+"#10b981"
+]
+],
+"note": "Gonads are removed after puberty, then oestrogen is replaced"
+},
+"lines": [
+"Remember it like this. Breasts but no hair: think androgen insensitivity. Groin lumps: testes. Test: karyotype.",
+"The gonads are removed after puberty, then oestrogen is replaced."
+]
+},
+{
+"img": "xy_karyotype",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q10 · No smell, no puberty"
+},
+"lines": [
+"Next: question ten."
+]
+}
+]

@@ -1,0 +1,378 @@
+[
+{
+"img": "amen_woman",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "The first test"
+},
+"lines": [
+"Amenorrhoea. Question one. The first test."
+],
+"stem": [
+[
+"A 24-year-old woman has had ",
+null,
+0
+],
+[
+"no period for three months",
+"p1",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"Her cycles were ",
+null,
+1
+],
+[
+"previously regular",
+"p2",
+1
+],
+[
+". She is ",
+null,
+1
+],
+[
+"sexually active and uses condoms inconsistently",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the most appropriate ",
+null,
+2
+],
+[
+"first investigation",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Serum prolactin",
+"Pelvic ultrasound",
+"Pregnancy test",
+"Progestogen challenge"
+],
+"ok": 2,
+"topic": "Amenorrhoea",
+"n": 1
+},
+{
+"img": "amen_woman",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-four year old woman has had no period for three months.",
+"Her cycles were previously regular. She is sexually active, and uses condoms inconsistently.",
+"What is the most appropriate first investigation?"
+]
+},
+{
+"img": "amen_woman",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Serum prolactin.",
+"B. Pelvic ultrasound.",
+"C. Pregnancy test.",
+"D. Progestogen challenge."
+]
+},
+{
+"img": "amen_woman",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Duration",
+"big": "Three months",
+"sub": "Secondary amenorrhoea"
+},
+"lines": [
+"Let us decode the clues. No period for three months.",
+"After regular cycles, this is secondary amenorrhoea."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · History",
+"big": "Previously regular",
+"sub": "Something new has stopped them"
+},
+"lines": [
+"Her cycles were previously regular.",
+"Something new has stopped them."
+]
+},
+{
+"img": "preg_test",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Inconsistent condoms",
+"sub": "Pregnancy is the commonest cause"
+},
+"lines": [
+"The key clue: sexually active, with inconsistent condom use.",
+"Pregnancy is the commonest cause of missed periods."
+]
+},
+{
+"img": "preg_test",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "First investigation?? → amenorrhoea work-up",
+"rows": [
+[
+"Secondary",
+"no period 3 months (6 if irregular)"
+],
+[
+"Primary",
+"no period by 15"
+],
+[
+"Step 1",
+"pregnancy test: always first"
+],
+[
+"Step 2",
+"prolactin, TSH, FSH, LH"
+]
+],
+"hi": [
+2
+]
+},
+"lines": [
+"Here is the amenorrhoea work-up.",
+"Secondary: no period for three months, or six if cycles were irregular. Primary: no period by fifteen. Step one: a pregnancy test, always first. Step two: prolactin, thyroid stimulating hormone, F S H and L H."
+]
+},
+{
+"img": "preg_test",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "C · Pregnancy test",
+"sub": "Missed periods in a sexually active woman → pregnancy test first"
+},
+"lines": [
+"So the answer is C, a pregnancy test.",
+"Always exclude pregnancy before any other test."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "Prolactin: step two",
+"sub": "After pregnancy is excluded"
+},
+"lines": [
+"Now, why are the others wrong? A, serum prolactin.",
+"It is step two, after pregnancy is excluded."
+]
+},
+{
+"img": "us_long",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p3",
+"big": "Ultrasound: not first",
+"sub": "Cheaper test answers it"
+},
+"lines": [
+"B, pelvic ultrasound.",
+"It is not first. A cheap urine test answers the question."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "Progestogen: never first",
+"sub": "Unsafe if pregnant"
+},
+"lines": [
+"D, a progestogen challenge.",
+"Never first. Give no hormones until pregnancy is excluded."
+]
+},
+{
+"img": "preg_test",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Any amenorrhoea",
+"PREGNANCY TEST",
+"#ef4444"
+],
+[
+"Then",
+"PRL, TSH, FSH",
+"#f59e0b"
+],
+[
+"Primary",
+"NONE BY 15",
+"#3b82f6"
+]
+],
+"note": "Even if she says she is not sexually active, test anyway"
+},
+"lines": [
+"Remember it like this. Any amenorrhoea: pregnancy test first. Then prolactin, thyroid, and F S H. Primary amenorrhoea: no period by fifteen.",
+"Even if she says she is not sexually active, test anyway."
+]
+},
+{
+"img": "preg_test",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q2 · Spots, hair and cycles"
+},
+"lines": [
+"Next: question two."
+]
+}
+]

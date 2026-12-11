@@ -1,0 +1,373 @@
+[
+{
+"img": "calendar",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Spots, hair and cycles"
+},
+"lines": [
+"Amenorrhoea. Question two. Spots, hair and cycles."
+],
+"stem": [
+[
+"A 22-year-old woman has had ",
+null,
+0
+],
+[
+"periods every two to three months",
+"p1",
+0
+],
+[
+" since menarche. ",
+null,
+0
+],
+[
+"She has ",
+null,
+1
+],
+[
+"acne and excess facial hair",
+"p2",
+1
+],
+[
+". Her BMI is 32. ",
+null,
+1
+],
+[
+"Ultrasound shows many small peripheral follicles",
+"p3",
+2
+],
+[
+". What is the ",
+null,
+2
+],
+[
+"most likely diagnosis",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Cushing's syndrome",
+"Polycystic ovary syndrome",
+"Late-onset CAH",
+"Hypothyroidism"
+],
+"ok": 1,
+"topic": "Amenorrhoea",
+"n": 2
+},
+{
+"img": "calendar",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-two year old woman has had periods every two to three months since menarche.",
+"She has acne, and excess facial hair. Her body mass index is thirty-two.",
+"Ultrasound shows many small peripheral follicles. What is the most likely diagnosis?"
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Cushing's syndrome.",
+"B. Polycystic ovary syndrome.",
+"C. Late onset congenital adrenal hyperplasia.",
+"D. Hypothyroidism."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Cycles",
+"big": "Every 2 to 3 months",
+"sub": "Infrequent ovulation"
+},
+"lines": [
+"Let us decode the clues. Periods every two to three months.",
+"She ovulates only rarely."
+]
+},
+{
+"img": "pcos_woman",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Androgens",
+"big": "Acne + facial hair",
+"sub": "Clinical androgen excess"
+},
+"lines": [
+"Acne, and excess facial hair.",
+"These are signs of androgen excess."
+]
+},
+{
+"img": "ovary_cysts",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Many small follicles",
+"sub": "Polycystic ovaries"
+},
+"lines": [
+"The key clue: many small follicles around the edge of the ovary.",
+"This is the polycystic ovary pattern."
+]
+},
+{
+"img": "ovary_cysts",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Diagnosis?? → polycystic ovary syndrome",
+"rows": [
+[
+"Rotterdam",
+"any 2 of the 3 criteria"
+],
+[
+"Ovulation",
+"infrequent or absent"
+],
+[
+"Androgens",
+"acne, hirsutism, or high level"
+],
+[
+"Ultrasound",
+"many small peripheral follicles"
+]
+],
+"hi": [
+0
+]
+},
+"lines": [
+"Here is polycystic ovary syndrome.",
+"The Rotterdam criteria: any two of three. Infrequent or absent ovulation. Androgen excess: acne, hirsutism, or a high level. And many small peripheral follicles on ultrasound."
+]
+},
+{
+"img": "pcos_woman",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "B · Polycystic ovary syndrome",
+"sub": "Infrequent periods + androgen excess + polycystic ovaries → PCOS"
+},
+"lines": [
+"So the answer is B, polycystic ovary syndrome.",
+"She has all three criteria. First-line care is weight loss."
+]
+},
+{
+"img": "hpo_axis",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p2",
+"big": "Cushing's: not this",
+"sub": "Look for striae, weakness"
+},
+"lines": [
+"Now, why are the others wrong? A, Cushing's syndrome.",
+"Look for purple striae and muscle weakness. Not here."
+]
+},
+{
+"img": "hpo_axis",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p3",
+"big": "CAH: possible mimic",
+"sub": "Check 17-OH progesterone"
+},
+"lines": [
+"C, late onset congenital adrenal hyperplasia.",
+"It can mimic this, but the ovaries point to the commoner cause."
+]
+},
+{
+"img": "thyroid",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p2",
+"big": "Thyroid: no androgens",
+"sub": "Does not cause hirsutism"
+},
+"lines": [
+"D, hypothyroidism.",
+"It does not cause acne or hirsutism."
+]
+},
+{
+"img": "pcos_woman",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Any 2 of 3",
+"PCOS",
+"#8b5cf6"
+],
+[
+"Overweight",
+"LOSE WEIGHT",
+"#10b981"
+],
+[
+"Rare periods",
+"PROTECT WOMB",
+"#f59e0b"
+]
+],
+"note": "Infrequent periods need a progestogen bleed to protect the lining"
+},
+"lines": [
+"Remember it like this. Any two of three: polycystic ovary syndrome. If overweight: weight loss first. Rare periods: protect the womb lining.",
+"Infrequent periods need a regular progestogen bleed, to protect against endometrial cancer."
+]
+},
+{
+"img": "pcos_woman",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q3 · Milk and headaches"
+},
+"lines": [
+"Next: question three."
+]
+}
+]

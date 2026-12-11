@@ -1,0 +1,378 @@
+[
+{
+"img": "uterus_adhesions",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "After the scrape"
+},
+"lines": [
+"Amenorrhoea. Question six. After the scrape."
+],
+"stem": [
+[
+"A 30-year-old woman has had ",
+null,
+0
+],
+[
+"no period since a curettage",
+"p1",
+0
+],
+[
+" for retained tissue a year ago. ",
+null,
+0
+],
+[
+"Pregnancy test is negative. ",
+null,
+1
+],
+[
+"Prolactin, TSH and FSH are normal",
+"p2",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"There is ",
+null,
+2
+],
+[
+"no bleed after oestrogen plus progestogen",
+"p3",
+2
+],
+[
+". What is the ",
+null,
+2
+],
+[
+"best investigation",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Hysteroscopy",
+"Repeat FSH",
+"MRI pituitary",
+"Karyotype"
+],
+"ok": 0,
+"topic": "Amenorrhoea",
+"n": 6
+},
+{
+"img": "uterus_adhesions",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty year old woman has had no period since a curettage, for retained tissue, a year ago.",
+"Pregnancy test is negative. Prolactin, thyroid stimulating hormone, and F S H are normal.",
+"There is no bleed after oestrogen plus progestogen. What is the best investigation?"
+]
+},
+{
+"img": "uterus_adhesions",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Hysteroscopy.",
+"B. Repeat F S H.",
+"C. M R I of the pituitary.",
+"D. Karyotype."
+]
+},
+{
+"img": "uterus_adhesions",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · History",
+"big": "Since curettage",
+"sub": "Scraping can scar the lining"
+},
+"lines": [
+"Let us decode the clues. No period since a curettage.",
+"Scraping the womb can scar its lining."
+]
+},
+{
+"img": "hpo_axis",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Hormones",
+"big": "All normal",
+"sub": "Brain and ovary are working"
+},
+"lines": [
+"Prolactin, thyroid, and F S H are all normal.",
+"The brain and ovaries are working."
+]
+},
+{
+"img": "uterus_adhesions",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "No bleed with hormones",
+"sub": "The lining cannot respond"
+},
+"lines": [
+"The key clue: no bleed, even after oestrogen and progestogen.",
+"The lining itself cannot respond."
+]
+},
+{
+"img": "uterus_adhesions",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Best investigation?? → Asherman syndrome",
+"rows": [
+[
+"Cause",
+"uterine scarring after curettage"
+],
+[
+"Hormones",
+"all normal"
+],
+[
+"Challenge",
+"no bleed even with oestrogen"
+],
+[
+"Diagnose + treat",
+"hysteroscopy: divide adhesions"
+]
+],
+"hi": [
+3
+]
+},
+"lines": [
+"Here is Asherman syndrome.",
+"The cause: scarring inside the uterus after curettage. Hormones are all normal. There is no bleed, even with oestrogen. Hysteroscopy both diagnoses it, and divides the adhesions."
+]
+},
+{
+"img": "hysteroscopy",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "A · Hysteroscopy",
+"sub": "Amenorrhoea after curettage + normal hormones + no withdrawal bleed → hysteroscopy"
+},
+"lines": [
+"So the answer is A, hysteroscopy.",
+"It shows the adhesions, and they can be divided at the same time."
+]
+},
+{
+"img": "hpo_axis",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p2",
+"big": "Repeat FSH: no value",
+"sub": "Already normal"
+},
+"lines": [
+"Now, why are the others wrong? B, repeat F S H.",
+"It is already normal. Repeating adds nothing."
+]
+},
+{
+"img": "mri_brain",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p2",
+"big": "MRI: brain is fine",
+"sub": "Prolactin normal"
+},
+"lines": [
+"C, M R I of the pituitary.",
+"Prolactin is normal. The brain is fine."
+]
+},
+{
+"img": "karyotype_x",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p1",
+"big": "Karyotype: no clue",
+"sub": "She had periods before"
+},
+"lines": [
+"D, karyotype.",
+"She had normal periods before. No genetic clue."
+]
+},
+{
+"img": "hysteroscopy",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"After curettage",
+"THINK SCAR",
+"#f59e0b"
+],
+[
+"No bleed",
+"UTERINE CAUSE",
+"#ef4444"
+],
+[
+"Test + treat",
+"HYSTEROSCOPY",
+"#10b981"
+]
+],
+"note": "Asherman syndrome can also cause infertility and recurrent miscarriage"
+},
+"lines": [
+"Remember it like this. Amenorrhoea after curettage: think of scarring. No bleed with hormones: a uterine cause. Test and treat with hysteroscopy.",
+"Asherman syndrome can also cause infertility, and recurrent miscarriage."
+]
+},
+{
+"img": "hysteroscopy",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q7 · After the bleed"
+},
+"lines": [
+"Next: question seven."
+]
+}
+]

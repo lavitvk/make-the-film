@@ -1,0 +1,377 @@
+[
+{
+"img": "amen_woman",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Milk and headaches"
+},
+"lines": [
+"Amenorrhoea. Question three. Milk and headaches."
+],
+"stem": [
+[
+"A 28-year-old woman has had ",
+null,
+0
+],
+[
+"no period for six months",
+"p1",
+0
+],
+[
+" and a ",
+null,
+0
+],
+[
+"milky nipple discharge",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"Pregnancy test is negative. ",
+null,
+1
+],
+[
+"Prolactin is markedly raised and MRI shows a small pituitary adenoma",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the most appropriate ",
+null,
+2
+],
+[
+"treatment",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Cabergoline",
+"Transsphenoidal surgery",
+"Combined pill",
+"Pituitary radiotherapy"
+],
+"ok": 0,
+"topic": "Amenorrhoea",
+"n": 3
+},
+{
+"img": "amen_woman",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-eight year old woman has had no period for six months, and a milky nipple discharge.",
+"Pregnancy test is negative. Prolactin is markedly raised, and M R I shows a small pituitary adenoma.",
+"What is the most appropriate treatment?"
+]
+},
+{
+"img": "amen_woman",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Cabergoline.",
+"B. Transsphenoidal surgery.",
+"C. Combined pill.",
+"D. Pituitary radiotherapy."
+]
+},
+{
+"img": "amen_woman",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Periods",
+"big": "Six months, none",
+"sub": "Secondary amenorrhoea"
+},
+"lines": [
+"Let us decode the clues. No period for six months.",
+"This is secondary amenorrhoea."
+]
+},
+{
+"img": "pit_tumour",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Discharge",
+"big": "Milky discharge",
+"sub": "Galactorrhoea: think prolactin"
+},
+"lines": [
+"A milky nipple discharge.",
+"Galactorrhoea: think of prolactin."
+]
+},
+{
+"img": "mri_brain",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Small pituitary adenoma",
+"sub": "A microprolactinoma"
+},
+"lines": [
+"The key clue: high prolactin, and a small pituitary adenoma.",
+"This is a microprolactinoma."
+]
+},
+{
+"img": "pit_tumour",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Treatment?? → hyperprolactinaemia",
+"rows": [
+[
+"Causes",
+"prolactinoma, drugs, hypothyroid"
+],
+[
+"Check",
+"TSH + drug history"
+],
+[
+"Treat",
+"dopamine agonist: cabergoline"
+],
+[
+"Surgery",
+"only if drugs fail"
+]
+],
+"hi": [
+2
+]
+},
+"lines": [
+"Here is hyperprolactinaemia.",
+"Causes: a prolactinoma, drugs, or hypothyroidism. Check thyroid function, and the drug history, especially antipsychotics. Treat with a dopamine agonist: cabergoline. Surgery is only for when drugs fail."
+]
+},
+{
+"img": "pit_tumour",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3"
+],
+"big": "A · Cabergoline",
+"sub": "Microprolactinoma → dopamine agonist (cabergoline)"
+},
+"lines": [
+"So the answer is A, cabergoline.",
+"It shrinks the tumour, lowers prolactin, and periods return."
+]
+},
+{
+"img": "theatre",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p3",
+"big": "Surgery: second line",
+"sub": "Only if drugs fail"
+},
+"lines": [
+"Now, why are the others wrong? B, transsphenoidal surgery.",
+"It is second line, only if drugs fail."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p3",
+"big": "Pill: hides the cause",
+"sub": "Tumour left untreated"
+},
+"lines": [
+"C, the combined pill.",
+"It hides the problem, and leaves the tumour untreated."
+]
+},
+{
+"img": "mri_brain",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "Radiotherapy: last resort",
+"sub": "Rarely needed"
+},
+"lines": [
+"D, pituitary radiotherapy.",
+"It is a last resort, rarely needed."
+]
+},
+{
+"img": "pit_tumour",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Milky discharge",
+"CHECK PROLACTIN",
+"#f59e0b"
+],
+[
+"Also check",
+"TSH + DRUGS",
+"#3b82f6"
+],
+[
+"Prolactinoma",
+"CABERGOLINE",
+"#10b981"
+]
+],
+"note": "A large tumour pressing on the optic chiasm causes a field defect"
+},
+"lines": [
+"Remember it like this. Milky discharge: check prolactin. Also check thyroid, and drugs. Prolactinoma: cabergoline.",
+"And a large tumour can press on the optic chiasm, causing a visual field defect."
+]
+},
+{
+"img": "pit_tumour",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q4 · The runner"
+},
+"lines": [
+"Next: question four."
+]
+}
+]

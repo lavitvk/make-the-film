@@ -1,0 +1,379 @@
+[
+{
+"img": "hot_flush",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Too early to stop"
+},
+"lines": [
+"Amenorrhoea. Question five. Too early to stop."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"34-year-old woman",
+"p1",
+0
+],
+[
+" has had no period for six months and ",
+null,
+0
+],
+[
+"hot flushes",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"Pregnancy test is negative. ",
+null,
+1
+],
+[
+"FSH is high on two tests four weeks apart",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"most likely diagnosis",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Normal menopause",
+"Polycystic ovary syndrome",
+"Premature ovarian insufficiency",
+"Hypothalamic amenorrhoea"
+],
+"ok": 2,
+"topic": "Amenorrhoea",
+"n": 5
+},
+{
+"img": "hot_flush",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty-four year old woman has had no period for six months, and hot flushes.",
+"Pregnancy test is negative. F S H is high, on two tests four weeks apart.",
+"What is the most likely diagnosis?"
+]
+},
+{
+"img": "hot_flush",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Normal menopause.",
+"B. Polycystic ovary syndrome.",
+"C. Premature ovarian insufficiency.",
+"D. Hypothalamic amenorrhoea."
+]
+},
+{
+"img": "hot_flush",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Age",
+"big": "Thirty-four",
+"sub": "Far too young for menopause"
+},
+"lines": [
+"Let us decode the clues. She is thirty-four.",
+"Far too young for menopause."
+]
+},
+{
+"img": "hot_flush",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Symptom",
+"big": "Hot flushes",
+"sub": "Oestrogen deficiency"
+},
+"lines": [
+"Hot flushes.",
+"A sign of oestrogen deficiency."
+]
+},
+{
+"img": "hpo_axis",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "High FSH, twice",
+"sub": "The ovaries have failed"
+},
+"lines": [
+"The key clue: a high F S H, on two tests.",
+"The brain is shouting, but the ovaries have failed."
+]
+},
+{
+"img": "hot_flush",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Diagnosis?? → premature ovarian insufficiency",
+"rows": [
+[
+"Definition",
+"ovary fails before age 40"
+],
+[
+"Test",
+"FSH high twice, 4 weeks apart"
+],
+[
+"Treat",
+"HRT until about age 51"
+],
+[
+"Why",
+"protects bone + heart"
+]
+],
+"hi": [
+0,
+1
+]
+},
+"lines": [
+"Here is premature ovarian insufficiency.",
+"The ovaries fail before age forty. The test: a high F S H, twice, four weeks apart. Treat with hormone replacement until about fifty-one. Why? It protects bone, and heart."
+]
+},
+{
+"img": "hot_flush",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "C · Premature ovarian insufficiency",
+"sub": "Under 40 + hot flushes + FSH high twice → premature ovarian insufficiency"
+},
+"lines": [
+"So the answer is C, premature ovarian insufficiency.",
+"Offer hormone replacement, and check for autoimmune and genetic causes."
+]
+},
+{
+"img": "older_woman_gp",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p1",
+"big": "Menopause: too young",
+"sub": "Normal after 45"
+},
+"lines": [
+"Now, why are the others wrong? A, normal menopause.",
+"She is too young. Normal menopause is after forty-five."
+]
+},
+{
+"img": "ovary_cysts",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p3",
+"big": "PCOS: FSH normal",
+"sub": "No hot flushes"
+},
+"lines": [
+"B, polycystic ovary syndrome.",
+"F S H is normal, and there are no hot flushes."
+]
+},
+{
+"img": "runner_thin",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "Hypothalamic: FSH low",
+"sub": "The opposite pattern"
+},
+"lines": [
+"D, hypothalamic amenorrhoea.",
+"F S H is low. The opposite pattern."
+]
+},
+{
+"img": "hot_flush",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Under 40",
+"FSH HIGH TWICE",
+"#ef4444"
+],
+[
+"Diagnosis",
+"POI",
+"#8b5cf6"
+],
+[
+"Treat",
+"HRT TILL 51",
+"#10b981"
+]
+],
+"note": "Fertility is reduced but not always zero: discuss contraception"
+},
+"lines": [
+"Remember it like this. Under forty, with F S H high twice: premature ovarian insufficiency. Treat with hormone replacement until fifty-one.",
+"Fertility is reduced, but not always zero, so discuss contraception."
+]
+},
+{
+"img": "hot_flush",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q6 · After the scrape"
+},
+"lines": [
+"Next: question six."
+]
+}
+]

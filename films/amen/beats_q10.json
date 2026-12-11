@@ -1,0 +1,374 @@
+[
+{
+"img": "teen_calendar",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "No smell, no puberty"
+},
+"lines": [
+"Amenorrhoea. Question ten. No smell, no puberty."
+],
+"stem": [
+[
+"A 17-year-old girl has ",
+null,
+0
+],
+[
+"never had a period and has no breast development",
+"p1",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"She has ",
+null,
+1
+],
+[
+"never been able to smell",
+"p2",
+1
+],
+[
+". Height is normal. ",
+null,
+1
+],
+[
+"FSH and LH are low",
+"p3",
+2
+],
+[
+". What is the ",
+null,
+2
+],
+[
+"most likely diagnosis",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Turner syndrome",
+"Kallmann syndrome",
+"Constitutional delay",
+"Ovarian insufficiency"
+],
+"ok": 1,
+"topic": "Amenorrhoea",
+"n": 10
+},
+{
+"img": "teen_calendar",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A seventeen year old girl has never had a period, and has no breast development.",
+"She has never been able to smell. Height is normal.",
+"F S H and L H are low. What is the most likely diagnosis?"
+]
+},
+{
+"img": "teen_calendar",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Turner syndrome.",
+"B. Kallmann syndrome.",
+"C. Constitutional delay.",
+"D. Ovarian insufficiency."
+]
+},
+{
+"img": "teen_calendar",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Puberty",
+"big": "No breasts at 17",
+"sub": "Absent puberty"
+},
+"lines": [
+"Let us decode the clues. No periods, and no breasts at seventeen.",
+"Puberty has not started."
+]
+},
+{
+"img": "no_smell",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The key clue",
+"big": "Cannot smell",
+"sub": "Anosmia"
+},
+"lines": [
+"The key clue: she has never been able to smell.",
+"This is anosmia."
+]
+},
+{
+"img": "hpo_axis",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · Hormones",
+"big": "Low FSH + LH",
+"sub": "The brain is the cause"
+},
+"lines": [
+"F S H and L H are low.",
+"The brain is the cause, not the ovary."
+]
+},
+{
+"img": "no_smell",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Diagnosis?? → Kallmann syndrome",
+"rows": [
+[
+"Hormones",
+"low FSH + LH: brain cause"
+],
+[
+"Key sign",
+"no sense of smell"
+],
+[
+"Why",
+"GnRH cells fail to migrate"
+],
+[
+"Treat",
+"hormone replacement"
+]
+],
+"hi": [
+0,
+1
+]
+},
+"lines": [
+"Here is Kallmann syndrome.",
+"Low F S H and L H: a brain cause. The key sign: no sense of smell. Why? The cells that make G n R H fail to migrate with the smell nerves. Treat with hormone replacement."
+]
+},
+{
+"img": "no_smell",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "B · Kallmann syndrome",
+"sub": "Absent puberty + anosmia + low FSH/LH → Kallmann syndrome"
+},
+"lines": [
+"So the answer is B, Kallmann syndrome.",
+"Oestrogen induces puberty. Fertility is possible with gonadotrophins."
+]
+},
+{
+"img": "turner_girl",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "Turner: FSH high",
+"sub": "Short stature"
+},
+"lines": [
+"Now, why are the others wrong? A, Turner syndrome.",
+"F S H is high, and she would be short."
+]
+},
+{
+"img": "growth_kids",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p2",
+"big": "Delay: smell normal",
+"sub": "Family history, catches up"
+},
+"lines": [
+"C, constitutional delay.",
+"Smell is normal, and it is rare to wait until seventeen."
+]
+},
+{
+"img": "hot_flush",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "Ovarian failure: FSH high",
+"sub": "The opposite pattern"
+},
+"lines": [
+"D, ovarian insufficiency.",
+"F S H would be high. The opposite pattern."
+]
+},
+{
+"img": "no_smell",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Low FSH",
+"BRAIN CAUSE",
+"#3b82f6"
+],
+[
+"Plus no smell",
+"KALLMANN",
+"#8b5cf6"
+],
+[
+"High FSH",
+"OVARY CAUSE",
+"#ef4444"
+]
+],
+"note": "Always ask about smell in delayed puberty"
+},
+"lines": [
+"Remember it like this. Low F S H: a brain cause. Plus no sense of smell: Kallmann syndrome. High F S H: an ovarian cause.",
+"Always ask about smell in delayed puberty."
+]
+},
+{
+"img": "no_smell",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Topic complete",
+"acc": "Pregnancy first · Then PRL, TSH, FSH · High FSH = ovary"
+},
+"lines": [
+"That completes amenorrhoea. Remember: always rule out pregnancy first; then check prolactin, thyroid, and follicle stimulating hormone; high follicle stimulating hormone means the ovary has failed; low means the brain or weight is the cause; and with normal breasts but no uterus, think of a congenital cause and check the karyotype."
+]
+}
+]

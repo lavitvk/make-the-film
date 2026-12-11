@@ -1,0 +1,378 @@
+[
+{
+"img": "teen_calendar",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Normal breasts, no womb"
+},
+"lines": [
+"Amenorrhoea. Question eight. Normal breasts, no womb."
+],
+"stem": [
+[
+"A 16-year-old girl has ",
+null,
+0
+],
+[
+"never had a period",
+"p1",
+0
+],
+[
+". She has ",
+null,
+0
+],
+[
+"normal breasts and pubic hair",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"Examination shows a ",
+null,
+1
+],
+[
+"short blind-ending vagina; ultrasound shows no uterus",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"Karyotype is 46,XX. What is the ",
+null,
+2
+],
+[
+"most likely diagnosis",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Androgen insensitivity",
+"MRKH syndrome",
+"Turner syndrome",
+"Imperforate hymen"
+],
+"ok": 1,
+"topic": "Amenorrhoea",
+"n": 8
+},
+{
+"img": "teen_calendar",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A sixteen year old girl has never had a period. She has normal breasts and pubic hair.",
+"Examination shows a short, blind ending vagina, and ultrasound shows no uterus.",
+"Karyotype is forty-six X X. What is the most likely diagnosis?"
+]
+},
+{
+"img": "teen_calendar",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Androgen insensitivity.",
+"B. Mayer Rokitansky Küster Hauser syndrome.",
+"C. Turner syndrome.",
+"D. Imperforate hymen."
+]
+},
+{
+"img": "teen_calendar",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Periods",
+"big": "Never had one",
+"sub": "Primary amenorrhoea"
+},
+"lines": [
+"Let us decode the clues. She has never had a period.",
+"This is primary amenorrhoea."
+]
+},
+{
+"img": "girl_gp",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Development",
+"big": "Normal breasts + hair",
+"sub": "Ovaries are working"
+},
+"lines": [
+"Normal breasts, and pubic hair.",
+"Her ovaries are working normally."
+]
+},
+{
+"img": "pelvic_mri",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "No uterus",
+"sub": "Müllerian agenesis"
+},
+"lines": [
+"The key clue: a short, blind vagina, and no uterus.",
+"The uterus never developed."
+]
+},
+{
+"img": "pelvic_mri",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Diagnosis?? → MRKH syndrome",
+"rows": [
+[
+"Karyotype",
+"46,XX: normal ovaries"
+],
+[
+"Breasts, hair",
+"normal: ovaries work"
+],
+[
+"Uterus",
+"absent; short blind vagina"
+],
+[
+"Also check",
+"kidneys: often abnormal"
+]
+],
+"hi": [
+0,
+2
+]
+},
+"lines": [
+"Here is Mayer Rokitansky Küster Hauser syndrome.",
+"Karyotype forty-six X X, with normal ovaries. So breasts and hair are normal. The uterus is absent, with a short, blind vagina. And check the kidneys: they are often abnormal."
+]
+},
+{
+"img": "pelvic_mri",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3"
+],
+"big": "B · MRKH syndrome",
+"sub": "Normal breasts + hair + no uterus + 46,XX → MRKH syndrome"
+},
+"lines": [
+"So the answer is B, Mayer Rokitansky Küster Hauser syndrome.",
+"Offer vaginal dilators, and psychological support."
+]
+},
+{
+"img": "xy_karyotype",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p2",
+"big": "AIS: 46,XY",
+"sub": "Scant pubic hair"
+},
+"lines": [
+"Now, why are the others wrong? A, androgen insensitivity.",
+"It is forty-six X Y, with scant pubic hair."
+]
+},
+{
+"img": "turner_girl",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p2",
+"big": "Turner: no breasts",
+"sub": "Ovaries fail"
+},
+"lines": [
+"C, Turner syndrome.",
+"The ovaries fail, so there are no breasts."
+]
+},
+{
+"img": "chaperone_exam",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "Hymen: uterus present",
+"sub": "Bulging membrane, pain"
+},
+"lines": [
+"D, imperforate hymen.",
+"The uterus is present, with a bulging membrane, and pain."
+]
+},
+{
+"img": "pelvic_mri",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"No uterus",
+"XX OR XY?",
+"#f59e0b"
+],
+[
+"46,XX + hair",
+"MRKH",
+"#8b5cf6"
+],
+[
+"Also scan",
+"KIDNEYS",
+"#3b82f6"
+]
+],
+"note": "Ovaries work, so eggs can be used with a surrogate"
+},
+"lines": [
+"Remember it like this. Breasts but no uterus: is it X X, or X Y? Forty-six X X, with normal hair: Mayer Rokitansky Küster Hauser. Also scan the kidneys.",
+"The ovaries work, so her own eggs can be used with a surrogate."
+]
+},
+{
+"img": "pelvic_mri",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q9 · Lumps in the groin"
+},
+"lines": [
+"Next: question nine."
+]
+}
+]
