@@ -1,0 +1,379 @@
+[
+{
+"img": "girl_gp",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Too early"
+},
+"lines": [
+"Puberty. Question three. Too early."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"7-year-old girl has breast development and pubic hair",
+"p1",
+0
+],
+[
+" for six months. ",
+null,
+0
+],
+[
+"Her ",
+null,
+1
+],
+[
+"height has crossed up two centiles",
+"p2",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"Bone age is advanced and LH is raised",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"most likely diagnosis",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Premature thelarche",
+"Central precocious puberty",
+"Premature adrenarche",
+"Hypothyroidism"
+],
+"ok": 1,
+"topic": "Puberty",
+"n": 3
+},
+{
+"img": "girl_gp",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A seven year old girl has breast development, and pubic hair, for six months.",
+"Her height has crossed up two centiles. Bone age is advanced, and luteinising hormone is raised.",
+"What is the most likely diagnosis?"
+]
+},
+{
+"img": "girl_gp",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Premature thelarche.",
+"B. Central precocious puberty.",
+"C. Premature adrenarche.",
+"D. Hypothyroidism."
+]
+},
+{
+"img": "girl_gp",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Age",
+"big": "Puberty at seven",
+"sub": "Before 8 in girls: precocious"
+},
+"lines": [
+"Let us decode the clues. Breasts, and pubic hair, at seven.",
+"Puberty before eight in girls is precocious."
+]
+},
+{
+"img": "growth_kids",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Growth",
+"big": "Growth spurt",
+"sub": "Crossing up centiles"
+},
+"lines": [
+"Her height has crossed up two centiles.",
+"This is a growth spurt: true puberty."
+]
+},
+{
+"img": "bone_age",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Advanced bone age + high LH",
+"sub": "The brain has switched on early"
+},
+"lines": [
+"The key clue: advanced bone age, and a raised luteinising hormone.",
+"The brain has switched puberty on early."
+]
+},
+{
+"img": "hpo_axis",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Diagnosis?? → precocious puberty",
+"rows": [
+[
+"Definition",
+"girls before 8, boys before 9"
+],
+[
+"Central",
+"LH + FSH high: axis on early"
+],
+[
+"Peripheral",
+"LH + FSH low: ovary or adrenal"
+],
+[
+"Bone age",
+"advanced in true puberty"
+]
+],
+"hi": [
+0,
+1
+]
+},
+"lines": [
+"Here is precocious puberty.",
+"Puberty before eight in girls, or nine in boys. Central: the hormones from the pituitary are high, so the axis is on early. Peripheral: those hormones are low, and the source is the ovary, or the adrenal. And bone age is advanced in true puberty."
+]
+},
+{
+"img": "hpo_axis",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "B · Central precocious puberty",
+"sub": "Puberty before 8 + growth spurt + advanced bone age + high LH → central precocious puberty"
+},
+"lines": [
+"So the answer is B, central precocious puberty.",
+"In girls, it is usually idiopathic."
+]
+},
+{
+"img": "toddler_mum",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p2",
+"big": "Thelarche: breasts only",
+"sub": "No growth spurt"
+},
+"lines": [
+"Now, why are the others wrong? A, premature thelarche.",
+"It gives breasts only, with no growth spurt."
+]
+},
+{
+"img": "growth_kids",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p1",
+"big": "Adrenarche: hair only",
+"sub": "No breasts"
+},
+"lines": [
+"C, premature adrenarche.",
+"It gives pubic hair only, with no breasts."
+]
+},
+{
+"img": "thyroid",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p2",
+"big": "Hypothyroid: slow growth",
+"sub": "Bone age delayed"
+},
+"lines": [
+"D, hypothyroidism.",
+"It slows growth, and delays bone age."
+]
+},
+{
+"img": "hpo_axis",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Girls before 8",
+"PRECOCIOUS",
+"#ef4444"
+],
+[
+"High LH",
+"CENTRAL",
+"#3b82f6"
+],
+[
+"Refer",
+"ENDOCRINE",
+"#10b981"
+]
+],
+"note": "In boys, central precocious puberty often has a brain cause: image early"
+},
+"lines": [
+"Remember it like this. Puberty in girls before eight: precocious. High luteinising hormone: central. Refer to paediatric endocrinology.",
+"In boys, it often has a brain cause, so image early."
+]
+},
+{
+"img": "hpo_axis",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q4 · Pausing puberty"
+},
+"lines": [
+"Next: question four."
+]
+}
+]

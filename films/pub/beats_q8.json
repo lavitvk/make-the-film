@@ -1,0 +1,373 @@
+[
+{
+"img": "boy_gp",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "The late bloomer"
+},
+"lines": [
+"Puberty. Question eight. The late bloomer."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"14-year-old boy is short with no testicular enlargement",
+"p1",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"He grows steadily along a low centile. ",
+null,
+1
+],
+[
+"His father started puberty late",
+"p2",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"Bone age is delayed",
+"p3",
+2
+],
+[
+". What is the ",
+null,
+2
+],
+[
+"most appropriate management",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Testosterone now",
+"Reassure and monitor",
+"Growth hormone",
+"Karyotype"
+],
+"ok": 1,
+"topic": "Puberty",
+"n": 8
+},
+{
+"img": "boy_gp",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A fourteen year old boy is short, with no testicular enlargement.",
+"He grows steadily along a low centile. His father started puberty late.",
+"Bone age is delayed. What is the most appropriate management?"
+]
+},
+{
+"img": "boy_gp",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Testosterone now.",
+"B. Reassure, and monitor.",
+"C. Growth hormone.",
+"D. Karyotype."
+]
+},
+{
+"img": "boy_gp",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Delay",
+"big": "No testes growth at 14",
+"sub": "Delayed puberty in boys"
+},
+"lines": [
+"Let us decode the clues. No testicular enlargement at fourteen.",
+"This is delayed puberty in boys."
+]
+},
+{
+"img": "boy_gp",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The key clue",
+"big": "Late father",
+"sub": "Runs in families"
+},
+"lines": [
+"The key clue: his father started puberty late.",
+"This pattern runs in families."
+]
+},
+{
+"img": "bone_age",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · Bone age",
+"big": "Delayed bone age",
+"sub": "Growth still to come"
+},
+"lines": [
+"Bone age is delayed.",
+"His bones have growth still to come."
+]
+},
+{
+"img": "growth_kids",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Management?? → constitutional delay",
+"rows": [
+[
+"Pattern",
+"short, late, but growing steadily"
+],
+[
+"Family",
+"a parent was a late bloomer"
+],
+[
+"Bone age",
+"delayed: growth still to come"
+],
+[
+"Plan",
+"reassure + monitor growth"
+]
+],
+"hi": [
+3
+]
+},
+"lines": [
+"Here is constitutional delay of growth and puberty.",
+"Short, and late, but growing steadily. A parent was a late bloomer. Bone age is delayed, so growth is still to come. Plan: reassure, and monitor growth."
+]
+},
+{
+"img": "growth_kids",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "B · Reassure and monitor",
+"sub": "Late, steady growth + late parent + delayed bone age → constitutional delay: reassure"
+},
+"lines": [
+"So the answer is B, reassure, and monitor.",
+"He will catch up. A short course of testosterone can help if he is distressed."
+]
+},
+{
+"img": "boy_gp",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p2",
+"big": "Testosterone: not first",
+"sub": "Only if distressed"
+},
+"lines": [
+"Now, why are the others wrong? A, testosterone now.",
+"It is not first line. Consider it only if he is distressed."
+]
+},
+{
+"img": "growth_kids",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p3",
+"big": "Growth hormone: not deficient",
+"sub": "Growing steadily"
+},
+"lines": [
+"C, growth hormone.",
+"He is not deficient. He grows steadily."
+]
+},
+{
+"img": "karyotype_x",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p2",
+"big": "Karyotype: no features",
+"sub": "Family pattern explains it"
+},
+"lines": [
+"D, karyotype.",
+"There are no syndrome features. The family pattern explains it."
+]
+},
+{
+"img": "growth_kids",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Late + steady",
+"CONSTITUTIONAL",
+"#f59e0b"
+],
+[
+"Late parent",
+"REASSURE",
+"#10b981"
+],
+[
+"Distressed",
+"SHORT T COURSE",
+"#3b82f6"
+]
+],
+"note": "Boys: no testicular enlargement by 14 is delayed"
+},
+"lines": [
+"Remember it like this. Late but steady growth: constitutional delay. A late parent: reassure. If distressed: a short course of testosterone.",
+"In boys, no testicular enlargement by fourteen is delayed."
+]
+},
+{
+"img": "growth_kids",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q9 · Irregular after menarche"
+},
+"lines": [
+"Next: question nine."
+]
+}
+]

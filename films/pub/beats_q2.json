@@ -1,0 +1,377 @@
+[
+{
+"img": "boy_gp",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Boys start differently"
+},
+"lines": [
+"Puberty. Question two. Boys start differently."
+],
+"stem": [
+[
+"The mother of a ",
+null,
+0
+],
+[
+"12-year-old boy",
+"p1",
+0
+],
+[
+" asks which change ",
+null,
+0
+],
+[
+"marks the ",
+null,
+1
+],
+[
+"start of puberty",
+"p2",
+1
+],
+[
+" ",
+null,
+1
+],
+[
+"in boys",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"first sign",
+"p4",
+2
+],
+[
+" of puberty in boys? ",
+null,
+2
+]
+],
+"opts": [
+"Pubic hair",
+"Voice breaking",
+"Testicular enlargement",
+"Growth spurt"
+],
+"ok": 2,
+"topic": "Puberty",
+"n": 2
+},
+{
+"img": "boy_gp",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"The mother of a twelve year old boy asks which change",
+"marks the start of puberty in boys.",
+"What is the first sign of puberty in boys?"
+]
+},
+{
+"img": "boy_gp",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Pubic hair.",
+"B. Voice breaking.",
+"C. Testicular enlargement.",
+"D. Growth spurt."
+]
+},
+{
+"img": "boy_gp",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Age",
+"big": "Twelve years old",
+"sub": "Normal age: 9 to 14 in boys"
+},
+"lines": [
+"Let us decode the clues. He is twelve.",
+"Puberty normally starts in boys between nine and fourteen."
+]
+},
+{
+"img": "hpo_axis",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Hormones",
+"big": "Start of puberty",
+"sub": "Pituitary signals the testes"
+},
+"lines": [
+"The start of puberty.",
+"The pituitary switches on, and signals the testes."
+]
+},
+{
+"img": "growth_kids",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Boys, not girls",
+"sub": "Different first sign"
+},
+"lines": [
+"The key clue: in boys.",
+"Boys start differently from girls."
+]
+},
+{
+"img": "growth_kids",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "First sign?? → normal puberty in boys",
+"rows": [
+[
+"First (boys)",
+"testicular enlargement, 9 to 14"
+],
+[
+"Then",
+"penile growth, pubic hair"
+],
+[
+"Growth spurt",
+"later than in girls"
+],
+[
+"Voice",
+"breaks mid to late puberty"
+]
+],
+"hi": [
+0
+]
+},
+"lines": [
+"Here is normal puberty in boys.",
+"The first sign is testicular enlargement, between nine and fourteen. Then growth of the penis, and pubic hair. The growth spurt comes later than in girls. And the voice breaks in mid to late puberty."
+]
+},
+{
+"img": "boy_gp",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p3",
+"p4"
+],
+"big": "C · Testicular enlargement",
+"sub": "First sign of puberty in boys → testicular enlargement (volume 4 mL or more)"
+},
+"lines": [
+"So the answer is C, testicular enlargement.",
+"A volume of four millilitres or more marks the start."
+]
+},
+{
+"img": "growth_kids",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p4",
+"big": "Pubic hair: follows",
+"sub": "Comes after testes enlarge"
+},
+"lines": [
+"Now, why are the others wrong? A, pubic hair.",
+"It comes after the testes enlarge."
+]
+},
+{
+"img": "boy_gp",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p4",
+"big": "Voice: mid to late",
+"sub": "Not the first sign"
+},
+"lines": [
+"B, voice breaking.",
+"It happens in mid to late puberty."
+]
+},
+{
+"img": "growth_kids",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p4",
+"big": "Growth spurt: late in boys",
+"sub": "Peaks in mid puberty"
+},
+"lines": [
+"D, growth spurt.",
+"In boys it comes late, in mid puberty."
+]
+},
+{
+"img": "boy_gp",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Girls",
+"BREAST BUDS",
+"#10b981"
+],
+[
+"Boys",
+"TESTES ENLARGE",
+"#3b82f6"
+],
+[
+"Boys spurt",
+"LATER",
+"#f59e0b"
+]
+],
+"note": "Testicular volume of four millilitres or more marks the start"
+},
+"lines": [
+"Remember it like this. Girls: breast buds first. Boys: the testes enlarge first. And boys have their growth spurt later.",
+"A testicular volume of four millilitres or more marks the start."
+]
+},
+{
+"img": "boy_gp",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q3 · Too early"
+},
+"lines": [
+"Next: question three."
+]
+}
+]

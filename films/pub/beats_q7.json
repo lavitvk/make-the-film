@@ -1,0 +1,373 @@
+[
+{
+"img": "turner_girl",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Short and late"
+},
+"lines": [
+"Puberty. Question seven. Short and late."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"15-year-old girl has no breast development",
+"p1",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"She is ",
+null,
+1
+],
+[
+"short, with a webbed neck and widely spaced nipples",
+"p2",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"FSH is high",
+"p3",
+2
+],
+[
+". What is the most appropriate ",
+null,
+2
+],
+[
+"investigation",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Karyotype",
+"Bone age X-ray",
+"Thyroid function",
+"Serum prolactin"
+],
+"ok": 0,
+"topic": "Puberty",
+"n": 7
+},
+{
+"img": "turner_girl",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A fifteen year old girl has no breast development.",
+"She is short, with a webbed neck, and widely spaced nipples.",
+"Follicle stimulating hormone is high. What is the most appropriate investigation?"
+]
+},
+{
+"img": "turner_girl",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Karyotype.",
+"B. Bone age X ray.",
+"C. Thyroid function.",
+"D. Serum prolactin."
+]
+},
+{
+"img": "turner_girl",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Delay",
+"big": "No breasts at 15",
+"sub": "Delayed: none by 13"
+},
+"lines": [
+"Let us decode the clues. No breasts at fifteen.",
+"No breasts by thirteen is delayed puberty."
+]
+},
+{
+"img": "turner_girl",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The key clue",
+"big": "Short, webbed neck",
+"sub": "Classic Turner features"
+},
+"lines": [
+"The key clue: short, with a webbed neck, and widely spaced nipples.",
+"These are classic features of Turner syndrome."
+]
+},
+{
+"img": "hpo_axis",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · Hormones",
+"big": "High FSH",
+"sub": "The ovaries have failed"
+},
+"lines": [
+"Follicle stimulating hormone is high.",
+"The brain is shouting, but the ovaries cannot answer."
+]
+},
+{
+"img": "karyotype_x",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Investigation?? → Turner syndrome",
+"rows": [
+[
+"Karyotype",
+"45,X: Turner syndrome"
+],
+[
+"Features",
+"short stature, webbed neck"
+],
+[
+"Chest",
+"broad, widely spaced nipples"
+],
+[
+"Ovaries",
+"streak: high FSH, no puberty"
+]
+],
+"hi": [
+0
+]
+},
+"lines": [
+"Here is Turner syndrome.",
+"The karyotype is forty-five X: one sex chromosome missing. Short stature, and a webbed neck. A broad chest, with widely spaced nipples. And streak ovaries: high follicle stimulating hormone, and no puberty."
+]
+},
+{
+"img": "karyotype_x",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "A · Karyotype",
+"sub": "Delayed puberty + Turner features + high FSH → karyotype (45,X)"
+},
+"lines": [
+"So the answer is A, karyotype.",
+"Then check the heart and kidneys, and plan oestrogen and growth treatment."
+]
+},
+{
+"img": "bone_age",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p3",
+"big": "Bone age: not diagnostic",
+"sub": "Will not find the cause"
+},
+"lines": [
+"Now, why are the others wrong? B, a bone age X ray.",
+"It will not find the cause."
+]
+},
+{
+"img": "thyroid",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p2",
+"big": "Thyroid: no Turner features",
+"sub": "FSH would not be high"
+},
+"lines": [
+"C, thyroid function.",
+"It does not explain the webbed neck, or the high hormone."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "Prolactin: low FSH pattern",
+"sub": "Here FSH is high"
+},
+"lines": [
+"D, prolactin.",
+"A high prolactin suppresses the hormones. Here they are high."
+]
+},
+{
+"img": "karyotype_x",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"No breasts by 13",
+"DELAYED",
+"#f59e0b"
+],
+[
+"High FSH",
+"OVARY FAILED",
+"#ef4444"
+],
+[
+"Test",
+"KARYOTYPE",
+"#10b981"
+]
+],
+"note": "Screen Turner girls for heart and kidney problems"
+},
+"lines": [
+"Remember it like this. No breasts by thirteen: delayed puberty. High follicle stimulating hormone: the ovaries have failed. Test: karyotype.",
+"And screen girls with Turner syndrome for heart and kidney problems."
+]
+},
+{
+"img": "karyotype_x",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q8 · The late bloomer"
+},
+"lines": [
+"Next: question eight."
+]
+}
+]

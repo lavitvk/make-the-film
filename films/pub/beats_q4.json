@@ -1,0 +1,363 @@
+[
+{
+"img": "hpo_axis",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Pausing puberty"
+},
+"lines": [
+"Puberty. Question four. Pausing puberty."
+],
+"stem": [
+[
+"A 7-year-old girl has ",
+null,
+0
+],
+[
+"confirmed central precocious puberty",
+"p1",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"MRI brain is normal",
+"p2",
+1
+],
+[
+". Her family are worried about her final height. ",
+null,
+1
+],
+[
+"What is the most appropriate ",
+null,
+2
+],
+[
+"treatment",
+"p3",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Combined pill",
+"Reassure, no treatment",
+"Growth hormone",
+"GnRH agonist injections"
+],
+"ok": 3,
+"topic": "Puberty",
+"n": 4
+},
+{
+"img": "hpo_axis",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A seven year old girl has confirmed central precocious puberty.",
+"M R I of the brain is normal. Her family are worried about her final height.",
+"What is the most appropriate treatment?"
+]
+},
+{
+"img": "hpo_axis",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Combined pill.",
+"B. Reassure, no treatment.",
+"C. Growth hormone.",
+"D. G n R H agonist injections."
+]
+},
+{
+"img": "hpo_axis",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Diagnosis",
+"big": "Central precocious",
+"sub": "The pituitary is driving puberty"
+},
+"lines": [
+"Let us decode the clues. Confirmed central precocious puberty.",
+"The pituitary is driving puberty early."
+]
+},
+{
+"img": "mri_brain",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Imaging",
+"big": "Normal MRI",
+"sub": "Idiopathic: no tumour to treat"
+},
+"lines": [
+"M R I of the brain is normal.",
+"So it is idiopathic. There is no tumour to treat."
+]
+},
+{
+"img": "gnrh_child",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · Question",
+"big": "Treatment",
+"sub": "Switch the axis off"
+},
+"lines": [
+"The question asks for treatment.",
+"We need to switch the axis off."
+]
+},
+{
+"img": "gnrh_child",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p3",
+"title": "Treatment?? → central precocious puberty",
+"rows": [
+[
+"Refer",
+"paediatric endocrinology"
+],
+[
+"Image",
+"MRI brain to exclude a lesion"
+],
+[
+"Treat",
+"GnRH agonist: pauses puberty"
+],
+[
+"Goal",
+"protect adult height + wellbeing"
+]
+],
+"hi": [
+2
+]
+},
+"lines": [
+"Here is how we manage central precocious puberty.",
+"Refer to paediatric endocrinology. M R I of the brain to exclude a lesion. Treat with a G n R H agonist, which pauses puberty. The goal: protect adult height, and wellbeing."
+]
+},
+{
+"img": "gnrh_child",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "D · GnRH agonist injections",
+"sub": "Central precocious puberty → long-acting GnRH agonist (pauses the axis)"
+},
+"lines": [
+"So the answer is D, G n R H agonist injections.",
+"Constant stimulation switches the pituitary off. Puberty resumes when treatment stops."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "Pill: adds oestrogen",
+"sub": "Speeds bone maturation"
+},
+"lines": [
+"Now, why are the others wrong? A, the combined pill.",
+"It adds oestrogen, and speeds bone maturation."
+]
+},
+{
+"img": "girl_gp",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p1",
+"big": "No treatment: height lost",
+"sub": "Bones fuse early"
+},
+"lines": [
+"B, reassure with no treatment.",
+"Her bones would fuse early, and adult height would be lost."
+]
+},
+{
+"img": "growth_kids",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p3",
+"big": "Growth hormone: wrong axis",
+"sub": "Does not stop puberty"
+},
+"lines": [
+"C, growth hormone.",
+"It does not stop puberty."
+]
+},
+{
+"img": "gnrh_child",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Central",
+"GNRH AGONIST",
+"#10b981"
+],
+[
+"Always",
+"MRI BRAIN",
+"#3b82f6"
+],
+[
+"Stop treatment",
+"PUBERTY RESUMES",
+"#f59e0b"
+]
+],
+"note": "Treatment pauses puberty; it does not cause harm long term"
+},
+"lines": [
+"Remember it like this. Central precocious puberty: G n R H agonist. Always image the brain. Stop treatment, and puberty resumes.",
+"It pauses puberty, without long-term harm."
+]
+},
+{
+"img": "gnrh_child",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q5 · The toddler"
+},
+"lines": [
+"Next: question five."
+]
+}
+]

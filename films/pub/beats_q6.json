@@ -1,0 +1,380 @@
+[
+{
+"img": "hpo_axis",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Spots and bleeding"
+},
+"lines": [
+"Puberty. Question six. Spots and bleeding."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"5-year-old girl has vaginal bleeding and breast development",
+"p1",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"She has ",
+null,
+1
+],
+[
+"large café-au-lait patches with irregular borders",
+"p2",
+1
+],
+[
+", ",
+null,
+1
+],
+[
+"and ",
+null,
+2
+],
+[
+"a leg fracture after a minor fall",
+"p3",
+2
+],
+[
+". What is the ",
+null,
+2
+],
+[
+"most likely diagnosis",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Central precocious puberty",
+"Neurofibromatosis type 1",
+"McCune-Albright syndrome",
+"Premature thelarche"
+],
+"ok": 2,
+"topic": "Puberty",
+"n": 6
+},
+{
+"img": "hpo_axis",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A five year old girl has vaginal bleeding, and breast development.",
+"She has large café au lait patches, with irregular borders,",
+"and a leg fracture after a minor fall. What is the most likely diagnosis?"
+]
+},
+{
+"img": "hpo_axis",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Central precocious puberty.",
+"B. Neurofibromatosis type one.",
+"C. McCune Albright syndrome.",
+"D. Premature thelarche."
+]
+},
+{
+"img": "hpo_axis",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Puberty",
+"big": "Bleeding at five",
+"sub": "Precocious puberty"
+},
+"lines": [
+"Let us decode the clues. Vaginal bleeding and breasts, at five.",
+"This is precocious puberty."
+]
+},
+{
+"img": "cafe_au_lait",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The key clue",
+"big": "Irregular café-au-lait",
+"sub": "Jagged \"coast of Maine\" edges"
+},
+"lines": [
+"The key clue: large café au lait patches with irregular borders.",
+"Jagged edges, like a rocky coastline."
+]
+},
+{
+"img": "bone_lesion",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · Bone",
+"big": "Fracture after minor fall",
+"sub": "Fibrous dysplasia weakens bone"
+},
+"lines": [
+"A fracture after a minor fall.",
+"Fibrous dysplasia weakens the bone."
+]
+},
+{
+"img": "cafe_au_lait",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Diagnosis?? → McCune-Albright syndrome",
+"rows": [
+[
+"Triad 1",
+"peripheral precocious puberty"
+],
+[
+"Triad 2",
+"irregular café-au-lait patches"
+],
+[
+"Triad 3",
+"fibrous dysplasia of bone"
+],
+[
+"Type",
+"GnRH independent: LH + FSH low"
+]
+],
+"hi": [
+0,
+1,
+2
+]
+},
+"lines": [
+"Here is McCune Albright syndrome.",
+"The triad: peripheral precocious puberty, irregular café au lait patches, and fibrous dysplasia of bone. It is independent of the brain, so pituitary hormones are low."
+]
+},
+{
+"img": "cafe_au_lait",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "C · McCune-Albright syndrome",
+"sub": "Precocious puberty + irregular café-au-lait + fibrous dysplasia → McCune-Albright"
+},
+"lines": [
+"So the answer is C, McCune Albright syndrome.",
+"The ovaries work on their own, without the brain."
+]
+},
+{
+"img": "hpo_axis",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p2",
+"big": "Central: no skin or bone",
+"sub": "Hormones from the brain"
+},
+"lines": [
+"Now, why are the others wrong? A, central precocious puberty.",
+"It does not cause skin patches, or weak bones."
+]
+},
+{
+"img": "cafe_au_lait",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p2",
+"big": "NF1: smooth edges",
+"sub": "Not linked to bleeding"
+},
+"lines": [
+"B, neurofibromatosis.",
+"Its patches have smooth edges, and it does not cause early bleeding."
+]
+},
+{
+"img": "toddler_mum",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p1",
+"big": "Thelarche: no bleeding",
+"sub": "Breasts only"
+},
+"lines": [
+"D, premature thelarche.",
+"It gives breasts only, with no bleeding."
+]
+},
+{
+"img": "cafe_au_lait",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Precocious",
+"PLUS SKIN",
+"#f59e0b"
+],
+[
+"Plus bone",
+"MCCUNE-ALBRIGHT",
+"#ef4444"
+],
+[
+"Type",
+"PERIPHERAL",
+"#3b82f6"
+]
+],
+"note": "GnRH agonists do not work: the ovary acts on its own"
+},
+"lines": [
+"Remember it like this. Precocious puberty, plus skin patches, plus weak bones: McCune Albright. It is peripheral.",
+"So G n R H agonists do not work. The ovary acts on its own."
+]
+},
+{
+"img": "cafe_au_lait",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q7 · Short and late"
+},
+"lines": [
+"Next: question seven."
+]
+}
+]

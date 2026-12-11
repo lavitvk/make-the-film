@@ -1,0 +1,378 @@
+[
+{
+"img": "cramp_teen",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Monthly pain, no periods"
+},
+"lines": [
+"Puberty. Question ten. Monthly pain, no periods."
+],
+"stem": [
+[
+"A 14-year-old girl has ",
+null,
+0
+],
+[
+"breasts and pubic hair but has never had a period",
+"p1",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"She has ",
+null,
+1
+],
+[
+"lower abdominal pain every month",
+"p2",
+1
+],
+[
+" for six months. ",
+null,
+1
+],
+[
+"Examination shows a ",
+null,
+2
+],
+[
+"bulging bluish membrane at the vaginal opening",
+"p3",
+2
+],
+[
+". What is the ",
+null,
+2
+],
+[
+"management",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Reassure and wait",
+"Combined pill",
+"Hymenotomy (incision)",
+"Diagnostic laparoscopy"
+],
+"ok": 2,
+"topic": "Puberty",
+"n": 10
+},
+{
+"img": "cramp_teen",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A fourteen year old girl has breasts, and pubic hair, but has never had a period.",
+"She has lower abdominal pain every month, for six months.",
+"Examination shows a bulging bluish membrane at the vaginal opening. What is the management?"
+]
+},
+{
+"img": "cramp_teen",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Reassure, and wait.",
+"B. Combined pill.",
+"C. Hymenotomy, a surgical incision.",
+"D. Diagnostic laparoscopy."
+]
+},
+{
+"img": "cramp_teen",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Puberty",
+"big": "Puberty, no periods",
+"sub": "Hormones are working"
+},
+"lines": [
+"Let us decode the clues. Breasts and pubic hair, but no period.",
+"Her hormones are working."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Pattern",
+"big": "Monthly pain",
+"sub": "She is bleeding, but it is trapped"
+},
+"lines": [
+"Lower abdominal pain, every month.",
+"She is bleeding, but the blood is trapped."
+]
+},
+{
+"img": "retro_menses",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Bulging bluish membrane",
+"sub": "Blood behind an imperforate hymen"
+},
+"lines": [
+"The key clue: a bulging, bluish membrane.",
+"Blood is collecting behind an imperforate hymen."
+]
+},
+{
+"img": "retro_menses",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Management?? → imperforate hymen",
+"rows": [
+[
+"Signs",
+"breasts present, no periods"
+],
+[
+"Pain",
+"cyclical lower abdominal pain"
+],
+[
+"Exam",
+"bulging bluish membrane"
+],
+[
+"Treat",
+"hymenotomy (surgical incision)"
+]
+],
+"hi": [
+3
+]
+},
+"lines": [
+"Here is imperforate hymen.",
+"Breasts present, but no periods. Cyclical lower abdominal pain. A bulging, bluish membrane on examination. Treat with hymenotomy: a surgical incision to release the blood."
+]
+},
+{
+"img": "cramp_teen",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "C · Hymenotomy (incision)",
+"sub": "Puberty + no periods + cyclical pain + bulging bluish membrane → hymenotomy"
+},
+"lines": [
+"So the answer is C, hymenotomy.",
+"A simple incision releases the trapped blood, and periods then flow normally."
+]
+},
+{
+"img": "girl_gp",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "Waiting: harmful",
+"sub": "Blood keeps collecting"
+},
+"lines": [
+"Now, why are the others wrong? A, reassure and wait.",
+"The blood keeps collecting, and can damage the tubes."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p3",
+"big": "Pill: no outflow fix",
+"sub": "The blockage remains"
+},
+"lines": [
+"B, the combined pill.",
+"It does not open the blockage."
+]
+},
+{
+"img": "laparoscopy_tower",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "Laparoscopy: not needed",
+"sub": "Problem is at the opening"
+},
+"lines": [
+"D, diagnostic laparoscopy.",
+"The problem is at the opening. It is seen on examination."
+]
+},
+{
+"img": "chaperone_exam",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"No period",
+"CHECK OUTFLOW",
+"#f59e0b"
+],
+[
+"Bluish bulge",
+"IMPERFORATE",
+"#ef4444"
+],
+[
+"Treat",
+"HYMENOTOMY",
+"#10b981"
+]
+],
+"note": "Always examine the vulva in primary amenorrhoea with cyclical pain"
+},
+"lines": [
+"Remember it like this. No period despite breasts: check the outflow. A bluish bulge: imperforate hymen. Treat with hymenotomy.",
+"Always examine the vulva when there is no period, with cyclical pain."
+]
+},
+{
+"img": "chaperone_exam",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Topic complete",
+"acc": "Breasts first, periods later · Early before 8 · Late: no breasts by 13"
+},
+"lines": [
+"That completes puberty. Remember: in girls, breast budding comes first and periods follow about two to three years later; in boys, testicular enlargement comes first; puberty before eight in girls or nine in boys is precocious; no breasts by thirteen, or no periods by fifteen, is delayed; and irregular periods in the first two years are normal."
+]
+}
+]

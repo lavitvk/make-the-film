@@ -1,0 +1,374 @@
+[
+{
+"img": "girl_gp",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "The first sign"
+},
+"lines": [
+"Puberty. Question one. The first sign."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"10-year-old girl",
+"p1",
+0
+],
+[
+" is brought by her mother, who noticed a ",
+null,
+0
+],
+[
+"tender lump under one nipple",
+"p2",
+1
+],
+[
+" for two weeks. There are no other changes. ",
+null,
+1
+],
+[
+"Examination shows a ",
+null,
+2
+],
+[
+"small, firm disc under the areola",
+"p3",
+2
+],
+[
+". What is the ",
+null,
+2
+],
+[
+"most appropriate management",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Breast ultrasound",
+"Reassure: normal breast bud",
+"Refer to a breast surgeon",
+"Fine needle biopsy"
+],
+"ok": 1,
+"topic": "Puberty",
+"n": 1
+},
+{
+"img": "girl_gp",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A ten year old girl is brought by her mother, who noticed a",
+"tender lump under one nipple for two weeks. There are no other changes.",
+"Examination shows a small, firm disc under the areola. What is the most appropriate management?"
+]
+},
+{
+"img": "girl_gp",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Breast ultrasound.",
+"B. Reassure: normal breast bud.",
+"C. Refer to a breast surgeon.",
+"D. Fine needle biopsy."
+]
+},
+{
+"img": "girl_gp",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Age",
+"big": "Ten years old",
+"sub": "Normal age for puberty: 8 to 13"
+},
+"lines": [
+"Let us decode the clues. She is ten years old.",
+"Puberty normally starts in girls between eight and thirteen."
+]
+},
+{
+"img": "hpo_axis",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Symptom",
+"big": "Tender, one side",
+"sub": "Breast buds often start on one side"
+},
+"lines": [
+"A tender lump, under one nipple.",
+"Breast buds often start on one side, and can be tender."
+]
+},
+{
+"img": "growth_kids",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Firm disc under areola",
+"sub": "This is a breast bud"
+},
+"lines": [
+"The key clue: a small, firm disc under the areola.",
+"This is a breast bud: the first sign of puberty."
+]
+},
+{
+"img": "growth_kids",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Management?? → normal puberty in girls",
+"rows": [
+[
+"First (girls)",
+"breast budding, age 8 to 13"
+],
+[
+"Then",
+"pubic hair, growth spurt"
+],
+[
+"Menarche",
+"about 2 to 3 years after buds"
+],
+[
+"Buds",
+"often one side first; tender"
+]
+],
+"hi": [
+0,
+3
+]
+},
+"lines": [
+"Here is normal puberty in girls.",
+"The first sign is breast budding, between eight and thirteen. Then pubic hair, and the growth spurt. Periods come about two to three years after the buds. And buds often start on one side, and can be tender."
+]
+},
+{
+"img": "girl_gp",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "B · Reassure: normal breast bud",
+"sub": "Normal age + tender disc under one areola → breast bud: reassure"
+},
+"lines": [
+"So the answer is B, reassure: this is a normal breast bud.",
+"Explain that the other side usually follows within months."
+]
+},
+{
+"img": "us_long",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "Ultrasound: not needed",
+"sub": "Clinical diagnosis"
+},
+"lines": [
+"Now, why are the others wrong? A, breast ultrasound.",
+"It is not needed. This is a clinical diagnosis."
+]
+},
+{
+"img": "theatre",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p3",
+"big": "Surgeon: never",
+"sub": "Removing a bud stops breast growth"
+},
+"lines": [
+"C, refer to a breast surgeon.",
+"Never. Removing a bud would stop that breast from growing."
+]
+},
+{
+"img": "gp_woman",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "Biopsy: harmful",
+"sub": "Can damage the developing breast"
+},
+"lines": [
+"D, fine needle biopsy.",
+"It is harmful, and can damage the developing breast."
+]
+},
+{
+"img": "girl_gp",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Girls",
+"BREAST BUD",
+"#10b981"
+],
+[
+"One-sided bud",
+"NORMAL",
+"#f59e0b"
+],
+[
+"Never",
+"BIOPSY OR CUT",
+"#ef4444"
+]
+],
+"note": "Periods usually follow two to three years after the buds"
+},
+"lines": [
+"Remember it like this. In girls, the breast bud comes first. A one-sided bud is normal. Never biopsy or cut it.",
+"And periods usually follow two to three years after the buds."
+]
+},
+{
+"img": "girl_gp",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q2 · Boys start differently"
+},
+"lines": [
+"Next: question two."
+]
+}
+]

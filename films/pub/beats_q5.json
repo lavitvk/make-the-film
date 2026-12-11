@@ -1,0 +1,378 @@
+[
+{
+"img": "toddler_mum",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "The toddler"
+},
+"lines": [
+"Puberty. Question five. The toddler."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"2-year-old girl",
+"p1",
+0
+],
+[
+" has had ",
+null,
+0
+],
+[
+"breast tissue on both sides",
+"p2",
+0
+],
+[
+" for three months. ",
+null,
+0
+],
+[
+"There is no pubic hair and no vaginal bleeding. ",
+null,
+1
+],
+[
+"Her ",
+null,
+2
+],
+[
+"growth is normal",
+"p3",
+2
+],
+[
+" on the chart. What is the ",
+null,
+2
+],
+[
+"most appropriate management",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Reassure and review growth",
+"Urgent hormone profile",
+"GnRH agonist",
+"MRI brain"
+],
+"ok": 0,
+"topic": "Puberty",
+"n": 5
+},
+{
+"img": "toddler_mum",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A two year old girl has had breast tissue on both sides for three months.",
+"There is no pubic hair, and no vaginal bleeding.",
+"Her growth is normal on the chart. What is the most appropriate management?"
+]
+},
+{
+"img": "toddler_mum",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Reassure, and review growth.",
+"B. Urgent hormone profile.",
+"C. G n R H agonist.",
+"D. M R I of the brain."
+]
+},
+{
+"img": "toddler_mum",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Age",
+"big": "Two years old",
+"sub": "Mini-puberty of infancy"
+},
+"lines": [
+"Let us decode the clues. She is two.",
+"Hormones are still settling after infancy."
+]
+},
+{
+"img": "toddler_mum",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Signs",
+"big": "Breasts only",
+"sub": "No hair, no bleeding"
+},
+"lines": [
+"Breast tissue only. No pubic hair, no bleeding.",
+"An isolated finding."
+]
+},
+{
+"img": "growth_kids",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Normal growth",
+"sub": "No growth spurt: not true puberty"
+},
+"lines": [
+"The key clue: her growth is normal.",
+"No growth spurt, so this is not true puberty."
+]
+},
+{
+"img": "toddler_mum",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Management?? → premature thelarche",
+"rows": [
+[
+"Age",
+"usually under 2 years"
+],
+[
+"Signs",
+"breast tissue only"
+],
+[
+"Growth",
+"normal height velocity"
+],
+[
+"Plan",
+"reassure + review growth"
+]
+],
+"hi": [
+3
+]
+},
+"lines": [
+"Here is premature thelarche.",
+"Usually under two years of age. Breast tissue only. Normal growth. Plan: reassure, and review growth."
+]
+},
+{
+"img": "toddler_mum",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "A · Reassure and review growth",
+"sub": "Toddler + isolated breasts + normal growth → premature thelarche: reassure, review"
+},
+"lines": [
+"So the answer is A, reassure, and review growth.",
+"It usually settles. Refer if other signs appear, or growth speeds up."
+]
+},
+{
+"img": "bone_age",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p3",
+"big": "Hormones: not needed",
+"sub": "Growth is normal"
+},
+"lines": [
+"Now, why are the others wrong? B, an urgent hormone profile.",
+"It is not needed when growth is normal."
+]
+},
+{
+"img": "gnrh_child",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p3",
+"big": "GnRH agonist: no puberty",
+"sub": "Nothing to pause"
+},
+"lines": [
+"C, a G n R H agonist.",
+"There is no true puberty to pause."
+]
+},
+{
+"img": "mri_brain",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "MRI: no indication",
+"sub": "Benign, isolated finding"
+},
+"lines": [
+"D, M R I of the brain.",
+"There is no indication. This is benign."
+]
+},
+{
+"img": "toddler_mum",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Breasts only",
+"THELARCHE",
+"#f59e0b"
+],
+[
+"Normal growth",
+"REASSURE",
+"#10b981"
+],
+[
+"Growth speeds",
+"REFER",
+"#ef4444"
+]
+],
+"note": "Watch for pubic hair, bleeding, or a growth spurt"
+},
+"lines": [
+"Remember it like this. Breasts only: premature thelarche. Normal growth: reassure. If growth speeds up: refer.",
+"Watch for pubic hair, bleeding, or a growth spurt."
+]
+},
+{
+"img": "toddler_mum",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q6 · Spots and bleeding"
+},
+"lines": [
+"Next: question six."
+]
+}
+]
