@@ -1,0 +1,372 @@
+[
+{
+"img": "epilepsy_woman",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Epilepsy and contraception"
+},
+"lines": [
+"Family planning. Question four. Epilepsy and contraception."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"22-year-old woman",
+"p1",
+0
+],
+[
+" with ",
+null,
+0
+],
+[
+"epilepsy controlled on carbamazepine",
+"p2",
+0
+],
+[
+" wants ",
+null,
+0
+],
+[
+"reliable long-term contraception",
+"p3",
+1
+],
+[
+". She does not want pregnancy for several years. ",
+null,
+1
+],
+[
+"Which method is ",
+null,
+2
+],
+[
+"most appropriate",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Combined oral pill",
+"Progestogen-only pill",
+"Implant",
+"Copper IUD"
+],
+"ok": 3,
+"topic": "Family planning",
+"n": 4
+},
+{
+"img": "epilepsy_woman",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-two year old woman with epilepsy, controlled on carbamazepine, wants",
+"reliable long-term contraception. She does not want pregnancy for several years.",
+"Which method is most appropriate?"
+]
+},
+{
+"img": "epilepsy_woman",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Combined oral pill.",
+"B. Progestogen-only pill.",
+"C. Implant.",
+"D. A copper coil."
+]
+},
+{
+"img": "epilepsy_woman",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · The key clue",
+"big": "Carbamazepine",
+"sub": "A liver enzyme inducer"
+},
+"lines": [
+"Let us decode the clues. The key clue: carbamazepine.",
+"It is a liver enzyme inducer."
+]
+},
+{
+"img": "enzyme_liver",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Mechanism",
+"big": "Hormones broken down fast",
+"sub": "Contraceptive hormone levels fall"
+},
+"lines": [
+"The liver breaks hormones down faster.",
+"So contraceptive hormone levels fall, and the method can fail."
+]
+},
+{
+"img": "iud_device",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · Need",
+"big": "Reliable, long term",
+"sub": "Choose one the drug cannot touch"
+},
+"lines": [
+"She wants reliable, long-term contraception.",
+"Choose a method the drug cannot touch."
+]
+},
+{
+"img": "enzyme_liver",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Most appropriate?? → enzyme inducers",
+"rows": [
+[
+"Inducers",
+"carbamazepine, phenytoin, rifampicin"
+],
+[
+"Affected",
+"pills, patch, ring and implant"
+],
+[
+"Unaffected",
+"copper coil, hormonal coil, injection"
+],
+[
+"Valproate",
+"teratogenic: needs reliable cover"
+]
+],
+"hi": [
+2
+]
+},
+"lines": [
+"The question asks for the best method. Here are the enzyme inducers.",
+"Carbamazepine, phenytoin, and rifampicin. They affect the pills, the patch, the ring, and the implant. They do not affect the copper coil, the hormonal coil, or the injection. And remember valproate: it harms the baby, so reliable cover is vital."
+]
+},
+{
+"img": "iud_device",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3"
+],
+"big": "D · Copper IUD",
+"sub": "Enzyme inducer + wants reliable long-term → copper IUD (not affected by liver enzymes)"
+},
+"lines": [
+"So the answer is D, the copper coil.",
+"It has no hormones, so carbamazepine cannot affect it."
+]
+},
+{
+"img": "enzyme_liver",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p2",
+"big": "Combined pill: levels fall",
+"sub": "Reduced efficacy"
+},
+"lines": [
+"Now, why are the others wrong? A, the combined pill.",
+"Carbamazepine lowers its hormone levels. It may fail."
+]
+},
+{
+"img": "enzyme_liver",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p2",
+"big": "POP: levels fall",
+"sub": "Not reliable with inducers"
+},
+"lines": [
+"B, the progestogen-only pill.",
+"Also broken down faster. Not reliable."
+]
+},
+{
+"img": "implant_arm",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p2",
+"big": "Implant: also affected",
+"sub": "Efficacy reduced by inducers"
+},
+"lines": [
+"C, the implant.",
+"Even the implant is affected by enzyme inducers."
+]
+},
+{
+"img": "iud_device",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Enzyme inducer",
+"NO PILLS",
+"#ef4444"
+],
+[
+"Best choice",
+"COPPER COIL",
+"#10b981"
+],
+[
+"Also safe",
+"IUS / INJECTION",
+"#3b82f6"
+]
+],
+"note": "Implant fails with inducers too"
+},
+"lines": [
+"Remember it like this. Enzyme inducer: no pills. Best choice: the copper coil. Also safe: the hormonal coil, or the injection.",
+"And the implant fails with inducers too."
+]
+},
+{
+"img": "iud_device",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q5 · Planning a baby next year"
+},
+"lines": [
+"Next: question five."
+]
+}
+]

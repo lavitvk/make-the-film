@@ -1,0 +1,378 @@
+[
+{
+"img": "couple_plan",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "After the vasectomy"
+},
+"lines": [
+"Family planning. Question ten. After the vasectomy."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"42-year-old man",
+"p1",
+0
+],
+[
+" and his wife have ",
+null,
+0
+],
+[
+"completed their family",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"He had a ",
+null,
+1
+],
+[
+"vasectomy two weeks ago",
+"p3",
+1
+],
+[
+" and asks ",
+null,
+1
+],
+[
+"when they can stop using condoms",
+"p4",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the most appropriate advice? ",
+null,
+2
+]
+],
+"opts": [
+"Immediately",
+"After one week",
+"After semen analysis shows no sperm",
+"After one year"
+],
+"ok": 2,
+"topic": "Family planning",
+"n": 10
+},
+{
+"img": "couple_plan",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A forty-two year old man and his wife have completed their family.",
+"He had a vasectomy two weeks ago, and asks when they can stop using condoms.",
+"What is the most appropriate advice?"
+]
+},
+{
+"img": "couple_plan",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Immediately.",
+"B. After one week.",
+"C. After semen analysis shows no sperm.",
+"D. After one year."
+]
+},
+{
+"img": "couple_plan",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · Goal",
+"big": "Family complete",
+"sub": "Permanent contraception"
+},
+"lines": [
+"Let us decode the clues. The family is complete.",
+"They chose permanent contraception."
+]
+},
+{
+"img": "couple_sterile",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · The key clue",
+"big": "Vasectomy, two weeks",
+"sub": "Sperm are still stored beyond the cut"
+},
+"lines": [
+"The key clue: a vasectomy, two weeks ago.",
+"Sperm are still stored in the tubes beyond the cut."
+]
+},
+{
+"img": "semen_micro",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · Question",
+"big": "Stop condoms when?",
+"sub": "Only after proof"
+},
+"lines": [
+"When can they stop condoms?",
+"Only when there is proof that no sperm remain."
+]
+},
+{
+"img": "couple_sterile",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "When safe?? → sterilisation",
+"rows": [
+[
+"Vasectomy",
+"simpler, safer, fewer failures"
+],
+[
+"Female",
+"tubal clips: fails about 1 in 200"
+],
+[
+"Not immediate",
+"sperm remain in the tubes"
+],
+[
+"Confirm",
+"semen test at 12 weeks: no sperm"
+]
+],
+"hi": [
+2,
+3
+]
+},
+"lines": [
+"The question asks when it is safe. Here is sterilisation.",
+"Vasectomy is simpler, safer, and fails less often than female sterilisation. Female sterilisation with tubal clips fails about one in two hundred. A vasectomy is not immediate, because sperm remain in the tubes. Confirm it with a semen test at about twelve weeks, showing no sperm."
+]
+},
+{
+"img": "semen_micro",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p3",
+"p4"
+],
+"big": "C · After semen analysis shows no sperm",
+"sub": "Vasectomy → condoms until semen analysis (about 12 weeks) shows no sperm"
+},
+"lines": [
+"So the answer is C, after semen analysis shows no sperm.",
+"Use condoms until then, usually about twelve weeks."
+]
+},
+{
+"img": "semen_micro",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "Immediately: sperm remain",
+"sub": "Pregnancy can still happen"
+},
+"lines": [
+"Now, why are the others wrong? A, immediately.",
+"Sperm remain in the tubes. Pregnancy can still happen."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p3",
+"big": "One week: far too soon",
+"sub": "Clearance takes weeks"
+},
+"lines": [
+"B, after one week.",
+"Far too soon. Clearance takes weeks."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p4",
+"big": "One year: not needed",
+"sub": "The semen test decides, not time"
+},
+"lines": [
+"D, after one year.",
+"Not needed. The semen test decides, not the calendar."
+]
+},
+{
+"img": "semen_micro",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"After vasectomy",
+"CONDOMS",
+"#f59e0b"
+],
+[
+"Until",
+"NO SPERM SEEN",
+"#10b981"
+],
+[
+"Vasectomy vs female",
+"SAFER",
+"#3b82f6"
+]
+],
+"note": "Counsel both: it is permanent"
+},
+"lines": [
+"Remember it like this. After a vasectomy: condoms, until no sperm are seen. And a vasectomy is safer, and fails less often, than female sterilisation.",
+"Counsel both partners: it is permanent."
+]
+},
+{
+"img": "semen_micro",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Topic complete",
+"acc": "Copper coil = best EC · No combined pill with aura · Condoms until semen clear"
+},
+"lines": [
+"That completes family planning. Remember: the copper coil is the most effective emergency contraception; no combined pill with migraine with aura, or in the first six weeks of breastfeeding; enzyme inducers need a coil or the injection; and after a vasectomy, use condoms until the semen test is clear."
+]
+}
+]

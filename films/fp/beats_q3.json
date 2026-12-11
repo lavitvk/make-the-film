@@ -1,0 +1,377 @@
+[
+{
+"img": "six_week_check",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Breastfeeding mother"
+},
+"lines": [
+"Family planning. Question three. Breastfeeding mother."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"29-year-old woman",
+"p1",
+0
+],
+[
+" is seen ",
+null,
+0
+],
+[
+"three weeks after a normal delivery",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"She is ",
+null,
+1
+],
+[
+"exclusively breastfeeding",
+"p3",
+1
+],
+[
+" and wants to ",
+null,
+1
+],
+[
+"start a contraceptive pill",
+"p4",
+1
+],
+[
+" now. ",
+null,
+1
+],
+[
+"What is the most appropriate choice? ",
+null,
+2
+]
+],
+"opts": [
+"Combined oral pill",
+"Progestogen-only pill",
+"Combined patch",
+"Combined vaginal ring"
+],
+"ok": 1,
+"topic": "Family planning",
+"n": 3
+},
+{
+"img": "six_week_check",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-nine year old woman is seen three weeks after a normal delivery.",
+"She is exclusively breastfeeding, and wants to start a contraceptive pill now.",
+"What is the most appropriate choice?"
+]
+},
+{
+"img": "six_week_check",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Combined oral pill.",
+"B. Progestogen-only pill.",
+"C. Combined patch.",
+"D. Combined vaginal ring."
+]
+},
+{
+"img": "six_week_check",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · Timing",
+"big": "Three weeks postpartum",
+"sub": "High clot risk in the first 6 weeks"
+},
+"lines": [
+"Let us decode the clues. Three weeks after delivery.",
+"The risk of clots is still high in the first six weeks."
+]
+},
+{
+"img": "breastfeed_help",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · The key clue",
+"big": "Exclusively breastfeeding",
+"sub": "Oestrogen can reduce milk supply"
+},
+"lines": [
+"The key clue: she is exclusively breastfeeding.",
+"Oestrogen can reduce the milk supply."
+]
+},
+{
+"img": "pop_pills",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · Wish",
+"big": "Wants a pill",
+"sub": "So which pill is safe?"
+},
+"lines": [
+"She wants a pill.",
+"So which pill is safe for her?"
+]
+},
+{
+"img": "six_week_check",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Pill after birth?? → postpartum options",
+"rows": [
+[
+"Progestogen only",
+"any time; safe when breastfeeding"
+],
+[
+"Combined",
+"avoid before 6 weeks if breastfeeding"
+],
+[
+"Coil",
+"within 48 hours, or after 4 weeks"
+],
+[
+"LAM",
+"under 6 months, full feeds, no periods"
+]
+],
+"hi": [
+0
+]
+},
+"lines": [
+"The question asks for a pill after birth. Here are the postpartum options.",
+"Progestogen only: any time, and safe when breastfeeding. Combined methods: avoid before six weeks if breastfeeding. The coil: within forty-eight hours, or after four weeks. And lactational amenorrhoea: under six months, full feeds, and no periods."
+]
+},
+{
+"img": "pop_pills",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3"
+],
+"big": "B · Progestogen-only pill",
+"sub": "Under 6 weeks + breastfeeding → progestogen-only pill (no oestrogen: safe for milk and clots)"
+},
+"lines": [
+"So the answer is B, the progestogen-only pill.",
+"It has no oestrogen, so it does not affect the milk, or raise the clot risk."
+]
+},
+{
+"img": "clot_mesh",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p2",
+"big": "Combined pill: not before 6 weeks",
+"sub": "Clot risk + less milk"
+},
+"lines": [
+"Now, why are the others wrong? A, the combined pill.",
+"It contains oestrogen. Not before six weeks in a breastfeeding mother."
+]
+},
+{
+"img": "clot_mesh",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p3",
+"big": "Patch: also combined",
+"sub": "Same oestrogen problem"
+},
+"lines": [
+"C, the patch.",
+"It is also combined, with the same oestrogen problem."
+]
+},
+{
+"img": "clot_mesh",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "Ring: also combined",
+"sub": "Same oestrogen problem"
+},
+"lines": [
+"D, the vaginal ring.",
+"Also combined. Same problem."
+]
+},
+{
+"img": "pop_pills",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Breastfeeding, < 6 weeks",
+"NO OESTROGEN",
+"#ef4444"
+],
+[
+"Any time",
+"PROGESTOGEN ONLY",
+"#10b981"
+],
+[
+"Coil",
+"48 H OR 4 WEEKS",
+"#3b82f6"
+]
+],
+"note": "Combined methods only after 6 weeks"
+},
+"lines": [
+"Remember it like this. Breastfeeding, and under six weeks: no oestrogen. Progestogen only: any time. The coil: within forty-eight hours, or after four weeks.",
+"Combined methods only after six weeks."
+]
+},
+{
+"img": "pop_pills",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q4 · Epilepsy and contraception"
+},
+"lines": [
+"Next: question four."
+]
+}
+]

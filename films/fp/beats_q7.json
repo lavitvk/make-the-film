@@ -1,0 +1,387 @@
+[
+{
+"img": "iud_device",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Missing coil threads"
+},
+"lines": [
+"Family planning. Question seven. Missing coil threads."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"31-year-old woman",
+"p1",
+0
+],
+[
+" had a ",
+null,
+0
+],
+[
+"copper IUD inserted a year ago",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"At a routine check, the ",
+null,
+1
+],
+[
+"threads cannot be seen",
+"p3",
+1
+],
+[
+" on speculum examination. ",
+null,
+1
+],
+[
+"Her ",
+null,
+2
+],
+[
+"pregnancy test is negative",
+"p4",
+2
+],
+[
+". What is the most appropriate ",
+null,
+2
+],
+[
+"next step",
+"p5",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Reassure and review in a year",
+"Pelvic ultrasound",
+"Abdominal X-ray",
+"Insert a new IUD"
+],
+"ok": 1,
+"topic": "Family planning",
+"n": 7
+},
+{
+"img": "iud_device",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty-one year old woman had a copper coil inserted a year ago.",
+"At a routine check, the threads cannot be seen on speculum examination.",
+"Her pregnancy test is negative. What is the most appropriate next step?"
+]
+},
+{
+"img": "iud_device",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Reassure and review in a year.",
+"B. Pelvic ultrasound.",
+"C. Abdominal X-ray.",
+"D. Insert a new coil."
+]
+},
+{
+"img": "iud_device",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · Device",
+"big": "Copper IUD",
+"sub": "Threads normally hang through the cervix"
+},
+"lines": [
+"Let us decode the clues. A copper coil.",
+"Its threads normally hang through the cervix."
+]
+},
+{
+"img": "coil_consult",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · The key clue",
+"big": "Threads not seen",
+"sub": "Expelled? Perforated? Or just coiled up?"
+},
+"lines": [
+"The key clue: the threads cannot be seen.",
+"Has it come out, gone through the wall, or are the threads just curled up inside?"
+]
+},
+{
+"img": "preg_test",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · Test",
+"big": "Not pregnant",
+"sub": "Use condoms until it is found"
+},
+"lines": [
+"The pregnancy test is negative.",
+"She should use condoms until the coil is found."
+]
+},
+{
+"img": "iud_us",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p5",
+"title": "Next step?? → missing threads",
+"rows": [
+[
+"Step 1",
+"pregnancy test; use condoms"
+],
+[
+"Step 2",
+"pelvic ultrasound to find it"
+],
+[
+"Not in uterus",
+"abdominal X-ray: perforation?"
+],
+[
+"In abdomen",
+"laparoscopic removal"
+]
+],
+"hi": [
+1
+]
+},
+"lines": [
+"The question asks for the next step. Here is the missing threads pathway.",
+"Step one: a pregnancy test, and condoms. Step two: a pelvic ultrasound to find it. If it is not in the uterus: an abdominal X-ray, for perforation. And if it is in the abdomen: laparoscopic removal."
+]
+},
+{
+"img": "iud_us",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p3",
+"p4"
+],
+"big": "B · Pelvic ultrasound",
+"sub": "Missing threads + not pregnant → pelvic ultrasound to locate the IUD (condoms meanwhile)"
+},
+"lines": [
+"So the answer is B, pelvic ultrasound.",
+"It shows whether the coil is still in the uterus."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "Reassure: not safe",
+"sub": "It may be expelled: she may be unprotected"
+},
+"lines": [
+"Now, why are the others wrong? A, reassure.",
+"The coil may have come out. She may have no protection."
+]
+},
+{
+"img": "iud_us",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p5",
+"big": "X-ray: only if ultrasound fails",
+"sub": "Second step, for perforation"
+},
+"lines": [
+"C, abdominal X-ray.",
+"Only if the ultrasound cannot find it in the uterus."
+]
+},
+{
+"img": "iud_device",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p5",
+"big": "New IUD: locate the old one first",
+"sub": "Two devices is dangerous"
+},
+"lines": [
+"D, insert a new coil.",
+"Never, until the old one is found."
+]
+},
+{
+"img": "iud_us",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Threads missing",
+"CONDOMS + hCG",
+"#f59e0b"
+],
+[
+"Then",
+"ULTRASOUND",
+"#10b981"
+],
+[
+"Not in uterus",
+"X-RAY",
+"#3b82f6"
+]
+],
+"note": "Never assume it has fallen out"
+},
+"lines": [
+"Remember it like this. Threads missing: condoms, and a pregnancy test. Then ultrasound. Not in the uterus: an X-ray.",
+"Never assume it has simply fallen out."
+]
+},
+{
+"img": "iud_us",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q8 · Pregnant with a coil"
+},
+"lines": [
+"Next: question eight."
+]
+}
+]

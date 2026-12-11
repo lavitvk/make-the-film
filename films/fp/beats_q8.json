@@ -1,0 +1,410 @@
+[
+{
+"img": "iud_device",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Pregnant with a coil"
+},
+"lines": [
+"Family planning. Question eight. Pregnant with a coil."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"26-year-old woman",
+"p1",
+0
+],
+[
+" with a ",
+null,
+0
+],
+[
+"copper IUD",
+"p2",
+0
+],
+[
+" has a positive pregnancy test. ",
+null,
+0
+],
+[
+"Ultrasound confirms a ",
+null,
+1
+],
+[
+"viable intrauterine pregnancy of 7 weeks",
+"p3",
+1
+],
+[
+". The ",
+null,
+1
+],
+[
+"IUD threads are visible",
+"p4",
+1
+],
+[
+" ",
+null,
+1
+],
+[
+"at the cervix. She ",
+null,
+2
+],
+[
+"wishes to continue the pregnancy",
+"p5",
+2
+],
+[
+". What is the most appropriate management? ",
+null,
+2
+]
+],
+"opts": [
+"Leave the IUD in place",
+"Methotrexate",
+"Termination of pregnancy",
+"Remove the IUD"
+],
+"ok": 3,
+"topic": "Family planning",
+"n": 8
+},
+{
+"img": "iud_device",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-six year old woman with a copper coil has a positive pregnancy test.",
+"Ultrasound confirms a viable pregnancy inside the uterus, of seven weeks. The coil threads are visible",
+"at the cervix. She wishes to continue the pregnancy. What is the most appropriate management?"
+]
+},
+{
+"img": "iud_device",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Leave the coil in place.",
+"B. Methotrexate.",
+"C. Termination of pregnancy.",
+"D. Remove the coil."
+]
+},
+{
+"img": "iud_device",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · Device",
+"big": "Copper IUD",
+"sub": "Failure is rare, but ectopic must be excluded"
+},
+"lines": [
+"Let us decode the clues. A copper coil.",
+"Failure is rare. But when it fails, an ectopic must be excluded."
+]
+},
+{
+"img": "iud_preg",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · Scan",
+"big": "Intrauterine, 7 weeks",
+"sub": "Ectopic excluded; early pregnancy"
+},
+"lines": [
+"The scan shows a viable pregnancy inside the uterus, at seven weeks.",
+"So the ectopic is excluded."
+]
+},
+{
+"img": "iud_preg",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · The key clue",
+"big": "Threads visible",
+"sub": "It can be removed easily"
+},
+"lines": [
+"The key clue: the threads are visible.",
+"So the coil can be removed easily."
+]
+},
+{
+"img": "us_heartbeat",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "phrase",
+"p": "p5",
+"lbl": "Clue 4 · Wish",
+"big": "Wants to continue",
+"sub": "Protect the pregnancy"
+},
+"lines": [
+"She wants to continue.",
+"So we must protect the pregnancy."
+]
+},
+{
+"img": "iud_preg",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "concept",
+"p": "p5",
+"title": "Management?? → pregnancy with a coil",
+"rows": [
+[
+"First",
+"ultrasound: exclude an ectopic"
+],
+[
+"Threads seen",
+"remove early: less miscarriage"
+],
+[
+"Threads absent",
+"leave it; high-risk pregnancy"
+],
+[
+"If left",
+"miscarriage, infection, preterm birth"
+]
+],
+"hi": [
+1
+]
+},
+"lines": [
+"Here is what to do in a pregnancy with a coil.",
+"First: ultrasound, to exclude an ectopic. Threads seen: remove it early, to lower the miscarriage risk. Threads absent: leave it, and treat as high risk. If left, there is more miscarriage, infection, and preterm birth."
+]
+},
+{
+"img": "iud_preg",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p3",
+"p4",
+"p5"
+],
+"big": "D · Remove the IUD",
+"sub": "Intrauterine pregnancy + threads visible + continuing → remove the IUD early (lowers miscarriage and infection)"
+},
+"lines": [
+"So the answer is D, remove the coil.",
+"Gentle early removal lowers the risk of miscarriage, and infection."
+]
+},
+{
+"img": "iud_preg",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p4",
+"big": "Leaving it: more risk",
+"sub": "Miscarriage, infection, preterm birth"
+},
+"lines": [
+"Now, why are the others wrong? A, leave it in place.",
+"That raises the risk of miscarriage, infection, and preterm birth."
+]
+},
+{
+"img": "mtx_syringe",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p3",
+"big": "Methotrexate: for ectopic",
+"sub": "This pregnancy is intrauterine and wanted"
+},
+"lines": [
+"B, methotrexate.",
+"That is for an ectopic. This pregnancy is in the uterus, and wanted."
+]
+},
+{
+"img": "consent_talk",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p5",
+"big": "Termination: she wants it",
+"sub": "Not indicated"
+},
+"lines": [
+"C, termination.",
+"She wants to continue. Not indicated."
+]
+},
+{
+"img": "iud_preg",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Pregnant + coil",
+"EXCLUDE ECTOPIC",
+"#ef4444"
+],
+[
+"Threads seen",
+"REMOVE",
+"#10b981"
+],
+[
+"Threads absent",
+"LEAVE",
+"#f59e0b"
+]
+],
+"note": "Coil failure = ectopic until proven otherwise"
+},
+"lines": [
+"Remember it like this. Pregnant with a coil: exclude an ectopic. Threads seen: remove it. Threads absent: leave it.",
+"Coil failure means ectopic, until proven otherwise."
+]
+},
+{
+"img": "iud_preg",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q9 · The pill and cancer"
+},
+"lines": [
+"Next: question nine."
+]
+}
+]

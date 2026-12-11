@@ -1,0 +1,388 @@
+[
+{
+"img": "implant_arm",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Bleeding on the implant"
+},
+"lines": [
+"Family planning. Question six. Bleeding on the implant."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"19-year-old woman",
+"p1",
+0
+],
+[
+" had an ",
+null,
+0
+],
+[
+"implant inserted four months ago",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"She now has ",
+null,
+1
+],
+[
+"irregular, unpredictable bleeding",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"Pregnancy test and STI screen are negative",
+"p4",
+1
+],
+[
+" ",
+null,
+1
+],
+[
+"and examination is normal. What is the most appropriate ",
+null,
+2
+],
+[
+"management",
+"p5",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Reassure; offer COCP for 3 months",
+"Remove the implant now",
+"Endometrial biopsy",
+"Insert a second implant"
+],
+"ok": 0,
+"topic": "Family planning",
+"n": 6
+},
+{
+"img": "implant_arm",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A nineteen year old woman had an implant inserted four months ago.",
+"She now has irregular, unpredictable bleeding. Pregnancy test and infection screen are negative,",
+"and examination is normal. What is the most appropriate management?"
+]
+},
+{
+"img": "implant_arm",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Reassure, and offer the combined pill for three months.",
+"B. Remove the implant now.",
+"C. Endometrial biopsy.",
+"D. Insert a second implant."
+]
+},
+{
+"img": "implant_arm",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · Method",
+"big": "Implant, 4 months",
+"sub": "Progestogen rod in the arm"
+},
+"lines": [
+"Let us decode the clues. An implant, four months ago.",
+"A progestogen rod in the arm."
+]
+},
+{
+"img": "palm_chart",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · The key clue",
+"big": "Irregular bleeding",
+"sub": "The commonest implant side effect"
+},
+"lines": [
+"The key clue: irregular, unpredictable bleeding.",
+"This is the most common side effect of the implant."
+]
+},
+{
+"img": "urine_dip",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · Tests",
+"big": "Tests negative",
+"sub": "Pregnancy and infection excluded"
+},
+"lines": [
+"The pregnancy test, and the infection screen, are negative.",
+"So pregnancy, and infection, are excluded."
+]
+},
+{
+"img": "implant_arm",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p5",
+"title": "Management?? → the implant",
+"rows": [
+[
+"Implant",
+"rod in the arm, lasts 3 years"
+],
+[
+"Efficacy",
+"over 99%: the most effective method"
+],
+[
+"Commonest issue",
+"irregular, unpredictable bleeding"
+],
+[
+"Manage",
+"exclude STI + pregnancy; COCP 3 months"
+]
+],
+"hi": [
+2,
+3
+]
+},
+"lines": [
+"The question asks for management. Here is the implant.",
+"A rod in the arm, lasting three years. Over ninety-nine percent effective, the best of all methods. Its commonest problem is irregular bleeding. Exclude infection and pregnancy, then a combined pill for three months can settle it."
+]
+},
+{
+"img": "implant_arm",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p3",
+"p4"
+],
+"big": "A · Reassure; offer COCP for 3 months",
+"sub": "Irregular bleeding + tests negative → reassure; a 3-month course of COCP can settle it (if no contraindication)"
+},
+"lines": [
+"So the answer is A. Reassure her, and offer the combined pill for three months.",
+"It often settles the bleeding, and she keeps her excellent contraception."
+]
+},
+{
+"img": "implant_arm",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p3",
+"big": "Removal: not needed yet",
+"sub": "Unless she chooses to"
+},
+"lines": [
+"Now, why are the others wrong? B, remove it now.",
+"Not needed. Only if she chooses, after counselling."
+]
+},
+{
+"img": "pipelle",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p1",
+"big": "Biopsy: not at 19",
+"sub": "No risk factors for cancer"
+},
+"lines": [
+"C, endometrial biopsy.",
+"Not indicated in a nineteen year old with no risk factors."
+]
+},
+{
+"img": "implant_arm",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "Second implant: no benefit",
+"sub": "More progestogen will not help"
+},
+"lines": [
+"D, a second implant.",
+"More progestogen does not help."
+]
+},
+{
+"img": "implant_arm",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Implant + bleeding",
+"EXCLUDE STI",
+"#f59e0b"
+],
+[
+"Then",
+"COCP 3 MONTHS",
+"#10b981"
+],
+[
+"Still unhappy",
+"REMOVE",
+"#3b82f6"
+]
+],
+"note": "Bleeding is the commonest reason to stop the implant"
+},
+"lines": [
+"Remember it like this. Implant, and bleeding: exclude infection and pregnancy. Then a combined pill for three months. Still unhappy: remove it.",
+"Bleeding is the commonest reason women stop the implant."
+]
+},
+{
+"img": "implant_arm",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q7 · Missing coil threads"
+},
+"lines": [
+"Next: question seven."
+]
+}
+]

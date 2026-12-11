@@ -1,0 +1,376 @@
+[
+{
+"img": "migraine_aura",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Migraine and the pill"
+},
+"lines": [
+"Family planning. Question two. Migraine and the pill."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"27-year-old woman",
+"p1",
+0
+],
+[
+" wants contraception. She has ",
+null,
+0
+],
+[
+"migraines preceded by flashing zigzag lights",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"She is a ",
+null,
+1
+],
+[
+"non-smoker",
+"p3",
+1
+],
+[
+" and her blood pressure is normal. ",
+null,
+1
+],
+[
+"Which method is ",
+null,
+2
+],
+[
+"contraindicated",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Combined oral pill",
+"Progestogen-only pill",
+"Copper IUD",
+"Implant"
+],
+"ok": 0,
+"topic": "Family planning",
+"n": 2
+},
+{
+"img": "migraine_aura",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-seven year old woman wants contraception. She has migraines, preceded by flashing zigzag lights.",
+"She is a non-smoker, and her blood pressure is normal.",
+"Which method is contraindicated?"
+]
+},
+{
+"img": "migraine_aura",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Combined oral pill.",
+"B. Progestogen-only pill.",
+"C. A copper coil.",
+"D. Implant."
+]
+},
+{
+"img": "migraine_aura",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · The key clue",
+"big": "Zigzag lights first",
+"sub": "This is migraine WITH aura"
+},
+"lines": [
+"Let us decode the clues. The key clue: flashing zigzag lights before the headache.",
+"This is migraine with aura."
+]
+},
+{
+"img": "gp_woman",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · Risk",
+"big": "Non-smoker, normal BP",
+"sub": "Aura alone is enough"
+},
+"lines": [
+"She is a non-smoker, with normal blood pressure.",
+"It does not matter. The aura alone is enough."
+]
+},
+{
+"img": "clot_mesh",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · Question",
+"big": "Contraindicated",
+"sub": "Which one raises stroke risk?"
+},
+"lines": [
+"The question asks what is contraindicated.",
+"So, which method raises her risk of a stroke?"
+]
+},
+{
+"img": "clot_mesh",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Contraindicated?? → no oestrogen if…",
+"rows": [
+[
+"Aura",
+"migraine with aura: stroke risk"
+],
+[
+"Smoker 35+",
+"15 or more cigarettes a day"
+],
+[
+"Clots",
+"past VTE or a clotting disorder"
+],
+[
+"High BP",
+"160/100 or more"
+]
+],
+"hi": [
+0
+]
+},
+"lines": [
+"Here are the main reasons never to give oestrogen.",
+"Migraine with aura, because of stroke risk. A smoker over thirty-five, smoking fifteen or more a day. A past clot, or a clotting disorder. And blood pressure of one sixty over one hundred, or more."
+]
+},
+{
+"img": "migraine_aura",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2"
+],
+"big": "A · Combined oral pill",
+"sub": "Migraine with aura + oestrogen → ischaemic stroke risk. Combined pill is contraindicated (UKMEC 4)"
+},
+"lines": [
+"So the answer is A, the combined oral pill.",
+"Oestrogen with migraine with aura raises the risk of ischaemic stroke. It must not be used."
+]
+},
+{
+"img": "pop_pills",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p2",
+"big": "Progestogen-only pill: safe",
+"sub": "No oestrogen, no stroke risk"
+},
+"lines": [
+"Now, why are the others wrong? B, the progestogen-only pill.",
+"It has no oestrogen, so it is safe with aura."
+]
+},
+{
+"img": "iud_device",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p2",
+"big": "Copper IUD: safe",
+"sub": "No hormones at all"
+},
+"lines": [
+"C, the copper coil.",
+"It has no hormones at all. Safe."
+]
+},
+{
+"img": "implant_arm",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p2",
+"big": "Implant: safe",
+"sub": "Progestogen only"
+},
+"lines": [
+"D, the implant.",
+"It is progestogen only. Also safe."
+]
+},
+{
+"img": "migraine_aura",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Migraine with aura",
+"NO OESTROGEN",
+"#ef4444"
+],
+[
+"Progestogen only",
+"SAFE",
+"#10b981"
+],
+[
+"Copper coil",
+"SAFE",
+"#10b981"
+]
+],
+"note": "Ask every migraine patient about aura"
+},
+"lines": [
+"Remember it like this. Migraine with aura: no oestrogen. Progestogen-only methods and the copper coil are safe.",
+"So ask every migraine patient about aura."
+]
+},
+{
+"img": "migraine_aura",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q3 · Breastfeeding mother"
+},
+"lines": [
+"Next: question three."
+]
+}
+]

@@ -1,0 +1,376 @@
+[
+{
+"img": "ttc_couple",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Planning a baby next year"
+},
+"lines": [
+"Family planning. Question five. Planning a baby next year."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"28-year-old woman",
+"p1",
+0
+],
+[
+" wants contraception for now but ",
+null,
+0
+],
+[
+"plans to conceive within a year",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"She ",
+null,
+1
+],
+[
+"does not want a daily pill",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"Which method should she ",
+null,
+2
+],
+[
+"avoid",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Copper IUD",
+"Combined oral pill",
+"Depot injection",
+"Implant"
+],
+"ok": 2,
+"topic": "Family planning",
+"n": 5
+},
+{
+"img": "ttc_couple",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-eight year old woman wants contraception for now, but plans to conceive within a year.",
+"She does not want a daily pill.",
+"Which method should she avoid?"
+]
+},
+{
+"img": "ttc_couple",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. A copper coil.",
+"B. Combined oral pill.",
+"C. Depot injection.",
+"D. Implant."
+]
+},
+{
+"img": "ttc_couple",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · The key clue",
+"big": "Pregnancy within a year",
+"sub": "Fertility must return quickly"
+},
+"lines": [
+"Let us decode the clues. The key clue: she plans pregnancy within a year.",
+"Her fertility must come back quickly."
+]
+},
+{
+"img": "pop_pills",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · Wish",
+"big": "No daily pill",
+"sub": "She is looking at injection, implant or coil"
+},
+"lines": [
+"She does not want a daily pill.",
+"So she is choosing between the injection, the implant, and the coil."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · Question",
+"big": "Avoid",
+"sub": "Which one delays fertility?"
+},
+"lines": [
+"The question asks what to avoid.",
+"Which one delays the return of fertility?"
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Avoid?? → return of fertility",
+"rows": [
+[
+"Pill, patch, ring",
+"fertility returns at once"
+],
+[
+"Coil, implant",
+"returns as soon as removed"
+],
+[
+"Depot injection",
+"delay of up to one year"
+],
+[
+"Depot also",
+"weight gain, bone density loss"
+]
+],
+"hi": [
+2
+]
+},
+"lines": [
+"Here is how fast fertility returns.",
+"Pill, patch, and ring: at once. Coil and implant: as soon as removed. The depot injection: a delay of up to one year. It also causes weight gain, and loss of bone density."
+]
+},
+{
+"img": "depot_inj",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2"
+],
+"big": "C · Depot injection",
+"sub": "Wants pregnancy within a year → avoid the depot injection (fertility may take up to a year to return)"
+},
+"lines": [
+"So the answer is C, the depot injection.",
+"Fertility can take up to a year to return after the last injection."
+]
+},
+{
+"img": "iud_device",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p2",
+"big": "Copper IUD: fertility returns at once",
+"sub": "On removal"
+},
+"lines": [
+"Now, why are the others wrong? A, the copper coil.",
+"Fertility returns as soon as it is removed."
+]
+},
+{
+"img": "pop_pills",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p2",
+"big": "Pill: fertility returns at once",
+"sub": "But she does not want a daily pill"
+},
+"lines": [
+"B, the combined pill.",
+"Fertility returns at once."
+]
+},
+{
+"img": "implant_arm",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p2",
+"big": "Implant: returns on removal",
+"sub": "Quick and reversible"
+},
+"lines": [
+"D, the implant.",
+"Fertility returns quickly after removal."
+]
+},
+{
+"img": "depot_inj",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Pregnancy soon",
+"AVOID DEPOT",
+"#ef4444"
+],
+[
+"Coil or implant",
+"QUICK RETURN",
+"#10b981"
+],
+[
+"Depot also",
+"BONE + WEIGHT",
+"#f59e0b"
+]
+],
+"note": "Depot: up to a year before fertility returns"
+},
+"lines": [
+"Remember it like this. Pregnancy planned soon: avoid the depot. Coil or implant: fertility returns quickly. And the depot also thins bone, and adds weight.",
+"Up to a year before fertility returns."
+]
+},
+{
+"img": "depot_inj",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q6 · Bleeding on the implant"
+},
+"lines": [
+"Next: question six."
+]
+}
+]

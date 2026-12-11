@@ -1,0 +1,378 @@
+[
+{
+"img": "ec_pill",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "The morning after… four days later"
+},
+"lines": [
+"Family planning. Question one. The morning after… four days later."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"24-year-old woman",
+"p1",
+0
+],
+[
+" had ",
+null,
+0
+],
+[
+"unprotected intercourse four days ago",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"She is on ",
+null,
+1
+],
+[
+"day 16 of a regular 28-day cycle",
+"p3",
+1
+],
+[
+" and has no contraindications. ",
+null,
+1
+],
+[
+"She asks for the ",
+null,
+2
+],
+[
+"most effective emergency contraception",
+"p4",
+2
+],
+[
+". What do you offer? ",
+null,
+2
+]
+],
+"opts": [
+"Levonorgestrel 1.5 mg",
+"Ulipristal acetate",
+"Copper IUD",
+"No action needed"
+],
+"ok": 2,
+"topic": "Family planning",
+"n": 1
+},
+{
+"img": "ec_pill",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-four year old woman had unprotected intercourse four days ago.",
+"She is on day sixteen of a regular twenty-eight day cycle, and has no contraindications.",
+"She asks for the most effective emergency contraception. What do you offer?"
+]
+},
+{
+"img": "ec_pill",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Levonorgestrel, one and a half milligrams.",
+"B. Ulipristal acetate.",
+"C. A copper coil.",
+"D. No action needed."
+]
+},
+{
+"img": "ec_pill",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · Timing",
+"big": "Four days ago",
+"sub": "Past the 3-day window for levonorgestrel"
+},
+"lines": [
+"Let us decode the clues. Unprotected intercourse four days ago.",
+"That is past the three day window for the levonorgestrel pill."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · Cycle",
+"big": "Day 16 of 28",
+"sub": "Around ovulation: pills may fail"
+},
+"lines": [
+"Day sixteen of a twenty-eight day cycle.",
+"She is around ovulation. Emergency pills work by delaying ovulation, so they may fail now."
+]
+},
+{
+"img": "iud_device",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · The key clue",
+"big": "Most effective",
+"sub": "One method beats all the pills"
+},
+"lines": [
+"The key clue: she wants the most effective method.",
+"One method beats all the pills."
+]
+},
+{
+"img": "iud_device",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Emergency contraception?? → 3 options",
+"rows": [
+[
+"Levonorgestrel",
+"pill: within 72 hours (3 days)"
+],
+[
+"Ulipristal",
+"pill: within 120 hours (5 days)"
+],
+[
+"Copper IUD",
+"within 5 days: most effective, any cycle day"
+],
+[
+"Pills fail",
+"if ovulation has already happened"
+]
+],
+"hi": [
+2
+]
+},
+"lines": [
+"The question asks for emergency contraception. There are three options.",
+"Levonorgestrel pill, within three days. Ulipristal pill, within five days. And the copper coil, within five days. It is the most effective, and works on any day of the cycle. The pills can fail if ovulation has already happened."
+]
+},
+{
+"img": "iud_device",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3",
+"p4"
+],
+"big": "C · Copper IUD",
+"sub": "Day 4 + around ovulation + wants the most effective → copper IUD (works up to 5 days, over 99%)"
+},
+"lines": [
+"So the answer is C, a copper coil.",
+"It works up to five days after sex, it is over ninety-nine percent effective, and it can stay in as ongoing contraception."
+]
+},
+{
+"img": "ec_pill",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p2",
+"big": "Levonorgestrel: only 3 days",
+"sub": "She is outside the window"
+},
+"lines": [
+"Now, why are the others wrong? A, levonorgestrel.",
+"It is licensed for three days only. She is on day four."
+]
+},
+{
+"img": "ec_pill",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p3",
+"big": "Ulipristal: works, but less well",
+"sub": "Can fail around ovulation"
+},
+"lines": [
+"B, ulipristal.",
+"It is licensed up to five days, but it is less effective than the coil, especially around ovulation."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "No action: she is at risk",
+"sub": "Mid-cycle is the most fertile time"
+},
+"lines": [
+"D, no action.",
+"Mid-cycle is her most fertile time. She is at real risk of pregnancy."
+]
+},
+{
+"img": "iud_device",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Up to 3 days",
+"LEVONORGESTREL",
+"#f59e0b"
+],
+[
+"Up to 5 days",
+"ULIPRISTAL",
+"#3b82f6"
+],
+[
+"Most effective",
+"COPPER COIL",
+"#10b981"
+]
+],
+"note": "Always offer the copper coil first"
+},
+"lines": [
+"Remember it like this. Up to three days: levonorgestrel. Up to five days: ulipristal. Most effective of all: the copper coil.",
+"So always offer the copper coil first."
+]
+},
+{
+"img": "iud_device",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q2 · Migraine and the pill"
+},
+"lines": [
+"Next: question two."
+]
+}
+]

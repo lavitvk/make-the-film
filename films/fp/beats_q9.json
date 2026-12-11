@@ -1,0 +1,378 @@
+[
+{
+"img": "contraception",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "The pill and cancer"
+},
+"lines": [
+"Family planning. Question nine. The pill and cancer."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"25-year-old woman",
+"p1",
+0
+],
+[
+" is ",
+null,
+0
+],
+[
+"starting the combined oral pill",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"Her ",
+null,
+1
+],
+[
+"mother had ovarian cancer",
+"p3",
+1
+],
+[
+" and she asks about the pill and cancer. ",
+null,
+1
+],
+[
+"Which cancer ",
+null,
+2
+],
+[
+"risk is reduced",
+"p4",
+2
+],
+[
+" by the combined pill? ",
+null,
+2
+]
+],
+"opts": [
+"Ovarian cancer",
+"Breast cancer",
+"Cervical cancer",
+"Liver cancer"
+],
+"ok": 0,
+"topic": "Family planning",
+"n": 9
+},
+{
+"img": "contraception",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-five year old woman is starting the combined oral pill.",
+"Her mother had ovarian cancer, and she asks about the pill and cancer.",
+"Which cancer risk is reduced by the combined pill?"
+]
+},
+{
+"img": "contraception",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Ovarian cancer.",
+"B. Breast cancer.",
+"C. Cervical cancer.",
+"D. Liver cancer."
+]
+},
+{
+"img": "contraception",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · Method",
+"big": "Combined pill",
+"sub": "It stops ovulation every month"
+},
+"lines": [
+"Let us decode the clues. The combined pill.",
+"It stops ovulation every month."
+]
+},
+{
+"img": "gp_woman",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · Worry",
+"big": "Mother had ovarian cancer",
+"sub": "Fewer ovulations = less ovarian damage"
+},
+"lines": [
+"Her mother had ovarian cancer.",
+"Fewer ovulations means less repeated damage to the ovary surface."
+]
+},
+{
+"img": "ovary_shield",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · The key clue",
+"big": "Risk reduced",
+"sub": "Look for the protective effect"
+},
+"lines": [
+"The key clue: which risk is reduced?",
+"We are looking for the protective effect."
+]
+},
+{
+"img": "ovary_shield",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Reduced?? → the pill and cancer",
+"rows": [
+[
+"Ovarian",
+"risk falls; lasts years after stopping"
+],
+[
+"Endometrial",
+"risk falls"
+],
+[
+"Breast",
+"small rise while taking it"
+],
+[
+"Cervical",
+"small rise with long-term use"
+]
+],
+"hi": [
+0,
+1
+]
+},
+"lines": [
+"The question asks which risk falls. Here is the pill and cancer.",
+"Ovarian cancer: the risk falls, and the protection lasts years after stopping. Endometrial cancer: the risk falls. Breast cancer: a small rise while taking it. Cervical cancer: a small rise with long-term use."
+]
+},
+{
+"img": "ovary_shield",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p4"
+],
+"big": "A · Ovarian cancer",
+"sub": "Combined pill → reduces ovarian (and endometrial, colorectal) cancer risk; protection lasts years"
+},
+"lines": [
+"So the answer is A, ovarian cancer.",
+"The pill lowers the risk, and the protection lasts many years after stopping."
+]
+},
+{
+"img": "ovary_shield",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p4",
+"big": "Breast: small rise",
+"sub": "Returns to normal 10 years after stopping"
+},
+"lines": [
+"Now, why are the others wrong? B, breast cancer.",
+"There is a small rise while taking it, which fades after stopping."
+]
+},
+{
+"img": "colposcope",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p4",
+"big": "Cervical: small rise",
+"sub": "With long-term use; keep screening"
+},
+"lines": [
+"C, cervical cancer.",
+"A small rise with long-term use. Keep up with screening."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p4",
+"big": "Liver: no protection",
+"sub": "Rare benign tumours reported"
+},
+"lines": [
+"D, liver cancer.",
+"No protection. Rare liver tumours have been reported."
+]
+},
+{
+"img": "ovary_shield",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Ovarian, endometrial",
+"RISK FALLS",
+"#10b981"
+],
+[
+"Breast, cervical",
+"SMALL RISE",
+"#f59e0b"
+],
+[
+"Screening",
+"CONTINUE",
+"#3b82f6"
+]
+],
+"note": "Protection lasts years after stopping"
+},
+"lines": [
+"Remember it like this. Ovarian and endometrial cancer: the risk falls. Breast and cervical cancer: a small rise. Keep up with screening.",
+"And the protection lasts years after stopping."
+]
+},
+{
+"img": "ovary_shield",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q10 · After the vasectomy"
+},
+"lines": [
+"Next: question ten."
+]
+}
+]
