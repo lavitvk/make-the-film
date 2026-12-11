@@ -1,7 +1,7 @@
 # Abnormal uterine bleeding — 10 stem-decode MCQs (SMLE General Practice). Same format as films/sab/spec.py.
 G, A_, V, R, P = '#10b981', '#f59e0b', '#8b5cf6', '#ef4444', '#3b82f6'
 WORKUP = [['Full blood count', 'every woman with HMB'], ['Pelvic ultrasound', 'big uterus, mass, or failed treatment'], ['Hysteroscopy', 'suspected polyp / submucosal fibroid'],
-          ['Biopsy', 'age ≥45 + failed treatment, or persistent IMB'], ['Thyroid, clotting', 'only if signs point there']]
+          ['Biopsy', 'age ≥45 + failed Rx, or persistent IMB'], ['Thyroid, clotting', 'only if signs point there']]
 TREAT = [['LNG-IUS', '1st line when no structural cause'], ['Tranexamic / mefenamic acid', 'non-hormonal, only on bleeding days'],
          ['Combined pill / progestogen', 'hormonal tablets'], ['Surgery', 'ablation, myomectomy, hysterectomy']]
 PALM = [['Polyp', 'uterus normal size, intermenstrual bleeding'], ['Adenomyosis', 'bulky, globular, tender, painful periods'],
