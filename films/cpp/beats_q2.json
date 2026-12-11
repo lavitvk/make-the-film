@@ -1,0 +1,373 @@
+[
+{
+"img": "pid_tubes",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "An old infection"
+},
+"lines": [
+"Chronic Pelvic Pain. Question two. An old infection."
+],
+"stem": [
+[
+"A 26-year-old woman had ",
+null,
+0
+],
+[
+"chlamydia infection two years ago",
+"p1",
+0
+],
+[
+". She now has ",
+null,
+0
+],
+[
+"constant pelvic pain for nine months, not related to her periods",
+"p2",
+1
+],
+[
+", and deep dyspareunia. ",
+null,
+1
+],
+[
+"Examination shows ",
+null,
+2
+],
+[
+"bilateral adnexal tenderness",
+"p3",
+2
+],
+[
+". What is the ",
+null,
+2
+],
+[
+"most likely cause",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Endometriosis",
+"Chronic PID with adhesions",
+"Irritable bowel syndrome",
+"Ovarian torsion"
+],
+"ok": 1,
+"topic": "Chronic Pelvic Pain",
+"n": 2
+},
+{
+"img": "pid_tubes",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-six year old woman had chlamydia infection two years ago. She now has",
+"constant pelvic pain for nine months, not related to her periods, and deep pain during intercourse.",
+"Examination shows tenderness in both adnexa. What is the most likely cause?"
+]
+},
+{
+"img": "pid_tubes",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Endometriosis.",
+"B. Chronic pelvic inflammatory disease, with adhesions.",
+"C. Irritable bowel syndrome.",
+"D. Ovarian torsion."
+]
+},
+{
+"img": "pid_tubes",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · The key clue",
+"big": "Past chlamydia",
+"sub": "Scars and adhesions around the tubes"
+},
+"lines": [
+"Let us decode the clues. The key clue: chlamydia two years ago.",
+"Infection scars the tubes, and leaves adhesions."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Pattern",
+"big": "Constant, not cyclical",
+"sub": "Not the pattern of endometriosis"
+},
+"lines": [
+"The pain is constant, and not related to her periods.",
+"This is not the pattern of endometriosis."
+]
+},
+{
+"img": "gp_woman",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · Examination",
+"big": "Adnexal tenderness",
+"sub": "Both sides: tubes and ovaries"
+},
+"lines": [
+"Tenderness on both sides, over the tubes and ovaries.",
+"This points to old pelvic infection."
+]
+},
+{
+"img": "pid_tubes",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Cause?? → common causes of pelvic pain",
+"rows": [
+[
+"Endometriosis",
+"cyclical; deep dyspareunia"
+],
+[
+"Chronic PID",
+"past STI; adhesions; constant"
+],
+[
+"IBS",
+"bowel-related, bloating"
+],
+[
+"Bladder pain",
+"pain on filling, frequency"
+]
+],
+"hi": [
+1
+]
+},
+"lines": [
+"Here are the common causes of chronic pelvic pain.",
+"Endometriosis: cyclical pain, with deep pain on intercourse. Chronic pelvic inflammatory disease: past infection, adhesions, and constant pain. Irritable bowel: linked to the bowels, with bloating. And bladder pain: pain as the bladder fills, with frequency."
+]
+},
+{
+"img": "pid_tubes",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "B · Chronic PID with adhesions",
+"sub": "Past chlamydia + constant pain + adnexal tenderness → chronic PID with adhesions"
+},
+"lines": [
+"So the answer is B, chronic pelvic inflammatory disease, with adhesions.",
+"Past infection, constant pain, and tenderness over both adnexa."
+]
+},
+{
+"img": "endometriosis_pelvis",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p2",
+"big": "Endometriosis: cyclical",
+"sub": "Pain worse with periods"
+},
+"lines": [
+"Now, why are the others wrong? A, endometriosis.",
+"Its pain is cyclical, and worse with periods."
+]
+},
+{
+"img": "ibs_gut",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p3",
+"big": "IBS: bowel symptoms",
+"sub": "No adnexal tenderness"
+},
+"lines": [
+"C, irritable bowel syndrome.",
+"It is linked to the bowels, and gives no adnexal tenderness."
+]
+},
+{
+"img": "twisted_ovary",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p2",
+"big": "Torsion: sudden, acute",
+"sub": "Not nine months of pain"
+},
+"lines": [
+"D, ovarian torsion.",
+"It is sudden, and an emergency. Not nine months of pain."
+]
+},
+{
+"img": "antibiotics",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Past STI",
+"THINK PID",
+"#ef4444"
+],
+[
+"Constant pain",
+"ADHESIONS",
+"#f59e0b"
+],
+[
+"Treat",
+"SCREEN PARTNER",
+"#10b981"
+]
+],
+"note": "Test and treat any active infection, and the partner"
+},
+"lines": [
+"Remember it like this. Past infection with constant pain: think chronic pelvic inflammatory disease, and adhesions.",
+"Test and treat any active infection, and treat the partner too."
+]
+},
+{
+"img": "antibiotics",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q3 · Better after the toilet"
+},
+"lines": [
+"Next: question three."
+]
+}
+]

@@ -1,0 +1,373 @@
+[
+{
+"img": "cpp_woman",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Pain on sitting"
+},
+"lines": [
+"Chronic Pelvic Pain. Question nine. Pain on sitting."
+],
+"stem": [
+[
+"A 31-year-old woman has pelvic pain that is ",
+null,
+0
+],
+[
+"worse when sitting",
+"p1",
+0
+],
+[
+", ",
+null,
+0
+],
+[
+"with ",
+null,
+1
+],
+[
+"pain at the entrance during intercourse",
+"p2",
+1
+],
+[
+". Vaginal examination shows ",
+null,
+1
+],
+[
+"tight, tender pelvic floor muscles",
+"p3",
+2
+],
+[
+". Ultrasound is normal. What is the ",
+null,
+2
+],
+[
+"best management",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Diagnostic laparoscopy",
+"Antibiotics",
+"Combined pill",
+"Pelvic floor physiotherapy"
+],
+"ok": 3,
+"topic": "Chronic Pelvic Pain",
+"n": 9
+},
+{
+"img": "cpp_woman",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty-one year old woman has pelvic pain that is worse when sitting,",
+"with pain at the entrance during intercourse. Vaginal examination shows",
+"tight, tender pelvic floor muscles. Ultrasound is normal. What is the best management?"
+]
+},
+{
+"img": "cpp_woman",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Diagnostic laparoscopy.",
+"B. Antibiotics.",
+"C. Combined pill.",
+"D. Pelvic floor physiotherapy."
+]
+},
+{
+"img": "cpp_woman",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Pattern",
+"big": "Worse when sitting",
+"sub": "Pressure on the pelvic floor"
+},
+"lines": [
+"Let us decode the clues. Pain worse when sitting.",
+"Sitting puts pressure on the pelvic floor."
+]
+},
+{
+"img": "pain_couple",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Symptom",
+"big": "Entry dyspareunia",
+"sub": "Superficial, not deep"
+},
+"lines": [
+"Pain at the entrance during intercourse.",
+"Superficial pain, from muscles near the entrance."
+]
+},
+{
+"img": "pelvic_physio",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Tight, tender muscles",
+"sub": "Pelvic floor muscle pain"
+},
+"lines": [
+"The key clue: tight, tender pelvic floor muscles.",
+"This is pelvic floor muscle pain."
+]
+},
+{
+"img": "pelvic_physio",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Management?? → pelvic floor muscle pain",
+"rows": [
+[
+"Muscle",
+"tight, tender pelvic floor"
+],
+[
+"Pain",
+"sitting, intercourse, after voiding"
+],
+[
+"Treat",
+"pelvic floor physiotherapy"
+],
+[
+"Also",
+"relaxation, trigger point care"
+]
+],
+"hi": [
+2
+]
+},
+"lines": [
+"Here is pelvic floor muscle pain.",
+"Tight, tender pelvic floor muscles. Pain on sitting, intercourse, and after voiding. Treat with pelvic floor physiotherapy. Also relaxation, and care of trigger points."
+]
+},
+{
+"img": "pelvic_physio",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "D · Pelvic floor physiotherapy",
+"sub": "Pain on sitting + entry dyspareunia + tender pelvic floor → pelvic floor physiotherapy"
+},
+"lines": [
+"So the answer is D, pelvic floor physiotherapy.",
+"It teaches the muscles to relax."
+]
+},
+{
+"img": "laparoscopy_tower",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "Laparoscopy: wrong place",
+"sub": "Muscles are outside its view"
+},
+"lines": [
+"Now, why are the others wrong? A, diagnostic laparoscopy.",
+"The problem is in the muscles, outside its view."
+]
+},
+{
+"img": "antibiotics",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p3",
+"big": "Antibiotics: no infection",
+"sub": "Muscle problem"
+},
+"lines": [
+"B, antibiotics.",
+"There is no infection. This is a muscle problem."
+]
+},
+{
+"img": "cocp_suppress",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p1",
+"big": "Pill: for cyclical pain",
+"sub": "Not muscle pain"
+},
+"lines": [
+"C, the combined pill.",
+"It helps cyclical pain, not muscle pain."
+]
+},
+{
+"img": "pelvic_physio",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Tender pelvic floor",
+"MUSCLE PAIN",
+"#8b5cf6"
+],
+[
+"Treat",
+"PHYSIOTHERAPY",
+"#10b981"
+],
+[
+"Not",
+"SURGERY",
+"#ef4444"
+]
+],
+"note": "Always examine the pelvic floor muscles in pelvic pain"
+},
+"lines": [
+"Remember it like this. Tender pelvic floor: muscle pain. Treat with physiotherapy. Not surgery.",
+"Always examine the pelvic floor muscles in pelvic pain."
+]
+},
+{
+"img": "pelvic_physio",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q10 · Keep a diary"
+},
+"lines": [
+"Next: question ten."
+]
+}
+]

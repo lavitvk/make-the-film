@@ -1,0 +1,377 @@
+[
+{
+"img": "cpp_woman",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Normal scope, still in pain"
+},
+"lines": [
+"Chronic Pelvic Pain. Question seven. Normal scope, still in pain."
+],
+"stem": [
+[
+"A 35-year-old woman has had ",
+null,
+0
+],
+[
+"pelvic pain for two years",
+"p1",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"Ultrasound and laparoscopy were normal",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"The pain is ",
+null,
+1
+],
+[
+"burning and shooting",
+"p3",
+1
+],
+[
+", and simple analgesics have not helped. ",
+null,
+1
+],
+[
+"What is the most appropriate ",
+null,
+2
+],
+[
+"next step",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Repeat laparoscopy",
+"Hysterectomy",
+"Amitriptyline or gabapentin",
+"Long-term opioids"
+],
+"ok": 2,
+"topic": "Chronic Pelvic Pain",
+"n": 7
+},
+{
+"img": "cpp_woman",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty-five year old woman has had pelvic pain for two years. Ultrasound and laparoscopy were normal.",
+"The pain is burning, and shooting, and simple painkillers have not helped.",
+"What is the most appropriate next step?"
+]
+},
+{
+"img": "cpp_woman",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Repeat laparoscopy.",
+"B. Hysterectomy.",
+"C. Amitriptyline or gabapentin.",
+"D. Long-term opioids."
+]
+},
+{
+"img": "cpp_woman",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Duration",
+"big": "Two years of pain",
+"sub": "Long-standing pain changes the nerves"
+},
+"lines": [
+"Let us decode the clues. Two years of pain.",
+"Long-standing pain changes how the nerves work."
+]
+},
+{
+"img": "lap_view",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Tests",
+"big": "Normal laparoscopy",
+"sub": "No disease to remove"
+},
+"lines": [
+"Ultrasound and laparoscopy were normal.",
+"There is no disease to remove."
+]
+},
+{
+"img": "nerve_pain",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Burning, shooting",
+"sub": "Neuropathic pain"
+},
+"lines": [
+"The key clue: the pain is burning, and shooting.",
+"This is neuropathic pain."
+]
+},
+{
+"img": "nerve_pain",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Next step?? → neuropathic pelvic pain",
+"rows": [
+[
+"Features",
+"burning, shooting, allodynia"
+],
+[
+"Drugs",
+"amitriptyline or gabapentin"
+],
+[
+"Plus",
+"pain clinic, physio, CBT"
+],
+[
+"Avoid",
+"repeat surgery, long-term opioids"
+]
+],
+"hi": [
+1
+]
+},
+"lines": [
+"Here is neuropathic pelvic pain.",
+"Burning, shooting pain, and pain from a light touch. Drugs: amitriptyline, or gabapentin. Plus the pain clinic, physiotherapy, and talking therapy. Avoid repeat surgery, and long-term opioids."
+]
+},
+{
+"img": "nerve_pain",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3"
+],
+"big": "C · Amitriptyline or gabapentin",
+"sub": "Normal laparoscopy + burning, shooting pain → neuropathic agent (amitriptyline or gabapentin)"
+},
+"lines": [
+"So the answer is C, amitriptyline or gabapentin.",
+"They calm the overactive nerves. Refer to a pain clinic too."
+]
+},
+{
+"img": "laparoscopy_tower",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p2",
+"big": "Repeat laparoscopy: no gain",
+"sub": "Already normal"
+},
+"lines": [
+"Now, why are the others wrong? A, repeat laparoscopy.",
+"It was already normal. Another one adds risk, without benefit."
+]
+},
+{
+"img": "theatre",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p2",
+"big": "Hysterectomy: no disease",
+"sub": "Pain often persists after"
+},
+"lines": [
+"B, hysterectomy.",
+"There is no disease to remove, and the pain often persists after surgery."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "Opioids: dependence",
+"sub": "Poor for neuropathic pain"
+},
+"lines": [
+"D, long-term opioids.",
+"They cause dependence, and work poorly for nerve pain."
+]
+},
+{
+"img": "nerve_pain",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Burning, shooting",
+"NEUROPATHIC",
+"#8b5cf6"
+],
+[
+"Drugs",
+"AMITRIPTYLINE",
+"#10b981"
+],
+[
+"Avoid",
+"MORE SURGERY",
+"#ef4444"
+]
+],
+"note": "Refer to a multidisciplinary pain clinic"
+},
+"lines": [
+"Remember it like this. Burning, shooting pain: neuropathic. Drugs: amitriptyline, or gabapentin. Avoid more surgery.",
+"And refer to a multidisciplinary pain clinic."
+]
+},
+{
+"img": "nerve_pain",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q8 · Mind and body"
+},
+"lines": [
+"Next: question eight."
+]
+}
+]

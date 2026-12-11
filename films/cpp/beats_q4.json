@@ -1,0 +1,379 @@
+[
+{
+"img": "bladder_pain",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Pain as the bladder fills"
+},
+"lines": [
+"Chronic Pelvic Pain. Question four. Pain as the bladder fills."
+],
+"stem": [
+[
+"A 38-year-old woman has ",
+null,
+0
+],
+[
+"suprapubic pain that worsens as her bladder fills and eases after voiding",
+"p1",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"She has ",
+null,
+1
+],
+[
+"frequency and nocturia",
+"p2",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"Repeated urine cultures are negative",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"most likely diagnosis",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Recurrent UTI",
+"Overactive bladder",
+"Bladder pain syndrome",
+"Bladder stone"
+],
+"ok": 2,
+"topic": "Chronic Pelvic Pain",
+"n": 4
+},
+{
+"img": "bladder_pain",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty-eight year old woman has pain above the pubic bone that worsens as her bladder fills, and eases after voiding.",
+"She has frequency, and wakes at night to pass urine. Repeated urine cultures are negative.",
+"What is the most likely diagnosis?"
+]
+},
+{
+"img": "bladder_pain",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Recurrent urinary tract infection.",
+"B. Overactive bladder.",
+"C. Bladder pain syndrome.",
+"D. Bladder stone."
+]
+},
+{
+"img": "bladder_pain",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · The key clue",
+"big": "Pain on filling",
+"sub": "Eased by emptying the bladder"
+},
+"lines": [
+"Let us decode the clues. The key clue: pain as the bladder fills, eased by voiding.",
+"The pain comes from the bladder wall."
+]
+},
+{
+"img": "urine_dip",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Symptoms",
+"big": "Frequency + nocturia",
+"sub": "Small, painful voids"
+},
+"lines": [
+"Frequency, and waking at night to pass urine.",
+"She voids often to avoid the pain."
+]
+},
+{
+"img": "urine_culture",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · Tests",
+"big": "Sterile cultures",
+"sub": "Not an infection"
+},
+"lines": [
+"Repeated urine cultures are negative.",
+"So this is not an infection."
+]
+},
+{
+"img": "bladder_pain",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Diagnosis?? → bladder pain syndrome",
+"rows": [
+[
+"Pain",
+"worse on filling, eased by voiding"
+],
+[
+"Urine",
+"repeatedly sterile cultures"
+],
+[
+"Diagnosis",
+"of exclusion; cystoscopy"
+],
+[
+"Overactive",
+"urgency without pain"
+]
+],
+"hi": [
+0,
+1
+]
+},
+"lines": [
+"Here is bladder pain syndrome, also called interstitial cystitis.",
+"Pain worse on filling, eased by voiding. Urine cultures repeatedly sterile. It is a diagnosis of exclusion, often with cystoscopy. And overactive bladder gives urgency, without pain."
+]
+},
+{
+"img": "bladder_pain",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "C · Bladder pain syndrome",
+"sub": "Pain on filling eased by voiding + frequency + sterile urine → bladder pain syndrome"
+},
+"lines": [
+"So the answer is C, bladder pain syndrome.",
+"Refer to urology for cystoscopy, and specialist care."
+]
+},
+{
+"img": "urine_culture",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "UTI: positive culture",
+"sub": "Cultures here are sterile"
+},
+"lines": [
+"Now, why are the others wrong? A, recurrent urinary infection.",
+"It would give positive cultures. Hers are sterile."
+]
+},
+{
+"img": "urine_dip",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p1",
+"big": "Overactive: urgency, no pain",
+"sub": "Pain is the main symptom here"
+},
+"lines": [
+"B, overactive bladder.",
+"It gives urgency, without pain. Here, pain is the main symptom."
+]
+},
+{
+"img": "us_long",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p1",
+"big": "Stone: haematuria, colic",
+"sub": "Not pain on filling"
+},
+"lines": [
+"D, bladder stone.",
+"It gives blood in the urine, and pain on movement. Not pain on filling."
+]
+},
+{
+"img": "bladder_pain",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Pain on filling",
+"BLADDER PAIN",
+"#8b5cf6"
+],
+[
+"Sterile urine",
+"NOT INFECTION",
+"#f59e0b"
+],
+[
+"Refer",
+"UROLOGY",
+"#10b981"
+]
+],
+"note": "Diagnosis of exclusion: rule out infection and cancer first"
+},
+"lines": [
+"Remember it like this. Pain on filling: bladder pain syndrome. Sterile urine: not an infection. Refer to urology.",
+"It is a diagnosis of exclusion. Rule out infection, and cancer, first."
+]
+},
+{
+"img": "bladder_pain",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q5 · Worse by evening"
+},
+"lines": [
+"Next: question five."
+]
+}
+]

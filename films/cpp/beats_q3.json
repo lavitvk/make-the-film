@@ -1,0 +1,374 @@
+[
+{
+"img": "ibs_gut",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Better after the toilet"
+},
+"lines": [
+"Chronic Pelvic Pain. Question three. Better after the toilet."
+],
+"stem": [
+[
+"A 28-year-old woman has pelvic pain for a year. The ",
+null,
+0
+],
+[
+"pain eases after opening her bowels",
+"p1",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"She has ",
+null,
+1
+],
+[
+"bloating and alternating constipation and diarrhoea",
+"p2",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"Examination and pelvic ultrasound are normal",
+"p3",
+2
+],
+[
+". What is the ",
+null,
+2
+],
+[
+"most likely diagnosis",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Endometriosis",
+"Irritable bowel syndrome",
+"Bladder pain syndrome",
+"Colorectal cancer"
+],
+"ok": 1,
+"topic": "Chronic Pelvic Pain",
+"n": 3
+},
+{
+"img": "ibs_gut",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-eight year old woman has pelvic pain for a year. The pain eases after opening her bowels.",
+"She has bloating, and alternating constipation and diarrhoea.",
+"Examination and pelvic ultrasound are normal. What is the most likely diagnosis?"
+]
+},
+{
+"img": "ibs_gut",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Endometriosis.",
+"B. Irritable bowel syndrome.",
+"C. Bladder pain syndrome.",
+"D. Colorectal cancer."
+]
+},
+{
+"img": "ibs_gut",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · The key clue",
+"big": "Eased by defecation",
+"sub": "Classic bowel-related pain"
+},
+"lines": [
+"Let us decode the clues. The key clue: the pain eases after opening her bowels.",
+"This is classic bowel-related pain."
+]
+},
+{
+"img": "cpp_woman",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Bowels",
+"big": "Bloating + changing habit",
+"sub": "Constipation and diarrhoea"
+},
+"lines": [
+"Bloating, with constipation and diarrhoea in turn.",
+"A change in bowel habit."
+]
+},
+{
+"img": "tvus_endometrium",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · Tests",
+"big": "Normal pelvis",
+"sub": "No gynaecological cause found"
+},
+"lines": [
+"Examination and ultrasound are normal.",
+"No gynaecological cause is found."
+]
+},
+{
+"img": "ibs_gut",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Diagnosis?? → irritable bowel syndrome",
+"rows": [
+[
+"Pain",
+"relieved by opening bowels"
+],
+[
+"Bowels",
+"change in frequency or form"
+],
+[
+"Plus",
+"bloating, worse after meals"
+],
+[
+"Red flags",
+"weight loss, bleeding, age over 50"
+]
+],
+"hi": [
+0,
+1
+]
+},
+"lines": [
+"Here is irritable bowel syndrome.",
+"Pain relieved by opening the bowels. A change in how often, or how the stool looks. Bloating, worse after meals. And red flags: weight loss, bleeding, and age over fifty."
+]
+},
+{
+"img": "ibs_gut",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "B · Irritable bowel syndrome",
+"sub": "Pain eased by defecation + bloating + altered habit, normal pelvis → IBS"
+},
+"lines": [
+"So the answer is B, irritable bowel syndrome.",
+"It is one of the commonest causes of chronic pelvic pain."
+]
+},
+{
+"img": "endometriosis_pelvis",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p1",
+"big": "Endometriosis: cyclical",
+"sub": "Not relieved by the toilet"
+},
+"lines": [
+"Now, why are the others wrong? A, endometriosis.",
+"Its pain is cyclical. It is not relieved by opening the bowels."
+]
+},
+{
+"img": "bladder_pain",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p1",
+"big": "Bladder pain: on filling",
+"sub": "Urinary, not bowel symptoms"
+},
+"lines": [
+"C, bladder pain syndrome.",
+"Pain as the bladder fills, with urinary symptoms. Not bowel symptoms."
+]
+},
+{
+"img": "older_woman_gp",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p2",
+"big": "Cancer: red flags",
+"sub": "Older, weight loss, bleeding"
+},
+"lines": [
+"D, colorectal cancer.",
+"Think of it with red flags: older age, weight loss, and bleeding. She has none."
+]
+},
+{
+"img": "ibs_gut",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Eased by bowels",
+"THINK IBS",
+"#f59e0b"
+],
+[
+"Red flags",
+"INVESTIGATE",
+"#ef4444"
+],
+[
+"Treat",
+"DIET + ANTISPASM",
+"#10b981"
+]
+],
+"note": "IBS often flares around periods: do not mistake it for endometriosis"
+},
+"lines": [
+"Remember it like this. Pain eased by opening the bowels: think irritable bowel. Red flags: investigate. Treat with diet, and antispasmodics.",
+"And irritable bowel often flares around periods. Do not mistake it for endometriosis."
+]
+},
+{
+"img": "ibs_gut",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q4 · Pain as the bladder fills"
+},
+"lines": [
+"Next: question four."
+]
+}
+]

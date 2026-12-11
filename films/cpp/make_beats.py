@@ -1,7 +1,7 @@
 # spec.py -> beats_q{n}.json + lines_q{n}.json (stem-on-screen MCQ films)
 import json, re, sys
 from spec import Q
-TOPIC = 'Endometriosis'
+TOPIC = 'Chronic Pelvic Pain'
 NUM = 'one two three four five six seven eight nine ten'.split()
 CAMS = [[1.0,1.08,0,-20,0,-8],[1.08,1.0,-20,0,-8,0],[1.02,1.1,0,-24,0,-10],[1.1,1.02,-24,-6,-10,0]]
 def parse(stem):
@@ -35,9 +35,9 @@ for q in Q:
         beat(img, {'type': 'wrong', 'o': o, 'p': pid, 'big': big, 'sub': sub}, lines)
     r = q['rule']
     beat(r[2], {'type': 'rule', 'items': r[0], 'note': r[1]}, r[3])
-    nxt = f"Next: question {NUM[n]}." if n < len(Q) else 'That completes endometriosis. Remember: progressive painful periods, deep pain with intercourse, and subfertility suggest it; laparoscopy is the gold standard; treat pain with anti-inflammatories and hormones, but hormones do not improve fertility; and give add-back hormone replacement with long-term G n R H analogues.'
+    nxt = f"Next: question {NUM[n]}." if n < len(Q) else 'That completes chronic pelvic pain. Remember: pain for six months or more; start with swabs and a transvaginal scan; listen for the pattern, cyclical, bowel, bladder, veins or muscles; treat bloating over fifty as a red flag; and manage the whole person, with a multidisciplinary pain team.'
     beat(r[2], {'type': 'outro', 'big': 'Next' if n < len(Q) else 'Topic complete',
-                'acc': f"Q{n+1} · {Q[n]['topic']}" if n < len(Q) else 'Laparoscopy = gold standard · Hormones treat pain, not fertility · GnRH needs add-back'}, [nxt])
+                'acc': f"Q{n+1} · {Q[n]['topic']}" if n < len(Q) else 'Swabs + scan first · Find the pattern · Treat the whole person'}, [nxt])
     B[0].update(stem=parse(q['stem']), opts=q['opts'], ok=q['ok'], topic=TOPIC, n=n)
     json.dump(B, open(f'beats_q{n}.json', 'w'), ensure_ascii=False, indent=0)
     L = [l for b in B for l in b['lines']]

@@ -1,0 +1,378 @@
+[
+{
+"img": "cpp_woman",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Mind and body"
+},
+"lines": [
+"Chronic Pelvic Pain. Question eight. Mind and body."
+],
+"stem": [
+[
+"A 30-year-old woman has ",
+null,
+0
+],
+[
+"chronic pelvic pain for eighteen months",
+"p1",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"She has ",
+null,
+1
+],
+[
+"low mood, poor sleep, and has stopped working",
+"p2",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"All investigations are normal",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the most appropriate ",
+null,
+2
+],
+[
+"addition to her management",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Hysterectomy",
+"Psychological assessment and CBT",
+"Stop all analgesia",
+"Repeat MRI pelvis"
+],
+"ok": 1,
+"topic": "Chronic Pelvic Pain",
+"n": 8
+},
+{
+"img": "cpp_woman",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty year old woman has chronic pelvic pain for eighteen months.",
+"She has low mood, poor sleep, and has stopped working. All investigations are normal.",
+"What is the most appropriate addition to her management?"
+]
+},
+{
+"img": "cpp_woman",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Hysterectomy.",
+"B. Psychological assessment, and talking therapy.",
+"C. Stop all painkillers.",
+"D. Repeat M R I of the pelvis."
+]
+},
+{
+"img": "cpp_woman",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Duration",
+"big": "Eighteen months",
+"sub": "Chronic pain affects mood"
+},
+"lines": [
+"Let us decode the clues. Eighteen months of pain.",
+"Chronic pain often affects mood."
+]
+},
+{
+"img": "cbt_session",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The key clue",
+"big": "Low mood, poor sleep",
+"sub": "Depression amplifies pain"
+},
+"lines": [
+"The key clue: low mood, poor sleep, and she has stopped working.",
+"Depression amplifies pain, and pain deepens depression."
+]
+},
+{
+"img": "tvus_endometrium",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · Tests",
+"big": "All normal",
+"sub": "Treat the person, not the scan"
+},
+"lines": [
+"All investigations are normal.",
+"Now we treat the whole person."
+]
+},
+{
+"img": "cbt_session",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Addition?? → the biopsychosocial approach",
+"rows": [
+[
+"Bio",
+"treat the source of pain"
+],
+[
+"Psycho",
+"screen mood; offer CBT"
+],
+[
+"Social",
+"work, relationship, sleep"
+],
+[
+"Approach",
+"multidisciplinary pain team"
+]
+],
+"hi": [
+1
+]
+},
+"lines": [
+"Here is the biopsychosocial approach.",
+"Bio: treat the source of the pain. Psycho: screen for low mood, and offer talking therapy. Social: work, relationships, and sleep. And the approach: a multidisciplinary pain team."
+]
+},
+{
+"img": "cbt_session",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "B · Psychological assessment and CBT",
+"sub": "Chronic pain + low mood + normal tests → psychological assessment and CBT alongside pain care"
+},
+"lines": [
+"So the answer is B, psychological assessment, and talking therapy.",
+"It is added alongside pain treatment, not instead of it."
+]
+},
+{
+"img": "theatre",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "Hysterectomy: no disease",
+"sub": "Will not fix mood or pain"
+},
+"lines": [
+"Now, why are the others wrong? A, hysterectomy.",
+"There is no disease. It will not fix the mood, or the pain."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p1",
+"big": "Stop analgesia: harmful",
+"sub": "Pain still needs control"
+},
+"lines": [
+"C, stop all painkillers.",
+"Her pain still needs control."
+]
+},
+{
+"img": "us_long",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "Repeat MRI: low yield",
+"sub": "Feeds anxiety"
+},
+"lines": [
+"D, repeat M R I.",
+"Tests are already normal. Repeating them feeds anxiety."
+]
+},
+{
+"img": "team",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Chronic pain",
+"SCREEN MOOD",
+"#8b5cf6"
+],
+[
+"Low mood",
+"CBT + SUPPORT",
+"#10b981"
+],
+[
+"Approach",
+"PAIN TEAM",
+"#3b82f6"
+]
+],
+"note": "Psychological care is added, never a sign the pain is not real"
+},
+"lines": [
+"Remember it like this. Chronic pain: screen for mood. Low mood: talking therapy and support. Approach: a pain team.",
+"Psychological care is added. It never means the pain is not real."
+]
+},
+{
+"img": "team",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q9 · Pain on sitting"
+},
+"lines": [
+"Next: question nine."
+]
+}
+]

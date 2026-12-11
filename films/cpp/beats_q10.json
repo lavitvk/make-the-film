@@ -1,0 +1,373 @@
+[
+{
+"img": "cpp_woman",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Keep a diary"
+},
+"lines": [
+"Chronic Pelvic Pain. Question ten. Keep a diary."
+],
+"stem": [
+[
+"A 27-year-old woman has ",
+null,
+0
+],
+[
+"intermittent pelvic pain for seven months",
+"p1",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"The ",
+null,
+1
+],
+[
+"link to her periods, bowels and bladder is unclear",
+"p2",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"Examination, swabs and ultrasound are normal",
+"p3",
+2
+],
+[
+". What is the most appropriate ",
+null,
+2
+],
+[
+"next step",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Pain diary for 2 to 3 cycles",
+"MRI pelvis",
+"Diagnostic laparoscopy",
+"Refer to general surgery"
+],
+"ok": 0,
+"topic": "Chronic Pelvic Pain",
+"n": 10
+},
+{
+"img": "cpp_woman",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-seven year old woman has intermittent pelvic pain for seven months.",
+"The link to her periods, bowels, and bladder is unclear.",
+"Examination, swabs, and ultrasound are normal. What is the most appropriate next step?"
+]
+},
+{
+"img": "cpp_woman",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. A pain diary for two to three cycles.",
+"B. M R I of the pelvis.",
+"C. Diagnostic laparoscopy.",
+"D. Refer to general surgery."
+]
+},
+{
+"img": "cpp_woman",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Duration",
+"big": "Seven months",
+"sub": "Chronic pelvic pain"
+},
+"lines": [
+"Let us decode the clues. Seven months of pain.",
+"This is chronic pelvic pain."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The key clue",
+"big": "Pattern unclear",
+"sub": "We need to find the pattern"
+},
+"lines": [
+"The key clue: the link to periods, bowels, and bladder is unclear.",
+"We need to find the pattern."
+]
+},
+{
+"img": "tvus_endometrium",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · Tests",
+"big": "All normal",
+"sub": "No urgent cause found"
+},
+"lines": [
+"Examination, swabs, and ultrasound are normal.",
+"No urgent cause has been found."
+]
+},
+{
+"img": "pain_diary",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Next step?? → the pain diary",
+"rows": [
+[
+"Record",
+"pain, periods, bowels, bladder"
+],
+[
+"Duration",
+"at least 2 to 3 cycles"
+],
+[
+"Cyclical",
+"consider a hormonal trial"
+],
+[
+"Non-cyclical",
+"look at bowel, bladder, nerves"
+]
+],
+"hi": [
+0,
+1
+]
+},
+"lines": [
+"Here is the pain diary.",
+"Record pain, periods, bowels, and bladder. For at least two to three cycles. If the pain is cyclical, consider a trial of hormones. If not, look at the bowel, bladder, and nerves."
+]
+},
+{
+"img": "pain_diary",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3"
+],
+"big": "A · Pain diary for 2 to 3 cycles",
+"sub": "Unclear pattern + normal first tests → pain diary for 2 to 3 cycles"
+},
+"lines": [
+"So the answer is A, a pain diary for two to three cycles.",
+"It reveals the pattern, and guides the next step."
+]
+},
+{
+"img": "us_long",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p3",
+"big": "MRI: no target yet",
+"sub": "Pattern first"
+},
+"lines": [
+"Now, why are the others wrong? B, M R I.",
+"There is no target yet. Find the pattern first."
+]
+},
+{
+"img": "laparoscopy_tower",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p3",
+"big": "Laparoscopy: too early",
+"sub": "Invasive; pattern first"
+},
+"lines": [
+"C, diagnostic laparoscopy.",
+"It is invasive, and too early."
+]
+},
+{
+"img": "theatre",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p2",
+"big": "Surgery referral: no lead",
+"sub": "No bowel cause found"
+},
+"lines": [
+"D, refer to general surgery.",
+"There is no bowel cause found yet."
+]
+},
+{
+"img": "pain_diary",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Pattern unclear",
+"PAIN DIARY",
+"#f59e0b"
+],
+[
+"Cyclical",
+"HORMONE TRIAL",
+"#3b82f6"
+],
+[
+"Non-cyclical",
+"BOWEL, BLADDER",
+"#10b981"
+]
+],
+"note": "A diary turns vague pain into a clear pattern"
+},
+"lines": [
+"Remember it like this. Pattern unclear: pain diary. Cyclical: hormone trial. Not cyclical: look at the bowel and bladder.",
+"A diary turns vague pain into a clear pattern."
+]
+},
+{
+"img": "pain_diary",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Topic complete",
+"acc": "Swabs + scan first · Find the pattern · Treat the whole person"
+},
+"lines": [
+"That completes chronic pelvic pain. Remember: pain for six months or more; start with swabs and a transvaginal scan; listen for the pattern, cyclical, bowel, bladder, veins or muscles; treat bloating over fifty as a red flag; and manage the whole person, with a multidisciplinary pain team."
+]
+}
+]

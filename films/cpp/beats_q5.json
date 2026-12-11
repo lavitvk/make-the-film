@@ -1,0 +1,379 @@
+[
+{
+"img": "para4",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Worse by evening"
+},
+"lines": [
+"Chronic Pelvic Pain. Question five. Worse by evening."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"39-year-old woman, para 4",
+"p1",
+0
+],
+[
+", has a dull, aching pelvic pain. ",
+null,
+0
+],
+[
+"It is ",
+null,
+1
+],
+[
+"worse after standing and at the end of the day",
+"p2",
+1
+],
+[
+", and aches after intercourse. ",
+null,
+1
+],
+[
+"Examination shows ",
+null,
+2
+],
+[
+"vulval varicose veins",
+"p3",
+2
+],
+[
+". What is the ",
+null,
+2
+],
+[
+"most likely diagnosis",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Endometriosis",
+"Adenomyosis",
+"Chronic PID",
+"Pelvic congestion syndrome"
+],
+"ok": 3,
+"topic": "Chronic Pelvic Pain",
+"n": 5
+},
+{
+"img": "para4",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty-nine year old woman, who has had four children, has a dull, aching pelvic pain.",
+"It is worse after standing, and at the end of the day, and aches after intercourse.",
+"Examination shows varicose veins on the vulva. What is the most likely diagnosis?"
+]
+},
+{
+"img": "para4",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Endometriosis.",
+"B. Adenomyosis.",
+"C. Chronic pelvic inflammatory disease.",
+"D. Pelvic congestion syndrome."
+]
+},
+{
+"img": "para4",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Patient",
+"big": "Multiparous",
+"sub": "Pregnancy stretches the pelvic veins"
+},
+"lines": [
+"Let us decode the clues. She has had four children.",
+"Each pregnancy stretches the pelvic veins."
+]
+},
+{
+"img": "cpp_woman",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Pattern",
+"big": "Worse standing, evening",
+"sub": "Blood pools in dilated veins"
+},
+"lines": [
+"The pain is worse after standing, and by the end of the day.",
+"Blood pools in dilated veins."
+]
+},
+{
+"img": "leg_vein",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Vulval varices",
+"sub": "Visible sign of pelvic venous reflux"
+},
+"lines": [
+"The key clue: varicose veins on the vulva.",
+"A visible sign of veins failing in the pelvis."
+]
+},
+{
+"img": "leg_vein",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Diagnosis?? → pelvic congestion syndrome",
+"rows": [
+[
+"Who",
+"multiparous, reproductive age"
+],
+[
+"Pain",
+"dull ache, worse standing, evening"
+],
+[
+"Signs",
+"vulval or thigh varices"
+],
+[
+"Imaging",
+"Doppler: dilated ovarian veins"
+]
+],
+"hi": [
+1,
+2
+]
+},
+"lines": [
+"Here is pelvic congestion syndrome.",
+"Women who have had several children. A dull ache, worse on standing, and by evening. Signs: varicose veins on the vulva or thighs. And Doppler ultrasound shows dilated ovarian veins."
+]
+},
+{
+"img": "leg_vein",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "D · Pelvic congestion syndrome",
+"sub": "Multiparous + ache worse on standing/evening + vulval varices → pelvic congestion syndrome"
+},
+"lines": [
+"So the answer is D, pelvic congestion syndrome.",
+"Confirm with Doppler ultrasound. Treatment can include ovarian vein embolisation."
+]
+},
+{
+"img": "endometriosis_pelvis",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p2",
+"big": "Endometriosis: cyclical",
+"sub": "Not linked to standing"
+},
+"lines": [
+"Now, why are the others wrong? A, endometriosis.",
+"Its pain is cyclical, not linked to standing."
+]
+},
+{
+"img": "adeno_fibroid",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p3",
+"big": "Adenomyosis: bulky uterus",
+"sub": "Heavy, painful periods"
+},
+"lines": [
+"B, adenomyosis.",
+"It gives a bulky uterus, with heavy, painful periods. Not varicose veins."
+]
+},
+{
+"img": "pid_tubes",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p1",
+"big": "PID: past infection",
+"sub": "Adnexal tenderness"
+},
+"lines": [
+"C, chronic pelvic inflammatory disease.",
+"It follows infection, with adnexal tenderness. Not varicose veins."
+]
+},
+{
+"img": "leg_vein",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Worse standing",
+"THINK VEINS",
+"#3b82f6"
+],
+[
+"Vulval varices",
+"CONGESTION",
+"#f59e0b"
+],
+[
+"Confirm",
+"DOPPLER",
+"#10b981"
+]
+],
+"note": "Treatment can include ovarian vein embolisation"
+},
+"lines": [
+"Remember it like this. Pain worse on standing: think veins. Vulval varicose veins: pelvic congestion. Confirm with Doppler.",
+"And treatment can include ovarian vein embolisation."
+]
+},
+{
+"img": "leg_vein",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q6 · Bloating after fifty"
+},
+"lines": [
+"Next: question six."
+]
+}
+]

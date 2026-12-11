@@ -1,0 +1,379 @@
+[
+{
+"img": "cpp_woman",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Where to start"
+},
+"lines": [
+"Chronic Pelvic Pain. Question one. Where to start."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"34-year-old woman",
+"p1",
+0
+],
+[
+" has had ",
+null,
+0
+],
+[
+"lower abdominal pain for eight months",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"The pain is ",
+null,
+1
+],
+[
+"not related to her periods",
+"p3",
+1
+],
+[
+". Pregnancy test is negative. ",
+null,
+1
+],
+[
+"What are the most appropriate ",
+null,
+2
+],
+[
+"initial investigations",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"CT abdomen and pelvis",
+"Diagnostic laparoscopy",
+"STI swabs + transvaginal ultrasound",
+"Serum CA-125"
+],
+"ok": 2,
+"topic": "Chronic Pelvic Pain",
+"n": 1
+},
+{
+"img": "cpp_woman",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty-four year old woman has had lower abdominal pain for eight months.",
+"The pain is not related to her periods. Pregnancy test is negative.",
+"What are the most appropriate initial investigations?"
+]
+},
+{
+"img": "cpp_woman",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. C T of the abdomen and pelvis.",
+"B. Diagnostic laparoscopy.",
+"C. Infection swabs, and transvaginal ultrasound.",
+"D. Serum C A one twenty-five."
+]
+},
+{
+"img": "cpp_woman",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · Duration",
+"big": "Eight months of pain",
+"sub": "Six months or more: chronic pelvic pain"
+},
+"lines": [
+"Let us decode the clues. Pain for eight months.",
+"Pain below the belly button for six months or more is chronic pelvic pain."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · Pattern",
+"big": "Not cyclical",
+"sub": "Think infection, bowel, bladder, adhesions"
+},
+"lines": [
+"The pain is not related to her periods.",
+"So think beyond endometriosis: infection, bowel, bladder, and adhesions."
+]
+},
+{
+"img": "swab_plate",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · Question",
+"big": "Initial investigations",
+"sub": "Simple, safe tests first"
+},
+"lines": [
+"The question asks for the initial investigations.",
+"Simple, safe tests come first."
+]
+},
+{
+"img": "tvus_endometrium",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Initial tests?? → chronic pelvic pain work-up",
+"rows": [
+[
+"History",
+"pattern: cyclical? bowel? bladder?"
+],
+[
+"Swabs",
+"chlamydia + gonorrhoea"
+],
+[
+"Ultrasound",
+"transvaginal: cysts, masses"
+],
+[
+"Laparoscopy",
+"second line, not first"
+]
+],
+"hi": [
+1,
+2
+]
+},
+"lines": [
+"Here is the work-up for chronic pelvic pain.",
+"A careful history of the pattern: cyclical, bowel, or bladder. Swabs for chlamydia and gonorrhoea. A transvaginal ultrasound for cysts and masses. And laparoscopy is second line, not first."
+]
+},
+{
+"img": "tvus_endometrium",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3",
+"p4"
+],
+"big": "C · STI swabs + transvaginal ultrasound",
+"sub": "Chronic pelvic pain → swabs for infection + transvaginal ultrasound first"
+},
+"lines": [
+"So the answer is C, infection swabs, and a transvaginal ultrasound.",
+"They are simple, safe, and pick up the common treatable causes."
+]
+},
+{
+"img": "stethoscope",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p4",
+"big": "CT: radiation, low yield",
+"sub": "Poor view of the pelvic organs"
+},
+"lines": [
+"Now, why are the others wrong? A, C T scan.",
+"It gives radiation, and a poor view of the pelvic organs."
+]
+},
+{
+"img": "laparoscopy_tower",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p4",
+"big": "Laparoscopy: second line",
+"sub": "Invasive; after simple tests"
+},
+"lines": [
+"B, diagnostic laparoscopy.",
+"It is invasive. It comes after the simple tests."
+]
+},
+{
+"img": "lab_review",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p1",
+"big": "CA-125: not a pain test",
+"sub": "For ovarian cancer risk"
+},
+"lines": [
+"D, C A one twenty-five.",
+"It is not a test for pelvic pain. It is used when ovarian cancer is suspected."
+]
+},
+{
+"img": "gp_woman",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Pain 6 months+",
+"CHRONIC",
+"#f59e0b"
+],
+[
+"First",
+"SWABS + SCAN",
+"#10b981"
+],
+[
+"Laparoscopy",
+"SECOND LINE",
+"#3b82f6"
+]
+],
+"note": "A normal scan does not exclude endometriosis or adhesions"
+},
+"lines": [
+"Remember it like this. Pain for six months or more: chronic pelvic pain. First: swabs and a scan. Laparoscopy: second line.",
+"And a normal scan does not exclude endometriosis, or adhesions."
+]
+},
+{
+"img": "gp_woman",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q2 · An old infection"
+},
+"lines": [
+"Next: question two."
+]
+}
+]

@@ -1,0 +1,378 @@
+[
+{
+"img": "older_woman_gp",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Bloating after fifty"
+},
+"lines": [
+"Chronic Pelvic Pain. Question six. Bloating after fifty."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"56-year-old woman",
+"p1",
+0
+],
+[
+" has ",
+null,
+0
+],
+[
+"three months of pelvic pain, persistent bloating",
+"p2",
+0
+],
+[
+", ",
+null,
+0
+],
+[
+"and ",
+null,
+1
+],
+[
+"feeling full quickly",
+"p3",
+1
+],
+[
+". She has no change in bowel habit. ",
+null,
+1
+],
+[
+"What is the most appropriate ",
+null,
+2
+],
+[
+"first investigation",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Serum CA-125",
+"Reassure: likely IBS",
+"Colonoscopy",
+"Diagnostic laparoscopy"
+],
+"ok": 0,
+"topic": "Chronic Pelvic Pain",
+"n": 6
+},
+{
+"img": "older_woman_gp",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A fifty-six year old woman has three months of pelvic pain, persistent bloating,",
+"and feeling full quickly. She has no change in bowel habit.",
+"What is the most appropriate first investigation?"
+]
+},
+{
+"img": "older_woman_gp",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Serum C A one twenty-five.",
+"B. Reassure, it is likely irritable bowel.",
+"C. Colonoscopy.",
+"D. Diagnostic laparoscopy."
+]
+},
+{
+"img": "older_woman_gp",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Age",
+"big": "Over 50",
+"sub": "New symptoms: think ovarian cancer"
+},
+"lines": [
+"Let us decode the clues. She is over fifty.",
+"New symptoms at this age: think ovarian cancer."
+]
+},
+{
+"img": "bloated_woman",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The key clue",
+"big": "Persistent bloating",
+"sub": "Ovarian cancer mimics IBS"
+},
+"lines": [
+"The key clue: persistent bloating, with pelvic pain.",
+"Ovarian cancer often mimics irritable bowel."
+]
+},
+{
+"img": "bloated_woman",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · Symptom",
+"big": "Early satiety",
+"sub": "Feeling full quickly: red flag"
+},
+"lines": [
+"Feeling full quickly.",
+"This is a red flag symptom."
+]
+},
+{
+"img": "ovary_tumour",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "First test?? → suspected ovarian cancer",
+"rows": [
+[
+"Age",
+"new symptoms over 50"
+],
+[
+"Symptoms",
+"bloating, early satiety, pain"
+],
+[
+"First test",
+"serum CA-125"
+],
+[
+"If raised",
+"ultrasound abdomen + pelvis"
+]
+],
+"hi": [
+2
+]
+},
+"lines": [
+"Here is how we pick up ovarian cancer.",
+"New symptoms over fifty. Bloating, feeling full quickly, and pelvic pain. First test: serum C A one twenty-five. If raised: ultrasound of the abdomen and pelvis."
+]
+},
+{
+"img": "ovary_tumour",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "A · Serum CA-125",
+"sub": "Over 50 + persistent bloating + early satiety → serum CA-125 first"
+},
+"lines": [
+"So the answer is A, serum C A one twenty-five.",
+"If it is raised, arrange an ultrasound of the abdomen and pelvis."
+]
+},
+{
+"img": "ibs_gut",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p1",
+"big": "IBS: rarely starts over 50",
+"sub": "Never assume it here"
+},
+"lines": [
+"Now, why are the others wrong? B, reassure that it is irritable bowel.",
+"Irritable bowel rarely starts after fifty. Never assume it here."
+]
+},
+{
+"img": "lab_review",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p2",
+"big": "Colonoscopy: bowel change",
+"sub": "Her bowels are normal"
+},
+"lines": [
+"C, colonoscopy.",
+"It is for change in bowel habit, or bleeding. Her bowels are normal."
+]
+},
+{
+"img": "laparoscopy_tower",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p4",
+"big": "Laparoscopy: not first",
+"sub": "Blood test + scan first"
+},
+"lines": [
+"D, diagnostic laparoscopy.",
+"It is not a first test. Blood test and scan come first."
+]
+},
+{
+"img": "ovary_tumour",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"New IBS over 50",
+"RED FLAG",
+"#ef4444"
+],
+[
+"First test",
+"CA-125",
+"#f59e0b"
+],
+[
+"If raised",
+"ULTRASOUND",
+"#10b981"
+]
+],
+"note": "Persistent bloating in older women is ovarian cancer until proven otherwise"
+},
+"lines": [
+"Remember it like this. New irritable bowel symptoms over fifty: red flag. First test: C A one twenty-five. If raised: ultrasound.",
+"Persistent bloating in an older woman is ovarian cancer until proven otherwise."
+]
+},
+{
+"img": "ovary_tumour",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q7 · Normal scope, still in pain"
+},
+"lines": [
+"Next: question seven."
+]
+}
+]
