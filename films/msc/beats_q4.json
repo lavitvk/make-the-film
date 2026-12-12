@@ -1,0 +1,413 @@
+[
+{
+"img": "preg28",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Right-sided pain at 20 weeks"
+},
+"lines": [
+"Medical and surgical complications of pregnancy. Question four. Right-sided pain at twenty weeks."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"26-year-old woman at 20 weeks",
+"p1",
+0
+],
+[
+" has ",
+null,
+0
+],
+[
+"right-sided pain, higher than usual",
+"p2",
+0
+],
+[
+", ",
+null,
+0
+],
+[
+"with fever 38.2 °C and anorexia. Ultrasound shows a ",
+null,
+1
+],
+[
+"non-compressible appendix, 9 mm",
+"p3",
+2
+],
+[
+". What is the ",
+null,
+2
+],
+[
+"most appropriate management",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"IV antibiotics alone",
+"Laparoscopic appendicectomy",
+"Delay surgery until after birth",
+"Caesarean then appendicectomy"
+],
+"ok": 1,
+"topic": "Medical and Surgical Complications of Pregnancy",
+"n": 4
+},
+{
+"img": "preg28",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-six year old woman, at twenty weeks of pregnancy, has right-sided abdominal pain, higher than usual, with a fever of thirty-eight point two, and no appetite.",
+"Ultrasound shows a non-compressible appendix of nine millimetres.",
+"What is the most appropriate management?"
+]
+},
+{
+"img": "preg28",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. I V antibiotics alone.",
+"B. Laparoscopic appendicectomy.",
+"C. Delay surgery until after the birth.",
+"D. Caesarean, then appendicectomy."
+]
+},
+{
+"img": "preg28",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Pregnant",
+"big": "20 weeks",
+"sub": "Uterus at the umbilicus"
+},
+"lines": [
+"Let us decode the clues. She is twenty weeks pregnant.",
+"The uterus now reaches the umbilicus."
+]
+},
+{
+"img": "appendix_preg",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The pain",
+"big": "Higher, right side",
+"sub": "Appendix pushed up"
+},
+"lines": [
+"Her pain is on the right, but higher than usual, with fever and no appetite.",
+"The growing uterus pushes the appendix upward."
+]
+},
+{
+"img": "us_long",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Non-compressible",
+"sub": "Inflamed appendix"
+},
+"lines": [
+"The key clue: a non-compressible appendix, wider than six millimetres.",
+"That is acute appendicitis."
+]
+},
+{
+"img": "appendix_preg",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Management?? → appendicitis in pregnancy",
+"rows": [
+[
+"Most common",
+"non-obstetric surgery"
+],
+[
+"Appendix",
+"pushed up by the uterus"
+],
+[
+"Imaging",
+"ultrasound, then MRI"
+],
+[
+"Treat",
+"surgery in any trimester"
+]
+],
+"hi": [
+3
+]
+},
+"lines": [
+"Here is appendicitis in pregnancy.",
+"It is the most common reason for non-obstetric surgery. The appendix is pushed up by the uterus. Image with ultrasound, then M R I if unclear. Operate in any trimester."
+]
+},
+{
+"img": "laparoscopy_tower",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "B · Laparoscopic appendicectomy",
+"sub": "Appendicitis in pregnancy → operate now"
+},
+"lines": [
+"So the answer is B, laparoscopic appendicectomy.",
+"Perforation is what kills babies, not the operation."
+]
+},
+{
+"img": "theatre",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Imaging",
+"graded US; MRI if unclear"
+],
+[
+"Surgery",
+"laparoscopic, any trimester"
+],
+[
+"In theatre",
+"left tilt, low pneumo pressure"
+],
+[
+"After",
+"fetal heart, VTE prophylaxis"
+]
+]
+},
+"lines": [
+"Now, the workup and treatment.",
+"Image with graded compression ultrasound, and M R I without contrast if it is unclear.",
+"Operate promptly. Laparoscopy is safe in any trimester.",
+"In theatre, tilt her to the left, and keep the insufflation pressure low.",
+"Afterwards, check the fetal heart, and give clot prevention."
+]
+},
+{
+"img": "iv_antibiotics",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "Antibiotics alone: no",
+"sub": "Higher failure, perforation risk"
+},
+"lines": [
+"Now, why are the others wrong? A, I V antibiotics alone.",
+"In pregnancy, failure and perforation are more likely."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p2",
+"big": "Delay: dangerous",
+"sub": "Perforation → fetal loss"
+},
+"lines": [
+"C, delay surgery until after the birth.",
+"Perforation raises the risk of losing the baby many times over."
+]
+},
+{
+"img": "theatre",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p1",
+"big": "Caesarean: no",
+"sub": "20 weeks, not viable, not needed"
+},
+"lines": [
+"D, caesarean, then appendicectomy.",
+"At twenty weeks the baby is not viable, and the uterus need not be touched."
+]
+},
+{
+"img": "appendix_preg",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Pregnant + appendix",
+"OPERATE",
+"#ef4444"
+],
+[
+"Approach",
+"LAPAROSCOPIC",
+"#10b981"
+],
+[
+"Never",
+"DELAY",
+"#8b5cf6"
+]
+],
+"note": "The appendix moves up as the uterus grows"
+},
+"lines": [
+"Remember it like this. Pregnant with appendicitis: operate. Laparoscopic is fine. Never delay.",
+"The appendix moves upward as the uterus grows."
+]
+},
+{
+"img": "appendix_preg",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q5 · Vomiting at 9 weeks"
+},
+"lines": [
+"Next: question five."
+]
+}
+]

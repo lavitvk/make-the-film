@@ -1,0 +1,419 @@
+[
+{
+"img": "preg28",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "A swollen calf at 24 weeks"
+},
+"lines": [
+"Medical and surgical complications of pregnancy. Question six. A swollen calf at twenty-four weeks."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"28-year-old woman at 24 weeks",
+"p1",
+0
+],
+[
+" has a ",
+null,
+0
+],
+[
+"painful, swollen left calf",
+"p2",
+0
+],
+[
+", ",
+null,
+0
+],
+[
+"3 cm larger than the right. ",
+null,
+1
+],
+[
+"Deep vein thrombosis is suspected",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"most appropriate diagnostic test",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Compression duplex ultrasound",
+"D-dimer",
+"CT pulmonary angiogram",
+"Contrast venography"
+],
+"ok": 0,
+"topic": "Medical and Surgical Complications of Pregnancy",
+"n": 6
+},
+{
+"img": "preg28",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-eight year old woman, at twenty-four weeks of pregnancy, has a painful, swollen left calf, three centimetres larger than the right.",
+"Deep vein thrombosis is suspected.",
+"What is the most appropriate diagnostic test?"
+]
+},
+{
+"img": "preg28",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Compression duplex ultrasound.",
+"B. D dimer.",
+"C. C T pulmonary angiogram.",
+"D. Contrast venography."
+]
+},
+{
+"img": "preg28",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Pregnant",
+"big": "24 weeks",
+"sub": "Hypercoagulable state"
+},
+"lines": [
+"Let us decode the clues. She is twenty-four weeks pregnant.",
+"Pregnancy raises the clot risk four to five times."
+]
+},
+{
+"img": "dvt_leg",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The leg",
+"big": "Left, +3 cm",
+"sub": "Classic left-sided DVT"
+},
+"lines": [
+"Her left calf is painful and three centimetres larger.",
+"In pregnancy, about nine in ten clots are in the left leg."
+]
+},
+{
+"img": "leg_vein",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Suspected DVT",
+"sub": "Needs imaging"
+},
+"lines": [
+"The key clue: a deep vein thrombosis is suspected.",
+"The leg veins need imaging."
+]
+},
+{
+"img": "dvt_leg",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Diagnostic test?? → DVT in pregnancy",
+"rows": [
+[
+"Pregnancy",
+"risk up 4 to 5 times"
+],
+[
+"Side",
+"left leg in about 90%"
+],
+[
+"D-dimer",
+"normally raised: unhelpful"
+],
+[
+"Test",
+"compression duplex US"
+]
+],
+"hi": [
+2,
+3
+]
+},
+"lines": [
+"Here is deep vein thrombosis in pregnancy.",
+"Pregnancy raises the risk four to five times. About nine in ten are in the left leg. D dimer is normally raised in pregnancy, so it does not help. The test is compression duplex ultrasound."
+]
+},
+{
+"img": "duplex_leg",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "A · Compression duplex ultrasound",
+"sub": "Suspected DVT in pregnancy → compression duplex"
+},
+"lines": [
+"So the answer is A, compression duplex ultrasound.",
+"It is safe, quick, and accurate."
+]
+},
+{
+"img": "lmwh",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"While waiting",
+"start therapeutic LMWH"
+],
+[
+"Duplex negative",
+"stop or repeat days 3 and 7"
+],
+[
+"Duplex positive",
+"LMWH all pregnancy + 6 wks"
+],
+[
+"Avoid",
+"warfarin, DOACs in pregnancy"
+]
+]
+},
+"lines": [
+"Now, the workup and treatment.",
+"Start therapeutic low molecular weight heparin while waiting for the scan.",
+"If the duplex is negative but suspicion stays high, repeat it on days three and seven.",
+"If positive, continue heparin for the rest of pregnancy, and at least six weeks after birth, three months in total.",
+"Avoid warfarin and the newer oral anticoagulants in pregnancy."
+]
+},
+{
+"img": "fbc_anaemia",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p1",
+"big": "D-dimer: unhelpful",
+"sub": "Normally raised in pregnancy"
+},
+"lines": [
+"Now, why are the others wrong? B, D dimer.",
+"It is normally raised in pregnancy, so a high value proves nothing."
+]
+},
+{
+"img": "breathless_preg",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p3",
+"big": "CTPA: wrong question",
+"sub": "For PE, not leg clots"
+},
+"lines": [
+"C, C T pulmonary angiogram.",
+"That looks for a clot in the lungs, not the leg."
+]
+},
+{
+"img": "injection",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p2",
+"big": "Venography: outdated",
+"sub": "Invasive, contrast, radiation"
+},
+"lines": [
+"D, contrast venography.",
+"Invasive, with contrast and radiation. Duplex has replaced it."
+]
+},
+{
+"img": "lmwh",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Pregnant + calf",
+"DUPLEX",
+"#3b82f6"
+],
+[
+"Meanwhile",
+"LMWH",
+"#10b981"
+],
+[
+"D-dimer",
+"IGNORE",
+"#ef4444"
+]
+],
+"note": "Warfarin crosses the placenta; heparin does not"
+},
+"lines": [
+"Remember it like this. Pregnant with a swollen calf: duplex. Meanwhile, heparin. Ignore the D dimer.",
+"Warfarin crosses the placenta. Heparin does not."
+]
+},
+{
+"img": "lmwh",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q7 · Palpitations at 8 weeks"
+},
+"lines": [
+"Next: question seven."
+]
+}
+]

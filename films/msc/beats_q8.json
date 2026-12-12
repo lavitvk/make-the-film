@@ -1,0 +1,419 @@
+[
+{
+"img": "seatbelt_preg",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "A car crash at 32 weeks"
+},
+"lines": [
+"Medical and surgical complications of pregnancy. Question eight. A car crash at thirty-two weeks."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"30-year-old woman at 32 weeks",
+"p1",
+0
+],
+[
+" was a restrained driver in a car crash. ",
+null,
+0
+],
+[
+"She is ",
+null,
+1
+],
+[
+"stable, with mild uterine tenderness",
+"p2",
+1
+],
+[
+". Fetal heart is 140. ",
+null,
+1
+],
+[
+"She is ",
+null,
+2
+],
+[
+"Rh negative",
+"p3",
+2
+],
+[
+". What is the ",
+null,
+2
+],
+[
+"most appropriate next step",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Discharge home",
+"CTG for at least 4 hours",
+"Immediate caesarean",
+"Abdominal X-ray"
+],
+"ok": 1,
+"topic": "Medical and Surgical Complications of Pregnancy",
+"n": 8
+},
+{
+"img": "seatbelt_preg",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty year old woman, at thirty-two weeks of pregnancy, was a restrained driver in a car crash.",
+"She is stable, with mild tenderness of the uterus. The fetal heart rate is one hundred and forty. She is rhesus negative.",
+"What is the most appropriate next step?"
+]
+},
+{
+"img": "seatbelt_preg",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Discharge home.",
+"B. C T G monitoring for at least four hours.",
+"C. Immediate caesarean section.",
+"D. An abdominal X ray."
+]
+},
+{
+"img": "seatbelt_preg",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Trauma",
+"big": "32 weeks",
+"sub": "Viable baby"
+},
+"lines": [
+"Let us decode the clues. She is thirty-two weeks pregnant, after a car crash.",
+"The baby is viable, so fetal monitoring matters."
+]
+},
+{
+"img": "ctg_monitor",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The uterus",
+"big": "Mild tenderness",
+"sub": "Possible abruption"
+},
+"lines": [
+"She is stable, but her uterus is tender.",
+"Placental abruption can start silently after trauma."
+]
+},
+{
+"img": "blood_test_preg",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Rh negative",
+"sub": "Fetal bleed → antibodies"
+},
+"lines": [
+"The key clue: she is rhesus negative.",
+"Fetal blood may cross into her circulation."
+]
+},
+{
+"img": "seatbelt_preg",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Next step?? → trauma in pregnancy",
+"rows": [
+[
+"Mother first",
+"primary survey, left tilt"
+],
+[
+"Abruption",
+"may be silent at first"
+],
+[
+"Monitor",
+"CTG for at least 4 hours"
+],
+[
+"Rh negative",
+"Kleihauer + anti-D"
+]
+],
+"hi": [
+2,
+3
+]
+},
+"lines": [
+"Here is trauma in pregnancy.",
+"Mother first: primary survey, with a left tilt. Abruption may be silent at first. So monitor with C T G for at least four hours. Rhesus negative: Kleihauer test, and anti D."
+]
+},
+{
+"img": "ctg_monitor",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "B · CTG for at least 4 hours",
+"sub": "Trauma ≥ 24 weeks → CTG for at least 4 hours"
+},
+"lines": [
+"So the answer is B, C T G monitoring for at least four hours.",
+"Contractions or fetal changes reveal a hidden abruption."
+]
+},
+{
+"img": "left_tilt",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Mother",
+"ABCDE, left tilt, two IV lines"
+],
+[
+"Fetus",
+"CTG ≥ 4 h; 24 h if contractions"
+],
+[
+"Rh negative",
+"Kleihauer + anti-D within 72 h"
+],
+[
+"Imaging",
+"ultrasound; CT if needed"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Mother first: airway, breathing, circulation, with a left tilt, and two I V lines.",
+"Monitor with C T G for at least four hours, and twenty-four hours if there are contractions or tenderness.",
+"She is rhesus negative, so do a Kleihauer test, and give anti D within seventy-two hours.",
+"Ultrasound the baby and placenta. Needed scans, even C T, are never withheld."
+]
+},
+{
+"img": "gp_woman",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p2",
+"big": "Discharge: unsafe",
+"sub": "Abruption may follow"
+},
+"lines": [
+"Now, why are the others wrong? A, discharge home.",
+"Abruption can appear hours later. She needs monitoring."
+]
+},
+{
+"img": "theatre",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p2",
+"big": "Caesarean: no reason",
+"sub": "Mother and baby stable"
+},
+"lines": [
+"C, immediate caesarean section.",
+"Mother and baby are stable. There is no indication."
+]
+},
+{
+"img": "emergency",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p1",
+"big": "X-ray: unhelpful",
+"sub": "Does not show abruption"
+},
+"lines": [
+"D, an abdominal X ray.",
+"It cannot show an abruption or check the baby."
+]
+},
+{
+"img": "seatbelt_preg",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Mother",
+"FIRST",
+"#ef4444"
+],
+[
+"≥ 24 weeks",
+"CTG ≥ 4 H",
+"#3b82f6"
+],
+[
+"Rh negative",
+"ANTI-D",
+"#8b5cf6"
+]
+],
+"note": "Seatbelt: lap strap below the bump"
+},
+"lines": [
+"Remember it like this. Mother first. From twenty-four weeks: C T G for at least four hours. Rhesus negative: anti D.",
+"The lap strap goes below the bump."
+]
+},
+{
+"img": "seatbelt_preg",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q9 · Breathless 3 weeks after birth"
+},
+"lines": [
+"Next: question nine."
+]
+}
+]

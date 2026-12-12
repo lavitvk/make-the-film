@@ -1,0 +1,408 @@
+[
+{
+"img": "preg28",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "A seizure at 36 weeks"
+},
+"lines": [
+"Medical and surgical complications of pregnancy. Question one. A seizure at thirty-six weeks."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"22-year-old primigravida at 36 weeks",
+"p1",
+0
+],
+[
+" has a ",
+null,
+0
+],
+[
+"generalised tonic-clonic seizure",
+"p2",
+1
+],
+[
+" on the ward. Her ",
+null,
+1
+],
+[
+"BP is 168/112 with 3+ proteinuria",
+"p3",
+2
+],
+[
+". What is the ",
+null,
+2
+],
+[
+"most appropriate drug",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"IV diazepam",
+"IV phenytoin",
+"IV magnesium sulfate",
+"IV labetalol alone"
+],
+"ok": 2,
+"topic": "Medical and Surgical Complications of Pregnancy",
+"n": 1
+},
+{
+"img": "preg28",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-two year old woman in her first pregnancy, at thirty-six weeks, has a generalised tonic clonic seizure on the ward.",
+"Her blood pressure is one hundred and sixty-eight over one hundred and twelve, with three plus protein in the urine.",
+"What is the most appropriate drug?"
+]
+},
+{
+"img": "preg28",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. I V diazepam.",
+"B. I V phenytoin.",
+"C. I V magnesium sulfate.",
+"D. I V labetalol alone."
+]
+},
+{
+"img": "preg28",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Pregnant",
+"big": "36 weeks",
+"sub": "Third trimester"
+},
+"lines": [
+"Let us decode the clues. She is thirty-six weeks pregnant, in her first pregnancy.",
+"First pregnancies carry the highest risk of pre-eclampsia."
+]
+},
+{
+"img": "collapse",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The event",
+"big": "Seizure",
+"sub": "Tonic-clonic fit"
+},
+"lines": [
+"She has a generalised tonic clonic seizure.",
+"In late pregnancy, think eclampsia first, not epilepsy."
+]
+},
+{
+"img": "bp_patient",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "BP 168/112",
+"sub": "Severe hypertension + protein"
+},
+"lines": [
+"The key clue: severe hypertension, with heavy proteinuria.",
+"Pre-eclampsia, plus a seizure, means eclampsia."
+]
+},
+{
+"img": "eclampsia_care",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Drug?? → eclampsia",
+"rows": [
+[
+"Definition",
+"seizure + pre-eclampsia"
+],
+[
+"First",
+"airway, left side, oxygen"
+],
+[
+"Drug of choice",
+"IV magnesium sulfate"
+],
+[
+"Then",
+"control BP, then deliver"
+]
+],
+"hi": [
+2
+]
+},
+"lines": [
+"Here is eclampsia.",
+"It is a seizure on top of pre-eclampsia. First, airway, the left lateral position, and oxygen. The drug of choice is I V magnesium sulfate. Then control the blood pressure, and deliver once she is stable."
+]
+},
+{
+"img": "mg_drip",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "C · IV magnesium sulfate",
+"sub": "Eclampsia → IV magnesium sulfate"
+},
+"lines": [
+"So the answer is C, I V magnesium sulfate.",
+"It stops the fit, and prevents the next one, better than any other drug."
+]
+},
+{
+"img": "eclampsia_care",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Resuscitate",
+"airway, left lateral, oxygen"
+],
+[
+"Magnesium",
+"4 g IV load, then 1 g/h for 24 h"
+],
+[
+"Blood pressure",
+"labetalol or hydralazine"
+],
+[
+"Deliver",
+"once stable; watch toxicity"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Call for help. Protect the airway, turn her onto her left side, and give oxygen.",
+"Give magnesium sulfate: a four gram I V loading dose, then one gram an hour for twenty-four hours.",
+"Bring the blood pressure down with labetalol or hydralazine.",
+"Deliver once she is stable. Watch reflexes, breathing and urine output; the antidote is calcium gluconate."
+]
+},
+{
+"img": "injection",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p2",
+"big": "Diazepam: second line",
+"sub": "Less effective, sedates baby"
+},
+"lines": [
+"Now, why are the others wrong? A, I V diazepam.",
+"It is less effective than magnesium, and sedates the baby."
+]
+},
+{
+"img": "injection",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p2",
+"big": "Phenytoin: inferior",
+"sub": "More repeat fits"
+},
+"lines": [
+"B, I V phenytoin.",
+"Trials showed more repeat fits than with magnesium."
+]
+},
+{
+"img": "bp_patient",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "Labetalol alone: no",
+"sub": "Treats BP, not the fit"
+},
+"lines": [
+"D, I V labetalol alone.",
+"It treats the blood pressure, but does not prevent another fit."
+]
+},
+{
+"img": "mg_drip",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Fit + pre-eclampsia",
+"ECLAMPSIA",
+"#ef4444"
+],
+[
+"Drug",
+"MAGNESIUM",
+"#10b981"
+],
+[
+"Cure",
+"DELIVERY",
+"#8b5cf6"
+]
+],
+"note": "Toxicity: lost reflexes, slow breathing → calcium gluconate"
+},
+"lines": [
+"Remember it like this. A fit with pre-eclampsia is eclampsia. The drug is magnesium. The cure is delivery.",
+"Magnesium toxicity: lost reflexes and slow breathing. Give calcium gluconate."
+]
+},
+{
+"img": "mg_drip",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q2 · Pain under the right ribs at 34 weeks"
+},
+"lines": [
+"Next: question two."
+]
+}
+]

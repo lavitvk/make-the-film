@@ -1,0 +1,418 @@
+[
+{
+"img": "preg28",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Pain under the right ribs at 34 weeks"
+},
+"lines": [
+"Medical and surgical complications of pregnancy. Question two. Pain under the right ribs at thirty-four weeks."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"30-year-old woman at 34 weeks",
+"p1",
+0
+],
+[
+" has ",
+null,
+0
+],
+[
+"epigastric and right upper quadrant pain",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"BP is 150/100. ",
+null,
+1
+],
+[
+"Smear: haemolysis; platelets 70 × 10⁹/L; AST 250",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"most likely diagnosis",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"HELLP syndrome",
+"Acute fatty liver of pregnancy",
+"Intrahepatic cholestasis",
+"Acute cholecystitis"
+],
+"ok": 0,
+"topic": "Medical and Surgical Complications of Pregnancy",
+"n": 2
+},
+{
+"img": "preg28",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty year old woman, at thirty-four weeks of pregnancy, has epigastric and right upper quadrant pain.",
+"Her blood pressure is one hundred and fifty over one hundred. Blood tests show haemolysis on the smear, platelets of seventy, and an A S T of two hundred and fifty.",
+"What is the most likely diagnosis?"
+]
+},
+{
+"img": "preg28",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Help syndrome.",
+"B. Acute fatty liver of pregnancy.",
+"C. Intrahepatic cholestasis.",
+"D. Acute cholecystitis."
+]
+},
+{
+"img": "preg28",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Pregnant",
+"big": "34 weeks",
+"sub": "Late third trimester"
+},
+"lines": [
+"Let us decode the clues. She is thirty-four weeks pregnant.",
+"Liver disease of late pregnancy is on the list."
+]
+},
+{
+"img": "hellp_liver",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The pain",
+"big": "Right upper quadrant",
+"sub": "Stretched liver capsule"
+},
+"lines": [
+"She has epigastric and right upper quadrant pain, with raised blood pressure.",
+"A swollen liver stretches its capsule."
+]
+},
+{
+"img": "fbc_anaemia",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "H · EL · LP",
+"sub": "Haemolysis, liver, platelets"
+},
+"lines": [
+"The key clue: haemolysis, raised liver enzymes, and low platelets.",
+"Those three letters spell the diagnosis."
+]
+},
+{
+"img": "enzyme_liver",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Diagnosis?? → liver disease in late pregnancy",
+"rows": [
+[
+"HELLP",
+"haemolysis, low platelets, high AST"
+],
+[
+"Fatty liver",
+"low glucose, high ammonia, DIC"
+],
+[
+"Cholestasis",
+"itch, high bile acids, well"
+],
+[
+"Cholecystitis",
+"fever, Murphy sign, stones"
+]
+],
+"hi": [
+0
+]
+},
+"lines": [
+"Here is liver disease in late pregnancy.",
+"Help syndrome: haemolysis, low platelets, and high liver enzymes, often with high blood pressure. Acute fatty liver: low glucose, high ammonia, and clotting failure. Cholestasis: itch, with high bile acids, but she is well. Cholecystitis: fever, a Murphy sign, and gallstones."
+]
+},
+{
+"img": "hellp_liver",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "A · HELLP syndrome",
+"sub": "Haemolysis + high AST + low platelets → HELLP"
+},
+"lines": [
+"So the answer is A, help syndrome.",
+"It is a severe form of pre-eclampsia, affecting the liver and the blood."
+]
+},
+{
+"img": "mg_drip",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Tests",
+"FBC, smear, LFT, LDH, clotting"
+],
+[
+"Stabilise",
+"magnesium + BP control"
+],
+[
+"Under 34 weeks",
+"steroids if time allows"
+],
+[
+"Deliver",
+"platelets if < 50 for caesarean"
+]
+]
+},
+"lines": [
+"Now, the workup and treatment.",
+"Check the full blood count, smear, liver tests, L D H, and clotting.",
+"Stabilise her with magnesium sulfate, and control the blood pressure.",
+"Under thirty-four weeks, give steroids for the baby if there is time.",
+"Then deliver. Give platelets if they are below fifty before a caesarean."
+]
+},
+{
+"img": "enzyme_liver",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p3",
+"big": "Fatty liver: no",
+"sub": "Expect low glucose, DIC"
+},
+"lines": [
+"Now, why are the others wrong? B, acute fatty liver of pregnancy.",
+"Expect low glucose, high ammonia, and clotting failure."
+]
+},
+{
+"img": "itch_palms",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p2",
+"big": "Cholestasis: no",
+"sub": "Itch, not pain or haemolysis"
+},
+"lines": [
+"C, intrahepatic cholestasis.",
+"That causes itch, not pain, and no haemolysis."
+]
+},
+{
+"img": "gallbladder_preg",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "Cholecystitis: no",
+"sub": "No fever, platelets would be normal"
+},
+"lines": [
+"D, acute cholecystitis.",
+"There is no fever, and platelets would be normal."
+]
+},
+{
+"img": "hellp_liver",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Haemolysis",
+"H",
+"#ef4444"
+],
+[
+"Liver enzymes",
+"EL",
+"#f59e0b"
+],
+[
+"Platelets",
+"LP",
+"#8b5cf6"
+]
+],
+"note": "HELLP = severe pre-eclampsia → stabilise and deliver"
+},
+"lines": [
+"Remember it like this. Haemolysis. Elevated liver enzymes. Low platelets.",
+"Help syndrome is severe pre-eclampsia. Stabilise, and deliver."
+]
+},
+{
+"img": "hellp_liver",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q3 · Itchy palms at 32 weeks"
+},
+"lines": [
+"Next: question three."
+]
+}
+]

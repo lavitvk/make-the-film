@@ -1,0 +1,409 @@
+[
+{
+"img": "newborn",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Breathless 3 weeks after birth"
+},
+"lines": [
+"Medical and surgical complications of pregnancy. Question nine. Breathless three weeks after birth."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"32-year-old woman, 3 weeks after birth",
+"p1",
+0
+],
+[
+", has worsening breathlessness, ",
+null,
+0
+],
+[
+"orthopnoea and leg oedema",
+"p2",
+1
+],
+[
+". She has bibasal crackles. ",
+null,
+1
+],
+[
+"Echocardiogram: ejection fraction 30%",
+"p3",
+2
+],
+[
+". What is the ",
+null,
+2
+],
+[
+"most likely diagnosis",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Pulmonary embolism",
+"Postpartum pre-eclampsia",
+"Peripartum cardiomyopathy",
+"Normal postpartum change"
+],
+"ok": 2,
+"topic": "Medical and Surgical Complications of Pregnancy",
+"n": 9
+},
+{
+"img": "newborn",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty-two year old woman, three weeks after giving birth, has worsening breathlessness, breathlessness lying flat, and leg swelling.",
+"She has crackles at both lung bases. Her echocardiogram shows an ejection fraction of thirty percent.",
+"What is the most likely diagnosis?"
+]
+},
+{
+"img": "newborn",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Pulmonary embolism.",
+"B. Postpartum pre-eclampsia.",
+"C. Peripartum cardiomyopathy.",
+"D. A normal postpartum change."
+]
+},
+{
+"img": "newborn",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Timing",
+"big": "3 weeks postpartum",
+"sub": "The risk window"
+},
+"lines": [
+"Let us decode the clues. She is three weeks after giving birth.",
+"That is inside the risk window for heart failure of pregnancy."
+]
+},
+{
+"img": "breathless_preg",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The symptoms",
+"big": "Orthopnoea + oedema",
+"sub": "Heart failure picture"
+},
+"lines": [
+"She is breathless, worse lying flat, with leg swelling and crackles.",
+"That is heart failure."
+]
+},
+{
+"img": "ppcm_heart",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "EF 30%",
+"sub": "Weak left ventricle"
+},
+"lines": [
+"The key clue: an ejection fraction of thirty percent.",
+"The left ventricle is pumping poorly."
+]
+},
+{
+"img": "ppcm_heart",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Diagnosis?? → peripartum cardiomyopathy",
+"rows": [
+[
+"Timing",
+"last month to 5 months after"
+],
+[
+"Heart",
+"EF below 45%"
+],
+[
+"Symptoms",
+"breathless, orthopnoea, oedema"
+],
+[
+"Exclude",
+"other causes of failure"
+]
+],
+"hi": [
+1,
+2
+]
+},
+"lines": [
+"Here is peripartum cardiomyopathy.",
+"It appears from the last month of pregnancy to five months after. The ejection fraction falls below forty-five percent. Symptoms: breathlessness, orthopnoea, and oedema. Other causes of heart failure must be excluded."
+]
+},
+{
+"img": "ppcm_heart",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "C · Peripartum cardiomyopathy",
+"sub": "Postpartum heart failure, EF < 45% → PPCM"
+},
+"lines": [
+"So the answer is C, peripartum cardiomyopathy.",
+"New heart failure around birth, with a weak ventricle and no other cause."
+]
+},
+{
+"img": "heart_output",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Tests",
+"echo, BNP, ECG, chest X-ray"
+],
+[
+"Treat",
+"diuretic, ACE inhibitor, beta-blocker"
+],
+[
+"EF < 30%",
+"anticoagulate; consider bromocriptine"
+],
+[
+"Future",
+"counsel: high recurrence risk"
+]
+]
+},
+"lines": [
+"Now, the workup and treatment.",
+"Check the echo, B N P, E C G, and a chest X ray.",
+"Treat heart failure with a diuretic, an A C E inhibitor after birth, and a beta blocker.",
+"With a very low ejection fraction, anticoagulate, and consider bromocriptine.",
+"Counsel her: the risk of recurrence in another pregnancy is high, especially if the heart does not recover."
+]
+},
+{
+"img": "breathless_preg",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "PE: no",
+"sub": "Does not lower the EF like this"
+},
+"lines": [
+"Now, why are the others wrong? A, pulmonary embolism.",
+"It causes sudden breathlessness, not orthopnoea with a weak left ventricle."
+]
+},
+{
+"img": "bp_patient",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p2",
+"big": "Pre-eclampsia: no",
+"sub": "No hypertension or protein"
+},
+"lines": [
+"B, postpartum pre-eclampsia.",
+"There is no high blood pressure or protein in the stem."
+]
+},
+{
+"img": "gp_woman",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "Normal: never",
+"sub": "EF 30% is never normal"
+},
+"lines": [
+"D, a normal postpartum change.",
+"An ejection fraction of thirty percent is never normal."
+]
+},
+{
+"img": "ppcm_heart",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Around birth",
+"NEW FAILURE",
+"#ef4444"
+],
+[
+"Echo",
+"EF < 45%",
+"#3b82f6"
+],
+[
+"Diagnosis",
+"PPCM",
+"#8b5cf6"
+]
+],
+"note": "Breathless lying flat after birth → get an echo"
+},
+"lines": [
+"Remember it like this. New heart failure around birth, with an ejection fraction below forty-five percent, is peripartum cardiomyopathy.",
+"Breathless lying flat after birth: get an echo."
+]
+},
+{
+"img": "ppcm_heart",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q10 · Upper abdominal pain after a fatty meal"
+},
+"lines": [
+"Next: question ten."
+]
+}
+]

@@ -1,0 +1,419 @@
+[
+{
+"img": "booking_visit",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Vomiting at 9 weeks"
+},
+"lines": [
+"Medical and surgical complications of pregnancy. Question five. Vomiting at nine weeks."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"24-year-old woman at 9 weeks",
+"p1",
+0
+],
+[
+" has ",
+null,
+0
+],
+[
+"vomited many times a day for 2 weeks",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"She has ",
+null,
+1
+],
+[
+"lost 6% of her weight; urine ketones 3+",
+"p3",
+1
+],
+[
+". IV fluids are planned. ",
+null,
+1
+],
+[
+"What must be ",
+null,
+2
+],
+[
+"given before any dextrose",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Potassium chloride",
+"Metoclopramide",
+"Thiamine",
+"Folic acid"
+],
+"ok": 2,
+"topic": "Medical and Surgical Complications of Pregnancy",
+"n": 5
+},
+{
+"img": "booking_visit",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-four year old woman, at nine weeks of pregnancy, has vomited many times a day for two weeks.",
+"She has lost six percent of her body weight, and her urine shows three plus ketones. I V fluids are planned.",
+"What must be given before any dextrose?"
+]
+},
+{
+"img": "booking_visit",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Potassium chloride.",
+"B. Metoclopramide.",
+"C. Thiamine.",
+"D. Folic acid."
+]
+},
+{
+"img": "booking_visit",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Early",
+"big": "9 weeks",
+"sub": "Peak hCG time"
+},
+"lines": [
+"Let us decode the clues. She is nine weeks pregnant.",
+"Nausea peaks with the pregnancy hormone, at nine to twelve weeks."
+]
+},
+{
+"img": "hyperemesis",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The vomiting",
+"big": "Many times daily",
+"sub": "Not ordinary morning sickness"
+},
+"lines": [
+"She has vomited many times a day for two weeks.",
+"This is beyond ordinary morning sickness."
+]
+},
+{
+"img": "urine_dip",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "6% loss + ketones",
+"sub": "Hyperemesis gravidarum"
+},
+"lines": [
+"The key clue: more than five percent weight loss, with ketones.",
+"That is hyperemesis gravidarum."
+]
+},
+{
+"img": "hyperemesis",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Before dextrose?? → hyperemesis",
+"rows": [
+[
+"Definition",
+"vomiting, weight loss > 5%"
+],
+[
+"Signs",
+"ketones, dehydration, low K"
+],
+[
+"Risk",
+"Wernicke encephalopathy"
+],
+[
+"Prevent",
+"thiamine before dextrose"
+]
+],
+"hi": [
+2,
+3
+]
+},
+"lines": [
+"Here is hyperemesis gravidarum.",
+"Vomiting with more than five percent weight loss. Signs: ketones, dehydration, and low potassium. The danger is Wernicke encephalopathy. Prevent it with thiamine before any dextrose."
+]
+},
+{
+"img": "injection",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "C · Thiamine",
+"sub": "Hyperemesis → thiamine before dextrose"
+},
+"lines": [
+"So the answer is C, thiamine.",
+"Dextrose without thiamine can tip her into Wernicke encephalopathy."
+]
+},
+{
+"img": "hyperemesis",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Tests",
+"U&E, K, LFT, TFT, ultrasound"
+],
+[
+"Fluids",
+"normal saline + KCl; thiamine"
+],
+[
+"Antiemetics",
+"cyclizine → ondansetron/metoclo"
+],
+[
+"Also",
+"LMWH while admitted"
+]
+]
+},
+"lines": [
+"Now, the workup and treatment.",
+"Check urea, electrolytes, potassium, liver and thyroid tests, and scan for twins or a molar pregnancy.",
+"Rehydrate with normal saline and potassium, and give thiamine.",
+"Start an antiemetic like cyclizine, then ondansetron or metoclopramide if needed.",
+"Give clot prevention while she is admitted and dehydrated."
+]
+},
+{
+"img": "iv_antibiotics",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "Potassium: needed, but",
+"sub": "Not the dextrose rule"
+},
+"lines": [
+"Now, why are the others wrong? A, potassium chloride.",
+"She may need it, but it does not prevent Wernicke."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p2",
+"big": "Metoclopramide: later",
+"sub": "Antiemetic, not protective"
+},
+"lines": [
+"B, metoclopramide.",
+"A useful antiemetic, but it does not protect the brain."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p1",
+"big": "Folic acid: routine",
+"sub": "Not urgent here"
+},
+"lines": [
+"D, folic acid.",
+"Routine in early pregnancy, but it does not prevent Wernicke."
+]
+},
+{
+"img": "hyperemesis",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Vomiting + ketones",
+"HYPEREMESIS",
+"#f59e0b"
+],
+[
+"Before dextrose",
+"THIAMINE",
+"#ef4444"
+],
+[
+"Fluids",
+"SALINE + K",
+"#10b981"
+]
+],
+"note": "Confusion, ataxia, eye signs = Wernicke"
+},
+"lines": [
+"Remember it like this. Vomiting with ketones is hyperemesis. Before dextrose, thiamine. Fluids: saline with potassium.",
+"Confusion, unsteadiness, and eye signs mean Wernicke encephalopathy."
+]
+},
+{
+"img": "hyperemesis",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q6 · A swollen calf at 24 weeks"
+},
+"lines": [
+"Next: question six."
+]
+}
+]

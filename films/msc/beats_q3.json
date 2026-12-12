@@ -1,0 +1,418 @@
+[
+{
+"img": "preg28",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Itchy palms at 32 weeks"
+},
+"lines": [
+"Medical and surgical complications of pregnancy. Question three. Itchy palms at thirty-two weeks."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"28-year-old woman at 32 weeks",
+"p1",
+0
+],
+[
+" has ",
+null,
+0
+],
+[
+"severe itching of palms and soles",
+"p2",
+0
+],
+[
+", ",
+null,
+0
+],
+[
+"worse at night, with no rash. ",
+null,
+1
+],
+[
+"Serum bile acids are 45 µmol/L",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"most appropriate management",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Topical steroid cream",
+"Reassure, antihistamine only",
+"Deliver now",
+"Ursodeoxycholic acid, plan birth"
+],
+"ok": 3,
+"topic": "Medical and Surgical Complications of Pregnancy",
+"n": 3
+},
+{
+"img": "preg28",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-eight year old woman, at thirty-two weeks of pregnancy, has severe itching of the palms and soles, worse at night, with no rash.",
+"Her serum bile acids are forty-five micromoles per litre.",
+"What is the most appropriate management?"
+]
+},
+{
+"img": "preg28",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Topical steroid cream.",
+"B. Reassure, with an antihistamine only.",
+"C. Deliver now.",
+"D. Ursodeoxycholic acid, and plan the birth."
+]
+},
+{
+"img": "preg28",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Pregnant",
+"big": "32 weeks",
+"sub": "Third trimester"
+},
+"lines": [
+"Let us decode the clues. She is thirty-two weeks pregnant.",
+"Cholestasis usually appears in the third trimester."
+]
+},
+{
+"img": "itch_palms",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The itch",
+"big": "Palms + soles",
+"sub": "No rash, worse at night"
+},
+"lines": [
+"She itches on the palms and soles, worse at night, with no rash.",
+"Itch without a rash points to the liver."
+]
+},
+{
+"img": "enzyme_liver",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Bile acids 45",
+"sub": "Raised bile acids"
+},
+"lines": [
+"The key clue: raised bile acids.",
+"That confirms cholestasis of pregnancy."
+]
+},
+{
+"img": "itch_palms",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Management?? → cholestasis of pregnancy",
+"rows": [
+[
+"Symptom",
+"itch of palms and soles, no rash"
+],
+[
+"Test",
+"bile acids raised"
+],
+[
+"Risk",
+"stillbirth if bile acids high"
+],
+[
+"Treat",
+"ursodeoxycholic acid; deliver"
+]
+],
+"hi": [
+3
+]
+},
+"lines": [
+"Here is cholestasis of pregnancy.",
+"Itch of the palms and soles, with no rash. The test is raised bile acids. The risk is stillbirth when bile acids are very high. Treat the itch with ursodeoxycholic acid, and time the birth."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "D · Ursodeoxycholic acid, plan birth",
+"sub": "Cholestasis → ursodeoxycholic acid, plan birth"
+},
+"lines": [
+"So the answer is D, ursodeoxycholic acid, and plan the birth.",
+"It eases the itch, and bile acids decide when to deliver."
+]
+},
+{
+"img": "enzyme_liver",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Exclude",
+"hepatitis, gallstones, other"
+],
+[
+"Treat",
+"ursodeoxycholic acid; emollients"
+],
+[
+"Monitor",
+"bile acids + LFT weekly"
+],
+[
+"Birth",
+"40–99: deliver 38–39 weeks"
+]
+]
+},
+"lines": [
+"Now, the workup and treatment.",
+"Exclude other causes: viral hepatitis, gallstones, and autoimmune liver disease.",
+"Give ursodeoxycholic acid for the itch, with emollients.",
+"Check bile acids and liver tests about weekly.",
+"Bile acids from forty to ninety-nine: plan birth at thirty-eight to thirty-nine weeks. A hundred or more: thirty-five to thirty-six."
+]
+},
+{
+"img": "itch_palms",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p2",
+"big": "Steroid cream: no",
+"sub": "There is no rash"
+},
+"lines": [
+"Now, why are the others wrong? A, topical steroid cream.",
+"There is no rash to treat. The problem is in the liver."
+]
+},
+{
+"img": "gp_woman",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p3",
+"big": "Reassure: unsafe",
+"sub": "Bile acids raise stillbirth risk"
+},
+"lines": [
+"B, reassure, with an antihistamine only.",
+"High bile acids carry a stillbirth risk. She needs follow up."
+]
+},
+{
+"img": "labour_ward",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p1",
+"big": "Deliver now: too early",
+"sub": "Not at 32 weeks for this level"
+},
+"lines": [
+"C, deliver now.",
+"At thirty-two weeks, with this level, birth can wait until thirty-eight weeks."
+]
+},
+{
+"img": "itch_palms",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Itch, no rash",
+"BILE ACIDS",
+"#f59e0b"
+],
+[
+"Treat",
+"URSO",
+"#10b981"
+],
+[
+"Timing",
+"BY BILE ACIDS",
+"#8b5cf6"
+]
+],
+"note": "Itch resolves within days of birth; recurs in later pregnancies"
+},
+"lines": [
+"Remember it like this. Itch with no rash: check bile acids. Treat with urso. Bile acids decide the timing.",
+"The itch settles within days of birth, and often returns in later pregnancies."
+]
+},
+{
+"img": "itch_palms",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q4 · Right-sided pain at 20 weeks"
+},
+"lines": [
+"Next: question four."
+]
+}
+]

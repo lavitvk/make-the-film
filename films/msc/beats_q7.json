@@ -1,0 +1,409 @@
+[
+{
+"img": "booking_visit",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Palpitations at 8 weeks"
+},
+"lines": [
+"Medical and surgical complications of pregnancy. Question seven. Palpitations at eight weeks."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"25-year-old woman at 8 weeks",
+"p1",
+0
+],
+[
+" has palpitations, weight loss, ",
+null,
+0
+],
+[
+"a diffuse goitre and proptosis",
+"p2",
+1
+],
+[
+". TSH is suppressed, free T4 high, ",
+null,
+1
+],
+[
+"TSH-receptor antibodies positive",
+"p3",
+2
+],
+[
+". What is the ",
+null,
+2
+],
+[
+"most appropriate treatment",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Carbimazole",
+"Radioactive iodine",
+"Total thyroidectomy now",
+"Propylthiouracil"
+],
+"ok": 3,
+"topic": "Medical and Surgical Complications of Pregnancy",
+"n": 7
+},
+{
+"img": "booking_visit",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-five year old woman, at eight weeks of pregnancy, has palpitations, weight loss, a diffuse goitre, and bulging eyes.",
+"Her T S H is suppressed, free thyroxine is high, and T S H receptor antibodies are positive.",
+"What is the most appropriate treatment?"
+]
+},
+{
+"img": "booking_visit",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Carbimazole.",
+"B. Radioactive iodine.",
+"C. Total thyroidectomy now.",
+"D. Propylthiouracil."
+]
+},
+{
+"img": "booking_visit",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Early",
+"big": "8 weeks",
+"sub": "Organs forming now"
+},
+"lines": [
+"Let us decode the clues. She is eight weeks pregnant.",
+"The baby's organs are forming right now."
+]
+},
+{
+"img": "graves_preg",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The signs",
+"big": "Goitre + eyes",
+"sub": "Graves disease features"
+},
+"lines": [
+"She has palpitations, weight loss, a diffuse goitre, and bulging eyes.",
+"Eye signs point to Graves disease."
+]
+},
+{
+"img": "thyroid",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "TRAb positive",
+"sub": "Graves, not just hCG"
+},
+"lines": [
+"The key clue: receptor antibodies are positive.",
+"This is Graves disease, not the harmless thyroid effect of early pregnancy."
+]
+},
+{
+"img": "thyroid",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Treatment?? → Graves disease in pregnancy",
+"rows": [
+[
+"Diagnosis",
+"low TSH, high FT4, TRAb +"
+],
+[
+"1st trimester",
+"propylthiouracil"
+],
+[
+"2nd trimester on",
+"switch to carbimazole"
+],
+[
+"Never",
+"radioactive iodine"
+]
+],
+"hi": [
+1,
+2
+]
+},
+"lines": [
+"Here is Graves disease in pregnancy.",
+"Low T S H, high free thyroxine, and positive antibodies. In the first trimester, use propylthiouracil. From the second trimester, switch to carbimazole. Never radioactive iodine."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "D · Propylthiouracil",
+"sub": "Graves in 1st trimester → propylthiouracil"
+},
+"lines": [
+"So the answer is D, propylthiouracil.",
+"Carbimazole in early pregnancy can cause scalp and gut defects."
+]
+},
+{
+"img": "thyroid",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Tests",
+"TSH, FT4, TRAb; exclude hCG cause"
+],
+[
+"Treat",
+"PTU now; propranolol briefly"
+],
+[
+"Target",
+"FT4 at upper normal, lowest dose"
+],
+[
+"Baby",
+"growth + heart rate; neonatal TFT"
+]
+]
+},
+"lines": [
+"Now, the workup and treatment.",
+"Check T S H, free thyroxine, and receptor antibodies, to separate Graves from the hormone effect of early pregnancy.",
+"Give propylthiouracil now, with propranolol briefly for symptoms.",
+"Aim for free thyroxine at the top of normal, on the lowest dose.",
+"Antibodies cross the placenta, so watch fetal growth and heart rate, and test the newborn's thyroid."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p1",
+"big": "Carbimazole: not yet",
+"sub": "Birth defects in 1st trimester"
+},
+"lines": [
+"Now, why are the others wrong? A, carbimazole.",
+"In the first trimester it can cause birth defects. It is used later."
+]
+},
+{
+"img": "thyroid",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p1",
+"big": "Radioiodine: never",
+"sub": "Destroys the fetal thyroid"
+},
+"lines": [
+"B, radioactive iodine.",
+"It destroys the fetal thyroid. Never in pregnancy."
+]
+},
+{
+"img": "theatre",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p2",
+"big": "Surgery now: no",
+"sub": "Only if drugs fail; 2nd trimester"
+},
+"lines": [
+"C, total thyroidectomy now.",
+"Surgery is only for drug failure, and then in the second trimester."
+]
+},
+{
+"img": "graves_preg",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"1st trimester",
+"PTU",
+"#10b981"
+],
+[
+"2nd onwards",
+"CARBIMAZOLE",
+"#8b5cf6"
+],
+[
+"Pregnancy",
+"NO RADIOIODINE",
+"#ef4444"
+]
+],
+"note": "PTU: liver toxicity; carbimazole: birth defects"
+},
+"lines": [
+"Remember it like this. First trimester: propylthiouracil. Second trimester onwards: carbimazole. In pregnancy, no radioactive iodine.",
+"Propylthiouracil risks the liver. Carbimazole risks birth defects."
+]
+},
+{
+"img": "graves_preg",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q8 · A car crash at 32 weeks"
+},
+"lines": [
+"Next: question eight."
+]
+}
+]
