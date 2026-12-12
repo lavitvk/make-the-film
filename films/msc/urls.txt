@@ -6,3 +6,7 @@ hyperemesis https://cdn.openart.ai/openart-ai/production/2026-12/create-image/Ui
 dvt_leg https://cdn.openart.ai/openart-ai/production/2026-12/create-image/Ui2Cl7UjZybhl7UCM3yp/gpt-image-2-6-flare-1_1797107748417_6d20723f.png
 graves_preg https://cdn.openart.ai/openart-ai/production/2026-12/create-image/Ui2Cl7UjZybhl7UCM3yp/gpt-image-2-6-flare-1_1797107749101_3d18a688.png
 seatbelt_preg https://cdn.openart.ai/openart-ai/production/2026-12/create-image/Ui2Cl7UjZybhl7UCM3yp/gpt-image-2-6-flare-1_1797107751180_24ffb5f7.png
+ppcm_heart https://cdn.openart.ai/openart-ai/production/2026-12/create-image/Ui2Cl7UjZybhl7UCM3yp/gpt-image-2-6-flare-1_1797108033483_5c940d78.png
+gallbladder_preg https://cdn.openart.ai/openart-ai/production/2026-12/create-image/Ui2Cl7UjZybhl7UCM3yp/gpt-image-2-6-flare-1_1797108034346_80c886e4.png
+duplex_leg https://cdn.openart.ai/openart-ai/production/2026-12/create-image/Ui2Cl7UjZybhl7UCM3yp/gpt-image-2-6-flare-1_1797108038737_80698a97.png
+left_tilt https://cdn.openart.ai/openart-ai/production/2026-12/create-image/Ui2Cl7UjZybhl7UCM3yp/gpt-image-2-6-flare-1_1797108040738_a5146b02.png
