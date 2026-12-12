@@ -1,0 +1,380 @@
+[
+{
+"img": "dv_support",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Domestic violence"
+},
+"lines": [
+"Legal and Ethics in Gynaecology. Question four. Domestic violence."
+],
+"stem": [
+[
+"A 32-year-old woman attends with ",
+null,
+0
+],
+[
+"bruises on her arms",
+"p1",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"Alone with the doctor, she ",
+null,
+1
+],
+[
+"says her husband hits her",
+"p2",
+1
+],
+[
+". She has ",
+null,
+1
+],
+[
+"no children",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"She ",
+null,
+2
+],
+[
+"asks you not to call the police",
+"p4",
+2
+],
+[
+". What is the most appropriate next step? ",
+null,
+2
+]
+],
+"opts": [
+"Document, assess safety, refer to protection team",
+"Call her husband to discuss",
+"Advise her to keep the family together",
+"Treat bruises, no further action"
+],
+"ok": 0,
+"topic": "Legal and Ethics in Gynaecology",
+"n": 4
+},
+{
+"img": "dv_support",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty-two year old woman attends with bruises on her arms.",
+"Alone with the doctor, she says her husband hits her. She has no children.",
+"She asks you not to call the police. What is the most appropriate next step?"
+]
+},
+{
+"img": "dv_support",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Document, assess safety, and refer to the protection team.",
+"B. Call her husband to discuss.",
+"C. Advise her to keep the family together.",
+"D. Treat the bruises, with no further action."
+]
+},
+{
+"img": "dv_support",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Injuries",
+"big": "Bruises",
+"sub": "Record them carefully"
+},
+"lines": [
+"Let us decode the clues. Bruises on her arms.",
+"These must be recorded carefully."
+]
+},
+{
+"img": "gp_listen",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Disclosure",
+"big": "She tells you",
+"sub": "Believe her, thank her"
+},
+"lines": [
+"Alone with the doctor, she discloses abuse.",
+"Believe her, and thank her for telling you."
+]
+},
+{
+"img": "dv_support",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Her safety",
+"sub": "Assess the risk now"
+},
+"lines": [
+"The key clue: she is afraid, and at risk.",
+"Her safety must be assessed now."
+]
+},
+{
+"img": "dv_support",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Disclosure?? → domestic violence",
+"rows": [
+[
+"Ask",
+"privately, without partner"
+],
+[
+"Document",
+"injuries, her own words"
+],
+[
+"Assess",
+"safety, children at home"
+],
+[
+"Refer",
+"hospital protection team"
+]
+],
+"hi": [
+1,
+2,
+3
+]
+},
+"lines": [
+"Here is domestic violence.",
+"Ask privately, without the partner. Document the injuries, in her own words. Assess her safety, and any children at home. Refer her to the hospital protection team."
+]
+},
+{
+"img": "dv_support",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "A · Document, assess safety, refer to protection team",
+"sub": "Abuse disclosed → document, assess safety, refer to protection services"
+},
+"lines": [
+"So the answer is A. Document, assess her safety, and refer to the protection team.",
+"Give her a safety plan, and follow local reporting rules."
+]
+},
+{
+"img": "phone_doctor",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p2",
+"big": "Husband: danger",
+"sub": "May raise her risk"
+},
+"lines": [
+"Now, why are the others wrong? B, call her husband.",
+"This breaks her confidence, and may put her in more danger."
+]
+},
+{
+"img": "gp_woman",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p2",
+"big": "Keep together: unsafe",
+"sub": "Ignores the abuse"
+},
+"lines": [
+"C, advise her to keep the family together.",
+"It ignores the abuse, and leaves her unsafe."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p1",
+"big": "Nothing more: missed",
+"sub": "Violence often escalates"
+},
+"lines": [
+"D, treat the bruises, with no further action.",
+"Violence often escalates. This misses the chance to help."
+]
+},
+{
+"img": "dv_support",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Disclosure",
+"BELIEVE HER",
+"#8b5cf6"
+],
+[
+"Injuries",
+"DOCUMENT",
+"#10b981"
+],
+[
+"Risk",
+"REFER",
+"#ef4444"
+]
+],
+"note": "Domestic violence often first appears in gynaecology clinics"
+},
+"lines": [
+"Remember it like this. A disclosure: believe her. Injuries: document them. Risk: refer.",
+"Domestic violence often first appears in gynaecology clinics."
+]
+},
+{
+"img": "dv_support",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q5 · Sexual assault"
+},
+"lines": [
+"Next: question five."
+]
+}
+]

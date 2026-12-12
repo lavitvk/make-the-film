@@ -1,0 +1,379 @@
+[
+{
+"img": "disability_family",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Least restrictive"
+},
+"lines": [
+"Legal and Ethics in Gynaecology. Question two. Least restrictive."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"22-year-old woman with a severe intellectual disability",
+"p1",
+0
+],
+[
+" has heavy periods. ",
+null,
+0
+],
+[
+"Her ",
+null,
+1
+],
+[
+"parents request a hysterectomy",
+"p2",
+1
+],
+[
+" because ",
+null,
+1
+],
+[
+"menstrual hygiene is difficult",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"She ",
+null,
+2
+],
+[
+"cannot understand the decision",
+"p4",
+2
+],
+[
+". What is the most appropriate management? ",
+null,
+2
+]
+],
+"opts": [
+"Hysterectomy, as parents consent",
+"Best interests: try hormonal treatment",
+"No treatment",
+"Endometrial ablation at once"
+],
+"ok": 1,
+"topic": "Legal and Ethics in Gynaecology",
+"n": 2
+},
+{
+"img": "disability_family",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-two year old woman with a severe intellectual disability has heavy periods.",
+"Her parents request a hysterectomy, because menstrual hygiene is difficult.",
+"She cannot understand the decision. What is the most appropriate management?"
+]
+},
+{
+"img": "disability_family",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Hysterectomy, as her parents consent.",
+"B. Best interests, and try hormonal treatment.",
+"C. No treatment.",
+"D. Endometrial ablation at once."
+]
+},
+{
+"img": "disability_family",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · The patient",
+"big": "An adult",
+"sub": "She has rights of her own"
+},
+"lines": [
+"Let us decode the clues. She is an adult, with a severe intellectual disability.",
+"She has rights of her own."
+]
+},
+{
+"img": "disability_family",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The request",
+"big": "Parents want surgery",
+"sub": "Parents cannot simply decide"
+},
+"lines": [
+"Her parents request a hysterectomy.",
+"Parents cannot simply decide for an adult."
+]
+},
+{
+"img": "coil_consult",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Hygiene only",
+"sub": "Not a disease to remove"
+},
+"lines": [
+"The key clue: the reason is menstrual hygiene.",
+"There is no disease that needs removing."
+]
+},
+{
+"img": "disability_family",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "No capacity?? → best interests",
+"rows": [
+[
+"First",
+"assess her capacity"
+],
+[
+"No capacity",
+"decide in her best interests"
+],
+[
+"Choose",
+"least restrictive option"
+],
+[
+"Hysterectomy",
+"never for hygiene alone"
+]
+],
+"hi": [
+2,
+3
+]
+},
+"lines": [
+"Here is decision making without capacity.",
+"First, assess her capacity. If she lacks it, decide in her best interests, with her family. Choose the least restrictive option. A hysterectomy is never done for hygiene alone."
+]
+},
+{
+"img": "coil_consult",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "B · Best interests: try hormonal treatment",
+"sub": "Adult without capacity + hygiene request → best interests, least restrictive option"
+},
+"lines": [
+"So the answer is B. Act in her best interests, and try hormonal treatment.",
+"Options include a hormonal coil, the pill, or a progestogen injection."
+]
+},
+{
+"img": "laparoscopy_tower",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p2",
+"big": "Hysterectomy: too far",
+"sub": "Permanent, major surgery"
+},
+"lines": [
+"Now, why are the others wrong? A, hysterectomy, as her parents consent.",
+"It is permanent major surgery. Parents alone cannot authorise it for hygiene."
+]
+},
+{
+"img": "gp_woman",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p3",
+"big": "Nothing: neglect",
+"sub": "Her problem is real"
+},
+"lines": [
+"C, no treatment.",
+"Her heavy periods are a real problem. Doing nothing fails her."
+]
+},
+{
+"img": "hysteroscopy",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p4",
+"big": "Ablation: not first",
+"sub": "Try reversible first"
+},
+"lines": [
+"D, endometrial ablation at once.",
+"Reversible hormonal options come first."
+]
+},
+{
+"img": "disability_family",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"No capacity",
+"BEST INTERESTS",
+"#8b5cf6"
+],
+[
+"Many options",
+"GENTLEST FIRST",
+"#10b981"
+],
+[
+"Hygiene only",
+"NO HYSTERECTOMY",
+"#ef4444"
+]
+],
+"note": "Parents advise, but the doctor acts in her best interests"
+},
+"lines": [
+"Remember it like this. No capacity: act in her best interests. Many options: choose the least restrictive. Hygiene alone: no hysterectomy.",
+"Parents advise, but the doctor acts in her best interests."
+]
+},
+{
+"img": "disability_family",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q3 · Conscientious objection"
+},
+"lines": [
+"Next: question three."
+]
+}
+]

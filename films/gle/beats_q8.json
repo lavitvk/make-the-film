@@ -1,0 +1,378 @@
+[
+{
+"img": "embryo_tank",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Frozen embryos"
+},
+"lines": [
+"Legal and Ethics in Gynaecology. Question eight. Frozen embryos."
+],
+"stem": [
+[
+"A couple had ",
+null,
+0
+],
+[
+"IVF with frozen embryos",
+"p1",
+0
+],
+[
+" stored. ",
+null,
+0
+],
+[
+"The ",
+null,
+1
+],
+[
+"husband has since died",
+"p2",
+1
+],
+[
+". His widow ",
+null,
+1
+],
+[
+"asks for the embryos to be transferred",
+"p3",
+1
+],
+[
+" ",
+null,
+1
+],
+[
+"to her uterus. In Saudi Arabia, ",
+null,
+2
+],
+[
+"what is the correct response",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Transfer, as she is the mother",
+"Decline: marriage has ended",
+"Donate them to another couple",
+"Transfer if his family agrees"
+],
+"ok": 1,
+"topic": "Legal and Ethics in Gynaecology",
+"n": 8
+},
+{
+"img": "embryo_tank",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A couple had I V F, with frozen embryos stored.",
+"The husband has since died. His widow asks for the embryos to be transferred",
+"to her uterus. In Saudi Arabia, what is the correct response?"
+]
+},
+{
+"img": "embryo_tank",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Transfer, as she is the mother.",
+"B. Decline, as the marriage has ended.",
+"C. Donate them to another couple.",
+"D. Transfer, if his family agrees."
+]
+},
+{
+"img": "embryo_tank",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · The embryos",
+"big": "Frozen embryos",
+"sub": "Created in the marriage"
+},
+"lines": [
+"Let us decode the clues. Frozen embryos from I V F.",
+"They were created during the marriage."
+]
+},
+{
+"img": "gp_woman",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The key clue",
+"big": "Husband died",
+"sub": "The marriage has ended"
+},
+"lines": [
+"The key clue: the husband has died.",
+"The marriage contract has ended."
+]
+},
+{
+"img": "embryo_tank",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The request",
+"big": "Transfer requested",
+"sub": "Not permitted"
+},
+"lines": [
+"She asks for the embryos to be transferred.",
+"This is not permitted."
+]
+},
+{
+"img": "ttc_couple",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Saudi Arabia?? → assisted reproduction",
+"rows": [
+[
+"Allowed",
+"husband and wife, in marriage"
+],
+[
+"Not allowed",
+"donor sperm, eggs, embryos"
+],
+[
+"Not allowed",
+"surrogacy"
+],
+[
+"Death or divorce",
+"embryos cannot be used"
+]
+],
+"hi": [
+3
+]
+},
+"lines": [
+"Here are the rules on assisted reproduction in Saudi Arabia.",
+"Allowed: husband and wife, during the marriage. Not allowed: donor sperm, eggs, or embryos. Not allowed: surrogacy. After death or divorce, the embryos cannot be used."
+]
+},
+{
+"img": "embryo_tank",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "B · Decline: marriage has ended",
+"sub": "Husband died → marriage ended → embryos cannot be transferred"
+},
+"lines": [
+"So the answer is B. Decline, as the marriage has ended.",
+"Explain kindly, and offer support and counselling."
+]
+},
+{
+"img": "ttc_couple",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p2",
+"big": "Mother: not enough",
+"sub": "Marriage must be ongoing"
+},
+"lines": [
+"Now, why are the others wrong? A, transfer, as she is the mother.",
+"Transfer is allowed only during an ongoing marriage."
+]
+},
+{
+"img": "couple_plan",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p1",
+"big": "Donation: forbidden",
+"sub": "No donor embryos"
+},
+"lines": [
+"C, donate them to another couple.",
+"Donor embryos are not permitted."
+]
+},
+{
+"img": "family_corridor",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "Family: cannot decide",
+"sub": "Rule does not change"
+},
+"lines": [
+"D, transfer, if his family agrees.",
+"His family's agreement does not change the rule."
+]
+},
+{
+"img": "embryo_tank",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"In marriage",
+"ALLOWED",
+"#10b981"
+],
+[
+"Third party",
+"FORBIDDEN",
+"#ef4444"
+],
+[
+"Death, divorce",
+"NO TRANSFER",
+"#8b5cf6"
+]
+],
+"note": "Assisted reproduction is only for a married couple, during the marriage"
+},
+"lines": [
+"Remember it like this. Within marriage: allowed. Any third party: forbidden. After death or divorce: no transfer.",
+"Assisted reproduction is only for a married couple, during the marriage."
+]
+},
+{
+"img": "embryo_tank",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q9 · Partner notification"
+},
+"lines": [
+"Next: question nine."
+]
+}
+]

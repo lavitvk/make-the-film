@@ -1,0 +1,379 @@
+[
+{
+"img": "consent_talk",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Consent limits"
+},
+"lines": [
+"Legal and Ethics in Gynaecology. Question one. Consent limits."
+],
+"stem": [
+[
+"A 30-year-old woman consents to a ",
+null,
+0
+],
+[
+"diagnostic laparoscopy only",
+"p1",
+0
+],
+[
+" for pelvic pain. ",
+null,
+0
+],
+[
+"At surgery, a ",
+null,
+1
+],
+[
+"4 cm smooth ovarian cyst",
+"p2",
+1
+],
+[
+" is found. It looks ",
+null,
+1
+],
+[
+"benign, with no bleeding or torsion",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"She is ",
+null,
+2
+],
+[
+"asleep under anaesthesia",
+"p4",
+2
+],
+[
+". What is the most appropriate action? ",
+null,
+2
+]
+],
+"opts": [
+"Leave the cyst; discuss after surgery",
+"Remove the ovary now",
+"Ask her husband for consent",
+"Remove the cyst in her best interest"
+],
+"ok": 0,
+"topic": "Legal and Ethics in Gynaecology",
+"n": 1
+},
+{
+"img": "consent_talk",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty year old woman consents to a diagnostic laparoscopy only, for pelvic pain.",
+"At surgery, a four centimetre smooth ovarian cyst is found. It looks benign, with no bleeding or torsion.",
+"She is asleep under anaesthesia. What is the most appropriate action?"
+]
+},
+{
+"img": "consent_talk",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Leave the cyst, and discuss after surgery.",
+"B. Remove the ovary now.",
+"C. Ask her husband for consent.",
+"D. Remove the cyst, in her best interest."
+]
+},
+{
+"img": "consent_talk",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Consent",
+"big": "Diagnosis only",
+"sub": "Consent sets the limit"
+},
+"lines": [
+"Let us decode the clues. She consented to a diagnostic laparoscopy only.",
+"Her consent sets the limit of what we may do."
+]
+},
+{
+"img": "cyst_surgery",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The finding",
+"big": "A simple cyst",
+"sub": "An unexpected finding"
+},
+"lines": [
+"A smooth ovarian cyst is found.",
+"This is an unexpected finding."
+]
+},
+{
+"img": "cyst_surgery",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Not an emergency",
+"sub": "No bleeding, no torsion"
+},
+"lines": [
+"The key clue: it looks benign, with no bleeding or torsion.",
+"Nothing threatens her life now. It can wait."
+]
+},
+{
+"img": "consent_talk",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Asleep?? → limits of consent",
+"rows": [
+[
+"Valid consent",
+"informed, voluntary, capable"
+],
+[
+"Covers",
+"only the procedure agreed"
+],
+[
+"Extend only if",
+"needed to save life or organ"
+],
+[
+"Otherwise",
+"stop, document, discuss later"
+]
+],
+"hi": [
+1,
+3
+]
+},
+"lines": [
+"Here are the limits of consent.",
+"Valid consent is informed, voluntary, and given by a capable patient. It covers only the procedure agreed. Extend the operation only if needed to save her life, or an organ. Otherwise, stop, document, and discuss it later."
+]
+},
+{
+"img": "consent_talk",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "A · Leave the cyst; discuss after surgery",
+"sub": "Consent for diagnosis only + no emergency → do not extend the operation"
+},
+"lines": [
+"So the answer is A. Leave the cyst, and discuss it after surgery.",
+"Once she is awake, she decides, with full information."
+]
+},
+{
+"img": "laparoscopy_tower",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p1",
+"big": "Ovary out: assault",
+"sub": "No consent, no emergency"
+},
+"lines": [
+"Now, why are the others wrong? B, remove the ovary now.",
+"Without consent and without an emergency, this is battery. It also harms her fertility."
+]
+},
+{
+"img": "couple_plan",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p4",
+"big": "Husband: cannot consent",
+"sub": "Only she can consent"
+},
+"lines": [
+"C, ask her husband for consent.",
+"No one can consent for a capable adult. Only she can decide."
+]
+},
+{
+"img": "lap_view",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "Best interest: not here",
+"sub": "Only in true emergency"
+},
+"lines": [
+"D, remove the cyst in her best interest.",
+"Best interest applies only in a true emergency. This can wait."
+]
+},
+{
+"img": "cyst_surgery",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Agreed",
+"DO IT",
+"#10b981"
+],
+[
+"Life at risk",
+"ACT NOW",
+"#f59e0b"
+],
+[
+"Can wait",
+"WAKE AND ASK",
+"#ef4444"
+]
+],
+"note": "Consent covers only what the patient agreed to"
+},
+"lines": [
+"Remember it like this. What she agreed to: do it. If her life is at risk: act now. If it can wait: wake her, and ask.",
+"Consent covers only what the patient agreed to."
+]
+},
+{
+"img": "cyst_surgery",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q2 · Least restrictive"
+},
+"lines": [
+"Next: question two."
+]
+}
+]

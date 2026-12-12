@@ -1,0 +1,378 @@
+[
+{
+"img": "us_long",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Termination of pregnancy"
+},
+"lines": [
+"Legal and Ethics in Gynaecology. Question seven. Termination of pregnancy."
+],
+"stem": [
+[
+"A 34-year-old woman is ",
+null,
+0
+],
+[
+"10 weeks pregnant",
+"p1",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"She has ",
+null,
+1
+],
+[
+"severe pulmonary hypertension",
+"p2",
+1
+],
+[
+", and continuing the pregnancy ",
+null,
+1
+],
+[
+"carries a high risk of death",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"She and her husband ",
+null,
+2
+],
+[
+"request termination",
+"p4",
+2
+],
+[
+". According to Saudi regulations, what is required? ",
+null,
+2
+]
+],
+"opts": [
+"Never permitted",
+"Her request alone",
+"Approval by 3-specialist committee",
+"Wait until fetal viability"
+],
+"ok": 2,
+"topic": "Legal and Ethics in Gynaecology",
+"n": 7
+},
+{
+"img": "us_long",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty-four year old woman is ten weeks pregnant.",
+"She has severe pulmonary hypertension, and continuing the pregnancy carries a high risk of death.",
+"She and her husband request termination. According to Saudi regulations, what is required?"
+]
+},
+{
+"img": "us_long",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Never permitted.",
+"B. Her request alone.",
+"C. Approval by a committee of three specialists.",
+"D. Wait until fetal viability."
+]
+},
+{
+"img": "us_long",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Timing",
+"big": "10 weeks",
+"sub": "Before 120 days"
+},
+"lines": [
+"Let us decode the clues. She is ten weeks pregnant.",
+"This is well before one hundred and twenty days."
+]
+},
+{
+"img": "med_committee",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The disease",
+"big": "Pulmonary hypertension",
+"sub": "Very high maternal death risk"
+},
+"lines": [
+"She has severe pulmonary hypertension.",
+"Pregnancy carries a very high risk of maternal death."
+]
+},
+{
+"img": "med_committee",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Risk to her life",
+"sub": "A recognised ground"
+},
+"lines": [
+"The key clue: continuing threatens her life.",
+"This is a recognised ground for termination."
+]
+},
+{
+"img": "med_committee",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Termination?? → Saudi rules",
+"rows": [
+[
+"Grounds",
+"serious risk to her life or health"
+],
+[
+"Timing",
+"before 120 days of pregnancy"
+],
+[
+"Approval",
+"committee of 3 specialists"
+],
+[
+"Consent",
+"woman and husband, in writing"
+]
+],
+"hi": [
+2
+]
+},
+"lines": [
+"Here are the Saudi rules on termination.",
+"Grounds: a serious risk to her life or health. Timing: before one hundred and twenty days of pregnancy. Approval: a committee of three specialists. Consent: the woman and her husband, in writing."
+]
+},
+{
+"img": "med_committee",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "C · Approval by 3-specialist committee",
+"sub": "Under 120 days + threat to her life → approval by a committee of three specialists"
+},
+"lines": [
+"So the answer is C. Approval by a committee of three specialists.",
+"With written consent, before one hundred and twenty days."
+]
+},
+{
+"img": "consent_talk",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "Never: wrong",
+"sub": "Allowed to save her life"
+},
+"lines": [
+"Now, why are the others wrong? A, never permitted.",
+"Termination is permitted when the mother's life is threatened."
+]
+},
+{
+"img": "gp_woman",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p4",
+"big": "Request alone: no",
+"sub": "Committee must approve"
+},
+"lines": [
+"B, her request alone.",
+"Termination on request is not permitted. A committee must approve."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p1",
+"big": "Waiting: dangerous",
+"sub": "Risk rises with time"
+},
+"lines": [
+"D, wait until fetal viability.",
+"Her risk rises as pregnancy advances. Delay is dangerous."
+]
+},
+{
+"img": "med_committee",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Life at risk",
+"COMMITTEE OF 3",
+"#8b5cf6"
+],
+[
+"Timing",
+"BEFORE 120 DAYS",
+"#f59e0b"
+],
+[
+"On request",
+"NOT ALLOWED",
+"#ef4444"
+]
+],
+"note": "Termination needs written consent and specialist approval"
+},
+"lines": [
+"Remember it like this. Her life at risk: a committee of three. Timing: before one hundred and twenty days. On request alone: not allowed.",
+"Termination needs written consent, and specialist approval."
+]
+},
+{
+"img": "med_committee",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q8 · Frozen embryos"
+},
+"lines": [
+"Next: question eight."
+]
+}
+]

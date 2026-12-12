@@ -1,0 +1,380 @@
+[
+{
+"img": "assault_care",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Sexual assault"
+},
+"lines": [
+"Legal and Ethics in Gynaecology. Question five. Sexual assault."
+],
+"stem": [
+[
+"A 24-year-old woman reports ",
+null,
+0
+],
+[
+"sexual assault 18 hours ago",
+"p1",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"She has ",
+null,
+1
+],
+[
+"not washed or changed",
+"p2",
+1
+],
+[
+", and has ",
+null,
+1
+],
+[
+"a small vaginal tear",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"She is ",
+null,
+2
+],
+[
+"not using contraception",
+"p4",
+2
+],
+[
+". What is the most appropriate management? ",
+null,
+2
+]
+],
+"opts": [
+"Advise a shower and return tomorrow",
+"Send to police before any care",
+"Treat, prevent pregnancy and infection, forensic exam",
+"Pregnancy test in 3 weeks only"
+],
+"ok": 2,
+"topic": "Legal and Ethics in Gynaecology",
+"n": 5
+},
+{
+"img": "assault_care",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-four year old woman reports sexual assault, eighteen hours ago.",
+"She has not washed or changed, and has a small vaginal tear.",
+"She is not using contraception. What is the most appropriate management?"
+]
+},
+{
+"img": "assault_care",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Advise a shower, and return tomorrow.",
+"B. Send her to the police before any care.",
+"C. Treat her, prevent pregnancy and infection, and offer a forensic exam.",
+"D. A pregnancy test in three weeks only."
+]
+},
+{
+"img": "assault_care",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Timing",
+"big": "18 hours",
+"sub": "Prevention still works"
+},
+"lines": [
+"Let us decode the clues. The assault was eighteen hours ago.",
+"Pregnancy and infection can still be prevented."
+]
+},
+{
+"img": "swab_plate",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Evidence",
+"big": "Not washed",
+"sub": "Evidence is preserved"
+},
+"lines": [
+"She has not washed or changed.",
+"Forensic evidence is preserved."
+]
+},
+{
+"img": "assault_care",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "An injury",
+"sub": "Medical care comes first"
+},
+"lines": [
+"The key clue: she has a vaginal tear.",
+"Medical care comes first."
+]
+},
+{
+"img": "ec_pill",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Assault?? → acute care",
+"rows": [
+[
+"Injuries",
+"treat first, any wounds"
+],
+[
+"Pregnancy",
+"emergency contraception"
+],
+[
+"Infection",
+"STI and HIV prophylaxis"
+],
+[
+"Evidence",
+"forensic exam, with consent"
+]
+],
+"hi": [
+1,
+2,
+3
+]
+},
+"lines": [
+"Here is acute care after sexual assault.",
+"Treat any injuries first. Prevent pregnancy, with emergency contraception. Prevent infection, with S T I and H I V prophylaxis. Collect evidence, with a forensic exam, with her consent."
+]
+},
+{
+"img": "ec_pill",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "C · Treat, prevent pregnancy and infection, forensic exam",
+"sub": "Recent assault + no contraception → treat, emergency contraception, prophylaxis, forensic exam"
+},
+"lines": [
+"So the answer is C. Treat her, prevent pregnancy and infection, and offer a forensic exam.",
+"Report as local law requires, and arrange counselling."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p2",
+"big": "Shower: loses evidence",
+"sub": "And delays prevention"
+},
+"lines": [
+"Now, why are the others wrong? A, advise a shower, and return tomorrow.",
+"It destroys evidence, and delays prevention."
+]
+},
+{
+"img": "phone_doctor",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p3",
+"big": "Care comes first",
+"sub": "Never delay treatment"
+},
+"lines": [
+"B, send her to the police before any care.",
+"Medical care is never delayed. Evidence can be collected in hospital."
+]
+},
+{
+"img": "preg_test",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p4",
+"big": "Too late",
+"sub": "Prevention needs speed"
+},
+"lines": [
+"D, a pregnancy test in three weeks only.",
+"Emergency contraception works only if given early."
+]
+},
+{
+"img": "assault_care",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Injuries",
+"TREAT FIRST",
+"#ef4444"
+],
+[
+"Pregnancy",
+"EC NOW",
+"#f59e0b"
+],
+[
+"Evidence",
+"WITH CONSENT",
+"#8b5cf6"
+]
+],
+"note": "Emergency contraception and H I V prophylaxis work best when given early"
+},
+"lines": [
+"Remember it like this. Injuries: treat first. Pregnancy: emergency contraception now. Evidence: only with her consent.",
+"Emergency contraception and H I V prophylaxis work best when given early."
+]
+},
+{
+"img": "assault_care",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q6 · Female genital cutting"
+},
+"lines": [
+"Next: question six."
+]
+}
+]

@@ -1,0 +1,378 @@
+[
+{
+"img": "girl_gp",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Female genital cutting"
+},
+"lines": [
+"Legal and Ethics in Gynaecology. Question six. Female genital cutting."
+],
+"stem": [
+[
+"A mother brings her ",
+null,
+0
+],
+[
+"7-year-old daughter",
+"p1",
+0
+],
+[
+" to the clinic. ",
+null,
+0
+],
+[
+"She asks the doctor to perform ",
+null,
+1
+],
+[
+"female circumcision",
+"p2",
+1
+],
+[
+", saying it is ",
+null,
+1
+],
+[
+"a family tradition",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"The girl is ",
+null,
+2
+],
+[
+"healthy",
+"p4",
+2
+],
+[
+". What is the most appropriate response? ",
+null,
+2
+]
+],
+"opts": [
+"Refer to a doctor who does it",
+"Decline, explain harms, protect child",
+"Do a minimal cut to reduce harm",
+"Agree, as the mother consents"
+],
+"ok": 1,
+"topic": "Legal and Ethics in Gynaecology",
+"n": 6
+},
+{
+"img": "girl_gp",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A mother brings her seven year old daughter to the clinic.",
+"She asks the doctor to perform female circumcision, saying it is a family tradition.",
+"The girl is healthy. What is the most appropriate response?"
+]
+},
+{
+"img": "girl_gp",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Refer to a doctor who does it.",
+"B. Decline, explain the harms, and protect the child.",
+"C. Do a minimal cut to reduce harm.",
+"D. Agree, as the mother consents."
+]
+},
+{
+"img": "girl_gp",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · The patient",
+"big": "A child",
+"sub": "Cannot consent herself"
+},
+"lines": [
+"Let us decode the clues. The patient is a seven year old girl.",
+"She cannot consent for herself."
+]
+},
+{
+"img": "girl_gp",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The request",
+"big": "Genital cutting",
+"sub": "No medical benefit"
+},
+"lines": [
+"The request is female circumcision.",
+"It has no medical benefit."
+]
+},
+{
+"img": "gp_listen",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Tradition",
+"sub": "Not a reason to harm"
+},
+"lines": [
+"The key clue: the reason is tradition.",
+"Tradition is not a reason to harm a child."
+]
+},
+{
+"img": "girl_gp",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Healthy child?? → female genital cutting",
+"rows": [
+[
+"What it is",
+"non-medical genital cutting"
+],
+[
+"Harms",
+"bleeding, infection, scarring"
+],
+[
+"Later",
+"pain, sex and birth problems"
+],
+[
+"Doctor",
+"refuse, explain, protect child"
+]
+],
+"hi": [
+3
+]
+},
+"lines": [
+"Here is female genital cutting.",
+"It is any non-medical cutting of the genitals. It causes bleeding, infection, and scarring. Later: pain, and problems with sex and childbirth. The doctor refuses, explains the harms, and protects the child."
+]
+},
+{
+"img": "girl_gp",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "B · Decline, explain harms, protect child",
+"sub": "Child + no medical reason → decline, explain harms, child protection"
+},
+"lines": [
+"So the answer is B. Decline, explain the harms, and protect the child.",
+"Involve the child protection team, and educate the family kindly."
+]
+},
+{
+"img": "referral_letter",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p2",
+"big": "Referral: still harm",
+"sub": "Not a lawful service"
+},
+"lines": [
+"Now, why are the others wrong? A, refer to a doctor who does it.",
+"Referral still leads to harm. This is not a lawful service."
+]
+},
+{
+"img": "gp_woman",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p2",
+"big": "Minimal cut: still harm",
+"sub": "Any cut is harm"
+},
+"lines": [
+"C, do a minimal cut.",
+"Any cut causes harm. Doctors must never perform it."
+]
+},
+{
+"img": "consent_talk",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p1",
+"big": "Parent consent: invalid",
+"sub": "Cannot consent to harm"
+},
+"lines": [
+"D, agree, as the mother consents.",
+"Parents cannot consent to a harmful procedure on a child."
+]
+},
+{
+"img": "girl_gp",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Child at risk",
+"PROTECT",
+"#ef4444"
+],
+[
+"Request",
+"DECLINE",
+"#8b5cf6"
+],
+[
+"Family",
+"EDUCATE",
+"#10b981"
+]
+],
+"note": "Doctors must never perform genital cutting, in any form"
+},
+"lines": [
+"Remember it like this. A child at risk: protect her. The request: decline. The family: educate them kindly.",
+"Doctors must never perform genital cutting, in any form."
+]
+},
+{
+"img": "girl_gp",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q7 · Termination of pregnancy"
+},
+"lines": [
+"Next: question seven."
+]
+}
+]

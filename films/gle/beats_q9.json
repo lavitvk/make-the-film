@@ -1,0 +1,379 @@
+[
+{
+"img": "swab_plate",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Partner notification"
+},
+"lines": [
+"Legal and Ethics in Gynaecology. Question nine. Partner notification."
+],
+"stem": [
+[
+"A 29-year-old woman has ",
+null,
+0
+],
+[
+"chlamydia",
+"p1",
+0
+],
+[
+" on a vaginal swab. ",
+null,
+0
+],
+[
+"She ",
+null,
+1
+],
+[
+"refuses to tell her husband",
+"p2",
+1
+],
+[
+", fearing ",
+null,
+1
+],
+[
+"conflict at home",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"She ",
+null,
+2
+],
+[
+"accepts treatment",
+"p4",
+2
+],
+[
+". What is the most appropriate action? ",
+null,
+2
+]
+],
+"opts": [
+"Tell her husband directly now",
+"Treat her only, say nothing more",
+"Withhold treatment until she tells",
+"Encourage her; offer partner notification"
+],
+"ok": 3,
+"topic": "Legal and Ethics in Gynaecology",
+"n": 9
+},
+{
+"img": "swab_plate",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-nine year old woman has chlamydia on a vaginal swab.",
+"She refuses to tell her husband, fearing conflict at home.",
+"She accepts treatment. What is the most appropriate action?"
+]
+},
+{
+"img": "swab_plate",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Tell her husband directly now.",
+"B. Treat her only, and say nothing more.",
+"C. Withhold treatment until she tells him.",
+"D. Encourage her, and offer partner notification."
+]
+},
+{
+"img": "swab_plate",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Infection",
+"big": "Chlamydia",
+"sub": "Her partner needs treatment"
+},
+"lines": [
+"Let us decode the clues. She has chlamydia.",
+"Her partner also needs testing and treatment."
+]
+},
+{
+"img": "gp_woman",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The key clue",
+"big": "She refuses",
+"sub": "Confidentiality applies"
+},
+"lines": [
+"The key clue: she refuses to tell him.",
+"Her confidentiality still applies."
+]
+},
+{
+"img": "gp_listen",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · Her fear",
+"big": "Conflict at home",
+"sub": "Explore and support"
+},
+"lines": [
+"She fears conflict at home.",
+"Explore this, and support her."
+]
+},
+{
+"img": "antibiotics",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Refuses?? → partner notification",
+"rows": [
+[
+"Duty",
+"keep her confidence"
+],
+[
+"Encourage",
+"she tells him herself"
+],
+[
+"Offer",
+"anonymous partner notification"
+],
+[
+"Disclose",
+"only if serious risk, tell her"
+]
+],
+"hi": [
+1,
+2
+]
+},
+"lines": [
+"Here is partner notification.",
+"Keep her confidence. Encourage her to tell him herself. Offer anonymous partner notification by the clinic. Disclose only if there is serious risk, and tell her first."
+]
+},
+{
+"img": "antibiotics",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "D · Encourage her; offer partner notification",
+"sub": "STI + refuses to tell → encourage, offer anonymous partner notification"
+},
+"lines": [
+"So the answer is D. Encourage her, and offer partner notification.",
+"The clinic can contact him without naming her."
+]
+},
+{
+"img": "phone_doctor",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p2",
+"big": "Telling: breach",
+"sub": "Try consent first"
+},
+"lines": [
+"Now, why are the others wrong? A, tell her husband directly now.",
+"This breaches confidence. Encourage and support her first."
+]
+},
+{
+"img": "antibiotics",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p1",
+"big": "Silence: reinfection",
+"sub": "He stays untreated"
+},
+"lines": [
+"B, treat her only, and say nothing more.",
+"He stays infected, and she will be reinfected."
+]
+},
+{
+"img": "swab_plate",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p4",
+"big": "Withholding: harmful",
+"sub": "Never use as leverage"
+},
+"lines": [
+"C, withhold treatment until she tells him.",
+"Treatment is never used as leverage."
+]
+},
+{
+"img": "antibiotics",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"First",
+"ENCOURAGE",
+"#10b981"
+],
+[
+"Offer",
+"ANONYMOUS",
+"#8b5cf6"
+],
+[
+"Last resort",
+"DISCLOSE",
+"#ef4444"
+]
+],
+"note": "Notify public health as required for notifiable infections"
+},
+"lines": [
+"Remember it like this. First: encourage her. Then: offer anonymous notification. Last resort: disclose, after telling her.",
+"Notify public health, as required for notifiable infections."
+]
+},
+{
+"img": "antibiotics",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q10 · Breaking bad news"
+},
+"lines": [
+"Next: question ten."
+]
+}
+]

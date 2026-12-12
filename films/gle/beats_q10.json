@@ -1,0 +1,378 @@
+[
+{
+"img": "older_woman_gp",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Breaking bad news"
+},
+"lines": [
+"Legal and Ethics in Gynaecology. Question ten. Breaking bad news."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"55-year-old woman",
+"p1",
+0
+],
+[
+" has biopsy results confirming ",
+null,
+0
+],
+[
+"ovarian cancer",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"Her ",
+null,
+1
+],
+[
+"sons ask you not to tell her",
+"p3",
+1
+],
+[
+", fearing she will lose hope. ",
+null,
+1
+],
+[
+"She is ",
+null,
+2
+],
+[
+"alert and competent",
+"p4",
+2
+],
+[
+". What is the most appropriate action? ",
+null,
+2
+]
+],
+"opts": [
+"Ask her how much she wants to know",
+"Follow the sons and withhold",
+"Tell her everything at once",
+"Tell only the eldest son"
+],
+"ok": 0,
+"topic": "Legal and Ethics in Gynaecology",
+"n": 10
+},
+{
+"img": "older_woman_gp",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A fifty-five year old woman has biopsy results confirming ovarian cancer.",
+"Her sons ask you not to tell her, fearing she will lose hope.",
+"She is alert and competent. What is the most appropriate action?"
+]
+},
+{
+"img": "older_woman_gp",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Ask her how much she wants to know.",
+"B. Follow her sons, and withhold.",
+"C. Tell her everything at once.",
+"D. Tell only the eldest son."
+]
+},
+{
+"img": "older_woman_gp",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · The patient",
+"big": "An adult",
+"sub": "The information is hers"
+},
+"lines": [
+"Let us decode the clues. She is an adult woman.",
+"The information belongs to her."
+]
+},
+{
+"img": "bad_news_room",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The news",
+"big": "Ovarian cancer",
+"sub": "Serious, life-changing news"
+},
+"lines": [
+"The result is ovarian cancer.",
+"This is serious, life changing news."
+]
+},
+{
+"img": "family_corridor",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Family says no",
+"sub": "They cannot decide for her"
+},
+"lines": [
+"The key clue: her sons ask you not to tell her.",
+"Family cannot decide this for a competent adult."
+]
+},
+{
+"img": "bad_news_room",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Competent?? → right to know",
+"rows": [
+[
+"Patient",
+"has the right to know"
+],
+[
+"Ask her",
+"how much she wants to know"
+],
+[
+"Family",
+"listen, explain her rights"
+],
+[
+"Withhold",
+"only if she asks not to know"
+]
+],
+"hi": [
+1
+]
+},
+"lines": [
+"Here is the right to know.",
+"The patient has the right to know. Ask her how much she wants to know. Listen to the family, and explain her rights. Withhold only if she herself asks not to know."
+]
+},
+{
+"img": "bad_news_room",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "A · Ask her how much she wants to know",
+"sub": "Competent adult + family request → ask her how much she wants to know"
+},
+"lines": [
+"So the answer is A. Ask her how much she wants to know.",
+"Then share the news gently, at her pace, with her family if she wishes."
+]
+},
+{
+"img": "family_corridor",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p4",
+"big": "Withholding: wrong",
+"sub": "She is competent"
+},
+"lines": [
+"Now, why are the others wrong? B, follow her sons, and withhold.",
+"She is competent. Her family cannot remove her right to know."
+]
+},
+{
+"img": "apology_bedside",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p3",
+"big": "All at once: harsh",
+"sub": "Go at her pace"
+},
+"lines": [
+"C, tell her everything at once.",
+"Bad news is given gently, at her pace."
+]
+},
+{
+"img": "family_corridor",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p1",
+"big": "Son only: breach",
+"sub": "Her information, her choice"
+},
+"lines": [
+"D, tell only the eldest son.",
+"This breaches her confidentiality."
+]
+},
+{
+"img": "bad_news_room",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Competent",
+"ASK HER",
+"#10b981"
+],
+[
+"Family",
+"LISTEN",
+"#8b5cf6"
+],
+[
+"Withhold",
+"ONLY IF SHE ASKS",
+"#ef4444"
+]
+],
+"note": "She decides who knows, and how much"
+},
+"lines": [
+"Remember it like this. A competent patient: ask her. The family: listen to them. Withhold only if she asks.",
+"She decides who knows, and how much."
+]
+},
+{
+"img": "bad_news_room",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Topic complete",
+"acc": "Consent limits · Best interests · Refer, never obstruct"
+},
+"lines": [
+"That completes legal and ethics issues in gynaecology. Remember: consent covers only what the patient agreed to; without capacity, choose the least restrictive option in her best interests; if you object, refer and never obstruct; protect women and children from violence and cutting; keep confidences, and let a competent woman decide what she is told."
+]
+}
+]

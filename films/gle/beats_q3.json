@@ -1,0 +1,379 @@
+[
+{
+"img": "gp_woman",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Conscientious objection"
+},
+"lines": [
+"Legal and Ethics in Gynaecology. Question three. Conscientious objection."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"married 27-year-old woman",
+"p1",
+0
+],
+[
+" asks her GP for ",
+null,
+0
+],
+[
+"the combined pill",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"The GP has a ",
+null,
+1
+],
+[
+"personal objection to prescribing contraception",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"There is ",
+null,
+2
+],
+[
+"another GP in the clinic",
+"p4",
+2
+],
+[
+". What should the GP do? ",
+null,
+2
+]
+],
+"opts": [
+"Refuse and advise against it",
+"Prescribe despite the objection",
+"Say the pill is harmful",
+"Explain and refer promptly"
+],
+"ok": 3,
+"topic": "Legal and Ethics in Gynaecology",
+"n": 3
+},
+{
+"img": "gp_woman",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A married, twenty-seven year old woman asks her G P for the combined pill.",
+"The G P has a personal objection to prescribing contraception.",
+"There is another G P in the clinic. What should the G P do?"
+]
+},
+{
+"img": "gp_woman",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Refuse, and advise against it.",
+"B. Prescribe, despite the objection.",
+"C. Say the pill is harmful.",
+"D. Explain, and refer promptly."
+]
+},
+{
+"img": "gp_woman",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · The patient",
+"big": "A capable adult",
+"sub": "Her choice is lawful"
+},
+"lines": [
+"Let us decode the clues. A married adult woman.",
+"Her request is lawful, and her choice."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The request",
+"big": "Routine care",
+"sub": "Not an emergency"
+},
+"lines": [
+"She asks for the combined pill.",
+"This is routine care, not an emergency."
+]
+},
+{
+"img": "gp_listen",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Doctor objects",
+"sub": "Beliefs are allowed"
+},
+"lines": [
+"The key clue: the doctor has a personal objection.",
+"Doctors may hold beliefs, but patients must still get care."
+]
+},
+{
+"img": "referral_letter",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Objection?? → refer, never obstruct",
+"rows": [
+[
+"Allowed",
+"not to provide it yourself"
+],
+[
+"Must",
+"refer promptly, no judgement"
+],
+[
+"Never",
+"obstruct or delay her care"
+],
+[
+"Emergency",
+"treat whatever your beliefs"
+]
+],
+"hi": [
+1,
+2
+]
+},
+"lines": [
+"Here is conscientious objection.",
+"You are allowed not to provide it yourself. You must refer her promptly, without judgement. Never obstruct, or delay her care. In an emergency, treat her, whatever your beliefs."
+]
+},
+{
+"img": "referral_letter",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "D · Explain and refer promptly",
+"sub": "Personal objection + lawful request → explain and refer promptly"
+},
+"lines": [
+"So the answer is D. Explain, and refer her promptly to a colleague.",
+"Do it without judging her choice."
+]
+},
+{
+"img": "gp_listen",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p1",
+"big": "Refusing: obstructs",
+"sub": "Leaves her without care"
+},
+"lines": [
+"Now, why are the others wrong? A, refuse, and advise against it.",
+"This obstructs her care, and imposes the doctor's beliefs."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p3",
+"big": "Not required",
+"sub": "Referral is enough"
+},
+"lines": [
+"B, prescribe despite the objection.",
+"Not required. A prompt referral respects both people."
+]
+},
+{
+"img": "gp_woman",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p2",
+"big": "False information",
+"sub": "Dishonest, unethical"
+},
+"lines": [
+"C, say the pill is harmful.",
+"Giving false information to steer her is dishonest."
+]
+},
+{
+"img": "referral_letter",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"You object",
+"REFER",
+"#8b5cf6"
+],
+[
+"Her choice",
+"NO JUDGEMENT",
+"#10b981"
+],
+[
+"Emergency",
+"TREAT",
+"#ef4444"
+]
+],
+"note": "Your beliefs must never block her care"
+},
+"lines": [
+"Remember it like this. If you object: refer. Her choice: no judgement. In an emergency: treat.",
+"Your beliefs must never block her care."
+]
+},
+{
+"img": "referral_letter",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q4 · Domestic violence"
+},
+"lines": [
+"Next: question four."
+]
+}
+]
