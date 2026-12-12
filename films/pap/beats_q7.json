@@ -1,0 +1,420 @@
+[
+{
+"img": "preg28",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Abnormal smear in pregnancy"
+},
+"lines": [
+"Pap smear, D N A probe, and culture. Question seven. Abnormal smear in pregnancy."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"26-year-old woman at 14 weeks of pregnancy",
+"p1",
+0
+],
+[
+" has a booking Pap smear. ",
+null,
+0
+],
+[
+"Cytology shows ",
+null,
+1
+],
+[
+"HSIL",
+"p2",
+1
+],
+[
+". She has ",
+null,
+1
+],
+[
+"no visible lesion",
+"p3",
+1
+],
+[
+" on speculum examination. ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"most appropriate next step",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"LEEP now",
+"Wait until postpartum",
+"Endocervical curettage",
+"Colposcopy in pregnancy"
+],
+"ok": 3,
+"topic": "Pap Smear, DNA Probe and Culture",
+"n": 7
+},
+{
+"img": "preg28",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-six year old woman, at fourteen weeks of pregnancy, has a booking Pap smear.",
+"Cytology shows a high grade lesion. She has no visible lesion on speculum examination.",
+"What is the most appropriate next step?"
+]
+},
+{
+"img": "preg28",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. L E E P now.",
+"B. Wait until after delivery.",
+"C. Endocervical curettage.",
+"D. Colposcopy during pregnancy."
+]
+},
+{
+"img": "preg28",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Pregnant",
+"big": "14 weeks",
+"sub": "Changes the approach"
+},
+"lines": [
+"Let us decode the clues. She is fourteen weeks pregnant.",
+"Pregnancy changes the approach."
+]
+},
+{
+"img": "pap_cells",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The key clue",
+"big": "HSIL",
+"sub": "Cancer must be excluded"
+},
+"lines": [
+"The key clue: a high grade lesion.",
+"Invasive cancer must be excluded."
+]
+},
+{
+"img": "hpv_cervix",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · Examination",
+"big": "No visible lesion",
+"sub": "Needs a closer look"
+},
+"lines": [
+"There is no visible lesion.",
+"The cervix needs a closer look."
+]
+},
+{
+"img": "colposcope",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Next step?? → colposcopy in pregnancy",
+"rows": [
+[
+"Colposcopy",
+"safe in pregnancy"
+],
+[
+"Biopsy",
+"suspicious lesions only"
+],
+[
+"Never",
+"endocervical curettage"
+],
+[
+"Treatment",
+"after delivery, unless cancer"
+]
+],
+"hi": [
+0,
+2,
+3
+]
+},
+"lines": [
+"Here is colposcopy in pregnancy.",
+"Colposcopy is safe in pregnancy. Biopsy only lesions that look high grade, or cancerous. Never endocervical curettage. Treatment is deferred until after delivery, unless there is cancer."
+]
+},
+{
+"img": "colposcope",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "D · Colposcopy in pregnancy",
+"sub": "HSIL in pregnancy → colposcopy now; treatment after delivery"
+},
+"lines": [
+"So the answer is D, colposcopy during pregnancy.",
+"The aim is only to exclude invasive cancer."
+]
+},
+{
+"img": "colposcope",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Next test",
+"colposcopy by an expert"
+],
+[
+"Biopsy",
+"suspicious lesions only"
+],
+[
+"Delivery",
+"mode by obstetric reasons"
+],
+[
+"Postpartum",
+"repeat colposcopy after 4 weeks"
+]
+]
+},
+"lines": [
+"Now, the clinical workup.",
+"Next test: colposcopy, by an experienced colposcopist.",
+"Biopsy only lesions that look high grade, or cancerous.",
+"The mode of delivery is decided by obstetric reasons alone.",
+"Repeat colposcopy no sooner than four weeks after delivery."
+]
+},
+{
+"img": "colposcope",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p1",
+"big": "LEEP: risky now",
+"sub": "Bleeding, miscarriage, preterm"
+},
+"lines": [
+"Now, why are the others wrong? A, L E E P now.",
+"It risks bleeding, miscarriage, and preterm birth."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p2",
+"big": "Waiting: misses cancer",
+"sub": "Invasion must be excluded"
+},
+"lines": [
+"B, wait until after delivery.",
+"A hidden cancer could progress. Invasion must be excluded now."
+]
+},
+{
+"img": "labour_ward",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p1",
+"big": "Curettage: forbidden",
+"sub": "Can disrupt the pregnancy"
+},
+"lines": [
+"C, endocervical curettage.",
+"It is never done in pregnancy."
+]
+},
+{
+"img": "preg28",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Abnormal smear",
+"COLPOSCOPY",
+"#8b5cf6"
+],
+[
+"Pregnant",
+"NO CURETTAGE",
+"#ef4444"
+],
+[
+"Treatment",
+"AFTER DELIVERY",
+"#10b981"
+]
+],
+"note": "In pregnancy, the only aim is to exclude cancer"
+},
+"lines": [
+"Remember it like this. An abnormal smear: colposcopy. Pregnant: no curettage. Treatment: after delivery.",
+"In pregnancy, the only aim is to exclude cancer."
+]
+},
+{
+"img": "preg28",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q8 · DNA probe testing"
+},
+"lines": [
+"Next: question eight."
+]
+}
+]

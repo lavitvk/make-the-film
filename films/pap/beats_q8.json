@@ -1,0 +1,419 @@
+[
+{
+"img": "young_gp",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "DNA probe testing"
+},
+"lines": [
+"Pap smear, D N A probe, and culture. Question eight. D N A probe testing."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"22-year-old woman",
+"p1",
+0
+],
+[
+" has ",
+null,
+0
+],
+[
+"vaginal discharge and bleeding after sex",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"Speculum shows a ",
+null,
+1
+],
+[
+"friable cervix with mucopurulent discharge",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"most appropriate diagnostic test",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"NAAT on vaginal swab",
+"Gram stain of discharge",
+"Pap smear",
+"Blood serology"
+],
+"ok": 0,
+"topic": "Pap Smear, DNA Probe and Culture",
+"n": 8
+},
+{
+"img": "young_gp",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-two year old woman has vaginal discharge, and bleeding after sex.",
+"Speculum shows a friable cervix, with mucopurulent discharge.",
+"What is the most appropriate diagnostic test?"
+]
+},
+{
+"img": "young_gp",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. A nucleic acid amplification test on a vaginal swab.",
+"B. A Gram stain of the discharge.",
+"C. A Pap smear.",
+"D. Blood serology."
+]
+},
+{
+"img": "young_gp",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Age",
+"big": "Young woman",
+"sub": "Highest STI risk group"
+},
+"lines": [
+"Let us decode the clues. A young woman.",
+"This is the highest risk group for sexually transmitted infection."
+]
+},
+{
+"img": "swab_plate",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Symptoms",
+"big": "Postcoital bleeding",
+"sub": "Cervicitis or worse"
+},
+"lines": [
+"Discharge, and bleeding after sex.",
+"Think cervicitis."
+]
+},
+{
+"img": "swab_plate",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Mucopurulent cervicitis",
+"sub": "Chlamydia or gonorrhoea"
+},
+"lines": [
+"The key clue: a friable cervix with mucopurulent discharge.",
+"This is cervicitis, from chlamydia or gonorrhoea."
+]
+},
+{
+"img": "pcr_machine",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Diagnostic test?? → DNA probe (NAAT)",
+"rows": [
+[
+"Best test",
+"NAAT (DNA probe) for both"
+],
+[
+"Sample",
+"vaginal swab, self or clinician"
+],
+[
+"Detects",
+"chlamydia and gonorrhoea DNA"
+],
+[
+"Not useful",
+"Gram stain, Pap, serology"
+]
+],
+"hi": [
+0,
+1
+]
+},
+"lines": [
+"Here is the D N A probe test.",
+"The best test is a nucleic acid amplification test, for both organisms. The sample: a vaginal swab, taken by her or the clinician. It detects chlamydia and gonorrhoea D N A. A Gram stain, a Pap smear, and serology are not useful."
+]
+},
+{
+"img": "pcr_machine",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "A · NAAT on vaginal swab",
+"sub": "Mucopurulent cervicitis → NAAT for chlamydia and gonorrhoea"
+},
+"lines": [
+"So the answer is A, a nucleic acid amplification test on a vaginal swab.",
+"It is the most sensitive test for both infections."
+]
+},
+{
+"img": "antibiotics",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Test",
+"NAAT for chlamydia + gonorrhoea"
+],
+[
+"Treat now",
+"ceftriaxone 500 mg IM once"
+],
+[
+"Plus",
+"doxycycline 100 mg BD, 7 days"
+],
+[
+"Then",
+"treat partner; retest at 3 months"
+]
+]
+},
+"lines": [
+"Now, the clinical workup and treatment.",
+"Test: a nucleic acid amplification test, for chlamydia and gonorrhoea.",
+"Treat now, before results: ceftriaxone, five hundred milligrams, intramuscular, once.",
+"Plus doxycycline, one hundred milligrams twice daily, for seven days.",
+"Then treat her partner, and retest her at three months."
+]
+},
+{
+"img": "swab_plate",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p3",
+"big": "Gram stain: insensitive",
+"sub": "Misses chlamydia entirely"
+},
+"lines": [
+"Now, why are the others wrong? B, a Gram stain.",
+"It cannot see chlamydia, and often misses gonorrhoea in women."
+]
+},
+{
+"img": "pap_cells",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p2",
+"big": "Pap: wrong test",
+"sub": "Screens for CIN, not infection"
+},
+"lines": [
+"C, a Pap smear.",
+"It screens for C I N, not infection."
+]
+},
+{
+"img": "antibiotics",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "Serology: no role",
+"sub": "Not for acute cervicitis"
+},
+"lines": [
+"D, blood serology.",
+"It has no role in diagnosing cervicitis."
+]
+},
+{
+"img": "swab_plate",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Cervicitis",
+"NAAT",
+"#8b5cf6"
+],
+[
+"Do not wait",
+"TREAT NOW",
+"#ef4444"
+],
+[
+"Partner",
+"TREAT TOO",
+"#10b981"
+]
+],
+"note": "Postcoital bleeding also needs the cervix examined for cancer"
+},
+"lines": [
+"Remember it like this. Cervicitis: a nucleic acid test. Do not wait for results: treat now. Her partner: treat too.",
+"Postcoital bleeding also needs the cervix examined for cancer."
+]
+},
+{
+"img": "swab_plate",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q9 · When to culture"
+},
+"lines": [
+"Next: question nine."
+]
+}
+]

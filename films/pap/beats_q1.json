@@ -1,0 +1,419 @@
+[
+{
+"img": "young_gp",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "When to start"
+},
+"lines": [
+"Pap smear, D N A probe, and culture. Question one. When to start."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"19-year-old married woman",
+"p1",
+0
+],
+[
+" attends for contraception advice. ",
+null,
+0
+],
+[
+"She has been ",
+null,
+1
+],
+[
+"sexually active for one year",
+"p2",
+1
+],
+[
+" and has ",
+null,
+1
+],
+[
+"no symptoms",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"She asks for ",
+null,
+2
+],
+[
+"a Pap smear",
+"p4",
+2
+],
+[
+". What is the most appropriate advice? ",
+null,
+2
+]
+],
+"opts": [
+"Pap smear today",
+"HPV test today",
+"Start screening at 21",
+"Colposcopy"
+],
+"ok": 2,
+"topic": "Pap Smear, DNA Probe and Culture",
+"n": 1
+},
+{
+"img": "young_gp",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A nineteen year old married woman attends for contraception advice.",
+"She has been sexually active for one year, and has no symptoms.",
+"She asks for a Pap smear. What is the most appropriate advice?"
+]
+},
+{
+"img": "young_gp",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. A Pap smear today.",
+"B. An H P V test today.",
+"C. Start screening at twenty-one.",
+"D. Colposcopy."
+]
+},
+{
+"img": "young_gp",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Age",
+"big": "Only 19",
+"sub": "Below the starting age"
+},
+"lines": [
+"Let us decode the clues. She is only nineteen.",
+"That is below the starting age for screening."
+]
+},
+{
+"img": "hpv_cervix",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Sexual history",
+"big": "Sexually active",
+"sub": "Does not change the age"
+},
+"lines": [
+"She has been sexually active for a year.",
+"Sexual history does not change when screening starts."
+]
+},
+{
+"img": "young_gp",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "No symptoms",
+"sub": "This is screening only"
+},
+"lines": [
+"The key clue: she has no symptoms.",
+"So this is screening, not investigation."
+]
+},
+{
+"img": "hpv_cervix",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Pap smear?? → screening schedule",
+"rows": [
+[
+"Under 21",
+"no screening at all"
+],
+[
+"21 to 29",
+"cytology every 3 years"
+],
+[
+"30 to 65",
+"HPV test every 5 years"
+],
+[
+"Over 65",
+"stop if past tests normal"
+]
+],
+"hi": [
+0,
+1
+]
+},
+"lines": [
+"Here is the cervical screening schedule.",
+"Under twenty-one: no screening at all. Twenty-one to twenty-nine: cytology every three years. Thirty to sixty-five: an H P V test every five years. Over sixty-five: stop, if past tests were normal."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "C · Start screening at 21",
+"sub": "Age 19, no symptoms → no screening; start cytology at 21"
+},
+"lines": [
+"So the answer is C. Start screening at twenty-one.",
+"Young women clear most H P V infections on their own."
+]
+},
+{
+"img": "young_gp",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Now",
+"offer HPV vaccine (up to 26)"
+],
+[
+"STI risk",
+"chlamydia NAAT if at risk"
+],
+[
+"At 21",
+"first cytology, then every 3 years"
+],
+[
+"Symptoms",
+"examine now, never wait"
+]
+]
+},
+"lines": [
+"Now, what to do for her today.",
+"Offer the H P V vaccine, which is given up to age twenty-six.",
+"If she is at risk, test for chlamydia with a nucleic acid test.",
+"At twenty-one: her first cytology, then every three years.",
+"If she ever has symptoms, like bleeding after sex, examine her now. Never wait for screening."
+]
+},
+{
+"img": "pap_cells",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p1",
+"big": "Pap now: too early",
+"sub": "Finds lesions that regress"
+},
+"lines": [
+"Now, why are the others wrong? A, a Pap smear today.",
+"Too early. It finds harmless changes that would regress on their own."
+]
+},
+{
+"img": "pcr_machine",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p1",
+"big": "HPV test: not under 30",
+"sub": "HPV is very common when young"
+},
+"lines": [
+"B, an H P V test today.",
+"H P V is very common in young women, and usually clears. Primary H P V testing starts at thirty."
+]
+},
+{
+"img": "colposcope",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "Colposcopy: no reason",
+"sub": "Only for abnormal results"
+},
+"lines": [
+"D, colposcopy.",
+"Colposcopy is only for abnormal screening results."
+]
+},
+{
+"img": "hpv_cervix",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Under 21",
+"NO SCREENING",
+"#ef4444"
+],
+[
+"21 to 29",
+"CYTOLOGY 3 YR",
+"#f59e0b"
+],
+[
+"30 to 65",
+"HPV 5 YR",
+"#10b981"
+]
+],
+"note": "Start at twenty-one, whatever the sexual history"
+},
+"lines": [
+"Remember it like this. Under twenty-one: no screening. Twenty-one to twenty-nine: cytology every three years. Thirty to sixty-five: H P V every five years.",
+"Start at twenty-one, whatever the sexual history."
+]
+},
+{
+"img": "hpv_cervix",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q2 · ASC-US result"
+},
+"lines": [
+"Next: question two."
+]
+}
+]

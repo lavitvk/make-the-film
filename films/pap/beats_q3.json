@@ -1,0 +1,418 @@
+[
+{
+"img": "gp_woman",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "HPV 16 positive"
+},
+"lines": [
+"Pap smear, D N A probe, and culture. Question three. H P V sixteen positive."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"32-year-old woman",
+"p1",
+0
+],
+[
+" has co-testing for cervical screening. ",
+null,
+0
+],
+[
+"Cytology is ",
+null,
+1
+],
+[
+"negative for intraepithelial lesion",
+"p2",
+1
+],
+[
+", but ",
+null,
+1
+],
+[
+"HPV genotyping shows ",
+null,
+2
+],
+[
+"HPV type 16",
+"p3",
+2
+],
+[
+". What is the ",
+null,
+2
+],
+[
+"most appropriate next step",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Repeat co-test in 1 year",
+"Routine screen in 5 years",
+"Repeat cytology in 3 years",
+"Colposcopy"
+],
+"ok": 3,
+"topic": "Pap Smear, DNA Probe and Culture",
+"n": 3
+},
+{
+"img": "gp_woman",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty-two year old woman has co-testing for cervical screening.",
+"Cytology is negative for intraepithelial lesion, but",
+"H P V genotyping shows H P V type sixteen. What is the most appropriate next step?"
+]
+},
+{
+"img": "gp_woman",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Repeat co-testing in one year.",
+"B. Routine screening in five years.",
+"C. Repeat cytology in three years.",
+"D. Colposcopy."
+]
+},
+{
+"img": "gp_woman",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Age",
+"big": "32 years",
+"sub": "Co-testing age group"
+},
+"lines": [
+"Let us decode the clues. She is thirty-two.",
+"This is the co-testing age group."
+]
+},
+{
+"img": "pap_cells",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Cytology",
+"big": "Normal cells",
+"sub": "Reassuring, but not enough"
+},
+"lines": [
+"Her cytology is normal.",
+"Reassuring, but not enough on its own."
+]
+},
+{
+"img": "hpv_cervix",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "HPV 16",
+"sub": "The highest-risk type"
+},
+"lines": [
+"The key clue: H P V type sixteen.",
+"With type eighteen, it causes most cervical cancers."
+]
+},
+{
+"img": "colposcope",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Next step?? → HPV-positive results",
+"rows": [
+[
+"HPV 16 or 18",
+"colposcopy, whatever cytology"
+],
+[
+"Other HPV, normal",
+"repeat co-test in 1 year"
+],
+[
+"HPV + abnormal",
+"colposcopy"
+],
+[
+"HPV negative",
+"routine, every 5 years"
+]
+],
+"hi": [
+0
+]
+},
+"lines": [
+"Here is how to manage a positive H P V test.",
+"H P V sixteen or eighteen: colposcopy, whatever the cytology. Other H P V types with normal cytology: repeat co-testing in one year. H P V positive with abnormal cytology: colposcopy. H P V negative: routine, every five years."
+]
+},
+{
+"img": "colposcope",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "D · Colposcopy",
+"sub": "HPV 16 or 18 → colposcopy even with normal cytology"
+},
+"lines": [
+"So the answer is D, colposcopy.",
+"H P V sixteen carries a high risk of hidden C I N three, even with normal cytology."
+]
+},
+{
+"img": "colposcope",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Next test",
+"Colposcopy with acetic acid"
+],
+[
+"Definitive",
+"biopsy of any abnormal area"
+],
+[
+"CIN 2 or 3",
+"LEEP excision"
+],
+[
+"No lesion",
+"repeat HPV test in 1 year"
+]
+]
+},
+"lines": [
+"Now, the clinical workup.",
+"Next test: colposcopy, with acetic acid applied to the cervix.",
+"The definitive diagnosis: biopsy of any abnormal area.",
+"C I N two or three: L E E P excision.",
+"If no lesion is found: repeat the H P V test in one year."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "One year: for other types",
+"sub": "Not for 16 or 18"
+},
+"lines": [
+"Now, why are the others wrong? A, repeat co-testing in one year.",
+"That is for other H P V types. Sixteen and eighteen go straight to colposcopy."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p3",
+"big": "Five years: unsafe",
+"sub": "Only if HPV negative"
+},
+"lines": [
+"B, routine screening in five years.",
+"Only for a negative H P V test."
+]
+},
+{
+"img": "pap_cells",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p2",
+"big": "Cytology alone: misses",
+"sub": "Ignores the HPV result"
+},
+"lines": [
+"C, repeat cytology in three years.",
+"This ignores the high-risk H P V result."
+]
+},
+{
+"img": "hpv_cervix",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"HPV 16 or 18",
+"COLPOSCOPY",
+"#ef4444"
+],
+[
+"Other HPV",
+"REPEAT 1 YR",
+"#f59e0b"
+],
+[
+"HPV negative",
+"ROUTINE 5 YR",
+"#10b981"
+]
+],
+"note": "Types sixteen and eighteen go straight to colposcopy"
+},
+"lines": [
+"Remember it like this. H P V sixteen or eighteen: colposcopy. Other types: repeat in one year. H P V negative: routine, every five years.",
+"Types sixteen and eighteen go straight to colposcopy."
+]
+},
+{
+"img": "hpv_cervix",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q4 · High-grade smear"
+},
+"lines": [
+"Next: question four."
+]
+}
+]

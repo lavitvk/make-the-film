@@ -1,0 +1,5 @@
+pap_cells https://cdn.openart.ai/openart-ai/production/2026-12/create-image/Ui2Cl7UjZybhl7UCM3yp/gpt-image-2-6-flare-1_1797090716208_6061c22f.png
+hpv_cervix https://cdn.openart.ai/openart-ai/production/2026-12/create-image/Ui2Cl7UjZybhl7UCM3yp/gpt-image-2-6-flare-1_1797090717191_62794710.png
+pcr_machine https://cdn.openart.ai/openart-ai/production/2026-12/create-image/Ui2Cl7UjZybhl7UCM3yp/gpt-image-2-6-flare-1_1797090719940_56ea0e4b.png
+sens_plate https://cdn.openart.ai/openart-ai/production/2026-12/create-image/Ui2Cl7UjZybhl7UCM3yp/gpt-image-2-6-flare-1_1797090720200_c5f6f34f.png
+young_gp https://cdn.openart.ai/openart-ai/production/2026-12/create-image/Ui2Cl7UjZybhl7UCM3yp/gpt-image-2-6-flare-1_1797090721634_fc710405.png

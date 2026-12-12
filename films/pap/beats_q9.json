@@ -1,0 +1,419 @@
+[
+{
+"img": "pcr_machine",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "When to culture"
+},
+"lines": [
+"Pap smear, D N A probe, and culture. Question nine. When to culture."
+],
+"stem": [
+[
+"A 24-year-old woman had ",
+null,
+0
+],
+[
+"gonorrhoea confirmed by NAAT",
+"p1",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"She was ",
+null,
+1
+],
+[
+"treated with ceftriaxone",
+"p2",
+1
+],
+[
+", and her ",
+null,
+1
+],
+[
+"partner was also treated",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"Two weeks later, she has ",
+null,
+2
+],
+[
+"persistent cervical discharge",
+"p4",
+2
+],
+[
+". What is the most appropriate next test? ",
+null,
+2
+]
+],
+"opts": [
+"Repeat NAAT now",
+"Repeat the same treatment",
+"Culture with sensitivities",
+"Pap smear"
+],
+"ok": 2,
+"topic": "Pap Smear, DNA Probe and Culture",
+"n": 9
+},
+{
+"img": "pcr_machine",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-four year old woman had gonorrhoea, confirmed by a nucleic acid test.",
+"She was treated with ceftriaxone, and her partner was also treated.",
+"Two weeks later, she has persistent cervical discharge. What is the most appropriate next test?"
+]
+},
+{
+"img": "pcr_machine",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Repeat the nucleic acid test now.",
+"B. Repeat the same treatment.",
+"C. Culture, with antibiotic sensitivities.",
+"D. A Pap smear."
+]
+},
+{
+"img": "pcr_machine",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Diagnosis",
+"big": "Gonorrhoea",
+"sub": "Already confirmed"
+},
+"lines": [
+"Let us decode the clues. Gonorrhoea, already confirmed.",
+"The diagnosis is known."
+]
+},
+{
+"img": "antibiotics",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The key clue",
+"big": "Treated correctly",
+"sub": "Yet still infected"
+},
+"lines": [
+"The key clue: she was treated with ceftriaxone, yet symptoms persist.",
+"Think treatment failure."
+]
+},
+{
+"img": "couple_plan",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · Partner",
+"big": "Partner treated",
+"sub": "Reinfection less likely"
+},
+"lines": [
+"Her partner was also treated.",
+"Reinfection is less likely. Resistance is possible."
+]
+},
+{
+"img": "sens_plate",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Persistent?? → DNA probe or culture",
+"rows": [
+[
+"NAAT",
+"most sensitive, fast"
+],
+[
+"But",
+"no antibiotic sensitivity"
+],
+[
+"Culture",
+"live organism, sensitivities"
+],
+[
+"Use when",
+"treatment fails, resistance"
+]
+],
+"hi": [
+2,
+3
+]
+},
+"lines": [
+"Here is D N A probe versus culture.",
+"The nucleic acid test is the most sensitive, and fast. But it gives no antibiotic sensitivity. Culture grows the live organism, and tests sensitivities. Use it when treatment fails, or resistance is suspected."
+]
+},
+{
+"img": "sens_plate",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "C · Culture with sensitivities",
+"sub": "Treatment failure → culture with antibiotic sensitivity testing"
+},
+"lines": [
+"So the answer is C, culture, with antibiotic sensitivities.",
+"Take it before giving any more antibiotics."
+]
+},
+{
+"img": "sens_plate",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Next test",
+"culture + sensitivity, before Rx"
+],
+[
+"Treatment",
+"guided by sensitivities"
+],
+[
+"Report",
+"suspected resistance to public health"
+],
+[
+"Test of cure",
+"culture or NAAT after treatment"
+]
+]
+},
+"lines": [
+"Now, the clinical workup.",
+"Next test: culture with sensitivities, before any more treatment.",
+"Treatment is then guided by the sensitivities.",
+"Report suspected resistance to public health.",
+"Confirm a test of cure after treatment."
+]
+},
+{
+"img": "pcr_machine",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p2",
+"big": "NAAT: no sensitivities",
+"sub": "Also positive from dead DNA"
+},
+"lines": [
+"Now, why are the others wrong? A, repeat the nucleic acid test now.",
+"It gives no sensitivities, and dead organisms can stay positive for weeks."
+]
+},
+{
+"img": "antibiotics",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p2",
+"big": "Same drug: may fail again",
+"sub": "Resistance must be checked"
+},
+"lines": [
+"B, repeat the same treatment.",
+"If the organism is resistant, it will fail again."
+]
+},
+{
+"img": "pap_cells",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p4",
+"big": "Pap: wrong test",
+"sub": "Not for infection"
+},
+"lines": [
+"D, a Pap smear.",
+"It does not diagnose infection."
+]
+},
+{
+"img": "sens_plate",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Diagnose",
+"NAAT",
+"#8b5cf6"
+],
+[
+"Treatment fails",
+"CULTURE",
+"#ef4444"
+],
+[
+"Culture",
+"SENSITIVITIES",
+"#10b981"
+]
+],
+"note": "Culture takes longer, but tells you which antibiotic works"
+},
+"lines": [
+"Remember it like this. To diagnose: a nucleic acid test. If treatment fails: culture. Culture gives sensitivities.",
+"Culture takes longer, but tells you which antibiotic works."
+]
+},
+{
+"img": "sens_plate",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q10 · GBS screening"
+},
+"lines": [
+"Next: question ten."
+]
+}
+]

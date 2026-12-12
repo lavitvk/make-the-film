@@ -1,0 +1,378 @@
+[
+{
+"img": "gp_woman",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "After hysterectomy"
+},
+"lines": [
+"Pap smear, D N A probe, and culture. Question five. After hysterectomy."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"45-year-old woman",
+"p1",
+0
+],
+[
+" had a ",
+null,
+0
+],
+[
+"total hysterectomy for fibroids",
+"p2",
+0
+],
+[
+" last year. ",
+null,
+0
+],
+[
+"Her cervical screening was ",
+null,
+1
+],
+[
+"always normal",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"She asks ",
+null,
+2
+],
+[
+"whether she still needs Pap smears",
+"p4",
+2
+],
+[
+". What is the correct advice? ",
+null,
+2
+]
+],
+"opts": [
+"Yearly vault smear",
+"HPV test every 5 years",
+"No further screening",
+"Cytology every 3 years"
+],
+"ok": 2,
+"topic": "Pap Smear, DNA Probe and Culture",
+"n": 5
+},
+{
+"img": "gp_woman",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A forty-five year old woman had a total hysterectomy for fibroids last year.",
+"Her cervical screening was always normal.",
+"She asks whether she still needs Pap smears. What is the correct advice?"
+]
+},
+{
+"img": "gp_woman",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. A yearly vault smear.",
+"B. An H P V test every five years.",
+"C. No further screening.",
+"D. Cytology every three years."
+]
+},
+{
+"img": "gp_woman",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Age",
+"big": "45 years",
+"sub": "Normally still screened"
+},
+"lines": [
+"Let us decode the clues. She is forty-five.",
+"Normally, she would still be screened."
+]
+},
+{
+"img": "laparoscopy_tower",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The key clue",
+"big": "Total hysterectomy",
+"sub": "The cervix was removed"
+},
+"lines": [
+"The key clue: a total hysterectomy.",
+"Her cervix was removed."
+]
+},
+{
+"img": "pap_cells",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · History",
+"big": "Always normal",
+"sub": "No CIN 2 or worse"
+},
+"lines": [
+"Her screening was always normal.",
+"She has no history of C I N two or worse."
+]
+},
+{
+"img": "hpv_cervix",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Pap smears?? → after hysterectomy",
+"rows": [
+[
+"Total, benign",
+"stop screening"
+],
+[
+"Cervix kept",
+"continue screening"
+],
+[
+"CIN 2+ history",
+"screen 25 more years"
+],
+[
+"Cancer history",
+"specialist follow-up"
+]
+],
+"hi": [
+0
+]
+},
+"lines": [
+"Here is screening after hysterectomy.",
+"Total hysterectomy for a benign reason: stop screening. Cervix kept, in a subtotal operation: continue screening. History of C I N two or worse: keep screening for twenty-five more years. History of cancer: specialist follow-up."
+]
+},
+{
+"img": "gp_woman",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "C · No further screening",
+"sub": "Total hysterectomy, benign reason, no CIN 2+ → stop screening"
+},
+"lines": [
+"So the answer is C, no further screening.",
+"Vaginal cancer is rare. Screening the vault is not useful."
+]
+},
+{
+"img": "pap_cells",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p2",
+"big": "Vault smear: no benefit",
+"sub": "Very low vaginal cancer risk"
+},
+"lines": [
+"Now, why are the others wrong? A, a yearly vault smear.",
+"Vaginal cancer is very rare. It finds nothing useful."
+]
+},
+{
+"img": "pcr_machine",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p2",
+"big": "HPV: no cervix",
+"sub": "Nothing left to screen"
+},
+"lines": [
+"B, an H P V test every five years.",
+"With no cervix, there is nothing left to screen."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "Cytology: no cervix",
+"sub": "Only if cervix kept"
+},
+"lines": [
+"D, cytology every three years.",
+"Only if the cervix was kept."
+]
+},
+{
+"img": "hpv_cervix",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"No cervix",
+"STOP",
+"#10b981"
+],
+[
+"Cervix kept",
+"CONTINUE",
+"#f59e0b"
+],
+[
+"CIN 2+ before",
+"SCREEN 25 YR",
+"#ef4444"
+]
+],
+"note": "Always check: was the cervix removed, and why?"
+},
+"lines": [
+"Remember it like this. No cervix, benign reason: stop. Cervix kept: continue. C I N two or worse before: screen for twenty-five more years.",
+"Always check: was the cervix removed, and why?"
+]
+},
+{
+"img": "hpv_cervix",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q6 · When to stop"
+},
+"lines": [
+"Next: question six."
+]
+}
+]

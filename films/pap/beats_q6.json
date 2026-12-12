@@ -1,0 +1,380 @@
+[
+{
+"img": "older_woman_gp",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "When to stop"
+},
+"lines": [
+"Pap smear, D N A probe, and culture. Question six. When to stop."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"66-year-old woman",
+"p1",
+0
+],
+[
+" asks about her next Pap smear. ",
+null,
+0
+],
+[
+"She has had ",
+null,
+1
+],
+[
+"three normal smears in the last 10 years",
+"p2",
+1
+],
+[
+", the ",
+null,
+1
+],
+[
+"last one 2 years ago",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"She has ",
+null,
+2
+],
+[
+"never had abnormal results",
+"p4",
+2
+],
+[
+". What is the most appropriate advice? ",
+null,
+2
+]
+],
+"opts": [
+"Continue every 3 years",
+"Stop screening",
+"Yearly pelvic ultrasound",
+"Co-test every 5 years"
+],
+"ok": 1,
+"topic": "Pap Smear, DNA Probe and Culture",
+"n": 6
+},
+{
+"img": "older_woman_gp",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A sixty-six year old woman asks about her next Pap smear.",
+"She has had three normal smears in the last ten years, the last one two years ago.",
+"She has never had abnormal results. What is the most appropriate advice?"
+]
+},
+{
+"img": "older_woman_gp",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Continue every three years.",
+"B. Stop screening.",
+"C. A yearly pelvic ultrasound.",
+"D. Co-testing every five years."
+]
+},
+{
+"img": "older_woman_gp",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Age",
+"big": "Over 65",
+"sub": "The stopping age"
+},
+"lines": [
+"Let us decode the clues. She is over sixty-five.",
+"This is the stopping age."
+]
+},
+{
+"img": "pap_cells",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The key clue",
+"big": "Adequate screening",
+"sub": "Three normal smears"
+},
+"lines": [
+"The key clue: three normal smears in ten years.",
+"This counts as adequate negative screening."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · Recent",
+"big": "Within 5 years",
+"sub": "The last test is recent"
+},
+"lines": [
+"The last one was two years ago.",
+"The most recent test is within five years."
+]
+},
+{
+"img": "older_woman_gp",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Never abnormal?? → stopping screening",
+"rows": [
+[
+"Age",
+"over 65"
+],
+[
+"Past tests",
+"3 normal smears or 2 co-tests"
+],
+[
+"Recent",
+"last one within 5 years"
+],
+[
+"No CIN 2+",
+"in the past 25 years"
+]
+],
+"hi": [
+1,
+2,
+3
+]
+},
+"lines": [
+"Here are the rules for stopping screening.",
+"Age over sixty-five. Past tests: three normal smears, or two normal co-tests, in ten years. The last one within five years. And no C I N two or worse in the past twenty-five years."
+]
+},
+{
+"img": "older_woman_gp",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "B · Stop screening",
+"sub": "Over 65 + adequate negative screening → stop"
+},
+"lines": [
+"So the answer is B, stop screening.",
+"Once stopped, it is not restarted, even with a new partner."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p1",
+"big": "Continue: no benefit",
+"sub": "Adequately screened"
+},
+"lines": [
+"Now, why are the others wrong? A, continue every three years.",
+"She is adequately screened. More tests add harm, not benefit."
+]
+},
+{
+"img": "us_long",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p4",
+"big": "Ultrasound: wrong tool",
+"sub": "Does not screen the cervix"
+},
+"lines": [
+"C, a yearly pelvic ultrasound.",
+"Ultrasound does not screen for cervical disease."
+]
+},
+{
+"img": "pcr_machine",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p1",
+"big": "Co-test: not needed",
+"sub": "Screening has ended"
+},
+"lines": [
+"D, co-testing every five years.",
+"Her screening has ended."
+]
+},
+{
+"img": "older_woman_gp",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Over 65",
+"CHECK HISTORY",
+"#8b5cf6"
+],
+[
+"All normal",
+"STOP",
+"#10b981"
+],
+[
+"Gaps or CIN",
+"CONTINUE",
+"#ef4444"
+]
+],
+"note": "Postmenopausal bleeding still needs examination"
+},
+"lines": [
+"Remember it like this. Over sixty-five: check the history. All normal: stop. Gaps, or past C I N: continue.",
+"But postmenopausal bleeding still needs examination."
+]
+},
+{
+"img": "older_woman_gp",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q7 · Abnormal smear in pregnancy"
+},
+"lines": [
+"Next: question seven."
+]
+}
+]
