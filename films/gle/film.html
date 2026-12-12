@@ -150,7 +150,7 @@ function render(t){
 }
 window.render=render;
 window.ready=Promise.all([fetch('timeline_q'+QN+'.json').then(r=>r.json()),fetch('beats_q'+QN+'.json').then(r=>r.json())]).then(([tl,b])=>{TL=tl;B=b;window.TOTAL=tl.total;
-  document.getElementById('hdr').textContent=`${b[0].topic} · Question ${QN} of 10`;
+  document.getElementById('hdr').textContent=`${b[0].topic} · Question ${QN} of 10`; {const hd=document.getElementById('hdr'); if(hd.textContent.length>44){hd.style.whiteSpace='nowrap';hd.style.fontSize='12px';hd.style.letterSpacing='.08em';}}
   document.getElementById('stem').innerHTML=b[0].stem.map(([s,p,si])=>`<span data-s="${si}"${p?` data-p="${p}"`:''}${si===5?' class="q"':''}>${s}</span>`).join('');
   document.getElementById('opts').innerHTML=b[0].opts.map(s=>`<div class="opt"><div class="l"></div><div>${s}</div></div>`).join('');
   // consecutive beats on the same picture: alternate twin element so the crossfade never fades an image over itself
