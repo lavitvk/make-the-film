@@ -74,12 +74,12 @@ null,
 ]
 ],
 "opts": [
-"Fluconazole single dose",
 "Metronidazole for 7 days",
+"Fluconazole single dose",
 "Treat her partner too",
 "Ceftriaxone IM"
 ],
-"ok": 1,
+"ok": 0,
 "topic": "STIs and Urinary Tract Infection",
 "n": 6
 },
@@ -116,8 +116,8 @@ null,
 "type": "opts"
 },
 "lines": [
-"A. Fluconazole, as a single dose.",
-"B. Metronidazole for seven days.",
+"A. Metronidazole for seven days.",
+"B. Fluconazole, as a single dose.",
 "C. Treat her partner too.",
 "D. Ceftriaxone by injection."
 ]
@@ -247,11 +247,11 @@ null,
 "p3",
 "p4"
 ],
-"big": "B · Metronidazole for 7 days",
+"big": "A · Metronidazole for 7 days",
 "sub": "BV → metronidazole 500 mg twice daily, 7 days"
 },
 "lines": [
-"So the answer is B, metronidazole for seven days.",
+"So the answer is A, metronidazole for seven days.",
 "This is bacterial vaginosis."
 ]
 },
@@ -307,13 +307,13 @@ null,
 ],
 "ov": {
 "type": "wrong",
-"o": 0,
+"o": 1,
 "p": "p3",
 "big": "Fluconazole: Candida drug",
 "sub": "Candida has normal pH"
 },
 "lines": [
-"Now, why are the others wrong? A, fluconazole.",
+"Now, why are the others wrong? B, fluconazole.",
 "That treats candida, which is itchy and has a normal pH."
 ]
 },

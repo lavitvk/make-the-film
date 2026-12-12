@@ -75,11 +75,11 @@ null,
 ],
 "opts": [
 "Vaginal birth with acyclovir",
-"Caesarean section",
+"Delay until lesions heal",
 "Forceps to shorten labour",
-"Delay until lesions heal"
+"Caesarean section"
 ],
-"ok": 1,
+"ok": 3,
 "topic": "STIs and Urinary Tract Infection",
 "n": 8
 },
@@ -117,9 +117,9 @@ null,
 },
 "lines": [
 "A. Vaginal birth, with acyclovir.",
-"B. Caesarean section.",
+"B. Delay until the lesions heal.",
 "C. Forceps, to shorten labour.",
-"D. Delay until the lesions heal."
+"D. Caesarean section."
 ]
 },
 {
@@ -247,11 +247,11 @@ null,
 "p2",
 "p3"
 ],
-"big": "B · Caesarean section",
+"big": "D · Caesarean section",
 "sub": "First-episode herpes in labour → caesarean section"
 },
 "lines": [
-"So the answer is B, caesarean section.",
+"So the answer is D, caesarean section.",
 "Neonatal herpes can be fatal."
 ]
 },
@@ -318,7 +318,7 @@ null,
 ]
 },
 {
-"img": "forceps",
+"img": "calendar",
 "cam": [
 1.02,
 1.1,
@@ -326,6 +326,28 @@ null,
 -24,
 0,
 -10
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p1",
+"big": "Delay: impossible",
+"sub": "She is already in labour"
+},
+"lines": [
+"B, delay until the lesions heal.",
+"She is already in labour. Healing takes weeks."
+]
+},
+{
+"img": "forceps",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
 ],
 "ov": {
 "type": "wrong",
@@ -337,28 +359,6 @@ null,
 "lines": [
 "C, forceps.",
 "Instruments break the baby's skin, and raise the risk."
-]
-},
-{
-"img": "calendar",
-"cam": [
-1.1,
-1.02,
--24,
--6,
--10,
-0
-],
-"ov": {
-"type": "wrong",
-"o": 3,
-"p": "p1",
-"big": "Delay: impossible",
-"sub": "She is already in labour"
-},
-"lines": [
-"D, delay until the lesions heal.",
-"She is already in labour. Healing takes weeks."
 ]
 },
 {

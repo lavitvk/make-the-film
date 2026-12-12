@@ -74,12 +74,12 @@ null,
 ]
 ],
 "opts": [
-"Culture, then wait for result",
 "Nitrofurantoin for 5 days",
+"Culture, then wait for result",
 "IV ceftriaxone",
 "Renal ultrasound"
 ],
-"ok": 1,
+"ok": 0,
 "topic": "STIs and Urinary Tract Infection",
 "n": 3
 },
@@ -116,8 +116,8 @@ null,
 "type": "opts"
 },
 "lines": [
-"A. Culture, then wait for the result.",
-"B. Nitrofurantoin for five days.",
+"A. Nitrofurantoin for five days.",
+"B. Culture, then wait for the result.",
 "C. I V ceftriaxone.",
 "D. A renal ultrasound."
 ]
@@ -247,11 +247,11 @@ null,
 "p2",
 "p3"
 ],
-"big": "B · Nitrofurantoin for 5 days",
+"big": "A · Nitrofurantoin for 5 days",
 "sub": "Uncomplicated cystitis → empirical nitrofurantoin, 5 days"
 },
 "lines": [
-"So the answer is B, nitrofurantoin for five days.",
+"So the answer is A, nitrofurantoin for five days.",
 "Start it now. No culture is needed first."
 ]
 },
@@ -307,13 +307,13 @@ null,
 ],
 "ov": {
 "type": "wrong",
-"o": 0,
+"o": 1,
 "p": "p4",
 "big": "Waiting: unnecessary",
 "sub": "Leaves her in pain"
 },
 "lines": [
-"Now, why are the others wrong? A, culture, then wait.",
+"Now, why are the others wrong? B, culture, then wait.",
 "Not needed for a first, simple episode, and it delays relief."
 ]
 },

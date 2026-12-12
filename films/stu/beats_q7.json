@@ -70,11 +70,11 @@ null,
 ],
 "opts": [
 "Metronidazole, patient only",
-"Metronidazole for both partners",
 "Clotrimazole pessary",
+"Metronidazole for both partners",
 "Azithromycin single dose"
 ],
-"ok": 1,
+"ok": 2,
 "topic": "STIs and Urinary Tract Infection",
 "n": 7
 },
@@ -112,8 +112,8 @@ null,
 },
 "lines": [
 "A. Metronidazole for the patient only.",
-"B. Metronidazole for both partners.",
-"C. A clotrimazole pessary.",
+"B. A clotrimazole pessary.",
+"C. Metronidazole for both partners.",
 "D. Azithromycin as a single dose."
 ]
 },
@@ -242,11 +242,11 @@ null,
 "p3",
 "p4"
 ],
-"big": "B · Metronidazole for both partners",
+"big": "C · Metronidazole for both partners",
 "sub": "Trichomonas → metronidazole for her AND her partner"
 },
 "lines": [
-"So the answer is B, metronidazole for both partners.",
+"So the answer is C, metronidazole for both partners.",
 "It is a sexually transmitted infection, so both must be treated."
 ]
 },
@@ -324,13 +324,13 @@ null,
 ],
 "ov": {
 "type": "wrong",
-"o": 2,
+"o": 1,
 "p": "p2",
 "big": "Clotrimazole: Candida",
 "sub": "Wrong organism"
 },
 "lines": [
-"C, a clotrimazole pessary.",
+"B, a clotrimazole pessary.",
 "That is for candida, not trichomonas."
 ]
 },

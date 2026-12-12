@@ -361,3 +361,25 @@ Q.append(dict(n=10, topic='HIV in pregnancy', stopic='H I V in pregnancy',
  rule=([['HIV + pregnant', 'ART NOW', G], ['Viral load < 50', 'VAGINAL', V], ['High load', 'CAESAREAN', R]], 'Viral load at 36 weeks decides the mode of delivery', 'hiv_cd4',
    ['Remember it like this. H I V in pregnancy: antiretrovirals now. Viral load below fifty: vaginal birth. A high load: caesarean.',
     'The viral load at thirty-six weeks decides the mode of delivery.'])))
+
+# rebalance answer letters (Q1 rendered as B)
+import re as _re
+_TGT = {3: 0, 4: 2, 5: 3, 6: 0, 7: 2, 8: 3, 9: 2}
+for _q in Q:
+    t = _TGT.get(_q['n'])
+    if t is None or t == _q['ok']: continue
+    o = _q['ok']
+    for k in ('opts', 'sopts'):
+        _q[k][o], _q[k][t] = _q[k][t], _q[k][o]
+    _q['ok'] = t
+    W = []
+    for w in _q['wrong']:
+        w = list(w); w[0] = o if w[0] == t else w[0]
+        w[5] = [_re.sub(r'^(Now, why are the others wrong\? )?[ABCD],', 'X,', w[5][0])] + w[5][1:]
+        W.append(w)
+    W.sort(key=lambda w: w[0])
+    for i, w in enumerate(W):
+        w[5][0] = ('Now, why are the others wrong? ' if i == 0 else '') + 'ABCD'[w[0]] + w[5][0][1:]
+    _q['wrong'] = [tuple(w) for w in W]
+    a = list(_q['answer']); a[3] = [_re.sub(r'answer is [ABCD]', 'answer is ' + 'ABCD'[t], a[3][0])] + a[3][1:]
+    _q['answer'] = tuple(a)

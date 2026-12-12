@@ -75,11 +75,11 @@ null,
 ],
 "opts": [
 "Doxycycline for 7 days",
-"Azithromycin 1 g single dose",
 "Treat after delivery",
+"Azithromycin 1 g single dose",
 "Ciprofloxacin"
 ],
-"ok": 1,
+"ok": 2,
 "topic": "STIs and Urinary Tract Infection",
 "n": 4
 },
@@ -117,8 +117,8 @@ null,
 },
 "lines": [
 "A. Doxycycline for seven days.",
-"B. Azithromycin, one gram, as a single dose.",
-"C. Treat after delivery.",
+"B. Treat after delivery.",
+"C. Azithromycin, one gram, as a single dose.",
 "D. Ciprofloxacin."
 ]
 },
@@ -247,11 +247,11 @@ null,
 "p2",
 "p3"
 ],
-"big": "B · Azithromycin 1 g single dose",
+"big": "C · Azithromycin 1 g single dose",
 "sub": "Chlamydia in pregnancy → azithromycin 1 g once"
 },
 "lines": [
-"So the answer is B, azithromycin, one gram, as a single dose.",
+"So the answer is C, azithromycin, one gram, as a single dose.",
 "Untreated, it can cause neonatal conjunctivitis and pneumonia."
 ]
 },
@@ -329,13 +329,13 @@ null,
 ],
 "ov": {
 "type": "wrong",
-"o": 2,
+"o": 1,
 "p": "p2",
 "big": "Delay: harms baby",
 "sub": "Neonatal eye and lung infection"
 },
 "lines": [
-"C, treat after delivery.",
+"B, treat after delivery.",
 "The baby can be infected at birth, with conjunctivitis or pneumonia."
 ]
 },

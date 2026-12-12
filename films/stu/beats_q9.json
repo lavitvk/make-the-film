@@ -75,11 +75,11 @@ null,
 ],
 "opts": [
 "Wait for swab results",
-"Ceftriaxone, doxycycline, metronidazole",
 "Immediate laparoscopy",
+"Ceftriaxone, doxycycline, metronidazole",
 "Azithromycin alone"
 ],
-"ok": 1,
+"ok": 2,
 "topic": "STIs and Urinary Tract Infection",
 "n": 9
 },
@@ -117,8 +117,8 @@ null,
 },
 "lines": [
 "A. Wait for swab results.",
-"B. Ceftriaxone, doxycycline, and metronidazole.",
-"C. Immediate laparoscopy.",
+"B. Immediate laparoscopy.",
+"C. Ceftriaxone, doxycycline, and metronidazole.",
 "D. Azithromycin alone."
 ]
 },
@@ -247,11 +247,11 @@ null,
 "p2",
 "p3"
 ],
-"big": "B · Ceftriaxone, doxycycline, metronidazole",
+"big": "C · Ceftriaxone, doxycycline, metronidazole",
 "sub": "Mild-moderate PID → outpatient triple therapy now"
 },
 "lines": [
-"So the answer is B. Ceftriaxone, doxycycline, and metronidazole.",
+"So the answer is C. Ceftriaxone, doxycycline, and metronidazole.",
 "Start immediately, as an outpatient."
 ]
 },
@@ -329,13 +329,13 @@ null,
 ],
 "ov": {
 "type": "wrong",
-"o": 2,
+"o": 1,
 "p": "p4",
 "big": "Laparoscopy: not first",
 "sub": "For doubt or no response"
 },
 "lines": [
-"C, immediate laparoscopy.",
+"B, immediate laparoscopy.",
 "Only if the diagnosis is unclear, or she fails to improve."
 ]
 },

@@ -70,11 +70,11 @@ null,
 ],
 "opts": [
 "Oral doxycycline",
-"Desensitise, then penicillin",
+"Treat after delivery",
 "Oral erythromycin",
-"Treat after delivery"
+"Desensitise, then penicillin"
 ],
-"ok": 1,
+"ok": 3,
 "topic": "STIs and Urinary Tract Infection",
 "n": 5
 },
@@ -112,9 +112,9 @@ null,
 },
 "lines": [
 "A. Oral doxycycline.",
-"B. Desensitise her, then give penicillin.",
+"B. Treat after delivery.",
 "C. Oral erythromycin.",
-"D. Treat after delivery."
+"D. Desensitise her, then give penicillin."
 ]
 },
 {
@@ -242,11 +242,11 @@ null,
 "p2",
 "p3"
 ],
-"big": "B · Desensitise, then penicillin",
+"big": "D · Desensitise, then penicillin",
 "sub": "Syphilis + pregnant + allergic → desensitise, then penicillin"
 },
 "lines": [
-"So the answer is B. Desensitise her, then give penicillin.",
+"So the answer is D. Desensitise her, then give penicillin.",
 "Other drugs do not reliably treat the fetus."
 ]
 },
@@ -313,7 +313,7 @@ null,
 ]
 },
 {
-"img": "pills",
+"img": "newborn",
 "cam": [
 1.02,
 1.1,
@@ -321,6 +321,28 @@ null,
 -24,
 0,
 -10
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p1",
+"big": "Delay: congenital syphilis",
+"sub": "Stillbirth risk"
+},
+"lines": [
+"B, treat after delivery.",
+"Delay risks stillbirth and congenital syphilis."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
 ],
 "ov": {
 "type": "wrong",
@@ -332,28 +354,6 @@ null,
 "lines": [
 "C, oral erythromycin.",
 "It crosses the placenta poorly, so the baby stays infected."
-]
-},
-{
-"img": "newborn",
-"cam": [
-1.1,
-1.02,
--24,
--6,
--10,
-0
-],
-"ov": {
-"type": "wrong",
-"o": 3,
-"p": "p1",
-"big": "Delay: congenital syphilis",
-"sub": "Stillbirth risk"
-},
-"lines": [
-"D, treat after delivery.",
-"Delay risks stillbirth and congenital syphilis."
 ]
 },
 {
