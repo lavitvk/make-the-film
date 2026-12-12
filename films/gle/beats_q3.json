@@ -256,7 +256,7 @@ null,
 ]
 },
 {
-"img": "gp_listen",
+"img": "pills",
 "cam": [
 1.0,
 1.08,
@@ -264,6 +264,46 @@ null,
 -20,
 0,
 -8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Before the pill",
+"Blood pressure, BMI, smoking status"
+],
+[
+"Exclude",
+"Migraine with aura, clots, pregnancy"
+],
+[
+"Start",
+"Day 1 to 5 of cycle: protected at once"
+],
+[
+"Review",
+"Blood pressure check at 3 months"
+]
+]
+},
+"lines": [
+"Now, the clinical workup before the pill.",
+"Check her blood pressure, body mass index, and smoking status.",
+"Exclude migraine with aura, a history of clots, and pregnancy.",
+"Start on day one to five of her cycle, and she is protected at once.",
+"Review her blood pressure at three months."
+]
+},
+{
+"img": "gp_listen",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
 ],
 "ov": {
 "type": "wrong",
@@ -280,12 +320,12 @@ null,
 {
 "img": "pills",
 "cam": [
-1.08,
-1.0,
--20,
+1.02,
+1.1,
 0,
--8,
-0
+-24,
+0,
+-10
 ],
 "ov": {
 "type": "wrong",
@@ -302,12 +342,12 @@ null,
 {
 "img": "gp_woman",
 "cam": [
-1.02,
 1.1,
-0,
+1.02,
 -24,
-0,
--10
+-6,
+-10,
+0
 ],
 "ov": {
 "type": "wrong",
@@ -324,12 +364,12 @@ null,
 {
 "img": "referral_letter",
 "cam": [
-1.1,
-1.02,
--24,
--6,
--10,
-0
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
 ],
 "ov": {
 "type": "rule",
@@ -360,12 +400,12 @@ null,
 {
 "img": "referral_letter",
 "cam": [
-1.0,
 1.08,
-0,
+1.0,
 -20,
 0,
--8
+-8,
+0
 ],
 "ov": {
 "type": "outro",

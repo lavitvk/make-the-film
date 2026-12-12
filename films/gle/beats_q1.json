@@ -256,7 +256,7 @@ null,
 ]
 },
 {
-"img": "laparoscopy_tower",
+"img": "us_long",
 "cam": [
 1.0,
 1.08,
@@ -264,6 +264,46 @@ null,
 -20,
 0,
 -8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Next test",
+"Transvaginal ultrasound after recovery"
+],
+[
+"Definitive",
+"Histology, only if the cyst is removed"
+],
+[
+"Simple, under 5 cm",
+"Reassure: most resolve within months"
+],
+[
+"Persistent or complex",
+"Elective cystectomy, with her consent"
+]
+]
+},
+"lines": [
+"Now, the clinical workup for her cyst.",
+"Next test: a transvaginal ultrasound, once she has recovered.",
+"The definitive diagnosis is histology, but only if the cyst is removed.",
+"A simple cyst under five centimetres: reassure her. Most resolve within months.",
+"If it persists, or looks complex: elective cystectomy, with her own consent."
+]
+},
+{
+"img": "laparoscopy_tower",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
 ],
 "ov": {
 "type": "wrong",
@@ -280,12 +320,12 @@ null,
 {
 "img": "couple_plan",
 "cam": [
-1.08,
-1.0,
--20,
+1.02,
+1.1,
 0,
--8,
-0
+-24,
+0,
+-10
 ],
 "ov": {
 "type": "wrong",
@@ -302,12 +342,12 @@ null,
 {
 "img": "lap_view",
 "cam": [
-1.02,
 1.1,
-0,
+1.02,
 -24,
-0,
--10
+-6,
+-10,
+0
 ],
 "ov": {
 "type": "wrong",
@@ -324,12 +364,12 @@ null,
 {
 "img": "cyst_surgery",
 "cam": [
-1.1,
-1.02,
--24,
--6,
--10,
-0
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
 ],
 "ov": {
 "type": "rule",
@@ -360,12 +400,12 @@ null,
 {
 "img": "cyst_surgery",
 "cam": [
-1.0,
 1.08,
-0,
+1.0,
 -20,
 0,
--8
+-8,
+0
 ],
 "ov": {
 "type": "outro",

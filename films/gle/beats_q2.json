@@ -256,7 +256,7 @@ null,
 ]
 },
 {
-"img": "laparoscopy_tower",
+"img": "coil_consult",
 "cam": [
 1.0,
 1.08,
@@ -264,6 +264,46 @@ null,
 -20,
 0,
 -8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Initial test",
+"Full blood count for anaemia"
+],
+[
+"Imaging",
+"Pelvic ultrasound if pathology suspected"
+],
+[
+"First line",
+"Hormonal coil, if tolerated"
+],
+[
+"Alternatives",
+"Pill, progestogen injection, tranexamic acid"
+]
+]
+},
+"lines": [
+"Now, the clinical workup for her heavy periods.",
+"Initial test: a full blood count, to look for anaemia.",
+"Pelvic ultrasound, only if pathology is suspected.",
+"First line treatment: the hormonal coil, if she can tolerate it.",
+"Alternatives: the pill, a progestogen injection, or tranexamic acid."
+]
+},
+{
+"img": "laparoscopy_tower",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
 ],
 "ov": {
 "type": "wrong",
@@ -280,12 +320,12 @@ null,
 {
 "img": "gp_woman",
 "cam": [
-1.08,
-1.0,
--20,
+1.02,
+1.1,
 0,
--8,
-0
+-24,
+0,
+-10
 ],
 "ov": {
 "type": "wrong",
@@ -302,12 +342,12 @@ null,
 {
 "img": "hysteroscopy",
 "cam": [
-1.02,
 1.1,
-0,
+1.02,
 -24,
-0,
--10
+-6,
+-10,
+0
 ],
 "ov": {
 "type": "wrong",
@@ -324,12 +364,12 @@ null,
 {
 "img": "disability_family",
 "cam": [
-1.1,
-1.02,
--24,
--6,
--10,
-0
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
 ],
 "ov": {
 "type": "rule",
@@ -360,12 +400,12 @@ null,
 {
 "img": "disability_family",
 "cam": [
-1.0,
 1.08,
-0,
+1.0,
 -20,
 0,
--8
+-8,
+0
 ],
 "ov": {
 "type": "outro",

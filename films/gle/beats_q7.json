@@ -255,7 +255,7 @@ null,
 ]
 },
 {
-"img": "consent_talk",
+"img": "med_committee",
 "cam": [
 1.0,
 1.08,
@@ -263,6 +263,46 @@ null,
 -20,
 0,
 -8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Initial test",
+"Echocardiogram: pulmonary pressure"
+],
+[
+"Definitive",
+"Right heart catheterisation"
+],
+[
+"Termination",
+"Early surgical, in a cardiac centre"
+],
+[
+"Afterwards",
+"Coil or implant; avoid oestrogen"
+]
+]
+},
+"lines": [
+"Now, the clinical workup for her heart.",
+"Initial test: an echocardiogram, to estimate pulmonary pressure.",
+"The definitive test is right heart catheterisation.",
+"Termination: early and surgical, in a cardiac centre.",
+"Afterwards, reliable contraception with a coil or implant. Avoid oestrogen."
+]
+},
+{
+"img": "consent_talk",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
 ],
 "ov": {
 "type": "wrong",
@@ -279,12 +319,12 @@ null,
 {
 "img": "gp_woman",
 "cam": [
-1.08,
-1.0,
--20,
+1.02,
+1.1,
 0,
--8,
-0
+-24,
+0,
+-10
 ],
 "ov": {
 "type": "wrong",
@@ -301,12 +341,12 @@ null,
 {
 "img": "calendar",
 "cam": [
-1.02,
 1.1,
-0,
+1.02,
 -24,
-0,
--10
+-6,
+-10,
+0
 ],
 "ov": {
 "type": "wrong",
@@ -323,12 +363,12 @@ null,
 {
 "img": "med_committee",
 "cam": [
-1.1,
-1.02,
--24,
--6,
--10,
-0
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
 ],
 "ov": {
 "type": "rule",
@@ -359,12 +399,12 @@ null,
 {
 "img": "med_committee",
 "cam": [
-1.0,
 1.08,
-0,
+1.0,
 -20,
 0,
--8
+-8,
+0
 ],
 "ov": {
 "type": "outro",

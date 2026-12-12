@@ -257,7 +257,7 @@ null,
 ]
 },
 {
-"img": "calendar",
+"img": "swab_plate",
 "cam": [
 1.0,
 1.08,
@@ -265,6 +265,46 @@ null,
 -20,
 0,
 -8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Initial tests",
+"Pregnancy test; HIV, hepatitis B, syphilis"
+],
+[
+"Swabs",
+"STI tests now, repeat at 2 weeks"
+],
+[
+"Pregnancy",
+"Copper IUD, or emergency pill"
+],
+[
+"Infection",
+"HIV PEP within 72 h; hepatitis B vaccine"
+]
+]
+},
+"lines": [
+"Now, the clinical workup after assault.",
+"Initial tests: a pregnancy test, and baseline H I V, hepatitis B, and syphilis.",
+"Swabs for sexually transmitted infection now, repeated at two weeks.",
+"Prevent pregnancy with a copper coil, or the emergency pill.",
+"Prevent infection: H I V prophylaxis within seventy-two hours, and hepatitis B vaccination."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
 ],
 "ov": {
 "type": "wrong",
@@ -281,12 +321,12 @@ null,
 {
 "img": "phone_doctor",
 "cam": [
-1.08,
-1.0,
--20,
+1.02,
+1.1,
 0,
--8,
-0
+-24,
+0,
+-10
 ],
 "ov": {
 "type": "wrong",
@@ -303,12 +343,12 @@ null,
 {
 "img": "preg_test",
 "cam": [
-1.02,
 1.1,
-0,
+1.02,
 -24,
-0,
--10
+-6,
+-10,
+0
 ],
 "ov": {
 "type": "wrong",
@@ -325,12 +365,12 @@ null,
 {
 "img": "assault_care",
 "cam": [
-1.1,
-1.02,
--24,
--6,
--10,
-0
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
 ],
 "ov": {
 "type": "rule",
@@ -361,12 +401,12 @@ null,
 {
 "img": "assault_care",
 "cam": [
-1.0,
 1.08,
-0,
+1.0,
 -20,
 0,
--8
+-8,
+0
 ],
 "ov": {
 "type": "outro",

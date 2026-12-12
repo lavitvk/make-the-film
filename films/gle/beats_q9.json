@@ -256,7 +256,7 @@ null,
 ]
 },
 {
-"img": "phone_doctor",
+"img": "antibiotics",
 "cam": [
 1.0,
 1.08,
@@ -264,6 +264,46 @@ null,
 -20,
 0,
 -8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Diagnosis",
+"NAAT on a vaginal swab"
+],
+[
+"Also test",
+"Gonorrhoea, HIV, syphilis"
+],
+[
+"Treatment",
+"Doxycycline 100 mg twice daily, 7 days"
+],
+[
+"Advice",
+"No sex until both treated + 7 days"
+]
+]
+},
+"lines": [
+"Now, the clinical workup for chlamydia.",
+"The diagnosis is made by a nucleic acid amplification test on a vaginal swab.",
+"Also test for gonorrhoea, H I V, and syphilis.",
+"Treatment: doxycycline, one hundred milligrams twice daily, for seven days.",
+"No sex until both partners are treated, and seven more days have passed."
+]
+},
+{
+"img": "phone_doctor",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
 ],
 "ov": {
 "type": "wrong",
@@ -280,12 +320,12 @@ null,
 {
 "img": "antibiotics",
 "cam": [
-1.08,
-1.0,
--20,
+1.02,
+1.1,
 0,
--8,
-0
+-24,
+0,
+-10
 ],
 "ov": {
 "type": "wrong",
@@ -302,12 +342,12 @@ null,
 {
 "img": "swab_plate",
 "cam": [
-1.02,
 1.1,
-0,
+1.02,
 -24,
-0,
--10
+-6,
+-10,
+0
 ],
 "ov": {
 "type": "wrong",
@@ -324,12 +364,12 @@ null,
 {
 "img": "antibiotics",
 "cam": [
-1.1,
-1.02,
--24,
--6,
--10,
-0
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
 ],
 "ov": {
 "type": "rule",
@@ -360,12 +400,12 @@ null,
 {
 "img": "antibiotics",
 "cam": [
-1.0,
 1.08,
-0,
+1.0,
 -20,
 0,
--8
+-8,
+0
 ],
 "ov": {
 "type": "outro",

@@ -31,6 +31,9 @@ for q in Q:
         beat(w[1], {'type': 'phrase', 'p': w[0], 'lbl': w[2], 'big': w[3], 'sub': w[4]}, w[5])
     a = q['answer']
     beat(a[1], {'type': 'answer', 'rings': a[0], 'big': f"{'ABCD'[q['ok']]} · {q['opts'][q['ok']]}", 'sub': a[2]}, a[3])
+    m = q.get('mgmt')
+    if m:
+        beat(m[0], {'type': 'mgmt', 'title': 'Workup · Diagnosis · Treatment', 'rows': m[1]}, m[2])
     for o, img, pid, big, sub, lines in q['wrong']:
         beat(img, {'type': 'wrong', 'o': o, 'p': pid, 'big': big, 'sub': sub}, lines)
     r = q['rule']

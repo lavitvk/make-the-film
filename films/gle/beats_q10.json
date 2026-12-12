@@ -255,7 +255,7 @@ null,
 ]
 },
 {
-"img": "family_corridor",
+"img": "bad_news_room",
 "cam": [
 1.0,
 1.08,
@@ -263,6 +263,46 @@ null,
 -20,
 0,
 -8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Staging",
+"CT chest, abdomen and pelvis"
+],
+[
+"Marker",
+"CA-125 baseline for follow-up"
+],
+[
+"Treatment",
+"Debulking surgery + platinum chemo"
+],
+[
+"Team",
+"Gynaecological oncology MDT"
+]
+]
+},
+"lines": [
+"Now, the clinical workup for her cancer.",
+"Staging: a C T scan of the chest, abdomen, and pelvis.",
+"A baseline C A one two five, for follow-up.",
+"Treatment: debulking surgery, and platinum based chemotherapy.",
+"All under a gynaecological oncology team."
+]
+},
+{
+"img": "family_corridor",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
 ],
 "ov": {
 "type": "wrong",
@@ -279,12 +319,12 @@ null,
 {
 "img": "apology_bedside",
 "cam": [
-1.08,
-1.0,
--20,
+1.02,
+1.1,
 0,
--8,
-0
+-24,
+0,
+-10
 ],
 "ov": {
 "type": "wrong",
@@ -301,12 +341,12 @@ null,
 {
 "img": "family_corridor",
 "cam": [
-1.02,
 1.1,
-0,
+1.02,
 -24,
-0,
--10
+-6,
+-10,
+0
 ],
 "ov": {
 "type": "wrong",
@@ -323,12 +363,12 @@ null,
 {
 "img": "bad_news_room",
 "cam": [
-1.1,
-1.02,
--24,
--6,
--10,
-0
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
 ],
 "ov": {
 "type": "rule",
@@ -359,12 +399,12 @@ null,
 {
 "img": "bad_news_room",
 "cam": [
-1.0,
 1.08,
-0,
+1.0,
 -20,
 0,
--8
+-8,
+0
 ],
 "ov": {
 "type": "outro",

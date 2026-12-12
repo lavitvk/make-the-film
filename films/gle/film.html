@@ -119,6 +119,13 @@ function render(t){
       <span class="lbl pill" style="background:#10b981">✓ Correct answer</span>
       <div class="big" style="font-size:46px;margin-top:14px">${o.big}</div>
       <div class="sub" style="font-size:23px;margin-top:12px;opacity:${a(at(1))}">${o.sub}</div></div>`; break; }
+   case 'mgmt': {
+    const n=o.rows.length;
+    h=`<div style="padding:4px 6px;opacity:${a(0.2)}"><span class="lbl pill" style="background:#3b82f6">${o.title}</span>`+
+      o.rows.map(([nm,d],i)=>{const t0=at(i+1);
+        return `<div style="display:flex;align-items:center;gap:14px;margin-top:9px;padding:7px 12px;border-radius:12px;background:rgba(59,130,246,.16);border:1px solid rgba(147,197,253,.35);opacity:${a(t0)};transform:translateX(${(1-a(t0))*-24}px)">
+          <div style="flex:0 0 205px;font-size:20px;font-weight:800;line-height:1.15;color:#bfdbfe">${nm}</div>
+          <div style="font-size:19px;font-weight:600;color:#fff;line-height:1.2">${d}</div></div>`;}).join('')+`</div>`; break; }
    case 'wrong': {
     const oe=document.getElementById('opts').children[o.o].getBoundingClientRect();
     fx+=arrow(oe.right-4,oe.top+oe.height/2,pic.x-6,pic.y+pic.h*0.55,'#fca5a5',dr(0.3));
