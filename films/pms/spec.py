@@ -76,7 +76,7 @@ Q.append(dict(n=2, topic='Mild symptoms',
   (1, 'ssri_tabs', 'p3', 'SSRI: not yet', 'For moderate to severe', ['Now, why are the others wrong? B, an S S R I.', 'It is for moderate or severe symptoms. Hers are mild.']),
   (2, 'gnrh_pause', 'p3', 'GnRH: far too much', 'Severe, refractory only', ['C, a G n R H analogue.', 'It is reserved for severe symptoms that fail other treatment.']),
   (3, 'cocp_suppress', 'p3', 'Pill: second step', 'Moderate symptoms', ['D, the combined pill.', 'It is a second step, for moderate symptoms.'])],
- rule=([['Mild', 'LIFESTYLE', G], ['Moderate', 'PILL OR SSRI', A_], ['Severe', 'SSRI THEN GNRH', R]], 'Cognitive behavioural therapy helps at every level', 'yoga_woman',
+ rule=([['Mild', 'LIFESTYLE', G], ['Moderate', 'PILL OR SSRI', A_], ['Severe', 'SSRI THEN GNRH', R]], 'Cognitive behavioural therapy helps at every level', 'breathe_woman',
    ['Remember it like this. Mild: lifestyle. Moderate: the pill or an S S R I. Severe: an S S R I, then a G n R H analogue.',
     'Cognitive behavioural therapy helps at every level.'])))
 
