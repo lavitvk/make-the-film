@@ -1,0 +1,419 @@
+[
+{
+"img": "gp_woman",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Bacterial vaginosis"
+},
+"lines": [
+"Sexually transmitted infections, and urinary tract infection. Question six. Bacterial vaginosis."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"27-year-old woman",
+"p1",
+0
+],
+[
+" has a ",
+null,
+0
+],
+[
+"thin grey discharge with a fishy odour",
+"p2",
+0
+],
+[
+", worse after sex. ",
+null,
+0
+],
+[
+"There is no itching. ",
+null,
+1
+],
+[
+"Vaginal pH is 5.5",
+"p3",
+1
+],
+[
+" and microscopy shows ",
+null,
+1
+],
+[
+"clue cells",
+"p4",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the most appropriate treatment? ",
+null,
+2
+]
+],
+"opts": [
+"Fluconazole single dose",
+"Metronidazole for 7 days",
+"Treat her partner too",
+"Ceftriaxone IM"
+],
+"ok": 1,
+"topic": "STIs and Urinary Tract Infection",
+"n": 6
+},
+{
+"img": "gp_woman",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-seven year old woman has a thin grey discharge, with a fishy odour, worse after sex.",
+"There is no itching. Vaginal pH is five point five, and microscopy shows clue cells.",
+"What is the most appropriate treatment?"
+]
+},
+{
+"img": "gp_woman",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Fluconazole, as a single dose.",
+"B. Metronidazole for seven days.",
+"C. Treat her partner too.",
+"D. Ceftriaxone by injection."
+]
+},
+{
+"img": "gp_woman",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Patient",
+"big": "Young woman",
+"sub": "Most common discharge cause"
+},
+"lines": [
+"Let us decode the clues. A young woman with discharge.",
+"Bacterial vaginosis is the commonest cause."
+]
+},
+{
+"img": "gp_woman",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Discharge",
+"big": "Grey, fishy",
+"sub": "Amines released after sex"
+},
+"lines": [
+"A thin grey discharge, with a fishy smell, worse after sex.",
+"Semen releases amines, which smell fishy."
+]
+},
+{
+"img": "ph_strip",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · pH",
+"big": "pH 5.5",
+"sub": "Above 4.5"
+},
+"lines": [
+"The vaginal pH is five point five.",
+"That is above four point five."
+]
+},
+{
+"img": "clue_cells",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Clue cells?? → vaginal discharge",
+"rows": [
+[
+"BV",
+"thin grey, fishy, pH > 4.5"
+],
+[
+"Candida",
+"thick white, itch, pH normal"
+],
+[
+"Trichomonas",
+"frothy green, pH > 4.5"
+],
+[
+"BV slide",
+"clue cells, few pus cells"
+]
+],
+"hi": [
+0,
+3
+]
+},
+"lines": [
+"Here are the three common causes of discharge.",
+"Bacterial vaginosis: thin grey, fishy, pH above four point five. Candida: thick white, itchy, normal pH. Trichomonas: frothy green, pH above four point five. In bacterial vaginosis, the slide shows clue cells, with few pus cells."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3",
+"p4"
+],
+"big": "B · Metronidazole for 7 days",
+"sub": "BV → metronidazole 500 mg twice daily, 7 days"
+},
+"lines": [
+"So the answer is B, metronidazole for seven days.",
+"This is bacterial vaginosis."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Diagnose",
+"Amsel 3 of 4, or Gram stain"
+],
+[
+"Treat",
+"metronidazole 500 mg BD, 7 days"
+],
+[
+"Or",
+"metronidazole gel / clindamycin cream"
+],
+[
+"Partner",
+"no treatment needed"
+]
+]
+},
+"lines": [
+"Now, the workup and treatment.",
+"Diagnose with three of four Amsel criteria, or a Gram stain.",
+"Treat with metronidazole, five hundred milligrams twice daily, for seven days.",
+"Or use metronidazole gel, or clindamycin cream, in the vagina.",
+"The partner needs no treatment. Avoid alcohol while on metronidazole."
+]
+},
+{
+"img": "yeast",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "Fluconazole: Candida drug",
+"sub": "Candida has normal pH"
+},
+"lines": [
+"Now, why are the others wrong? A, fluconazole.",
+"That treats candida, which is itchy and has a normal pH."
+]
+},
+{
+"img": "couple_plan",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p2",
+"big": "Partner: no benefit",
+"sub": "BV is not an STI"
+},
+"lines": [
+"C, treat her partner too.",
+"Bacterial vaginosis is not a sexually transmitted infection. Treating the partner does not help."
+]
+},
+{
+"img": "iv_antibiotics",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p4",
+"big": "Ceftriaxone: gonorrhoea",
+"sub": "Wrong organism"
+},
+"lines": [
+"D, ceftriaxone.",
+"That is for gonorrhoea, not bacterial vaginosis."
+]
+},
+{
+"img": "clue_cells",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Fishy + grey",
+"BV",
+"#8b5cf6"
+],
+[
+"Clue cells",
+"METRONIDAZOLE",
+"#10b981"
+],
+[
+"Partner",
+"NOT NEEDED",
+"#f59e0b"
+]
+],
+"note": "Amsel: grey discharge, pH above 4.5, fishy whiff, clue cells"
+},
+"lines": [
+"Remember it like this. Fishy and grey: bacterial vaginosis. Clue cells: metronidazole. Partner: not needed.",
+"Amsel criteria: grey discharge, pH above four point five, a fishy whiff, and clue cells."
+]
+},
+{
+"img": "clue_cells",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q7 · Trichomoniasis"
+},
+"lines": [
+"Next: question seven."
+]
+}
+]

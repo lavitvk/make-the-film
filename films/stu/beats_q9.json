@@ -1,0 +1,419 @@
+[
+{
+"img": "pid_pain",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Pelvic inflammatory disease"
+},
+"lines": [
+"Sexually transmitted infections, and urinary tract infection. Question nine. Pelvic inflammatory disease."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"23-year-old woman",
+"p1",
+0
+],
+[
+" has ",
+null,
+0
+],
+[
+"lower abdominal pain and fever of 38.2 °C",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"Examination shows ",
+null,
+1
+],
+[
+"cervical motion and adnexal tenderness",
+"p3",
+1
+],
+[
+". Pregnancy test is negative. ",
+null,
+1
+],
+[
+"She is ",
+null,
+2
+],
+[
+"tolerating oral fluids",
+"p4",
+2
+],
+[
+". What is the most appropriate management? ",
+null,
+2
+]
+],
+"opts": [
+"Wait for swab results",
+"Ceftriaxone, doxycycline, metronidazole",
+"Immediate laparoscopy",
+"Azithromycin alone"
+],
+"ok": 1,
+"topic": "STIs and Urinary Tract Infection",
+"n": 9
+},
+{
+"img": "pid_pain",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-three year old woman has lower abdominal pain, and a fever of thirty-eight point two degrees.",
+"Examination shows cervical motion tenderness, and adnexal tenderness. Pregnancy test is negative.",
+"She is tolerating oral fluids. What is the most appropriate management?"
+]
+},
+{
+"img": "pid_pain",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Wait for swab results.",
+"B. Ceftriaxone, doxycycline, and metronidazole.",
+"C. Immediate laparoscopy.",
+"D. Azithromycin alone."
+]
+},
+{
+"img": "pid_pain",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Patient",
+"big": "Young, active",
+"sub": "Highest PID risk"
+},
+"lines": [
+"Let us decode the clues. A young, sexually active woman.",
+"The highest risk group for pelvic inflammatory disease."
+]
+},
+{
+"img": "pid_pain",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Symptoms",
+"big": "Pain + fever",
+"sub": "Pelvic infection"
+},
+"lines": [
+"She has lower abdominal pain, and fever.",
+"Think of pelvic infection."
+]
+},
+{
+"img": "pid_tubes",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Cervical motion",
+"sub": "Minimum criteria met"
+},
+"lines": [
+"The key clue: cervical motion, and adnexal tenderness.",
+"That meets the minimum criteria."
+]
+},
+{
+"img": "pid_tubes",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Oral fluids?? → PID management",
+"rows": [
+[
+"Diagnosis",
+"clinical: tender cervix, uterus"
+],
+[
+"Treatment",
+"start now, do not wait"
+],
+[
+"Admit if",
+"pregnant, abscess, severe"
+],
+[
+"Risks",
+"infertility, ectopic, pain"
+]
+],
+"hi": [
+1,
+2
+]
+},
+"lines": [
+"Here is pelvic inflammatory disease.",
+"Diagnosis is clinical: a tender cervix, uterus, or adnexa. Start treatment now. Do not wait. Admit if pregnant, if there is an abscess, or if severe. Risks: infertility, ectopic pregnancy, and chronic pain."
+]
+},
+{
+"img": "antibiotics",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "B · Ceftriaxone, doxycycline, metronidazole",
+"sub": "Mild-moderate PID → outpatient triple therapy now"
+},
+"lines": [
+"So the answer is B. Ceftriaxone, doxycycline, and metronidazole.",
+"Start immediately, as an outpatient."
+]
+},
+{
+"img": "antibiotics",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Tests",
+"hCG, NAAT, HIV, syphilis"
+],
+[
+"Treat",
+"ceftriaxone 500 mg IM once"
+],
+[
+"Plus 14 days",
+"doxycycline + metronidazole"
+],
+[
+"Review",
+"72 h; partner tested, treated"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Test for pregnancy, gonorrhoea and chlamydia, H I V, and syphilis.",
+"Treat with ceftriaxone, five hundred milligrams by injection, once.",
+"Plus doxycycline and metronidazole for fourteen days.",
+"Review in seventy-two hours. Test and treat the partner."
+]
+},
+{
+"img": "pcr_machine",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "Waiting: harmful",
+"sub": "Each delay scars the tubes"
+},
+"lines": [
+"Now, why are the others wrong? A, wait for swab results.",
+"Every day of delay raises the risk of tubal damage."
+]
+},
+{
+"img": "laparoscopy_tower",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p4",
+"big": "Laparoscopy: not first",
+"sub": "For doubt or no response"
+},
+"lines": [
+"C, immediate laparoscopy.",
+"Only if the diagnosis is unclear, or she fails to improve."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p2",
+"big": "Azithromycin: too narrow",
+"sub": "Misses gonorrhoea, anaerobes"
+},
+"lines": [
+"D, azithromycin alone.",
+"It misses gonorrhoea, and anaerobes. Pelvic infection is polymicrobial."
+]
+},
+{
+"img": "pid_tubes",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Tender cervix",
+"TREAT NOW",
+"#ef4444"
+],
+[
+"Mild",
+"OUTPATIENT",
+"#f59e0b"
+],
+[
+"Regimen",
+"CEF + DOXY + MET",
+"#10b981"
+]
+],
+"note": "Low threshold: missing PID costs fertility"
+},
+"lines": [
+"Remember it like this. Tender cervix: treat now. Mild: outpatient. Regimen: ceftriaxone, doxycycline, metronidazole.",
+"Keep a low threshold. Missing pelvic infection costs fertility."
+]
+},
+{
+"img": "pid_tubes",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q10 · HIV in pregnancy"
+},
+"lines": [
+"Next: question ten."
+]
+}
+]

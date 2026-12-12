@@ -1,0 +1,414 @@
+[
+{
+"img": "booking_visit",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Syphilis in pregnancy"
+},
+"lines": [
+"Sexually transmitted infections, and urinary tract infection. Question five. Syphilis in pregnancy."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"25-year-old woman at 10 weeks",
+"p1",
+0
+],
+[
+" has booking blood tests. ",
+null,
+0
+],
+[
+"RPR and treponemal antibody are both positive",
+"p2",
+1
+],
+[
+". She has no symptoms. ",
+null,
+1
+],
+[
+"She had ",
+null,
+2
+],
+[
+"hives and wheeze after penicillin",
+"p3",
+2
+],
+[
+" as a teenager. What is the ",
+null,
+2
+],
+[
+"best management",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Oral doxycycline",
+"Desensitise, then penicillin",
+"Oral erythromycin",
+"Treat after delivery"
+],
+"ok": 1,
+"topic": "STIs and Urinary Tract Infection",
+"n": 5
+},
+{
+"img": "booking_visit",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-five year old woman, at ten weeks of pregnancy, has booking blood tests.",
+"The rapid plasma reagin test, and the treponemal antibody test, are both positive. She has no symptoms.",
+"She had hives and wheeze after penicillin as a teenager. What is the best management?"
+]
+},
+{
+"img": "booking_visit",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Oral doxycycline.",
+"B. Desensitise her, then give penicillin.",
+"C. Oral erythromycin.",
+"D. Treat after delivery."
+]
+},
+{
+"img": "booking_visit",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Pregnant",
+"big": "10 weeks",
+"sub": "Fetus at risk"
+},
+"lines": [
+"Let us decode the clues. She is ten weeks pregnant.",
+"Syphilis crosses the placenta, at any stage."
+]
+},
+{
+"img": "spirochetes",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Serology",
+"big": "Both tests +",
+"sub": "Confirmed syphilis"
+},
+"lines": [
+"Both screening tests are positive.",
+"That confirms syphilis."
+]
+},
+{
+"img": "injection",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Penicillin allergy",
+"sub": "True, IgE type"
+},
+"lines": [
+"The key clue: hives and wheeze after penicillin.",
+"A true allergy."
+]
+},
+{
+"img": "spirochetes",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Best management?? → syphilis in pregnancy",
+"rows": [
+[
+"Screen",
+"every booking visit"
+],
+[
+"Only drug",
+"penicillin protects the fetus"
+],
+[
+"Allergic",
+"desensitise, then penicillin"
+],
+[
+"Doxycycline",
+"avoid in pregnancy"
+]
+],
+"hi": [
+1,
+2
+]
+},
+"lines": [
+"Here is syphilis in pregnancy.",
+"Screen at every booking visit. Penicillin is the only drug proven to protect the fetus. If she is allergic, desensitise her, then give penicillin. Doxycycline is avoided in pregnancy."
+]
+},
+{
+"img": "injection",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "B · Desensitise, then penicillin",
+"sub": "Syphilis + pregnant + allergic → desensitise, then penicillin"
+},
+"lines": [
+"So the answer is B. Desensitise her, then give penicillin.",
+"Other drugs do not reliably treat the fetus."
+]
+},
+{
+"img": "injection",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Stage",
+"early or late latent?"
+],
+[
+"Early",
+"benzathine penicillin 2.4 MU IM, once"
+],
+[
+"Late or unknown",
+"same dose weekly × 3"
+],
+[
+"Watch",
+"fever reaction can trigger labour"
+]
+]
+},
+"lines": [
+"Now, the treatment.",
+"First, stage the infection. Is it early, or late latent?",
+"Early syphilis: one injection of benzathine penicillin.",
+"Late, or unknown duration: the same injection weekly, three times.",
+"Watch for a fever reaction after the first dose. It can trigger contractions."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p1",
+"big": "Doxycycline: avoid",
+"sub": "Not safe in pregnancy"
+},
+"lines": [
+"Now, why are the others wrong? A, oral doxycycline.",
+"It is the non-pregnant alternative, but it is avoided in pregnancy."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p2",
+"big": "Erythromycin: fails fetus",
+"sub": "Poor placental transfer"
+},
+"lines": [
+"C, oral erythromycin.",
+"It crosses the placenta poorly, so the baby stays infected."
+]
+},
+{
+"img": "newborn",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p1",
+"big": "Delay: congenital syphilis",
+"sub": "Stillbirth risk"
+},
+"lines": [
+"D, treat after delivery.",
+"Delay risks stillbirth and congenital syphilis."
+]
+},
+{
+"img": "spirochetes",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Syphilis + preg",
+"PENICILLIN",
+"#10b981"
+],
+[
+"Allergic",
+"DESENSITISE",
+"#f59e0b"
+],
+[
+"Never",
+"DOXYCYCLINE",
+"#ef4444"
+]
+],
+"note": "Penicillin is the only drug that treats the baby"
+},
+"lines": [
+"Remember it like this. Syphilis in pregnancy: penicillin. Allergic: desensitise. Never doxycycline.",
+"Penicillin is the only drug that treats the baby."
+]
+},
+{
+"img": "spirochetes",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q6 · Bacterial vaginosis"
+},
+"lines": [
+"Next: question six."
+]
+}
+]

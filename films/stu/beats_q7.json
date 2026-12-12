@@ -1,0 +1,414 @@
+[
+{
+"img": "trich",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Trichomoniasis"
+},
+"lines": [
+"Sexually transmitted infections, and urinary tract infection. Question seven. Trichomoniasis."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"30-year-old woman",
+"p1",
+0
+],
+[
+" has a ",
+null,
+0
+],
+[
+"frothy yellow-green discharge",
+"p2",
+0
+],
+[
+" and vulval itching. ",
+null,
+0
+],
+[
+"Speculum shows a ",
+null,
+1
+],
+[
+"red, spotty cervix",
+"p3",
+1
+],
+[
+". Wet mount shows ",
+null,
+1
+],
+[
+"motile flagellated organisms",
+"p4",
+2
+],
+[
+". What is the most appropriate management? ",
+null,
+2
+]
+],
+"opts": [
+"Metronidazole, patient only",
+"Metronidazole for both partners",
+"Clotrimazole pessary",
+"Azithromycin single dose"
+],
+"ok": 1,
+"topic": "STIs and Urinary Tract Infection",
+"n": 7
+},
+{
+"img": "trich",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty year old woman has a frothy, yellow green discharge, and vulval itching.",
+"Speculum shows a red, spotty cervix. A wet mount shows motile, flagellated organisms.",
+"What is the most appropriate management?"
+]
+},
+{
+"img": "trich",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Metronidazole for the patient only.",
+"B. Metronidazole for both partners.",
+"C. A clotrimazole pessary.",
+"D. Azithromycin as a single dose."
+]
+},
+{
+"img": "trich",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · Discharge",
+"big": "Frothy green",
+"sub": "Classic Trichomonas"
+},
+"lines": [
+"Let us decode the clues. A frothy, yellow green discharge.",
+"That is classic for trichomonas."
+]
+},
+{
+"img": "spec_tray",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · Cervix",
+"big": "Strawberry cervix",
+"sub": "Tiny bleeding spots"
+},
+"lines": [
+"The cervix is red, and spotty.",
+"This is the strawberry cervix."
+]
+},
+{
+"img": "trich",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · The key clue",
+"big": "Motile flagellates",
+"sub": "Trichomonas vaginalis"
+},
+"lines": [
+"The key clue: motile organisms with flagella.",
+"That is trichomonas vaginalis."
+]
+},
+{
+"img": "trich",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Flagellates?? → trichomoniasis",
+"rows": [
+[
+"Organism",
+"protozoan, sexually spread"
+],
+[
+"Signs",
+"frothy discharge, red cervix"
+],
+[
+"Treat",
+"metronidazole"
+],
+[
+"Partner",
+"always treat at the same time"
+]
+],
+"hi": [
+2,
+3
+]
+},
+"lines": [
+"Here is trichomoniasis.",
+"It is a protozoan, spread sexually. Signs: a frothy discharge, and a red cervix. Treat with metronidazole. And always treat the partner at the same time."
+]
+},
+{
+"img": "couple_plan",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3",
+"p4"
+],
+"big": "B · Metronidazole for both partners",
+"sub": "Trichomonas → metronidazole for her AND her partner"
+},
+"lines": [
+"So the answer is B, metronidazole for both partners.",
+"It is a sexually transmitted infection, so both must be treated."
+]
+},
+{
+"img": "couple_plan",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Confirm",
+"NAAT is most sensitive"
+],
+[
+"Treat",
+"metronidazole 500 mg BD, 7 days"
+],
+[
+"Partner",
+"treat now; no sex until both cured"
+],
+[
+"Screen",
+"other STIs; retest in 3 months"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"A nucleic acid test is the most sensitive. A wet mount misses many cases.",
+"Treat with metronidazole, five hundred milligrams twice daily, for seven days.",
+"Treat the partner now, and no sex until both are cured.",
+"Screen for other sexually transmitted infections, and retest in three months."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p4",
+"big": "Patient only: reinfection",
+"sub": "Partner carries it"
+},
+"lines": [
+"Now, why are the others wrong? A, metronidazole for the patient only.",
+"Her partner will reinfect her."
+]
+},
+{
+"img": "yeast",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p2",
+"big": "Clotrimazole: Candida",
+"sub": "Wrong organism"
+},
+"lines": [
+"C, a clotrimazole pessary.",
+"That is for candida, not trichomonas."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p4",
+"big": "Azithromycin: chlamydia",
+"sub": "Does not kill protozoa"
+},
+"lines": [
+"D, azithromycin.",
+"It treats chlamydia. It does not kill trichomonas."
+]
+},
+{
+"img": "trich",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Frothy green",
+"TRICHOMONAS",
+"#8b5cf6"
+],
+[
+"Treat",
+"METRONIDAZOLE",
+"#10b981"
+],
+[
+"Partner",
+"ALWAYS TREAT",
+"#ef4444"
+]
+],
+"note": "BV: partner not treated. Trichomonas: partner always treated"
+},
+"lines": [
+"Remember it like this. Frothy green: trichomonas. Treat: metronidazole. Partner: always treat.",
+"Bacterial vaginosis: the partner is not treated. Trichomonas: the partner always is."
+]
+},
+{
+"img": "trich",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q8 · Herpes in labour"
+},
+"lines": [
+"Next: question eight."
+]
+}
+]

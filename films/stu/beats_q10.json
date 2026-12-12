@@ -1,0 +1,419 @@
+[
+{
+"img": "booking_visit",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "HIV in pregnancy"
+},
+"lines": [
+"Sexually transmitted infections, and urinary tract infection. Question ten. H I V in pregnancy."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"27-year-old woman at 14 weeks",
+"p1",
+0
+],
+[
+" has booking blood tests. ",
+null,
+0
+],
+[
+"Her ",
+null,
+1
+],
+[
+"HIV test is positive",
+"p2",
+1
+],
+[
+", confirmed on repeat testing. ",
+null,
+1
+],
+[
+"She is ",
+null,
+2
+],
+[
+"well, with no symptoms",
+"p3",
+2
+],
+[
+". What is the ",
+null,
+2
+],
+[
+"most appropriate next step",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Start combination ART now",
+"Start ART at 28 weeks",
+"Zidovudine in labour only",
+"Plan caesarean, no ART"
+],
+"ok": 0,
+"topic": "STIs and Urinary Tract Infection",
+"n": 10
+},
+{
+"img": "booking_visit",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-seven year old woman, at fourteen weeks of pregnancy, has booking blood tests.",
+"Her H I V test is positive, confirmed on repeat testing.",
+"She is well, with no symptoms. What is the most appropriate next step?"
+]
+},
+{
+"img": "booking_visit",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Start combination antiretroviral therapy now.",
+"B. Start antiretrovirals at twenty-eight weeks.",
+"C. Zidovudine in labour only.",
+"D. Plan a caesarean, with no antiretrovirals."
+]
+},
+{
+"img": "booking_visit",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Pregnant",
+"big": "14 weeks",
+"sub": "Time to suppress the virus"
+},
+"lines": [
+"Let us decode the clues. She is fourteen weeks pregnant.",
+"There is time to suppress the virus before birth."
+]
+},
+{
+"img": "hiv_cd4",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The key clue",
+"big": "HIV positive",
+"sub": "Confirmed infection"
+},
+"lines": [
+"The key clue: H I V positive, confirmed on repeat.",
+"The aim is now to protect mother and baby."
+]
+},
+{
+"img": "booking_visit",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · Symptoms",
+"big": "Well",
+"sub": "Still needs treatment"
+},
+"lines": [
+"She is well, with no symptoms.",
+"That does not change anything. Everyone is treated."
+]
+},
+{
+"img": "hiv_cd4",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Next step?? → HIV in pregnancy",
+"rows": [
+[
+"Mother",
+"start ART now, lifelong"
+],
+[
+"36 weeks",
+"viral load < 50 → vaginal"
+],
+[
+"High viral load",
+"caesarean + IV zidovudine"
+],
+[
+"Baby",
+"prophylaxis, formula feed"
+]
+],
+"hi": [
+0,
+3
+]
+},
+"lines": [
+"Here is H I V in pregnancy.",
+"Mother: start antiretrovirals now, and continue for life. At thirty-six weeks, a viral load below fifty allows vaginal birth. A high viral load: caesarean, with I V zidovudine. Baby: prophylaxis, and formula feeding where safe."
+]
+},
+{
+"img": "art_pills",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "A · Start combination ART now",
+"sub": "HIV in pregnancy → start combination ART now"
+},
+"lines": [
+"So the answer is A. Start combination antiretroviral therapy now.",
+"It cuts transmission to below one percent."
+]
+},
+{
+"img": "art_pills",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Baseline",
+"viral load, CD4, resistance, HBV"
+],
+[
+"Treat",
+"combination ART, start now"
+],
+[
+"Monitor",
+"viral load, then at 36 weeks"
+],
+[
+"Baby",
+"prophylaxis 4–6 weeks; formula"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Check the viral load, the C D four count, resistance testing, and hepatitis B.",
+"Start combination antiretroviral therapy now. Do not wait for results.",
+"Monitor the viral load, and recheck it at thirty-six weeks to plan delivery.",
+"The baby gets prophylaxis for four to six weeks, and formula feeding where safe."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p1",
+"big": "Delay: more transmission",
+"sub": "Viral load must fall early"
+},
+"lines": [
+"Now, why are the others wrong? B, start at twenty-eight weeks.",
+"Waiting leaves the viral load high, and transmission more likely."
+]
+},
+{
+"img": "labour_ward",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p2",
+"big": "Labour only: too little",
+"sub": "Old, inferior approach"
+},
+"lines": [
+"C, zidovudine in labour only.",
+"Too little, too late. That was the old approach."
+]
+},
+{
+"img": "theatre",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p2",
+"big": "Caesarean alone: no",
+"sub": "Treatment protects most"
+},
+"lines": [
+"D, plan a caesarean, with no antiretrovirals.",
+"Antiretrovirals give most of the protection. Caesarean is only for a high viral load."
+]
+},
+{
+"img": "hiv_cd4",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"HIV + pregnant",
+"ART NOW",
+"#10b981"
+],
+[
+"Viral load < 50",
+"VAGINAL",
+"#8b5cf6"
+],
+[
+"High load",
+"CAESAREAN",
+"#ef4444"
+]
+],
+"note": "Viral load at 36 weeks decides the mode of delivery"
+},
+"lines": [
+"Remember it like this. H I V in pregnancy: antiretrovirals now. Viral load below fifty: vaginal birth. A high load: caesarean.",
+"The viral load at thirty-six weeks decides the mode of delivery."
+]
+},
+{
+"img": "hiv_cd4",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Topic complete",
+"acc": "Pregnant bacteriuria → treat · Syphilis → penicillin · HIV → ART now"
+},
+"lines": [
+"That completes sexually transmitted infections, and urinary tract infection. Remember: in pregnancy, always screen and treat bacteriuria; admit pyelonephritis for I V ceftriaxone; treat simple cystitis with nitrofurantoin; azithromycin for chlamydia in pregnancy; penicillin for syphilis, desensitising if allergic; metronidazole for bacterial vaginosis and trichomonas, treating the partner only for trichomonas; caesarean for a first herpes episode in labour; treat pelvic inflammatory disease straight away; and start antiretrovirals in pregnancy without delay."
+]
+}
+]

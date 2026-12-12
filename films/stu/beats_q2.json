@@ -1,0 +1,419 @@
+[
+{
+"img": "flank_preg",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Pyelonephritis in pregnancy"
+},
+"lines": [
+"Sexually transmitted infections, and urinary tract infection. Question two. Pyelonephritis in pregnancy."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"26-year-old woman at 24 weeks",
+"p1",
+0
+],
+[
+" has ",
+null,
+0
+],
+[
+"fever of 39 °C, rigors and vomiting",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"She has ",
+null,
+1
+],
+[
+"right flank pain and costovertebral angle tenderness",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"Urine dipstick shows nitrites. What is the ",
+null,
+2
+],
+[
+"most appropriate management",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Oral nitrofurantoin at home",
+"Admit for IV ceftriaxone",
+"Renal ultrasound only",
+"Oral ciprofloxacin"
+],
+"ok": 1,
+"topic": "STIs and Urinary Tract Infection",
+"n": 2
+},
+{
+"img": "flank_preg",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-six year old woman, at twenty-four weeks of pregnancy, has a fever of thirty-nine degrees, with rigors and vomiting.",
+"She has right flank pain, and tenderness at the costovertebral angle.",
+"Urine dipstick shows nitrites. What is the most appropriate management?"
+]
+},
+{
+"img": "flank_preg",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Oral nitrofurantoin at home.",
+"B. Admit for I V ceftriaxone.",
+"C. A renal ultrasound only.",
+"D. Oral ciprofloxacin."
+]
+},
+{
+"img": "flank_preg",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Pregnant",
+"big": "24 weeks",
+"sub": "Dilated ureters, more risk"
+},
+"lines": [
+"Let us decode the clues. She is twenty-four weeks pregnant.",
+"Progesterone dilates the ureters, so infection climbs easily."
+]
+},
+{
+"img": "fever_woman",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Systemic",
+"big": "Fever, rigors",
+"sub": "Not simple cystitis"
+},
+"lines": [
+"She has fever, rigors, and vomiting.",
+"This is a systemic infection, not simple cystitis."
+]
+},
+{
+"img": "kidney_infection",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Flank tenderness",
+"sub": "The kidney is infected"
+},
+"lines": [
+"The key clue: flank pain, and costovertebral angle tenderness.",
+"The kidney itself is infected."
+]
+},
+{
+"img": "kidney_infection",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Management?? → upper vs lower UTI",
+"rows": [
+[
+"Cystitis",
+"dysuria, no fever → oral"
+],
+[
+"Pyelonephritis",
+"fever, flank pain → admit"
+],
+[
+"Pregnant + fever",
+"IV ceftriaxone"
+],
+[
+"Nitrofurantoin",
+"no kidney levels"
+]
+],
+"hi": [
+1,
+2
+]
+},
+"lines": [
+"Here is upper versus lower urinary infection.",
+"Cystitis: dysuria, no fever, treated orally. Pyelonephritis: fever and flank pain, so admit. Pregnant with fever: I V ceftriaxone. Nitrofurantoin does not reach the kidney."
+]
+},
+{
+"img": "iv_antibiotics",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "B · Admit for IV ceftriaxone",
+"sub": "Pyelonephritis in pregnancy → admit, IV ceftriaxone"
+},
+"lines": [
+"So the answer is B, admit for I V ceftriaxone.",
+"Pyelonephritis in pregnancy can cause sepsis and preterm labour."
+]
+},
+{
+"img": "iv_antibiotics",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Tests",
+"urine + blood culture, FBC, creatinine"
+],
+[
+"Treat",
+"IV ceftriaxone till afebrile 48 h"
+],
+[
+"Then",
+"oral by sensitivity, 10–14 days"
+],
+[
+"After",
+"suppression to term + cultures"
+]
+]
+},
+"lines": [
+"Now, the clinical workup.",
+"Send urine and blood cultures, a blood count, and creatinine.",
+"Give I V ceftriaxone until she has been fever free for forty-eight hours.",
+"Then switch to oral antibiotics by sensitivity, for ten to fourteen days in total.",
+"Afterwards, give suppressive antibiotics to term, with repeat cultures."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "Nitrofurantoin: fails",
+"sub": "No kidney tissue levels"
+},
+"lines": [
+"Now, why are the others wrong? A, oral nitrofurantoin at home.",
+"It does not reach the kidney, and she is too unwell for home."
+]
+},
+{
+"img": "us_long",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p2",
+"big": "Ultrasound alone: no",
+"sub": "Treatment comes first"
+},
+"lines": [
+"C, a renal ultrasound only.",
+"Imaging is for failure to improve. Treatment comes first."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p1",
+"big": "Ciprofloxacin: avoid",
+"sub": "Not used in pregnancy"
+},
+"lines": [
+"D, oral ciprofloxacin.",
+"Quinolones are avoided in pregnancy, and she needs I V therapy."
+]
+},
+{
+"img": "kidney_infection",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Fever + flank",
+"PYELONEPHRITIS",
+"#ef4444"
+],
+[
+"Pregnant",
+"ADMIT",
+"#f59e0b"
+],
+[
+"Treat",
+"IV CEFTRIAXONE",
+"#10b981"
+]
+],
+"note": "Never treat pyelonephritis with nitrofurantoin"
+},
+"lines": [
+"Remember it like this. Fever with flank pain: pyelonephritis. Pregnant: admit. Treat: I V ceftriaxone.",
+"Never treat pyelonephritis with nitrofurantoin."
+]
+},
+{
+"img": "kidney_infection",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q3 · Simple cystitis"
+},
+"lines": [
+"Next: question three."
+]
+}
+]

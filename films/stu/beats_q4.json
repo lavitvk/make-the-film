@@ -1,0 +1,419 @@
+[
+{
+"img": "preg28",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Chlamydia in pregnancy"
+},
+"lines": [
+"Sexually transmitted infections, and urinary tract infection. Question four. Chlamydia in pregnancy."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"22-year-old woman at 16 weeks",
+"p1",
+0
+],
+[
+" of pregnancy has a routine screen. ",
+null,
+0
+],
+[
+"A ",
+null,
+1
+],
+[
+"vaginal swab NAAT is positive for Chlamydia trachomatis",
+"p2",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"She has ",
+null,
+2
+],
+[
+"no drug allergies",
+"p3",
+2
+],
+[
+". What is the ",
+null,
+2
+],
+[
+"most appropriate treatment",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Doxycycline for 7 days",
+"Azithromycin 1 g single dose",
+"Treat after delivery",
+"Ciprofloxacin"
+],
+"ok": 1,
+"topic": "STIs and Urinary Tract Infection",
+"n": 4
+},
+{
+"img": "preg28",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-two year old woman, at sixteen weeks of pregnancy, has a routine screen.",
+"A vaginal swab nucleic acid test is positive for chlamydia trachomatis.",
+"She has no drug allergies. What is the most appropriate treatment?"
+]
+},
+{
+"img": "preg28",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Doxycycline for seven days.",
+"B. Azithromycin, one gram, as a single dose.",
+"C. Treat after delivery.",
+"D. Ciprofloxacin."
+]
+},
+{
+"img": "preg28",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Pregnant",
+"big": "16 weeks",
+"sub": "Drug choice changes"
+},
+"lines": [
+"Let us decode the clues. She is sixteen weeks pregnant.",
+"Pregnancy changes the drug choice."
+]
+},
+{
+"img": "pcr_machine",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The key clue",
+"big": "Chlamydia NAAT +",
+"sub": "Confirmed infection"
+},
+"lines": [
+"The key clue: a positive nucleic acid test for chlamydia.",
+"The infection is confirmed."
+]
+},
+{
+"img": "preg28",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · Allergy",
+"big": "No allergies",
+"sub": "First-line drug is fine"
+},
+"lines": [
+"She has no drug allergies.",
+"So the first line drug can be used."
+]
+},
+{
+"img": "antibiotics",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Treatment?? → chlamydia in pregnancy",
+"rows": [
+[
+"Doxycycline",
+"avoid in pregnancy"
+],
+[
+"Azithromycin",
+"1 g single dose, safe"
+],
+[
+"Amoxicillin",
+"alternative, 7 days"
+],
+[
+"Test of cure",
+"NAAT 4 weeks later"
+]
+],
+"hi": [
+1,
+3
+]
+},
+"lines": [
+"Here is chlamydia in pregnancy.",
+"Doxycycline is avoided in pregnancy. Azithromycin, one gram as a single dose, is safe. Amoxicillin for seven days is an alternative. In pregnancy, repeat the nucleic acid test four weeks later, as a test of cure."
+]
+},
+{
+"img": "antibiotics",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "B · Azithromycin 1 g single dose",
+"sub": "Chlamydia in pregnancy → azithromycin 1 g once"
+},
+"lines": [
+"So the answer is B, azithromycin, one gram, as a single dose.",
+"Untreated, it can cause neonatal conjunctivitis and pneumonia."
+]
+},
+{
+"img": "couple_plan",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Treat",
+"azithromycin 1 g orally, once"
+],
+[
+"Partner",
+"test and treat; no sex for 7 days"
+],
+[
+"Test of cure",
+"NAAT 4 weeks after treatment"
+],
+[
+"Also test",
+"gonorrhoea, syphilis, HIV"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Treat with azithromycin, one gram by mouth, once.",
+"Test and treat her partner, and avoid sex for seven days.",
+"Repeat the nucleic acid test four weeks later, as a test of cure.",
+"Also test for gonorrhoea, syphilis, and H I V."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p1",
+"big": "Doxycycline: avoid",
+"sub": "Stains fetal teeth and bone"
+},
+"lines": [
+"Now, why are the others wrong? A, doxycycline.",
+"It is the usual drug, but it is avoided in pregnancy. It affects fetal teeth and bone."
+]
+},
+{
+"img": "newborn",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p2",
+"big": "Delay: harms baby",
+"sub": "Neonatal eye and lung infection"
+},
+"lines": [
+"C, treat after delivery.",
+"The baby can be infected at birth, with conjunctivitis or pneumonia."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p1",
+"big": "Ciprofloxacin: wrong",
+"sub": "Avoided in pregnancy"
+},
+"lines": [
+"D, ciprofloxacin.",
+"It is avoided in pregnancy, and is not a chlamydia drug."
+]
+},
+{
+"img": "pcr_machine",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Not pregnant",
+"DOXYCYCLINE",
+"#8b5cf6"
+],
+[
+"Pregnant",
+"AZITHROMYCIN",
+"#10b981"
+],
+[
+"Pregnant",
+"TEST OF CURE",
+"#f59e0b"
+]
+],
+"note": "Always treat the partner, or she will be reinfected"
+},
+"lines": [
+"Remember it like this. Not pregnant: doxycycline. Pregnant: azithromycin, and a test of cure.",
+"Always treat the partner, or she will be reinfected."
+]
+},
+{
+"img": "pcr_machine",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q5 · Syphilis in pregnancy"
+},
+"lines": [
+"Next: question five."
+]
+}
+]

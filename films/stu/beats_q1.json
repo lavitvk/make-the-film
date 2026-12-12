@@ -1,0 +1,414 @@
+[
+{
+"img": "booking_visit",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Bacteriuria in pregnancy"
+},
+"lines": [
+"Sexually transmitted infections, and urinary tract infection. Question one. Bacteriuria in pregnancy."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"24-year-old woman at 12 weeks",
+"p1",
+0
+],
+[
+" attends her booking visit. ",
+null,
+0
+],
+[
+"She has ",
+null,
+1
+],
+[
+"no urinary symptoms",
+"p2",
+1
+],
+[
+". Urine culture grows ",
+null,
+1
+],
+[
+"more than 100,000 E. coli per mL",
+"p3",
+2
+],
+[
+". What is the ",
+null,
+2
+],
+[
+"most appropriate management",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"No treatment needed",
+"Antibiotic by sensitivity",
+"Repeat culture at 28 weeks",
+"Ciprofloxacin 3 days"
+],
+"ok": 1,
+"topic": "STIs and Urinary Tract Infection",
+"n": 1
+},
+{
+"img": "booking_visit",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-four year old woman, at twelve weeks of pregnancy, attends her booking visit.",
+"She has no urinary symptoms. Urine culture grows more than one hundred thousand E coli per millilitre.",
+"What is the most appropriate management?"
+]
+},
+{
+"img": "booking_visit",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. No treatment needed.",
+"B. An antibiotic chosen by sensitivity.",
+"C. Repeat the culture at twenty-eight weeks.",
+"D. Ciprofloxacin for three days."
+]
+},
+{
+"img": "booking_visit",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Pregnant",
+"big": "12 weeks",
+"sub": "Booking urine culture"
+},
+"lines": [
+"Let us decode the clues. She is twelve weeks pregnant, at booking.",
+"Every pregnant woman has a urine culture at booking."
+]
+},
+{
+"img": "booking_visit",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Symptoms",
+"big": "None",
+"sub": "Asymptomatic bacteriuria"
+},
+"lines": [
+"She has no urinary symptoms.",
+"So this is asymptomatic bacteriuria."
+]
+},
+{
+"img": "urine_culture",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Over 100,000",
+"sub": "Significant growth"
+},
+"lines": [
+"The key clue: more than one hundred thousand E coli per millilitre.",
+"That is significant growth of one organism."
+]
+},
+{
+"img": "kidney_infection",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Management?? → bacteriuria in pregnancy",
+"rows": [
+[
+"Screen",
+"urine culture at booking"
+],
+[
+"Definition",
+"≥100,000 of one organism"
+],
+[
+"If untreated",
+"pyelonephritis, preterm birth"
+],
+[
+"In pregnancy",
+"always treat"
+]
+],
+"hi": [
+2,
+3
+]
+},
+"lines": [
+"Here is asymptomatic bacteriuria in pregnancy.",
+"Screen with a urine culture at booking. Significant means more than one hundred thousand of one organism. If untreated, a third go on to pyelonephritis, with a risk of preterm birth. So in pregnancy, always treat."
+]
+},
+{
+"img": "antibiotics",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "B · Antibiotic by sensitivity",
+"sub": "Pregnant + significant bacteriuria → treat by sensitivity"
+},
+"lines": [
+"So the answer is B, an antibiotic chosen by sensitivity.",
+"Pregnancy turns a harmless finding into a real risk."
+]
+},
+{
+"img": "antibiotics",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Drug",
+"nitrofurantoin or cephalexin"
+],
+[
+"Duration",
+"5 to 7 days"
+],
+[
+"Then",
+"repeat culture: test of cure"
+],
+[
+"Avoid",
+"quinolones; nitrofurantoin at term"
+]
+]
+},
+"lines": [
+"Now, the treatment.",
+"Choose nitrofurantoin or cephalexin, guided by sensitivity.",
+"Give it for five to seven days.",
+"Then repeat the culture as a test of cure.",
+"Avoid quinolones in pregnancy, and nitrofurantoin near term."
+]
+},
+{
+"img": "kidney_infection",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p2",
+"big": "No treatment: wrong",
+"sub": "Risks pyelonephritis"
+},
+"lines": [
+"Now, why are the others wrong? A, no treatment needed.",
+"True outside pregnancy, but in pregnancy it risks pyelonephritis."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p3",
+"big": "Waiting: too late",
+"sub": "Infection may climb first"
+},
+"lines": [
+"C, repeat the culture at twenty-eight weeks.",
+"Waiting lets the infection climb to the kidney first."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p1",
+"big": "Ciprofloxacin: avoid",
+"sub": "Cartilage concerns in pregnancy"
+},
+"lines": [
+"D, ciprofloxacin.",
+"Quinolones are avoided in pregnancy."
+]
+},
+{
+"img": "urine_culture",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Pregnant",
+"ALWAYS SCREEN",
+"#8b5cf6"
+],
+[
+"Bacteriuria",
+"ALWAYS TREAT",
+"#ef4444"
+],
+[
+"After",
+"TEST OF CURE",
+"#10b981"
+]
+],
+"note": "Outside pregnancy, asymptomatic bacteriuria is left alone"
+},
+"lines": [
+"Remember it like this. Pregnant: always screen. Bacteriuria: always treat. Afterwards: test of cure.",
+"Outside pregnancy, asymptomatic bacteriuria is left alone."
+]
+},
+{
+"img": "urine_culture",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q2 · Pyelonephritis in pregnancy"
+},
+"lines": [
+"Next: question two."
+]
+}
+]

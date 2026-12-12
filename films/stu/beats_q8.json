@@ -1,0 +1,419 @@
+[
+{
+"img": "labour_ward",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Herpes in labour"
+},
+"lines": [
+"Sexually transmitted infections, and urinary tract infection. Question eight. Herpes in labour."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"29-year-old woman at 39 weeks",
+"p1",
+0
+],
+[
+" presents in early labour with intact membranes. ",
+null,
+0
+],
+[
+"She has ",
+null,
+1
+],
+[
+"painful vulval vesicles and ulcers",
+"p2",
+1
+],
+[
+" that began 3 days ago. ",
+null,
+1
+],
+[
+"This is her ",
+null,
+2
+],
+[
+"first ever episode",
+"p3",
+2
+],
+[
+". What is the ",
+null,
+2
+],
+[
+"most appropriate delivery plan",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Vaginal birth with acyclovir",
+"Caesarean section",
+"Forceps to shorten labour",
+"Delay until lesions heal"
+],
+"ok": 1,
+"topic": "STIs and Urinary Tract Infection",
+"n": 8
+},
+{
+"img": "labour_ward",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-nine year old woman, at thirty-nine weeks, presents in early labour, with intact membranes.",
+"She has painful vulval blisters and ulcers, that began three days ago.",
+"This is her first ever episode. What is the most appropriate delivery plan?"
+]
+},
+{
+"img": "labour_ward",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Vaginal birth, with acyclovir.",
+"B. Caesarean section.",
+"C. Forceps, to shorten labour.",
+"D. Delay until the lesions heal."
+]
+},
+{
+"img": "labour_ward",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Timing",
+"big": "In labour, term",
+"sub": "Baby will pass the vulva"
+},
+"lines": [
+"Let us decode the clues. She is in labour at term.",
+"The baby would pass right through the lesions."
+]
+},
+{
+"img": "hsv_nerve",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Lesions",
+"big": "Painful vesicles",
+"sub": "Genital herpes"
+},
+"lines": [
+"She has painful blisters and ulcers.",
+"That is genital herpes."
+]
+},
+{
+"img": "hsv_nerve",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "First episode",
+"sub": "No maternal antibodies"
+},
+"lines": [
+"The key clue: her first ever episode.",
+"She has no antibodies to protect the baby, and sheds lots of virus."
+]
+},
+{
+"img": "hsv_nerve",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Delivery plan?? → herpes near term",
+"rows": [
+[
+"First, at term",
+"caesarean section"
+],
+[
+"Recurrent lesions",
+"caesarean usually advised"
+],
+[
+"No lesions",
+"vaginal birth"
+],
+[
+"From 36 weeks",
+"acyclovir suppression"
+]
+],
+"hi": [
+0,
+1
+]
+},
+"lines": [
+"Here is herpes near term.",
+"A first episode near term: caesarean section. Recurrent lesions in labour: caesarean is usually advised. No lesions: vaginal birth. From thirty-six weeks, acyclovir suppression reduces outbreaks."
+]
+},
+{
+"img": "theatre",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "B · Caesarean section",
+"sub": "First-episode herpes in labour → caesarean section"
+},
+"lines": [
+"So the answer is B, caesarean section.",
+"Neonatal herpes can be fatal."
+]
+},
+{
+"img": "theatre",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Now",
+"caesarean, ideally before rupture"
+],
+[
+"Mother",
+"acyclovir; swab lesions (PCR)"
+],
+[
+"Baby",
+"tell paediatrician; observe, swab"
+],
+[
+"Avoid",
+"scalp electrode, instruments"
+]
+]
+},
+"lines": [
+"Now, the plan.",
+"Caesarean section, ideally before the membranes rupture.",
+"Give her acyclovir, and swab a lesion for viral testing.",
+"Tell the paediatrician. The baby is observed and swabbed.",
+"Avoid a fetal scalp electrode, and instrumental delivery."
+]
+},
+{
+"img": "labour_ward",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "Vaginal: high risk",
+"sub": "Up to 40% neonatal infection"
+},
+"lines": [
+"Now, why are the others wrong? A, vaginal birth with acyclovir.",
+"With a first episode, the baby has a high chance of infection."
+]
+},
+{
+"img": "forceps",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p2",
+"big": "Forceps: worse",
+"sub": "Breaks fetal skin"
+},
+"lines": [
+"C, forceps.",
+"Instruments break the baby's skin, and raise the risk."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p1",
+"big": "Delay: impossible",
+"sub": "She is already in labour"
+},
+"lines": [
+"D, delay until the lesions heal.",
+"She is already in labour. Healing takes weeks."
+]
+},
+{
+"img": "hsv_nerve",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"First episode",
+"CAESAREAN",
+"#ef4444"
+],
+[
+"No lesions",
+"VAGINAL",
+"#10b981"
+],
+[
+"From 36 weeks",
+"ACYCLOVIR",
+"#8b5cf6"
+]
+],
+"note": "Lesions at labour: think caesarean"
+},
+"lines": [
+"Remember it like this. First episode at term: caesarean. No lesions: vaginal birth. From thirty-six weeks: acyclovir.",
+"Lesions at labour: think caesarean."
+]
+},
+{
+"img": "hsv_nerve",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q9 · Pelvic inflammatory disease"
+},
+"lines": [
+"Next: question nine."
+]
+}
+]
