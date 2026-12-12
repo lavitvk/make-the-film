@@ -1,0 +1,373 @@
+[
+{
+"img": "irritable_woman",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "The well week"
+},
+"lines": [
+"Premenstrual Syndrome. Question one. The well week."
+],
+"stem": [
+[
+"A 28-year-old woman has ",
+null,
+0
+],
+[
+"irritability and bloating",
+"p1",
+0
+],
+[
+" in the week before each period. ",
+null,
+0
+],
+[
+"Symptoms disappear once her period starts",
+"p2",
+1
+],
+[
+", and she feels ",
+null,
+1
+],
+[
+"well for the rest of the month",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the most appropriate ",
+null,
+2
+],
+[
+"next step to confirm the diagnosis",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Serum progesterone",
+"Symptom diary for 2 cycles",
+"Thyroid function tests",
+"Pelvic ultrasound"
+],
+"ok": 1,
+"topic": "Premenstrual Syndrome",
+"n": 1
+},
+{
+"img": "irritable_woman",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-eight year old woman has irritability and bloating in the week before each period.",
+"Symptoms disappear once her period starts, and she feels well for the rest of the month.",
+"What is the most appropriate next step to confirm the diagnosis?"
+]
+},
+{
+"img": "irritable_woman",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Serum progesterone.",
+"B. Symptom diary for two cycles.",
+"C. Thyroid function tests.",
+"D. Pelvic ultrasound."
+]
+},
+{
+"img": "irritable_woman",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Timing",
+"big": "The week before",
+"sub": "Luteal phase symptoms"
+},
+"lines": [
+"Let us decode the clues. Irritability and bloating in the week before each period.",
+"These are luteal phase symptoms."
+]
+},
+{
+"img": "cycle_wheel",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Relief",
+"big": "Gone with bleeding",
+"sub": "Typical premenstrual pattern"
+},
+"lines": [
+"Symptoms disappear once her period starts.",
+"This is the typical premenstrual pattern."
+]
+},
+{
+"img": "cycle_wheel",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "A well week",
+"sub": "Separates PMS from other illness"
+},
+"lines": [
+"The key clue: she is well for the rest of the month.",
+"A symptom-free week separates premenstrual syndrome from other illness."
+]
+},
+{
+"img": "pain_diary",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Confirm?? → premenstrual syndrome",
+"rows": [
+[
+"Timing",
+"luteal phase: before the period"
+],
+[
+"Relief",
+"gone within days of bleeding"
+],
+[
+"Well week",
+"at least one symptom-free week"
+],
+[
+"Confirm",
+"symptom diary for 2 cycles"
+]
+],
+"hi": [
+3
+]
+},
+"lines": [
+"Here is premenstrual syndrome.",
+"Symptoms come in the luteal phase, before the period. They are gone within days of bleeding. There is at least one symptom-free week. Confirm it with a symptom diary over two cycles."
+]
+},
+{
+"img": "pain_diary",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "B · Symptom diary for 2 cycles",
+"sub": "Cyclical luteal symptoms + well week → prospective diary for two cycles"
+},
+"lines": [
+"So the answer is B, a symptom diary for two cycles.",
+"Premenstrual syndrome is a clinical diagnosis. The diary proves the pattern."
+]
+},
+{
+"img": "hpo_axis",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p2",
+"big": "Progesterone: normal",
+"sub": "Hormone levels do not diagnose"
+},
+"lines": [
+"Now, why are the others wrong? A, serum progesterone.",
+"Hormone levels are normal in premenstrual syndrome. They do not diagnose it."
+]
+},
+{
+"img": "thyroid",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p3",
+"big": "Thyroid: not cyclical",
+"sub": "Only if symptoms all month"
+},
+"lines": [
+"C, thyroid function tests.",
+"Thyroid disease does not switch off each month. Test only if symptoms persist."
+]
+},
+{
+"img": "us_long",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "Ultrasound: no role",
+"sub": "The pelvis is normal"
+},
+"lines": [
+"D, pelvic ultrasound.",
+"Premenstrual syndrome is not structural. Imaging adds nothing."
+]
+},
+{
+"img": "pain_diary",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Cyclical mood",
+"DIARY 2 CYCLES",
+"#8b5cf6"
+],
+[
+"Well week",
+"PMS LIKELY",
+"#10b981"
+],
+[
+"No well week",
+"THINK OTHER",
+"#ef4444"
+]
+],
+"note": "No blood test or scan diagnoses premenstrual syndrome"
+},
+"lines": [
+"Remember it like this. Cyclical symptoms: keep a diary for two cycles. A well week: premenstrual syndrome is likely. No well week: think of another cause.",
+"No blood test or scan diagnoses premenstrual syndrome."
+]
+},
+{
+"img": "pain_diary",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q2 · Mild symptoms"
+},
+"lines": [
+"Next: question two."
+]
+}
+]

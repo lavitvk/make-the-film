@@ -1,0 +1,374 @@
+[
+{
+"img": "work_struggle",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Dark thoughts"
+},
+"lines": [
+"Premenstrual Syndrome. Question eight. Dark thoughts."
+],
+"stem": [
+[
+"A 27-year-old woman with ",
+null,
+0
+],
+[
+"PMDD",
+"p1",
+0
+],
+[
+" says that before her period she has ",
+null,
+0
+],
+[
+"thoughts of ending her life",
+"p2",
+1
+],
+[
+". She ",
+null,
+1
+],
+[
+"feels hopeless and is tearful today",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the most appropriate ",
+null,
+2
+],
+[
+"immediate step",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Reassure: it will pass",
+"Start a combined pill",
+"Assess suicide risk now",
+"Review in 3 months"
+],
+"ok": 2,
+"topic": "Premenstrual Syndrome",
+"n": 8
+},
+{
+"img": "work_struggle",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-seven year old woman with premenstrual dysphoric disorder says that before her period she has",
+"thoughts of ending her life. She feels hopeless, and is tearful today.",
+"What is the most appropriate immediate step?"
+]
+},
+{
+"img": "work_struggle",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Reassure her that it will pass.",
+"B. Start a combined pill.",
+"C. Assess suicide risk now.",
+"D. Review in three months."
+]
+},
+{
+"img": "work_struggle",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Diagnosis",
+"big": "PMDD",
+"sub": "Severe mood disorder"
+},
+"lines": [
+"Let us decode the clues. Premenstrual dysphoric disorder.",
+"It is a severe mood disorder."
+]
+},
+{
+"img": "gp_listen",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The key clue",
+"big": "Suicidal thoughts",
+"sub": "A red flag"
+},
+"lines": [
+"The key clue: thoughts of ending her life.",
+"This is a red flag. It must be taken seriously."
+]
+},
+{
+"img": "gp_listen",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · Today",
+"big": "Hopeless now",
+"sub": "Risk is present today"
+},
+"lines": [
+"She feels hopeless, and is tearful today.",
+"The risk is present now."
+]
+},
+{
+"img": "gp_listen",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Immediate step?? → suicide risk assessment",
+"rows": [
+[
+"Ask",
+"thoughts, plans, means"
+],
+[
+"Assess",
+"risk and protective factors"
+],
+[
+"High risk",
+"same-day mental health team"
+],
+[
+"Then",
+"safety plan + follow-up"
+]
+],
+"hi": [
+0,
+1
+]
+},
+"lines": [
+"Here is a suicide risk assessment.",
+"Ask directly about thoughts, plans, and means. Assess risk, and protective factors. If risk is high: the same-day mental health team. Then a safety plan, and follow-up."
+]
+},
+{
+"img": "gp_listen",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "C · Assess suicide risk now",
+"sub": "Suicidal thoughts in PMDD → assess suicide risk now"
+},
+"lines": [
+"So the answer is C, assess suicide risk now.",
+"Asking about suicide does not increase the risk. It can save a life."
+]
+},
+{
+"img": "gp_woman",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p2",
+"big": "Reassure: dangerous",
+"sub": "Never dismiss"
+},
+"lines": [
+"Now, why are the others wrong? A, reassure her that it will pass.",
+"Never dismiss suicidal thoughts."
+]
+},
+{
+"img": "cocp_suppress",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p2",
+"big": "Pill: not now",
+"sub": "Safety comes first"
+},
+"lines": [
+"B, start a combined pill.",
+"Treatment can follow. Safety comes first."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "3 months: far too late",
+"sub": "Risk is today"
+},
+"lines": [
+"D, review in three months.",
+"Far too late. The risk is today."
+]
+},
+{
+"img": "gp_listen",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Suicidal ideas",
+"ASSESS TODAY",
+"#ef4444"
+],
+[
+"High risk",
+"SAME-DAY CARE",
+"#f59e0b"
+],
+[
+"Always",
+"SAFETY PLAN",
+"#10b981"
+]
+],
+"note": "Ask every woman with PMDD about suicidal thoughts"
+},
+"lines": [
+"Remember it like this. Suicidal thoughts: assess today. High risk: same-day mental health care. Always: a safety plan.",
+"Ask every woman with premenstrual dysphoric disorder about suicidal thoughts."
+]
+},
+{
+"img": "gp_listen",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q9 · Fewer tablets"
+},
+"lines": [
+"Next: question nine."
+]
+}
+]

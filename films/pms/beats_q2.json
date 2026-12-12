@@ -1,0 +1,378 @@
+[
+{
+"img": "irritable_woman",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Mild symptoms"
+},
+"lines": [
+"Premenstrual Syndrome. Question two. Mild symptoms."
+],
+"stem": [
+[
+"A 25-year-old woman has ",
+null,
+0
+],
+[
+"mild breast tenderness and low mood",
+"p1",
+0
+],
+[
+" before her periods. ",
+null,
+0
+],
+[
+"A diary confirms a ",
+null,
+1
+],
+[
+"clear well week after menstruation",
+"p2",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"Symptoms ",
+null,
+2
+],
+[
+"do not affect her work or relationships",
+"p3",
+2
+],
+[
+". What is the most appropriate ",
+null,
+2
+],
+[
+"initial management",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Lifestyle advice",
+"SSRI (fluoxetine)",
+"GnRH analogue",
+"Combined pill"
+],
+"ok": 0,
+"topic": "Premenstrual Syndrome",
+"n": 2
+},
+{
+"img": "irritable_woman",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-five year old woman has mild breast tenderness and low mood before her periods.",
+"A diary confirms a clear well week after menstruation.",
+"Symptoms do not affect her work, or relationships. What is the most appropriate initial management?"
+]
+},
+{
+"img": "irritable_woman",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Lifestyle advice.",
+"B. An S S R I, fluoxetine.",
+"C. A G n R H analogue.",
+"D. The combined pill."
+]
+},
+{
+"img": "irritable_woman",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Symptoms",
+"big": "Mild symptoms",
+"sub": "Physical and mood"
+},
+"lines": [
+"Let us decode the clues. Mild breast tenderness and low mood before her periods.",
+"Both physical and mood symptoms."
+]
+},
+{
+"img": "pain_diary",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Diary",
+"big": "Well week confirmed",
+"sub": "The diagnosis is premenstrual syndrome"
+},
+"lines": [
+"A diary confirms a clear well week.",
+"The diagnosis is premenstrual syndrome."
+]
+},
+{
+"img": "yoga_woman",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "No impact on life",
+"sub": "This is mild disease"
+},
+"lines": [
+"The key clue: her work and relationships are not affected.",
+"This is mild disease."
+]
+},
+{
+"img": "yoga_woman",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Initial management?? → treatment ladder",
+"rows": [
+[
+"Mild",
+"lifestyle, exercise, CBT"
+],
+[
+"Moderate",
+"drospirenone pill or SSRI"
+],
+[
+"Severe",
+"SSRI, then GnRH + add-back"
+],
+[
+"Last resort",
+"hysterectomy + BSO + HRT"
+]
+],
+"hi": [
+0
+]
+},
+"lines": [
+"Here is the treatment ladder.",
+"Mild: lifestyle changes, exercise, and cognitive behavioural therapy. Moderate: a drospirenone pill, or an S S R I. Severe: an S S R I, then a G n R H analogue with add-back. Last resort: hysterectomy, with removal of both ovaries, and H R T."
+]
+},
+{
+"img": "yoga_woman",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "A · Lifestyle advice",
+"sub": "Mild PMS without impact on life → lifestyle advice first"
+},
+"lines": [
+"So the answer is A, lifestyle advice.",
+"Regular exercise, regular meals, less caffeine and alcohol, better sleep, and stress reduction."
+]
+},
+{
+"img": "ssri_tabs",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p3",
+"big": "SSRI: not yet",
+"sub": "For moderate to severe"
+},
+"lines": [
+"Now, why are the others wrong? B, an S S R I.",
+"It is for moderate or severe symptoms. Hers are mild."
+]
+},
+{
+"img": "gnrh_pause",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p3",
+"big": "GnRH: far too much",
+"sub": "Severe, refractory only"
+},
+"lines": [
+"C, a G n R H analogue.",
+"It is reserved for severe symptoms that fail other treatment."
+]
+},
+{
+"img": "cocp_suppress",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "Pill: second step",
+"sub": "Moderate symptoms"
+},
+"lines": [
+"D, the combined pill.",
+"It is a second step, for moderate symptoms."
+]
+},
+{
+"img": "yoga_woman",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Mild",
+"LIFESTYLE",
+"#10b981"
+],
+[
+"Moderate",
+"PILL OR SSRI",
+"#f59e0b"
+],
+[
+"Severe",
+"SSRI THEN GNRH",
+"#ef4444"
+]
+],
+"note": "Cognitive behavioural therapy helps at every level"
+},
+"lines": [
+"Remember it like this. Mild: lifestyle. Moderate: the pill or an S S R I. Severe: an S S R I, then a G n R H analogue.",
+"Cognitive behavioural therapy helps at every level."
+]
+},
+{
+"img": "yoga_woman",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q3 · The bad week"
+},
+"lines": [
+"Next: question three."
+]
+}
+]

@@ -1,0 +1,379 @@
+[
+{
+"img": "work_struggle",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Nothing has worked"
+},
+"lines": [
+"Premenstrual Syndrome. Question seven. Nothing has worked."
+],
+"stem": [
+[
+"A 38-year-old woman has ",
+null,
+0
+],
+[
+"severe PMDD",
+"p1",
+0
+],
+[
+" despite ",
+null,
+0
+],
+[
+"an SSRI and a drospirenone pill",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"She is ",
+null,
+1
+],
+[
+"off work every month",
+"p3",
+1
+],
+[
+" and is considering surgery. ",
+null,
+1
+],
+[
+"What is the most appropriate ",
+null,
+2
+],
+[
+"next step",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Hysterectomy + BSO",
+"GnRH analogue + add-back",
+"Progesterone pessaries",
+"High-dose vitamin B6"
+],
+"ok": 1,
+"topic": "Premenstrual Syndrome",
+"n": 7
+},
+{
+"img": "work_struggle",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty-eight year old woman has severe premenstrual dysphoric disorder, despite an S S R I, and a drospirenone pill.",
+"She is off work every month, and is considering surgery.",
+"What is the most appropriate next step?"
+]
+},
+{
+"img": "work_struggle",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Hysterectomy, with removal of both ovaries.",
+"B. A G n R H analogue, with add-back H R T.",
+"C. Progesterone pessaries.",
+"D. High dose vitamin B six."
+]
+},
+{
+"img": "work_struggle",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Severity",
+"big": "Severe PMDD",
+"sub": "Top of the ladder"
+},
+"lines": [
+"Let us decode the clues. Severe premenstrual dysphoric disorder.",
+"She is at the top of the ladder."
+]
+},
+{
+"img": "ssri_tabs",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The key clue",
+"big": "SSRI and pill failed",
+"sub": "Refractory disease"
+},
+"lines": [
+"The key clue: an S S R I and a drospirenone pill have both failed.",
+"This is refractory disease."
+]
+},
+{
+"img": "work_struggle",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · Impact",
+"big": "Off work monthly",
+"sub": "Needs stronger treatment"
+},
+"lines": [
+"She is off work every month.",
+"She needs stronger treatment."
+]
+},
+{
+"img": "gnrh_pause",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Next step?? → GnRH analogue + add-back",
+"rows": [
+[
+"GnRH analogue",
+"switches off the ovaries"
+],
+[
+"Add-back",
+"HRT protects bone"
+],
+[
+"Over 6 months",
+"monitor bone density"
+],
+[
+"Also",
+"test run before surgery"
+]
+],
+"hi": [
+0,
+3
+]
+},
+"lines": [
+"Here is a G n R H analogue.",
+"It switches off the ovaries, so the cycle stops. Add-back H R T protects the bones. Beyond six months, monitor bone density. It is also a test run before surgery."
+]
+},
+{
+"img": "gnrh_pause",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "B · GnRH analogue + add-back",
+"sub": "Severe PMDD failing SSRI and pill → GnRH analogue with add-back HRT"
+},
+"lines": [
+"So the answer is B, a G n R H analogue, with add-back H R T.",
+"If she responds, surgery is likely to work too."
+]
+},
+{
+"img": "laparoscopy_tower",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p2",
+"big": "Surgery: not yet",
+"sub": "Irreversible; try GnRH first"
+},
+"lines": [
+"Now, why are the others wrong? A, hysterectomy with removal of both ovaries.",
+"It is irreversible. Prove a response to a G n R H analogue first."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p1",
+"big": "Progesterone: no benefit",
+"sub": "Not supported by evidence"
+},
+"lines": [
+"C, progesterone pessaries.",
+"Trials show no benefit."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p1",
+"big": "B6: weak, nerve risk",
+"sub": "High doses cause neuropathy"
+},
+"lines": [
+"D, high dose vitamin B six.",
+"The evidence is weak, and high doses can damage nerves."
+]
+},
+{
+"img": "gnrh_pause",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Refractory",
+"GNRH + ADD-BACK",
+"#8b5cf6"
+],
+[
+"Bone",
+"MONITOR",
+"#f59e0b"
+],
+[
+"Responds",
+"SURGERY WORKS",
+"#10b981"
+]
+],
+"note": "Use the G n R H response to predict the benefit of surgery"
+},
+"lines": [
+"Remember it like this. Refractory symptoms: a G n R H analogue, with add-back. Monitor the bones. If she responds, surgery will likely work.",
+"Use the response to predict the benefit of surgery."
+]
+},
+{
+"img": "gnrh_pause",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q8 · Dark thoughts"
+},
+"lines": [
+"Next: question eight."
+]
+}
+]

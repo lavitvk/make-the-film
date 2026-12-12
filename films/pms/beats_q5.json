@@ -1,0 +1,379 @@
+[
+{
+"img": "irritable_woman",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Also needs contraception"
+},
+"lines": [
+"Premenstrual Syndrome. Question five. Also needs contraception."
+],
+"stem": [
+[
+"A 22-year-old woman has ",
+null,
+0
+],
+[
+"moderate premenstrual bloating and mood swings",
+"p1",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"She ",
+null,
+1
+],
+[
+"also wants reliable contraception",
+"p2",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"She is a ",
+null,
+2
+],
+[
+"non-smoker with normal blood pressure",
+"p3",
+2
+],
+[
+". What is the ",
+null,
+2
+],
+[
+"most appropriate option",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Copper IUD",
+"Drospirenone combined pill",
+"Progestogen-only pill",
+"Depot progestogen"
+],
+"ok": 1,
+"topic": "Premenstrual Syndrome",
+"n": 5
+},
+{
+"img": "irritable_woman",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-two year old woman has moderate premenstrual bloating, and mood swings.",
+"She also wants reliable contraception.",
+"She is a non-smoker, with normal blood pressure. What is the most appropriate option?"
+]
+},
+{
+"img": "irritable_woman",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. A copper intrauterine device.",
+"B. A drospirenone combined pill.",
+"C. The progestogen only pill.",
+"D. A depot progestogen injection."
+]
+},
+{
+"img": "irritable_woman",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Severity",
+"big": "Moderate PMS",
+"sub": "Second step of the ladder"
+},
+"lines": [
+"Let us decode the clues. Moderate premenstrual bloating, and mood swings.",
+"This is the second step of the ladder."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The key clue",
+"big": "Wants contraception",
+"sub": "One drug can do both"
+},
+"lines": [
+"The key clue: she also wants reliable contraception.",
+"One drug can treat both."
+]
+},
+{
+"img": "gp_woman",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · Safety",
+"big": "No risk factors",
+"sub": "Oestrogen is safe"
+},
+"lines": [
+"She is a non-smoker, with normal blood pressure.",
+"Oestrogen is safe for her."
+]
+},
+{
+"img": "cocp_suppress",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Best option?? → drospirenone pill",
+"rows": [
+[
+"Pill",
+"drospirenone combined pill"
+],
+[
+"How",
+"stops ovulation: no cycle"
+],
+[
+"Best taken",
+"continuous or short break"
+],
+[
+"Check",
+"smoking, BP, migraine aura"
+]
+],
+"hi": [
+0,
+1
+]
+},
+"lines": [
+"Here is the drospirenone combined pill.",
+"It stops ovulation, so there is no cycle to drive symptoms. Best taken continuously, or with a short break. Check smoking, blood pressure, and migraine with aura first."
+]
+},
+{
+"img": "cocp_suppress",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "B · Drospirenone combined pill",
+"sub": "Moderate PMS + wants contraception + no risk factors → drospirenone pill"
+},
+"lines": [
+"So the answer is B, a drospirenone combined pill.",
+"It treats the symptoms, and gives contraception."
+]
+},
+{
+"img": "cycle_wheel",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p1",
+"big": "Copper coil: cycle goes on",
+"sub": "No effect on PMS"
+},
+"lines": [
+"Now, why are the others wrong? A, a copper coil.",
+"It is good contraception, but ovulation continues. No effect on symptoms."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p1",
+"big": "Progestogen: may worsen",
+"sub": "Mood side effects"
+},
+"lines": [
+"C, the progestogen only pill.",
+"It may worsen premenstrual mood symptoms."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p1",
+"big": "Depot: mood, bloating",
+"sub": "Progestogen side effects"
+},
+"lines": [
+"D, a depot progestogen injection.",
+"Its progestogen side effects can mimic premenstrual symptoms."
+]
+},
+{
+"img": "cocp_suppress",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Contraception",
+"DROSPIRENONE",
+"#10b981"
+],
+[
+"Take it",
+"CONTINUOUS",
+"#3b82f6"
+],
+[
+"Progestogen only",
+"MAY WORSEN",
+"#ef4444"
+]
+],
+"note": "Always check eligibility for oestrogen before prescribing"
+},
+"lines": [
+"Remember it like this. Premenstrual syndrome and contraception: a drospirenone pill. Take it continuously, or with a short break. Progestogen only methods may worsen mood.",
+"Always check eligibility for oestrogen before prescribing."
+]
+},
+{
+"img": "cocp_suppress",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q6 · No well week"
+},
+"lines": [
+"Next: question six."
+]
+}
+]

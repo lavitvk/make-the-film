@@ -1,0 +1,379 @@
+[
+{
+"img": "irritable_woman",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "The bad week"
+},
+"lines": [
+"Premenstrual Syndrome. Question three. The bad week."
+],
+"stem": [
+[
+"A 30-year-old woman has ",
+null,
+0
+],
+[
+"marked irritability, anxiety and hopelessness",
+"p1",
+0
+],
+[
+" in the week before menses. ",
+null,
+0
+],
+[
+"She ",
+null,
+1
+],
+[
+"misses work and argues with her partner",
+"p2",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"Symptoms ",
+null,
+2
+],
+[
+"vanish within days of bleeding",
+"p3",
+2
+],
+[
+" on a diary. What is the ",
+null,
+2
+],
+[
+"most likely diagnosis",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Major depressive disorder",
+"Bipolar disorder",
+"PMDD",
+"Generalised anxiety disorder"
+],
+"ok": 2,
+"topic": "Premenstrual Syndrome",
+"n": 3
+},
+{
+"img": "irritable_woman",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty year old woman has marked irritability, anxiety, and hopelessness in the week before menses.",
+"She misses work, and argues with her partner.",
+"Symptoms vanish within days of bleeding on a diary. What is the most likely diagnosis?"
+]
+},
+{
+"img": "irritable_woman",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Major depressive disorder.",
+"B. Bipolar disorder.",
+"C. Premenstrual dysphoric disorder.",
+"D. Generalised anxiety disorder."
+]
+},
+{
+"img": "irritable_woman",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Mood",
+"big": "Severe mood symptoms",
+"sub": "Irritability, anxiety, hopelessness"
+},
+"lines": [
+"Let us decode the clues. Marked irritability, anxiety, and hopelessness.",
+"These are severe mood symptoms."
+]
+},
+{
+"img": "work_struggle",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Impact",
+"big": "Work and home suffer",
+"sub": "Real functional impairment"
+},
+"lines": [
+"She misses work, and argues with her partner.",
+"This is real functional impairment."
+]
+},
+{
+"img": "cycle_wheel",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Gone with bleeding",
+"sub": "Strictly cyclical"
+},
+"lines": [
+"The key clue: symptoms vanish within days of bleeding.",
+"The pattern is strictly cyclical."
+]
+},
+{
+"img": "work_struggle",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Diagnosis?? → PMDD",
+"rows": [
+[
+"Pattern",
+"luteal; well after menses"
+],
+[
+"Count",
+"5+ symptoms, at least 1 mood"
+],
+[
+"Impact",
+"work, social life, relationships"
+],
+[
+"Confirm",
+"diary over 2 cycles"
+]
+],
+"hi": [
+1,
+2
+]
+},
+"lines": [
+"Here is premenstrual dysphoric disorder.",
+"The pattern: luteal, with wellness after menses. At least five symptoms, with at least one mood symptom. It impairs work, social life, and relationships. Confirm it with a diary over two cycles."
+]
+},
+{
+"img": "work_struggle",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "C · PMDD",
+"sub": "Severe luteal mood symptoms + impairment + well after menses → PMDD"
+},
+"lines": [
+"So the answer is C, premenstrual dysphoric disorder.",
+"It is the severe, mood-dominant end of premenstrual syndrome."
+]
+},
+{
+"img": "low_month",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "Depression: not cyclical",
+"sub": "No well week in depression"
+},
+"lines": [
+"Now, why are the others wrong? A, major depressive disorder.",
+"Depression does not lift every month. Here there is a well week."
+]
+},
+{
+"img": "hpo_axis",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p1",
+"big": "Bipolar: no mania",
+"sub": "No elevated mood"
+},
+"lines": [
+"B, bipolar disorder.",
+"There is no episode of elevated mood."
+]
+},
+{
+"img": "gp_woman",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "Anxiety: constant",
+"sub": "Not tied to the cycle"
+},
+"lines": [
+"D, generalised anxiety disorder.",
+"Its worry is constant, not tied to the cycle."
+]
+},
+{
+"img": "work_struggle",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Mood + luteal",
+"PMDD",
+"#8b5cf6"
+],
+[
+"Impairment",
+"SEVERE",
+"#ef4444"
+],
+[
+"After menses",
+"CYCLICAL",
+"#10b981"
+]
+],
+"note": "Always confirm with a prospective diary before treating"
+},
+"lines": [
+"Remember it like this. Severe luteal mood symptoms: premenstrual dysphoric disorder. Impairment means severe. Well after menses: it is cyclical.",
+"Always confirm with a prospective diary before treating."
+]
+},
+{
+"img": "work_struggle",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q4 · First-line drug"
+},
+"lines": [
+"Next: question four."
+]
+}
+]

@@ -1,0 +1,378 @@
+[
+{
+"img": "low_month",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "No well week"
+},
+"lines": [
+"Premenstrual Syndrome. Question six. No well week."
+],
+"stem": [
+[
+"A 32-year-old woman reports ",
+null,
+0
+],
+[
+"low mood and poor sleep",
+"p1",
+0
+],
+[
+" that are worse before periods. ",
+null,
+0
+],
+[
+"Her diary shows ",
+null,
+1
+],
+[
+"symptoms on most days of every week",
+"p2",
+1
+],
+[
+", ",
+null,
+1
+],
+[
+"with ",
+null,
+2
+],
+[
+"no symptom-free week",
+"p3",
+2
+],
+[
+". What is the ",
+null,
+2
+],
+[
+"most likely diagnosis",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Premenstrual syndrome",
+"PMDD",
+"Depressive disorder",
+"Perimenopause"
+],
+"ok": 2,
+"topic": "Premenstrual Syndrome",
+"n": 6
+},
+{
+"img": "low_month",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty-two year old woman reports low mood and poor sleep, that are worse before periods.",
+"Her diary shows symptoms on most days of every week,",
+"with no symptom-free week. What is the most likely diagnosis?"
+]
+},
+{
+"img": "low_month",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Premenstrual syndrome.",
+"B. Premenstrual dysphoric disorder.",
+"C. Depressive disorder.",
+"D. Perimenopause."
+]
+},
+{
+"img": "low_month",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Symptoms",
+"big": "Low mood, poor sleep",
+"sub": "Worse before periods"
+},
+"lines": [
+"Let us decode the clues. Low mood, and poor sleep, worse before periods.",
+"This alone can mislead."
+]
+},
+{
+"img": "pain_diary",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Diary",
+"big": "Most days, every week",
+"sub": "Not cyclical"
+},
+"lines": [
+"Her diary shows symptoms on most days, every week.",
+"The pattern is not cyclical."
+]
+},
+{
+"img": "low_month",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "No well week",
+"sub": "Rules out PMS"
+},
+"lines": [
+"The key clue: there is no symptom-free week.",
+"This rules out premenstrual syndrome."
+]
+},
+{
+"img": "low_month",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Diagnosis?? → premenstrual exacerbation",
+"rows": [
+[
+"PMS or PMDD",
+"symptom-free week after menses"
+],
+[
+"Here",
+"symptoms all month"
+],
+[
+"Diagnosis",
+"depression, worse premenstrual"
+],
+[
+"Action",
+"screen and treat depression"
+]
+],
+"hi": [
+2
+]
+},
+"lines": [
+"Here is premenstrual exacerbation.",
+"Premenstrual syndrome needs a symptom-free week after menses. Here, symptoms last all month. The diagnosis is depression, worse before periods. Screen for it, and treat the depression."
+]
+},
+{
+"img": "low_month",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "C · Depressive disorder",
+"sub": "Symptoms all month + no well week → underlying depression, worse premenstrually"
+},
+"lines": [
+"So the answer is C, depressive disorder.",
+"An underlying illness that worsens before periods is called premenstrual exacerbation."
+]
+},
+{
+"img": "cycle_wheel",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "PMS: needs a well week",
+"sub": "Not present here"
+},
+"lines": [
+"Now, why are the others wrong? A, premenstrual syndrome.",
+"It needs a symptom-free week. She has none."
+]
+},
+{
+"img": "cycle_wheel",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p3",
+"big": "PMDD: also cyclical",
+"sub": "Not present here"
+},
+"lines": [
+"B, premenstrual dysphoric disorder.",
+"It is also strictly cyclical, with a well week."
+]
+},
+{
+"img": "hot_flush",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p1",
+"big": "Perimenopause: too young",
+"sub": "No flushes"
+},
+"lines": [
+"D, perimenopause.",
+"At thirty-two, with no flushes or cycle change, it is unlikely."
+]
+},
+{
+"img": "low_month",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Well week",
+"PMS OR PMDD",
+"#10b981"
+],
+[
+"No well week",
+"OTHER ILLNESS",
+"#ef4444"
+],
+[
+"Worse premenses",
+"EXACERBATION",
+"#f59e0b"
+]
+],
+"note": "Depression, anxiety, migraine and epilepsy can all worsen before periods"
+},
+"lines": [
+"Remember it like this. A well week: premenstrual syndrome, or premenstrual dysphoric disorder. No well week: another illness. Worse before periods: premenstrual exacerbation.",
+"Depression, anxiety, migraine, and epilepsy can all worsen before periods."
+]
+},
+{
+"img": "low_month",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q7 · Nothing has worked"
+},
+"lines": [
+"Next: question seven."
+]
+}
+]

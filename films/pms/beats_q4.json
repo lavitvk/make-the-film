@@ -1,0 +1,378 @@
+[
+{
+"img": "pain_diary",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "First-line drug"
+},
+"lines": [
+"Premenstrual Syndrome. Question four. First-line drug."
+],
+"stem": [
+[
+"A 29-year-old woman with ",
+null,
+0
+],
+[
+"PMDD confirmed on a two-cycle diary",
+"p1",
+0
+],
+[
+" has ",
+null,
+0
+],
+[
+"severe luteal low mood",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"Lifestyle measures ",
+null,
+1
+],
+[
+"have not helped",
+"p3",
+1
+],
+[
+". She does not need contraception. ",
+null,
+1
+],
+[
+"What is the most appropriate ",
+null,
+2
+],
+[
+"first-line drug",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Fluoxetine (SSRI)",
+"Diazepam",
+"Progestogen-only pill",
+"Danazol"
+],
+"ok": 0,
+"topic": "Premenstrual Syndrome",
+"n": 4
+},
+{
+"img": "pain_diary",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-nine year old woman with premenstrual dysphoric disorder, confirmed on a two-cycle diary, has severe luteal low mood.",
+"Lifestyle measures have not helped. She does not need contraception.",
+"What is the most appropriate first-line drug?"
+]
+},
+{
+"img": "pain_diary",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Fluoxetine, an S S R I.",
+"B. Diazepam.",
+"C. The progestogen only pill.",
+"D. Danazol."
+]
+},
+{
+"img": "pain_diary",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Diagnosis",
+"big": "Confirmed PMDD",
+"sub": "Diary over two cycles"
+},
+"lines": [
+"Let us decode the clues. Premenstrual dysphoric disorder, confirmed on a diary.",
+"The diagnosis is secure."
+]
+},
+{
+"img": "work_struggle",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Severity",
+"big": "Severe low mood",
+"sub": "Mood is the target"
+},
+"lines": [
+"Severe luteal low mood.",
+"Mood is the main target of treatment."
+]
+},
+{
+"img": "yoga_woman",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Lifestyle failed",
+"sub": "Time for medication"
+},
+"lines": [
+"The key clue: lifestyle measures have not helped.",
+"It is time for medication."
+]
+},
+{
+"img": "ssri_tabs",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "First-line drug?? → SSRI",
+"rows": [
+[
+"Drug",
+"fluoxetine or sertraline"
+],
+[
+"Dosing",
+"daily, or luteal phase only"
+],
+[
+"Onset",
+"works within days in PMDD"
+],
+[
+"Side effects",
+"nausea, low libido"
+]
+],
+"hi": [
+0
+]
+},
+"lines": [
+"Here are S S R I s in premenstrual dysphoric disorder.",
+"Fluoxetine, or sertraline. Taken daily, or only in the luteal phase. They work within days, faster than in depression. Side effects: nausea, and low libido."
+]
+},
+{
+"img": "ssri_tabs",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "A · Fluoxetine (SSRI)",
+"sub": "Severe PMDD after failed lifestyle measures → SSRI first-line"
+},
+"lines": [
+"So the answer is A, fluoxetine, an S S R I.",
+"S S R I s are first-line drugs for severe symptoms and premenstrual dysphoric disorder."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p2",
+"big": "Diazepam: dependence",
+"sub": "No role"
+},
+"lines": [
+"Now, why are the others wrong? B, diazepam.",
+"Benzodiazepines cause dependence. They have no role."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p2",
+"big": "Progestogen: worsens mood",
+"sub": "Can mimic PMS"
+},
+"lines": [
+"C, the progestogen only pill.",
+"Progestogens can worsen premenstrual mood symptoms."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p2",
+"big": "Danazol: obsolete",
+"sub": "Androgenic side effects"
+},
+"lines": [
+"D, danazol.",
+"It causes androgenic side effects, and is no longer used."
+]
+},
+{
+"img": "ssri_tabs",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Severe or PMDD",
+"SSRI FIRST",
+"#10b981"
+],
+[
+"Dosing",
+"DAILY OR LUTEAL",
+"#3b82f6"
+],
+[
+"Avoid",
+"BENZODIAZEPINES",
+"#ef4444"
+]
+],
+"note": "S S R I s act within days in PMDD, unlike in depression"
+},
+"lines": [
+"Remember it like this. Severe symptoms or premenstrual dysphoric disorder: an S S R I first. Dosing: daily, or luteal phase only. Avoid benzodiazepines.",
+"S S R I s act within days here, unlike in depression."
+]
+},
+{
+"img": "ssri_tabs",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q5 · Also needs contraception"
+},
+"lines": [
+"Next: question five."
+]
+}
+]

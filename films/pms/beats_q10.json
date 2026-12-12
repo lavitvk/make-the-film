@@ -1,0 +1,378 @@
+[
+{
+"img": "work_struggle",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "The last resort"
+},
+"lines": [
+"Premenstrual Syndrome. Question ten. The last resort."
+],
+"stem": [
+[
+"A 44-year-old woman with ",
+null,
+0
+],
+[
+"severe PMS",
+"p1",
+0
+],
+[
+" had ",
+null,
+0
+],
+[
+"complete relief on a GnRH analogue",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"She has ",
+null,
+1
+],
+[
+"completed her family",
+"p3",
+1
+],
+[
+" and wants a permanent solution. ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"most appropriate surgery",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Hysterectomy alone",
+"Hysterectomy + BSO",
+"Endometrial ablation",
+"Tubal ligation"
+],
+"ok": 1,
+"topic": "Premenstrual Syndrome",
+"n": 10
+},
+{
+"img": "work_struggle",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A forty-four year old woman with severe premenstrual syndrome had complete relief on a G n R H analogue.",
+"She has completed her family, and wants a permanent solution.",
+"What is the most appropriate surgery?"
+]
+},
+{
+"img": "work_struggle",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Hysterectomy alone, keeping the ovaries.",
+"B. Hysterectomy, with removal of both ovaries.",
+"C. Endometrial ablation.",
+"D. Tubal ligation."
+]
+},
+{
+"img": "work_struggle",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Severity",
+"big": "Severe PMS",
+"sub": "Medical options exhausted"
+},
+"lines": [
+"Let us decode the clues. Severe premenstrual syndrome.",
+"Medical options have been tried."
+]
+},
+{
+"img": "gnrh_pause",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The key clue",
+"big": "Relief on GnRH",
+"sub": "Ovarian cycle is the driver"
+},
+"lines": [
+"The key clue: complete relief on a G n R H analogue.",
+"The ovarian cycle is the driver. Surgery should work."
+]
+},
+{
+"img": "older_woman_gp",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · Fertility",
+"big": "Family complete",
+"sub": "Surgery is acceptable"
+},
+"lines": [
+"She has completed her family.",
+"Permanent surgery is acceptable."
+]
+},
+{
+"img": "laparoscopy_tower",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Surgery?? → hysterectomy + both ovaries",
+"rows": [
+[
+"Who",
+"severe, failed medical therapy"
+],
+[
+"Test first",
+"relief on GnRH analogue"
+],
+[
+"Surgery",
+"hysterectomy + both ovaries"
+],
+[
+"After",
+"oestrogen-only HRT to 51"
+]
+],
+"hi": [
+2
+]
+},
+"lines": [
+"Here is surgery for premenstrual syndrome.",
+"For severe disease that has failed medical treatment. Test first: relief on a G n R H analogue. The operation: hysterectomy, with removal of both ovaries. Afterwards: oestrogen only H R T, until about fifty-one."
+]
+},
+{
+"img": "laparoscopy_tower",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "B · Hysterectomy + BSO",
+"sub": "Severe PMS + GnRH response + family complete → hysterectomy + BSO + HRT"
+},
+"lines": [
+"So the answer is B, hysterectomy, with removal of both ovaries.",
+"Removing the uterus allows oestrogen only H R T, with no progestogen."
+]
+},
+{
+"img": "cycle_wheel",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p2",
+"big": "Ovaries kept: cycle goes on",
+"sub": "Symptoms persist"
+},
+"lines": [
+"Now, why are the others wrong? A, hysterectomy alone.",
+"The ovaries keep cycling. Symptoms persist."
+]
+},
+{
+"img": "hysteroscopy",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p2",
+"big": "Ablation: cycle goes on",
+"sub": "Stops bleeding only"
+},
+"lines": [
+"C, endometrial ablation.",
+"It stops bleeding, but not the ovarian cycle."
+]
+},
+{
+"img": "laparoscopy_tower",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p2",
+"big": "Tubal: no effect",
+"sub": "Ovaries still cycle"
+},
+"lines": [
+"D, tubal ligation.",
+"It has no effect on the ovarian cycle."
+]
+},
+{
+"img": "addback",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"GnRH works",
+"REMOVE OVARIES",
+"#8b5cf6"
+],
+[
+"Uterus out",
+"OESTROGEN ONLY",
+"#10b981"
+],
+[
+"Ovaries kept",
+"NO BENEFIT",
+"#ef4444"
+]
+],
+"note": "Surgery is the last resort, after a successful G n R H trial"
+},
+"lines": [
+"Remember it like this. If the G n R H analogue works: remove the ovaries. With the uterus out: oestrogen only H R T. Keeping the ovaries: no benefit.",
+"Surgery is the last resort, after a successful trial."
+]
+},
+{
+"img": "addback",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "outro",
+"big": "Topic complete",
+"acc": "Well week = PMS · Diary 2 cycles · SSRI first"
+},
+"lines": [
+"That completes premenstrual syndrome. Remember: symptoms come before the period, with a symptom-free week after it; confirm with a diary over two cycles; start with lifestyle changes; for severe symptoms use an S S R I or a drospirenone pill, then a G n R H analogue with add-back; and always ask about suicidal thoughts."
+]
+}
+]
