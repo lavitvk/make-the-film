@@ -1,0 +1,413 @@
+[
+{
+"img": "small_fetus_us",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Antiphospholipid syndrome"
+},
+"lines": [
+"Fetal death. Question nine. Antiphospholipid syndrome."
+],
+"stem": [
+[
+"A woman had a ",
+null,
+0
+],
+[
+"stillbirth at 30 weeks",
+"p1",
+0
+],
+[
+" with growth restriction. ",
+null,
+0
+],
+[
+"Lupus anticoagulant was positive twice, 12 weeks apart",
+"p2",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"She is now ",
+null,
+2
+],
+[
+"7 weeks pregnant",
+"p3",
+2
+],
+[
+". What is the ",
+null,
+2
+],
+[
+"best treatment",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Low-dose aspirin alone",
+"Warfarin",
+"Aspirin plus prophylactic LMWH",
+"Prednisolone"
+],
+"ok": 2,
+"topic": "Fetal Death",
+"n": 9
+},
+{
+"img": "small_fetus_us",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A woman had a stillbirth at thirty weeks, with growth restriction.",
+"Lupus anticoagulant was positive twice, twelve weeks apart.",
+"She is now seven weeks pregnant. What is the best treatment?"
+]
+},
+{
+"img": "small_fetus_us",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Low dose aspirin alone.",
+"B. Warfarin.",
+"C. Aspirin, plus prophylactic low molecular weight heparin.",
+"D. Prednisolone."
+]
+},
+{
+"img": "small_fetus_us",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · History",
+"big": "Stillbirth + FGR",
+"sub": "Placental cause"
+},
+"lines": [
+"Let us decode the clues. A stillbirth with growth restriction.",
+"This suggests a placental cause."
+]
+},
+{
+"img": "lab_review",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The key clue",
+"big": "Lupus anticoagulant",
+"sub": "Positive twice"
+},
+"lines": [
+"The key clue: lupus anticoagulant, positive twice, twelve weeks apart.",
+"This confirms antiphospholipid syndrome."
+]
+},
+{
+"img": "booking_visit",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · Timing",
+"big": "7 weeks",
+"sub": "Start treatment now"
+},
+"lines": [
+"She is seven weeks pregnant.",
+"Treatment should start now."
+]
+},
+{
+"img": "lmwh",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Treatment?? → obstetric antiphospholipid",
+"rows": [
+[
+"Diagnosis",
+"antibody positive twice, 12 wks apart"
+],
+[
+"Obstetric APS",
+"stillbirth, early PE, FGR"
+],
+[
+"Next pregnancy",
+"aspirin + prophylactic LMWH"
+],
+[
+"Avoid",
+"warfarin: teratogenic"
+]
+],
+"hi": [
+2
+]
+},
+"lines": [
+"Here is obstetric antiphospholipid syndrome.",
+"Antibodies positive twice, twelve weeks apart. It causes stillbirth, early pre eclampsia, and growth restriction. In the next pregnancy, give aspirin plus prophylactic low molecular weight heparin. Avoid warfarin: it is teratogenic."
+]
+},
+{
+"img": "lmwh",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "C · Aspirin plus prophylactic LMWH",
+"sub": "Obstetric APS → aspirin + prophylactic LMWH"
+},
+"lines": [
+"So the answer is C, aspirin plus prophylactic heparin.",
+"Together they improve the live birth rate."
+]
+},
+{
+"img": "fetal_med",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Start",
+"aspirin now; LMWH once heartbeat"
+],
+[
+"Care",
+"consultant-led, high-risk clinic"
+],
+[
+"Scans",
+"growth + Doppler from ~24 weeks"
+],
+[
+"Postnatal",
+"LMWH for 6 weeks"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Start aspirin now, and heparin once a heartbeat is seen.",
+"Book consultant-led, high risk care.",
+"Scan growth and Doppler from about twenty-four weeks.",
+"Continue heparin for six weeks after birth."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p1",
+"big": "Aspirin alone: not enough",
+"sub": "Stillbirth needs heparin too"
+},
+"lines": [
+"Now, why are the others wrong? A, low dose aspirin alone.",
+"After a stillbirth, heparin is added."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p3",
+"big": "Warfarin: teratogenic",
+"sub": "Embryopathy at 6–12 weeks"
+},
+"lines": [
+"B, warfarin.",
+"It is teratogenic in early pregnancy."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p2",
+"big": "Steroids: no benefit",
+"sub": "Side effects, no gain"
+},
+"lines": [
+"D, prednisolone.",
+"No proven benefit, and real side effects."
+]
+},
+{
+"img": "lmwh",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Antibodies x two",
+"APS",
+"#8b5cf6"
+],
+[
+"Stillbirth history",
+"ASPIRIN + LMWH",
+"#10b981"
+],
+[
+"Warfarin",
+"NEVER EARLY",
+"#ef4444"
+]
+],
+"note": "Obstetric APS: aspirin plus heparin"
+},
+"lines": [
+"Remember it like this. Antibodies positive twice: antiphospholipid syndrome. With a stillbirth history: aspirin plus heparin. Warfarin: never in early pregnancy.",
+"Obstetric antiphospholipid syndrome means aspirin plus heparin."
+]
+},
+{
+"img": "lmwh",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q10 · Pregnancy after stillbirth"
+},
+"lines": [
+"Next: question ten."
+]
+}
+]

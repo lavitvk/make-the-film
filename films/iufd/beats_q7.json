@@ -1,0 +1,413 @@
+[
+{
+"img": "grieving_couple",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Stopping milk after stillbirth"
+},
+"lines": [
+"Fetal death. Question seven. Stopping milk after stillbirth."
+],
+"stem": [
+[
+"A woman is ",
+null,
+0
+],
+[
+"2 days after a stillbirth at 38 weeks",
+"p1",
+0
+],
+[
+". Her breasts are ",
+null,
+0
+],
+[
+"engorged and leaking",
+"p2",
+1
+],
+[
+"; she is distressed. ",
+null,
+1
+],
+[
+"BP is normal",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"most appropriate treatment",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Bromocriptine for 14 days",
+"Cabergoline 1 mg single dose",
+"Combined oestrogen pill",
+"Express milk regularly"
+],
+"ok": 1,
+"topic": "Fetal Death",
+"n": 7
+},
+{
+"img": "grieving_couple",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A woman is two days after a stillbirth at thirty-eight weeks.",
+"Her breasts are engorged and leaking, and she is distressed. Her blood pressure is normal.",
+"What is the most appropriate treatment?"
+]
+},
+{
+"img": "grieving_couple",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Bromocriptine for two weeks.",
+"B. Cabergoline, one milligram, single dose.",
+"C. The combined oestrogen pill.",
+"D. Express milk regularly."
+]
+},
+{
+"img": "grieving_couple",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Setting",
+"big": "After stillbirth",
+"sub": "Milk still comes in"
+},
+"lines": [
+"Let us decode the clues. Two days after a stillbirth.",
+"Milk still comes in, as after any birth."
+]
+},
+{
+"img": "gp_woman",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The key clue",
+"big": "Engorged, leaking",
+"sub": "Lactation"
+},
+"lines": [
+"The key clue: engorged, leaking breasts.",
+"Painful, and a hard reminder of her loss."
+]
+},
+{
+"img": "bp_patient",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · Safety",
+"big": "BP normal",
+"sub": "Dopamine agonist is safe"
+},
+"lines": [
+"Her blood pressure is normal.",
+"So a dopamine agonist is safe."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Treatment?? → suppressing lactation",
+"rows": [
+[
+"Milk comes in",
+"distressing after stillbirth"
+],
+[
+"Cabergoline",
+"1 mg single dose"
+],
+[
+"Avoid if",
+"hypertension or pre-eclampsia"
+],
+[
+"Bromocriptine",
+"not recommended"
+]
+],
+"hi": [
+1
+]
+},
+"lines": [
+"Here is suppressing lactation.",
+"Milk coming in is distressing after a stillbirth. Cabergoline, one milligram, as a single dose. Avoid it with hypertension or pre eclampsia. Bromocriptine is not recommended."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "B · Cabergoline 1 mg single dose",
+"sub": "Suppress lactation → cabergoline 1 mg once"
+},
+"lines": [
+"So the answer is B, cabergoline, one milligram, once.",
+"One dose, effective, and well tolerated."
+]
+},
+{
+"img": "memory_box",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Offer",
+"choice: suppress or donate milk"
+],
+[
+"Drug",
+"cabergoline 1 mg once"
+],
+[
+"Comfort",
+"supportive bra, cold packs"
+],
+[
+"Support",
+"bereavement midwife follow-up"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Offer her a choice. Some women donate milk.",
+"If she wishes, give cabergoline, one milligram, once.",
+"Add a supportive bra and cold packs.",
+"Arrange bereavement midwife follow up."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p4",
+"big": "Bromocriptine: avoid",
+"sub": "More side effects, 14 days"
+},
+"lines": [
+"Now, why are the others wrong? A, bromocriptine.",
+"More side effects, a long course, and not recommended."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p4",
+"big": "Oestrogen: unsafe",
+"sub": "Clot risk after birth"
+},
+"lines": [
+"C, the combined oestrogen pill.",
+"It raises clot risk after birth, and is not a lactation treatment."
+]
+},
+{
+"img": "gp_woman",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p2",
+"big": "Expressing: stimulates milk",
+"sub": "Keeps supply going"
+},
+"lines": [
+"D, express milk regularly.",
+"That keeps the supply going."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Milk after loss",
+"CABERGOLINE",
+"#10b981"
+],
+[
+"Dose",
+"1 MG ONCE",
+"#3b82f6"
+],
+[
+"High BP",
+"AVOID",
+"#ef4444"
+]
+],
+"note": "One dose of cabergoline, if blood pressure is normal"
+},
+"lines": [
+"Remember it like this. Milk after a loss: cabergoline. One milligram, once. High blood pressure: avoid.",
+"One dose of cabergoline, if blood pressure is normal."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q8 · When parents decline post-mortem"
+},
+"lines": [
+"Next: question eight."
+]
+}
+]

@@ -1,0 +1,417 @@
+[
+{
+"img": "preg28",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Fetal death after a caesarean"
+},
+"lines": [
+"Fetal death. Question six. Fetal death after a caesarean."
+],
+"stem": [
+[
+"A woman at ",
+null,
+0
+],
+[
+"36 weeks",
+"p1",
+0
+],
+[
+" has a ",
+null,
+0
+],
+[
+"confirmed fetal death",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"She had ",
+null,
+1
+],
+[
+"one previous lower segment caesarean",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"most appropriate plan for birth",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Mifepristone, low-dose misoprostol",
+"Repeat caesarean section now",
+"High-dose misoprostol",
+"Await labour for 6 weeks"
+],
+"ok": 0,
+"topic": "Fetal Death",
+"n": 6
+},
+{
+"img": "preg28",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A woman at thirty-six weeks has a confirmed fetal death.",
+"She had one previous lower segment caesarean.",
+"What is the most appropriate plan for birth?"
+]
+},
+{
+"img": "preg28",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Mifepristone, then low dose misoprostol.",
+"B. A repeat caesarean section now.",
+"C. High dose misoprostol.",
+"D. Await labour for six weeks."
+]
+},
+{
+"img": "preg28",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Timing",
+"big": "36 weeks",
+"sub": "Term uterus"
+},
+"lines": [
+"Let us decode the clues. Thirty-six weeks."
+]
+},
+{
+"img": "us_noheart",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Diagnosis",
+"big": "Fetal death",
+"sub": "Aim for vaginal birth"
+},
+"lines": [
+"A confirmed fetal death.",
+"Vaginal birth is still the aim."
+]
+},
+{
+"img": "scar_rupture",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "One scar",
+"sub": "Lower doses, close watch"
+},
+"lines": [
+"The key clue: one previous lower segment caesarean.",
+"Induction is reasonable, with care."
+]
+},
+{
+"img": "scar_rupture",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Birth plan?? → one previous caesarean",
+"rows": [
+[
+"One caesarean",
+"induction is reasonable"
+],
+[
+"Mifepristone",
+"may start labour on its own"
+],
+[
+"Misoprostol",
+"use lower doses"
+],
+[
+"Watch",
+"signs of uterine rupture"
+]
+],
+"hi": [
+2
+]
+},
+"lines": [
+"Here is fetal death with one previous caesarean.",
+"Induction is reasonable. Mifepristone alone may start labour. Misoprostol is used at lower doses. Watch closely for signs of uterine rupture."
+]
+},
+{
+"img": "labour_ward",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "A · Mifepristone, low-dose misoprostol",
+"sub": "One caesarean → mifepristone + low-dose misoprostol"
+},
+"lines": [
+"So the answer is A, mifepristone, then low dose misoprostol.",
+"This balances a vaginal birth against the scar risk."
+]
+},
+{
+"img": "labour_ward",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Counsel",
+"rupture risk vs repeat surgery"
+],
+[
+"Induce",
+"mifepristone; low-dose misoprostol"
+],
+[
+"Monitor",
+"pain, bleeding, maternal pulse"
+],
+[
+"Two+ scars",
+"individual senior plan"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Counsel her on rupture risk, against the risks of repeat surgery.",
+"Induce with mifepristone, then low dose misoprostol.",
+"Monitor pain, bleeding, and her pulse for rupture.",
+"With two or more scars, a senior makes an individual plan."
+]
+},
+{
+"img": "theatre",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p2",
+"big": "Repeat caesarean: avoid",
+"sub": "Surgery for no fetal benefit"
+},
+"lines": [
+"Now, why are the others wrong? B, a repeat caesarean now.",
+"More surgery, with no benefit to the baby."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p3",
+"big": "High-dose: rupture risk",
+"sub": "Scar needs lower doses"
+},
+"lines": [
+"C, high dose misoprostol.",
+"High doses raise the risk of scar rupture."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p4",
+"big": "Waiting: risky",
+"sub": "Clotting problems, distress"
+},
+"lines": [
+"D, await labour for six weeks.",
+"Clotting risk rises, and it is distressing."
+]
+},
+{
+"img": "scar_rupture",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"One scar",
+"INDUCE",
+"#10b981"
+],
+[
+"Misoprostol",
+"LOWER DOSE",
+"#f59e0b"
+],
+[
+"Watch",
+"RUPTURE",
+"#ef4444"
+]
+],
+"note": "A scar changes the dose, not the goal"
+},
+"lines": [
+"Remember it like this. One scar: induce. Misoprostol at a lower dose. Watch for rupture.",
+"A scar changes the dose, not the goal."
+]
+},
+{
+"img": "scar_rupture",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q7 · Stopping milk after stillbirth"
+},
+"lines": [
+"Next: question seven."
+]
+}
+]

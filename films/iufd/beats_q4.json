@@ -1,0 +1,413 @@
+[
+{
+"img": "us_noheart",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Fetal death with sepsis"
+},
+"lines": [
+"Fetal death. Question four. Fetal death with sepsis."
+],
+"stem": [
+[
+"A woman at ",
+null,
+0
+],
+[
+"31 weeks with a confirmed fetal death",
+"p1",
+0
+],
+[
+" has had ",
+null,
+0
+],
+[
+"ruptured membranes for 3 days",
+"p2",
+1
+],
+[
+". Now ",
+null,
+1
+],
+[
+"T 38.9 °C, pulse 120",
+"p3",
+1
+],
+[
+", ",
+null,
+1
+],
+[
+"offensive discharge. What is the ",
+null,
+2
+],
+[
+"most appropriate management",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Mifepristone, review in 48 h",
+"Oral antibiotics, await labour",
+"Immediate caesarean section",
+"IV antibiotics, expedite birth"
+],
+"ok": 3,
+"topic": "Fetal Death",
+"n": 4
+},
+{
+"img": "us_noheart",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A woman at thirty-one weeks, with a confirmed fetal death, has had ruptured membranes for three days.",
+"Now her temperature is thirty-eight point nine, pulse one hundred and twenty, with offensive discharge.",
+"What is the most appropriate management?"
+]
+},
+{
+"img": "us_noheart",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Mifepristone, and review in two days.",
+"B. Oral antibiotics, and await labour.",
+"C. Immediate caesarean section.",
+"D. I V antibiotics, and expedite birth."
+]
+},
+{
+"img": "us_noheart",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Diagnosis",
+"big": "Fetal death",
+"sub": "31 weeks"
+},
+"lines": [
+"Let us decode the clues. Fetal death at thirty-one weeks."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Risk",
+"big": "Ruptured 3 days",
+"sub": "Ascending infection"
+},
+"lines": [
+"Membranes ruptured three days ago.",
+"Infection can climb into the uterus."
+]
+},
+{
+"img": "fever_preg",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Fever, pulse 120",
+"sub": "Sepsis"
+},
+"lines": [
+"The key clue: fever, a fast pulse, and offensive discharge.",
+"This is sepsis."
+]
+},
+{
+"img": "fever_preg",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Management?? → fetal death with sepsis",
+"rows": [
+[
+"Sepsis signs",
+"fever, tachycardia, offensive loss"
+],
+[
+"Treat",
+"IV broad-spectrum antibiotics"
+],
+[
+"Then",
+"expedite vaginal birth"
+],
+[
+"Avoid",
+"mifepristone alone, or waiting"
+]
+],
+"hi": [
+1,
+2
+]
+},
+"lines": [
+"Here is fetal death with sepsis.",
+"Fever, tachycardia, and offensive loss mean sepsis. Treat with I V broad spectrum antibiotics. Then expedite vaginal birth. Do not use mifepristone alone, and do not wait."
+]
+},
+{
+"img": "iv_antibiotics",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "D · IV antibiotics, expedite birth",
+"sub": "Sepsis → IV antibiotics, then expedite birth"
+},
+"lines": [
+"So the answer is D, I V antibiotics, and expedite birth.",
+"The infected uterus must be emptied quickly."
+]
+},
+{
+"img": "emergency",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Sepsis six",
+"cultures, lactate, fluids, oxygen"
+],
+[
+"Antibiotics",
+"IV broad-spectrum within 1 hour"
+],
+[
+"Deliver",
+"induce now with misoprostol"
+],
+[
+"Watch",
+"DIC, PPH; escalate to ICU"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Start the sepsis six: cultures, lactate, fluids, and oxygen.",
+"Give I V broad spectrum antibiotics within an hour.",
+"Induce labour now, with misoprostol.",
+"Watch for clotting failure and bleeding, and escalate to intensive care if needed."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "Waiting 48 h: unsafe",
+"sub": "Sepsis needs action now"
+},
+"lines": [
+"Now, why are the others wrong? A, mifepristone and review in two days.",
+"Sepsis cannot wait two days."
+]
+},
+{
+"img": "antibiotics",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p3",
+"big": "Oral: too weak",
+"sub": "Needs IV, needs delivery"
+},
+"lines": [
+"B, oral antibiotics and await labour.",
+"Too weak, and the source stays in the uterus."
+]
+},
+{
+"img": "theatre",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p4",
+"big": "Caesarean: higher risk",
+"sub": "Vaginal birth preferred"
+},
+"lines": [
+"C, immediate caesarean section.",
+"Surgery in sepsis carries more risk. Vaginal birth is preferred."
+]
+},
+{
+"img": "fever_preg",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Fetal death + fever",
+"SEPSIS",
+"#ef4444"
+],
+[
+"First",
+"I V ANTIBIOTICS",
+"#f59e0b"
+],
+[
+"Then",
+"DELIVER NOW",
+"#10b981"
+]
+],
+"note": "Never wait with an infected uterus"
+},
+"lines": [
+"Remember it like this. Fetal death with fever: sepsis. First, I V antibiotics. Then, deliver now.",
+"Never wait with an infected uterus."
+]
+},
+{
+"img": "fever_preg",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q5 · Retained dead fetus"
+},
+"lines": [
+"Next: question five."
+]
+}
+]

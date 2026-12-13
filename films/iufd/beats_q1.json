@@ -1,0 +1,418 @@
+[
+{
+"img": "preg28",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Confirming fetal death"
+},
+"lines": [
+"Fetal death. Question one. Confirming fetal death."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"28-year-old woman at 32 weeks",
+"p1",
+0
+],
+[
+" reports ",
+null,
+0
+],
+[
+"no movements for 2 days",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"The midwife ",
+null,
+1
+],
+[
+"cannot find a heartbeat with a handheld Doppler",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"most appropriate next step",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"C T G monitoring for 1 hour",
+"Real-time ultrasound scan",
+"Immediate caesarean section",
+"Repeat Doppler next week"
+],
+"ok": 1,
+"topic": "Fetal Death",
+"n": 1
+},
+{
+"img": "preg28",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-eight year old woman, at thirty-two weeks, reports no fetal movements for two days.",
+"The midwife cannot find a heartbeat with a handheld Doppler.",
+"What is the most appropriate next step?"
+]
+},
+{
+"img": "preg28",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. C T G monitoring for an hour.",
+"B. A real-time ultrasound scan.",
+"C. Immediate caesarean section.",
+"D. Repeat the Doppler next week."
+]
+},
+{
+"img": "preg28",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Timing",
+"big": "32 weeks",
+"sub": "Movements should be felt"
+},
+"lines": [
+"Let us decode the clues. She is thirty-two weeks.",
+"She should feel movements every day."
+]
+},
+{
+"img": "gp_woman",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Symptom",
+"big": "No movements",
+"sub": "Warning sign"
+},
+"lines": [
+"No movements for two days.",
+"This is a warning sign."
+]
+},
+{
+"img": "midwife_doppler",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "No heartbeat",
+"sub": "Doppler is not proof"
+},
+"lines": [
+"The key clue: no heartbeat on a handheld Doppler.",
+"Worrying, but not proof. The probe may simply miss it."
+]
+},
+{
+"img": "us_noheart",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Next step?? → confirm fetal death",
+"rows": [
+[
+"Suspect",
+"no movements, no heart on Doppler"
+],
+[
+"Confirm",
+"real-time ultrasound"
+],
+[
+"Ideally",
+"a second operator confirms"
+],
+[
+"Not enough",
+"handheld Doppler or CTG alone"
+]
+],
+"hi": [
+1
+]
+},
+"lines": [
+"Here is how to confirm fetal death.",
+"Suspect it with no movements and no heartbeat on Doppler. Confirm with real-time ultrasound, ideally by a second operator. A handheld Doppler or C T G alone is not enough."
+]
+},
+{
+"img": "us_noheart",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "B · Real-time ultrasound scan",
+"sub": "Suspected fetal death → real-time ultrasound"
+},
+"lines": [
+"So the answer is B, a real-time ultrasound scan.",
+"It shows the heart directly, with no cardiac activity."
+]
+},
+{
+"img": "grieving_couple",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Confirm",
+"ultrasound; second opinion"
+],
+[
+"Tell",
+"clearly, privately, partner present"
+],
+[
+"Check",
+"BP, urine, clotting, infection"
+],
+[
+"Plan",
+"discuss timing and mode of birth"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Confirm with ultrasound, and get a second opinion if possible.",
+"Break the news clearly, in private, with her partner present.",
+"Check her blood pressure, urine, clotting, and look for infection.",
+"Then discuss the timing and mode of birth."
+]
+},
+{
+"img": "ctg_monitor",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "C T G: unreliable",
+"sub": "May pick up maternal pulse"
+},
+"lines": [
+"Now, why are the others wrong? A, C T G monitoring.",
+"It can record the mother's pulse and falsely reassure."
+]
+},
+{
+"img": "theatre",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p4",
+"big": "Caesarean: never first",
+"sub": "Diagnosis not confirmed"
+},
+"lines": [
+"C, immediate caesarean section.",
+"The diagnosis is not even confirmed, and caesarean is rarely needed."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p2",
+"big": "Waiting a week: wrong",
+"sub": "Must confirm today"
+},
+"lines": [
+"D, repeat the Doppler next week.",
+"She needs an answer today, with ultrasound."
+]
+},
+{
+"img": "us_noheart",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"No heart on Doppler",
+"SUSPECT",
+"#f59e0b"
+],
+[
+"Real-time scan",
+"CONFIRM",
+"#10b981"
+],
+[
+"C T G alone",
+"NOT ENOUGH",
+"#ef4444"
+]
+],
+"note": "Only ultrasound confirms fetal death"
+},
+"lines": [
+"Remember it like this. No heartbeat on Doppler: suspect. Real-time ultrasound: confirm. C T G alone is not enough.",
+"Only ultrasound confirms fetal death."
+]
+},
+{
+"img": "us_noheart",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q2 · Tests after fetal death"
+},
+"lines": [
+"Next: question two."
+]
+}
+]

@@ -1,0 +1,417 @@
+[
+{
+"img": "memory_box",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "When parents decline post-mortem"
+},
+"lines": [
+"Fetal death. Question eight. When parents decline post-mortem."
+],
+"stem": [
+[
+"After a ",
+null,
+0
+],
+[
+"stillbirth at 36 weeks",
+"p1",
+0
+],
+[
+", the ",
+null,
+0
+],
+[
+"cause is unclear",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"The parents ",
+null,
+1
+],
+[
+"decline a full post-mortem examination",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What should ",
+null,
+2
+],
+[
+"still be offered",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"No further investigation",
+"Repeat TORCH serology only",
+"Post-mortem without consent",
+"Placental histology"
+],
+"ok": 3,
+"topic": "Fetal Death",
+"n": 8
+},
+{
+"img": "memory_box",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"After a stillbirth at thirty-six weeks, the cause is unclear.",
+"The parents decline a full post-mortem examination.",
+"What should still be offered?"
+]
+},
+{
+"img": "memory_box",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. No further investigation.",
+"B. Repeat torch serology only.",
+"C. A post-mortem without consent.",
+"D. Placental histology."
+]
+},
+{
+"img": "memory_box",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Setting",
+"big": "Stillbirth",
+"sub": "36 weeks"
+},
+"lines": [
+"Let us decode the clues. A stillbirth at thirty-six weeks."
+]
+},
+{
+"img": "lab_review",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Problem",
+"big": "Cause unclear",
+"sub": "Answers matter"
+},
+"lines": [
+"The cause is unclear.",
+"An answer matters for grief, and for the next pregnancy."
+]
+},
+{
+"img": "grieving_couple",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Decline post-mortem",
+"sub": "Respect the choice"
+},
+"lines": [
+"The key clue: they decline a full post-mortem.",
+"Respect their choice, and offer other tests."
+]
+},
+{
+"img": "placenta_lab",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Still offer?? → investigating stillbirth",
+"rows": [
+[
+"Post-mortem",
+"most informative; needs consent"
+],
+[
+"If declined",
+"still offer less invasive tests"
+],
+[
+"Placenta",
+"histology in every case"
+],
+[
+"Others",
+"external exam, MRI, X-ray"
+]
+],
+"hi": [
+2
+]
+},
+"lines": [
+"Here is investigating a stillbirth.",
+"Full post-mortem is the most informative, but needs consent. If declined, still offer less invasive tests. Placental histology in every case. Others include external examination, M R I, and X ray."
+]
+},
+{
+"img": "placenta_lab",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "D · Placental histology",
+"sub": "Post-mortem declined → placental histology"
+},
+"lines": [
+"So the answer is D, placental histology.",
+"The placenta often shows the cause, and needs no consent for the baby's body."
+]
+},
+{
+"img": "grieving_couple",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Placenta",
+"histology in all cases"
+],
+[
+"Baby",
+"external exam, photos, measurements"
+],
+[
+"Less invasive",
+"MRI, X-ray, skin sample for genetics"
+],
+[
+"Follow-up",
+"results review at ~6–8 weeks"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Send the placenta for histology, in all cases.",
+"Offer an external examination, photos, and measurements.",
+"Offer less invasive tests: M R I, X ray, and a skin sample for genetics.",
+"Review the results together, at about six to eight weeks."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p2",
+"big": "No tests: a missed chance",
+"sub": "Cause may recur"
+},
+"lines": [
+"Now, why are the others wrong? A, no further investigation.",
+"A missed chance to find a cause that may recur."
+]
+},
+{
+"img": "blood_test_preg",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p2",
+"big": "TORCH only: too narrow",
+"sub": "Misses placental causes"
+},
+"lines": [
+"B, repeat torch serology only.",
+"Too narrow. It misses placental causes."
+]
+},
+{
+"img": "lab_review",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p3",
+"big": "No consent: unethical",
+"sub": "Parents' decision"
+},
+"lines": [
+"C, a post-mortem without consent.",
+"Unethical and unlawful. It is the parents' decision."
+]
+},
+{
+"img": "placenta_lab",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Full post-mortem",
+"BEST, CONSENT",
+"#f59e0b"
+],
+[
+"Declined",
+"LESS INVASIVE",
+"#3b82f6"
+],
+[
+"Always",
+"PLACENTA",
+"#10b981"
+]
+],
+"note": "Send the placenta in every stillbirth"
+},
+"lines": [
+"Remember it like this. Full post-mortem is best, with consent. If declined, offer less invasive tests. Always, the placenta.",
+"Send the placenta in every stillbirth."
+]
+},
+{
+"img": "placenta_lab",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q9 · Antiphospholipid syndrome"
+},
+"lines": [
+"Next: question nine."
+]
+}
+]

@@ -1,0 +1,419 @@
+[
+{
+"img": "us_noheart",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Tests after fetal death"
+},
+"lines": [
+"Fetal death. Question two. Tests after fetal death."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"26-year-old woman at 30 weeks",
+"p1",
+0
+],
+[
+" has a confirmed fetal death. ",
+null,
+0
+],
+[
+"She is ",
+null,
+1
+],
+[
+"Rh-positive",
+"p2",
+1
+],
+[
+", with ",
+null,
+1
+],
+[
+"no bleeding or trauma",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"Which test should be ",
+null,
+2
+],
+[
+"offered to all women",
+"p4",
+2
+],
+[
+" before birth? ",
+null,
+2
+]
+],
+"opts": [
+"Antibody screen only",
+"TORCH serology only",
+"Kleihauer test",
+"Repeat scan in 1 week"
+],
+"ok": 2,
+"topic": "Fetal Death",
+"n": 2
+},
+{
+"img": "us_noheart",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-six year old woman, at thirty weeks, has a confirmed fetal death.",
+"She is rhesus positive, with no bleeding or trauma.",
+"Which test should be offered to all women before birth?"
+]
+},
+{
+"img": "us_noheart",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. An antibody screen only.",
+"B. Torch serology only.",
+"C. A Kleihauer test.",
+"D. A repeat scan in a week."
+]
+},
+{
+"img": "us_noheart",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Diagnosis",
+"big": "Fetal death",
+"sub": "Now find the cause"
+},
+"lines": [
+"Let us decode the clues. Fetal death is confirmed.",
+"Now we look for the cause."
+]
+},
+{
+"img": "rh_cells",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Blood group",
+"big": "Rh-positive",
+"sub": "Anti-D not needed"
+},
+"lines": [
+"She is rhesus positive.",
+"She does not need anti D. But that is not the only reason to test."
+]
+},
+{
+"img": "kleihauer",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "No bleeding",
+"sub": "Bleeds can be silent"
+},
+"lines": [
+"The key clue: no bleeding, no trauma.",
+"A large fetal bleed into the mother can be completely silent."
+]
+},
+{
+"img": "kleihauer",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Test for all?? → after fetal death",
+"rows": [
+[
+"Kleihauer",
+"all women: silent fetal bleed"
+],
+[
+"Timing",
+"before birth: fetal cells clear"
+],
+[
+"Blood",
+"FBC, clotting, bile acids, HbA1c"
+],
+[
+"Infection",
+"TORCH, parvovirus, cultures"
+]
+],
+"hi": [
+0,
+1
+]
+},
+"lines": [
+"Here are the tests after fetal death.",
+"Offer a Kleihauer test to all women, to find a silent fetal bleed. Do it before birth, as fetal cells clear afterwards. Also check blood count, clotting, bile acids, and glycated haemoglobin. And screen for infection."
+]
+},
+{
+"img": "kleihauer",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "C · Kleihauer test",
+"sub": "Every fetal death → Kleihauer, whatever the blood group"
+},
+"lines": [
+"So the answer is C, a Kleihauer test.",
+"Fetomaternal haemorrhage can cause fetal death, even without bleeding."
+]
+},
+{
+"img": "lab_review",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Maternal bloods",
+"FBC, CRP, clotting, LFT, bile acids"
+],
+[
+"Kleihauer",
+"all women, before birth"
+],
+[
+"Infection",
+"cultures, TORCH, parvovirus"
+],
+[
+"Endocrine",
+"HbA1c, thyroid function"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Take blood count, inflammatory markers, clotting, liver tests, and bile acids.",
+"Do a Kleihauer test in every woman, before birth.",
+"Screen for infection, including torch and parvovirus.",
+"Check glycated haemoglobin and thyroid function."
+]
+},
+{
+"img": "blood_test_preg",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "Antibodies only: misses it",
+"sub": "Fetal bleed needs Kleihauer"
+},
+"lines": [
+"Now, why are the others wrong? A, an antibody screen only.",
+"It misses a fetal bleed."
+]
+},
+{
+"img": "lab_review",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p4",
+"big": "TORCH only: incomplete",
+"sub": "One part of the workup"
+},
+"lines": [
+"B, torch serology only.",
+"Useful, but only one part of the workup."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p4",
+"big": "Waiting: loses the clue",
+"sub": "Fetal cells clear over time"
+},
+"lines": [
+"D, a repeat scan in a week.",
+"Waiting loses the evidence, as fetal cells clear."
+]
+},
+{
+"img": "kleihauer",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Fetal death",
+"KLEIHAUER",
+"#10b981"
+],
+[
+"Blood group",
+"ANY GROUP",
+"#f59e0b"
+],
+[
+"When",
+"BEFORE BIRTH",
+"#ef4444"
+]
+],
+"note": "Kleihauer for every woman, not just Rh-negative"
+},
+"lines": [
+"Remember it like this. Fetal death: Kleihauer test. Any blood group. Before birth.",
+"Kleihauer is for every woman, not just rhesus negative women."
+]
+},
+{
+"img": "kleihauer",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q3 · Delivery after fetal death"
+},
+"lines": [
+"Next: question three."
+]
+}
+]

@@ -1,0 +1,419 @@
+[
+{
+"img": "booking_visit",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Pregnancy after stillbirth"
+},
+"lines": [
+"Fetal death. Question ten. Pregnancy after stillbirth."
+],
+"stem": [
+[
+"A woman at ",
+null,
+0
+],
+[
+"10 weeks",
+"p1",
+0
+],
+[
+" had an ",
+null,
+0
+],
+[
+"unexplained stillbirth at 38 weeks",
+"p2",
+0
+],
+[
+" ",
+null,
+0
+],
+[
+"last year. ",
+null,
+1
+],
+[
+"Full investigation was normal",
+"p3",
+1
+],
+[
+". She is anxious. ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"most appropriate plan",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Consultant care, serial growth scans",
+"Routine midwife-led care",
+"Elective caesarean at 34 weeks",
+"Weekly CTG from 20 weeks"
+],
+"ok": 0,
+"topic": "Fetal Death",
+"n": 10
+},
+{
+"img": "booking_visit",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A woman at ten weeks of pregnancy had an unexplained stillbirth at thirty-eight weeks last year.",
+"Full investigation was normal. She is anxious.",
+"What is the most appropriate plan?"
+]
+},
+{
+"img": "booking_visit",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Consultant care, with serial growth scans.",
+"B. Routine midwife-led care.",
+"C. Elective caesarean at thirty-four weeks.",
+"D. Weekly C T G from twenty weeks."
+]
+},
+{
+"img": "booking_visit",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Timing",
+"big": "10 weeks",
+"sub": "Plan care early"
+},
+"lines": [
+"Let us decode the clues. She is ten weeks pregnant.",
+"Plan her care early."
+]
+},
+{
+"img": "memory_box",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The key clue",
+"big": "Previous stillbirth",
+"sub": "Higher recurrence risk"
+},
+"lines": [
+"The key clue: a previous stillbirth.",
+"Her risk is higher than average."
+]
+},
+{
+"img": "lab_review",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · Workup",
+"big": "Unexplained",
+"sub": "No specific treatment"
+},
+"lines": [
+"The cause was unexplained.",
+"So there is no specific treatment, only closer care."
+]
+},
+{
+"img": "rainbow_clinic",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Plan?? → pregnancy after stillbirth",
+"rows": [
+[
+"Risk",
+"recurrence higher than average"
+],
+[
+"Care",
+"consultant-led, early booking"
+],
+[
+"Monitor",
+"serial growth scans; OGTT"
+],
+[
+"Birth",
+"offer induction by 39 weeks"
+]
+],
+"hi": [
+1,
+2
+]
+},
+"lines": [
+"Here is pregnancy after a stillbirth.",
+"Recurrence risk is higher than average. Book consultant-led care early. Monitor with serial growth scans, and screen for diabetes. Offer induction by thirty-nine weeks."
+]
+},
+{
+"img": "rainbow_clinic",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "A · Consultant care, serial growth scans",
+"sub": "Previous stillbirth → consultant care + growth scans"
+},
+"lines": [
+"So the answer is A, consultant care, with serial growth scans.",
+"Closer watching catches growth problems early."
+]
+},
+{
+"img": "rainbow_clinic",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Book",
+"consultant clinic, early"
+],
+[
+"Screen",
+"OGTT; aspirin if risk factors"
+],
+[
+"Scan",
+"serial growth from ~28 weeks"
+],
+[
+"Birth",
+"discuss induction by 39 weeks"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Book an early consultant clinic.",
+"Screen for gestational diabetes, and give aspirin if risk factors.",
+"Scan growth serially from about twenty-eight weeks.",
+"Discuss induction by thirty-nine weeks, and support her anxiety."
+]
+},
+{
+"img": "gp_woman",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p2",
+"big": "Routine care: not enough",
+"sub": "Her risk is higher"
+},
+"lines": [
+"Now, why are the others wrong? B, routine midwife-led care.",
+"Her risk is higher. She needs closer care."
+]
+},
+{
+"img": "theatre",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p3",
+"big": "Caesarean at 34: harmful",
+"sub": "Prematurity, no benefit"
+},
+"lines": [
+"C, elective caesarean at thirty-four weeks.",
+"It causes prematurity, with no proven benefit."
+]
+},
+{
+"img": "ctg_monitor",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p1",
+"big": "C T G from 20: useless",
+"sub": "Not predictive this early"
+},
+"lines": [
+"D, weekly C T G from twenty weeks.",
+"It does not predict stillbirth, and adds anxiety."
+]
+},
+{
+"img": "rainbow_clinic",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Previous stillbirth",
+"CONSULTANT",
+"#f59e0b"
+],
+[
+"Growth",
+"SERIAL SCANS",
+"#3b82f6"
+],
+[
+"Birth",
+"BY 39 WEEKS",
+"#10b981"
+]
+],
+"note": "Closer care, not early surgery"
+},
+"lines": [
+"Remember it like this. Previous stillbirth: consultant care. Serial growth scans. Birth by thirty-nine weeks.",
+"Closer care, not early surgery."
+]
+},
+{
+"img": "rainbow_clinic",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Topic complete",
+"acc": "Confirm by scan · Kleihauer for all · mifepristone → misoprostol"
+},
+"lines": [
+"That completes fetal death. Remember: only real time ultrasound confirms fetal death; offer every woman a Kleihauer test before birth; induce with mifepristone then misoprostol, aiming for vaginal birth; with sepsis, give I V antibiotics and deliver now; a retained fetus risks clotting failure, so check fibrinogen; one previous caesarean means lower dose misoprostol; cabergoline once suppresses milk if blood pressure is normal; always send the placenta, even when post-mortem is declined; antiphospholipid syndrome after a stillbirth needs aspirin plus heparin; and the next pregnancy needs consultant care, growth scans, and birth by thirty-nine weeks."
+]
+}
+]

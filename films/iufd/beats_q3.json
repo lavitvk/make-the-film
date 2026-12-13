@@ -1,0 +1,418 @@
+[
+{
+"img": "us_noheart",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Delivery after fetal death"
+},
+"lines": [
+"Fetal death. Question three. Delivery after fetal death."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"30-year-old woman at 34 weeks",
+"p1",
+0
+],
+[
+" has a confirmed fetal death. ",
+null,
+0
+],
+[
+"She is ",
+null,
+1
+],
+[
+"well, BP normal, membranes intact",
+"p2",
+1
+],
+[
+"; ",
+null,
+1
+],
+[
+"no uterine surgery",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"most appropriate plan for birth",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Mifepristone, then misoprostol",
+"Immediate caesarean section",
+"Await labour for 6 weeks",
+"High-dose oxytocin infusion"
+],
+"ok": 0,
+"topic": "Fetal Death",
+"n": 3
+},
+{
+"img": "us_noheart",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty year old woman, at thirty-four weeks, has a confirmed fetal death.",
+"She is well, her blood pressure is normal, membranes are intact, and she has no previous uterine surgery.",
+"What is the most appropriate plan for birth?"
+]
+},
+{
+"img": "us_noheart",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Mifepristone, then misoprostol.",
+"B. Immediate caesarean section.",
+"C. Await labour for six weeks.",
+"D. A high dose oxytocin infusion."
+]
+},
+{
+"img": "us_noheart",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Diagnosis",
+"big": "Fetal death",
+"sub": "34 weeks"
+},
+"lines": [
+"Let us decode the clues. Fetal death at thirty-four weeks."
+]
+},
+{
+"img": "bp_patient",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The key clue",
+"big": "Well, stable",
+"sub": "No urgency, no emergency"
+},
+"lines": [
+"The key clue: she is well, with normal blood pressure and intact membranes.",
+"There is no emergency."
+]
+},
+{
+"img": "gp_woman",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · Uterus",
+"big": "No scar",
+"sub": "Standard induction is safe"
+},
+"lines": [
+"She has no previous uterine surgery.",
+"Standard induction doses are safe."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Birth plan?? → induction after fetal death",
+"rows": [
+[
+"Day 1",
+"mifepristone 200 mg orally"
+],
+[
+"36–48 h later",
+"misoprostol to induce labour"
+],
+[
+"Why vaginal",
+"faster recovery, no uterine scar"
+],
+[
+"Caesarean",
+"only for specific reasons"
+]
+],
+"hi": [
+0,
+1
+]
+},
+"lines": [
+"Here is induction after fetal death.",
+"Day one, mifepristone two hundred milligrams by mouth. Thirty-six to forty-eight hours later, misoprostol to induce labour. Vaginal birth means faster recovery and no uterine scar. Caesarean only for specific reasons."
+]
+},
+{
+"img": "labour_ward",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "A · Mifepristone, then misoprostol",
+"sub": "Well woman → mifepristone, then misoprostol"
+},
+"lines": [
+"So the answer is A, mifepristone, then misoprostol.",
+"Most women deliver within a day of starting misoprostol."
+]
+},
+{
+"img": "grieving_couple",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Discuss",
+"timing; some go home first"
+],
+[
+"Induce",
+"mifepristone then misoprostol"
+],
+[
+"Analgesia",
+"offer epidural or opioids"
+],
+[
+"After",
+"see and hold baby, memory box"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Discuss timing. Some women go home for a day or two first.",
+"Induce with mifepristone, then misoprostol.",
+"Offer good pain relief, including an epidural.",
+"Afterwards, offer time to see and hold the baby, and a memory box."
+]
+},
+{
+"img": "theatre",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p2",
+"big": "Caesarean: avoid",
+"sub": "Surgery with no fetal benefit"
+},
+"lines": [
+"Now, why are the others wrong? B, immediate caesarean section.",
+"It adds surgical risk and a scar, with no benefit to the baby."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p2",
+"big": "Waiting 6 wks: risky",
+"sub": "Clotting problems, distress"
+},
+"lines": [
+"C, await labour for six weeks.",
+"The risk of clotting problems rises, and it is distressing."
+]
+},
+{
+"img": "mg_drip",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p4",
+"big": "Oxytocin: less effective",
+"sub": "Prostaglandins work better"
+},
+"lines": [
+"D, a high dose oxytocin infusion.",
+"Less effective than mifepristone and misoprostol at this stage."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Fetal death",
+"VAGINAL BIRTH",
+"#10b981"
+],
+[
+"Step 1",
+"MIFEPRISTONE",
+"#3b82f6"
+],
+[
+"Step 2",
+"MISOPROSTOL",
+"#8b5cf6"
+]
+],
+"note": "Caesarean only for specific reasons"
+},
+"lines": [
+"Remember it like this. Fetal death: aim for vaginal birth. Step one, mifepristone. Step two, misoprostol.",
+"Caesarean only for specific reasons."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q4 · Fetal death with sepsis"
+},
+"lines": [
+"Next: question four."
+]
+}
+]
