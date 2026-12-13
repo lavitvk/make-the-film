@@ -1,0 +1,414 @@
+[
+{
+"img": "preg28",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Fast flow at 26 weeks"
+},
+"lines": [
+"Alloimmunisation. Question four. Fast flow at twenty-six weeks."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"sensitised woman at 26 weeks",
+"p1",
+0
+],
+[
+" has an MCA peak systolic ",
+null,
+0
+],
+[
+"velocity of 1.7 MoM",
+"p2",
+1
+],
+[
+". The scan shows ",
+null,
+1
+],
+[
+"early fetal ascites",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"most appropriate next step",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Deliver by caesarean now",
+"Fetal blood sampling with IUT",
+"Repeat Doppler in 2 weeks",
+"Maternal plasma exchange alone"
+],
+"ok": 1,
+"topic": "Alloimmunization",
+"n": 4
+},
+{
+"img": "preg28",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A sensitised woman, at twenty-six weeks of pregnancy, has a middle cerebral artery peak systolic velocity of one point seven multiples of the median.",
+"The scan shows early fetal ascites.",
+"What is the most appropriate next step?"
+]
+},
+{
+"img": "preg28",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Deliver by caesarean now.",
+"B. Fetal blood sampling, with intrauterine transfusion.",
+"C. Repeat the Doppler in two weeks.",
+"D. Maternal plasma exchange alone."
+]
+},
+{
+"img": "preg28",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Timing",
+"big": "26 weeks",
+"sub": "Very preterm to deliver"
+},
+"lines": [
+"Let us decode the clues. She is twenty-six weeks.",
+"Delivery now would be very preterm."
+]
+},
+{
+"img": "mca_doppler",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Doppler",
+"big": "1.7 MoM",
+"sub": "Above 1.5: severe anaemia"
+},
+"lines": [
+"The peak velocity is one point seven multiples of the median.",
+"Above one point five signals moderate to severe anaemia."
+]
+},
+{
+"img": "hydrops",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Ascites",
+"sub": "Early hydrops"
+},
+"lines": [
+"The key clue: early fetal ascites.",
+"Hydrops is starting. The fetus is failing."
+]
+},
+{
+"img": "iut",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Next step?? → severe fetal anaemia",
+"rows": [
+[
+"MCA > 1.5 MoM",
+"suspect severe anaemia"
+],
+[
+"Confirm",
+"fetal blood sample (cord)"
+],
+[
+"Treat",
+"intrauterine transfusion"
+],
+[
+"Blood",
+"O Rh-neg, CMV-neg, irradiated"
+]
+],
+"hi": [
+1,
+2
+]
+},
+"lines": [
+"Here is severe fetal anaemia.",
+"A velocity above one point five: suspect severe anaemia. Confirm with a fetal blood sample from the cord. Treat with intrauterine transfusion. The blood is O rhesus negative, C M V negative, and irradiated."
+]
+},
+{
+"img": "iut",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "B · Fetal blood sampling with IUT",
+"sub": "Severe fetal anaemia < 34 wks → intrauterine transfusion"
+},
+"lines": [
+"So the answer is B, fetal blood sampling, with intrauterine transfusion.",
+"It treats the anaemia inside the womb, buying time to mature."
+]
+},
+{
+"img": "iut",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Where",
+"fetal medicine unit"
+],
+[
+"Before",
+"steroids if viable; consent"
+],
+[
+"Procedure",
+"sample cord, transfuse if Hb low"
+],
+[
+"Then",
+"repeat IUT; deliver ~37 weeks"
+]
+]
+},
+"lines": [
+"Now, the plan.",
+"Refer urgently to a fetal medicine unit.",
+"Give steroids for the baby's lungs if viable, and take consent.",
+"Sample cord blood, and transfuse straight away if the haemoglobin is low.",
+"Repeat transfusions as needed, and deliver at about thirty-seven weeks."
+]
+},
+{
+"img": "theatre",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p1",
+"big": "Deliver now: too early",
+"sub": "26 weeks: IUT is safer"
+},
+"lines": [
+"Now, why are the others wrong? A, deliver by caesarean now.",
+"At twenty-six weeks, transfusion in the womb is safer than prematurity."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p3",
+"big": "Waiting: dangerous",
+"sub": "Hydrops can progress to death"
+},
+"lines": [
+"C, repeat the Doppler in two weeks.",
+"With hydrops starting, waiting can be fatal."
+]
+},
+{
+"img": "blood_products",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p2",
+"big": "Plasma exchange: adjunct",
+"sub": "Not a treatment on its own"
+},
+"lines": [
+"D, maternal plasma exchange alone.",
+"Only an adjunct in rare early cases. It does not correct the anaemia."
+]
+},
+{
+"img": "iut",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"MCA > 1.5 MoM",
+"SEVERE",
+"#ef4444"
+],
+[
+"Under 34 weeks",
+"TRANSFUSE",
+"#8b5cf6"
+],
+[
+"Mature",
+"DELIVER",
+"#10b981"
+]
+],
+"note": "Hydrops = the fetus is already in trouble"
+},
+"lines": [
+"Remember it like this. Above one point five: severe. Under thirty-four weeks: transfuse. When mature: deliver.",
+"Hydrops means the fetus is already in trouble."
+]
+},
+{
+"img": "iut",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q5 · Anti-D found after prophylaxis"
+},
+"lines": [
+"Next: question five."
+]
+}
+]

@@ -1,0 +1,414 @@
+[
+{
+"img": "booking_visit",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Antibodies at booking"
+},
+"lines": [
+"Alloimmunisation. Question one. Antibodies at booking."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"28-year-old woman, para 1, at 12 weeks",
+"p1",
+0
+],
+[
+" is ",
+null,
+0
+],
+[
+"O Rh-negative",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"Her first baby needed phototherapy. Her antibody screen shows ",
+null,
+1
+],
+[
+"anti-D, 6 IU/mL",
+"p3",
+2
+],
+[
+". What is the ",
+null,
+2
+],
+[
+"most appropriate management",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Anti-D 1500 IU now",
+"Repeat screen at 28 weeks",
+"Serial anti-D levels, fetal medicine",
+"Amniocentesis now"
+],
+"ok": 2,
+"topic": "Alloimmunization",
+"n": 1
+},
+{
+"img": "booking_visit",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-eight year old woman, with one previous birth, at twelve weeks of pregnancy, is O rhesus negative.",
+"Her first baby needed phototherapy. Her antibody screen shows anti D, at six international units per millilitre.",
+"What is the most appropriate management?"
+]
+},
+{
+"img": "booking_visit",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Anti D fifteen hundred units now.",
+"B. Repeat the screen at twenty-eight weeks.",
+"C. Serial anti D levels, and fetal medicine referral.",
+"D. Amniocentesis now."
+]
+},
+{
+"img": "booking_visit",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · History",
+"big": "Para 1",
+"sub": "Previous Rh+ baby likely"
+},
+"lines": [
+"Let us decode the clues. She has had one baby before.",
+"That baby was probably rhesus positive."
+]
+},
+{
+"img": "rh_cells",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Blood group",
+"big": "Rh-negative",
+"sub": "Can make anti-D"
+},
+"lines": [
+"She is O rhesus negative.",
+"Her immune system can make antibodies against rhesus positive cells."
+]
+},
+{
+"img": "antibody_transfer",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Anti-D 6 IU/mL",
+"sub": "Already sensitised"
+},
+"lines": [
+"The key clue: anti D antibodies, at six units per millilitre.",
+"She is already sensitised."
+]
+},
+{
+"img": "lab_review",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Management?? → the sensitised mother",
+"rows": [
+[
+"Antibodies present",
+"already sensitised"
+],
+[
+"Anti-D prophylaxis",
+"useless now: do not give"
+],
+[
+"Measure",
+"anti-D level every 2–4 weeks"
+],
+[
+"> 4 IU/mL",
+"refer to fetal medicine"
+]
+],
+"hi": [
+1,
+3
+]
+},
+"lines": [
+"Here is the sensitised mother.",
+"Antibodies are present, so she is already sensitised. Anti D prophylaxis is useless now. Measure the anti D level every two to four weeks. Above four units, refer to fetal medicine."
+]
+},
+{
+"img": "lab_review",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "C · Serial anti-D levels, fetal medicine",
+"sub": "Sensitised → monitor levels, refer to fetal medicine"
+},
+"lines": [
+"So the answer is C, serial anti D levels, and fetal medicine referral.",
+"Prophylaxis prevents sensitisation. It cannot reverse it."
+]
+},
+{
+"img": "couple_plan",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Confirm",
+"immune anti-D, not passive"
+],
+[
+"Partner + fetus",
+"partner group; fetal RHD cfDNA"
+],
+[
+"Monitor",
+"anti-D level every 2–4 weeks"
+],
+[
+"If fetus at risk",
+"MCA Doppler from ~18 weeks"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Confirm this is immune anti D, not passive anti D from a recent injection.",
+"Check the partner's group, and test the fetal rhesus type from her blood.",
+"Measure the anti D level every two to four weeks.",
+"If the fetus is rhesus positive, start middle cerebral artery Doppler scans from about eighteen weeks."
+]
+},
+{
+"img": "anti_d_inj",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "Anti-D now: useless",
+"sub": "She is already sensitised"
+},
+"lines": [
+"Now, why are the others wrong? A, anti D now.",
+"She is already sensitised. Prophylaxis cannot undo that."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p3",
+"big": "Waiting: unsafe",
+"sub": "Fetal anaemia may develop"
+},
+"lines": [
+"B, repeat the screen at twenty-eight weeks.",
+"Fetal anaemia can develop long before then."
+]
+},
+{
+"img": "us_long",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p4",
+"big": "Amniocentesis: outdated",
+"sub": "Invasive; Doppler replaced it"
+},
+"lines": [
+"D, amniocentesis now.",
+"It is invasive, and can boost the antibodies. Doppler has replaced it."
+]
+},
+{
+"img": "antibody_transfer",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Antibodies found",
+"SENSITISED",
+"#ef4444"
+],
+[
+"Anti-D shot",
+"TOO LATE",
+"#f59e0b"
+],
+[
+"Instead",
+"MONITOR",
+"#10b981"
+]
+],
+"note": "Anti-D prevents sensitisation; it never treats it"
+},
+"lines": [
+"Remember it like this. Antibodies found: she is sensitised. An anti D injection is too late. Instead, monitor.",
+"Anti D prevents sensitisation. It never treats it."
+]
+},
+{
+"img": "antibody_transfer",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q2 · Is the baby at risk?"
+},
+"lines": [
+"Next: question two."
+]
+}
+]

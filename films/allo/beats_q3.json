@@ -1,0 +1,419 @@
+[
+{
+"img": "preg28",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Antibody level rising at 22 weeks"
+},
+"lines": [
+"Alloimmunisation. Question three. Antibody level rising at twenty-two weeks."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"sensitised woman at 22 weeks",
+"p1",
+0
+],
+[
+" carries an ",
+null,
+0
+],
+[
+"Rh-positive fetus",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"Her ",
+null,
+1
+],
+[
+"anti-D level has risen to 18 IU/mL",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"best test to detect fetal anaemia",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Amniotic fluid bilirubin",
+"Cardiotocography",
+"Maternal Kleihauer test",
+"MCA Doppler peak velocity"
+],
+"ok": 3,
+"topic": "Alloimmunization",
+"n": 3
+},
+{
+"img": "preg28",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A sensitised woman, at twenty-two weeks of pregnancy, carries a rhesus positive fetus.",
+"Her anti D level has risen to eighteen international units per millilitre.",
+"What is the best test to detect fetal anaemia?"
+]
+},
+{
+"img": "preg28",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Amniotic fluid bilirubin.",
+"B. Cardiotocography.",
+"C. A maternal Kleihauer test.",
+"D. Middle cerebral artery Doppler peak velocity."
+]
+},
+{
+"img": "preg28",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Timing",
+"big": "22 weeks",
+"sub": "Anaemia can start now"
+},
+"lines": [
+"Let us decode the clues. She is twenty-two weeks, and sensitised.",
+"Fetal anaemia can develop from mid pregnancy."
+]
+},
+{
+"img": "cffdna",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Fetus",
+"big": "Rh-positive",
+"sub": "Antibodies will attack"
+},
+"lines": [
+"The fetus is rhesus positive.",
+"Her antibodies will cross and attack its red cells."
+]
+},
+{
+"img": "rh_cells",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "18 IU/mL",
+"sub": "High risk of severe disease"
+},
+"lines": [
+"The key clue: the anti D level is eighteen, and rising.",
+"Above fifteen means a high risk of severe disease."
+]
+},
+{
+"img": "mca_doppler",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Best test?? → MCA Doppler",
+"rows": [
+[
+"Why MCA",
+"anaemic blood flows faster"
+],
+[
+"Measure",
+"peak systolic velocity"
+],
+[
+"> 1.5 MoM",
+"moderate–severe anaemia"
+],
+[
+"Safe",
+"non-invasive, every 1–2 wks"
+]
+],
+"hi": [
+1,
+2
+]
+},
+"lines": [
+"Here is middle cerebral artery Doppler.",
+"Anaemic blood is thin, so it flows faster. Measure the peak systolic velocity. Above one point five multiples of the median means moderate to severe anaemia. It is safe, and repeated every one to two weeks."
+]
+},
+{
+"img": "mca_doppler",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "D · MCA Doppler peak velocity",
+"sub": "Fetal anaemia screen → MCA peak velocity"
+},
+"lines": [
+"So the answer is D, middle cerebral artery Doppler.",
+"It detects anaemia without a single needle."
+]
+},
+{
+"img": "mca_doppler",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Scan",
+"MCA-PSV every 1–2 weeks"
+],
+[
+"Also look for",
+"hydrops: ascites, oedema"
+],
+[
+"> 1.5 MoM",
+"fetal blood sampling ± IUT"
+],
+[
+"Delivery",
+"about 37 weeks if stable"
+]
+]
+},
+"lines": [
+"Now, the plan.",
+"Scan the middle cerebral artery every one to two weeks.",
+"Look for hydrops: fluid in the abdomen, and skin swelling.",
+"Above one point five multiples of the median: fetal blood sampling, ready to transfuse.",
+"If she stays stable, deliver at about thirty-seven weeks."
+]
+},
+{
+"img": "us_long",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "Amniotic bilirubin: old",
+"sub": "Invasive, replaced by Doppler"
+},
+"lines": [
+"Now, why are the others wrong? A, amniotic fluid bilirubin.",
+"The old Liley method. Invasive, and replaced by Doppler."
+]
+},
+{
+"img": "midwife_doppler",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p1",
+"big": "CTG: too late",
+"sub": "Changes only when severe"
+},
+"lines": [
+"B, cardiotocography.",
+"It changes only with severe anaemia, and is not used at twenty-two weeks."
+]
+},
+{
+"img": "kleihauer",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p2",
+"big": "Kleihauer: wrong test",
+"sub": "Measures fetal bleed, not anaemia"
+},
+"lines": [
+"C, a maternal Kleihauer test.",
+"It measures fetal cells in the mother, not fetal anaemia."
+]
+},
+{
+"img": "mca_doppler",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Anaemic fetus",
+"FAST FLOW",
+"#ef4444"
+],
+[
+"Measure",
+"MCA-PSV",
+"#3b82f6"
+],
+[
+"> 1.5 MoM",
+"SAMPLE + IUT",
+"#8b5cf6"
+]
+],
+"note": "Doppler replaced amniocentesis for fetal anaemia"
+},
+"lines": [
+"Remember it like this. An anaemic fetus has fast flow. Measure the middle cerebral artery peak velocity. Above one point five: sample, and transfuse.",
+"Doppler has replaced amniocentesis for fetal anaemia."
+]
+},
+{
+"img": "mca_doppler",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q4 · Fast flow at 26 weeks"
+},
+"lines": [
+"Next: question four."
+]
+}
+]

@@ -1,0 +1,419 @@
+[
+{
+"img": "preg28",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Anti-D found after prophylaxis"
+},
+"lines": [
+"Alloimmunisation. Question five. Anti D found after prophylaxis."
+],
+"stem": [
+[
+"An ",
+null,
+0
+],
+[
+"Rh-negative woman at 34 weeks",
+"p1",
+0
+],
+[
+" had ",
+null,
+0
+],
+[
+"routine anti-D 1500 IU at 28 weeks",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"A repeat screen shows ",
+null,
+1
+],
+[
+"anti-D at 0.1 IU/mL",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"most appropriate management",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Refer to fetal medicine",
+"Weekly MCA Doppler",
+"Routine care, postnatal anti-D",
+"Induce labour now"
+],
+"ok": 2,
+"topic": "Alloimmunization",
+"n": 5
+},
+{
+"img": "preg28",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A rhesus negative woman at thirty-four weeks had routine anti D, fifteen hundred units, at twenty-eight weeks.",
+"A repeat screen shows anti D at zero point one units per millilitre.",
+"What is the most appropriate management?"
+]
+},
+{
+"img": "preg28",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Refer to fetal medicine.",
+"B. Weekly middle cerebral artery Doppler.",
+"C. Routine care, with postnatal anti D.",
+"D. Induce labour now."
+]
+},
+{
+"img": "preg28",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Rh-negative",
+"big": "34 weeks",
+"sub": "Not known sensitised"
+},
+"lines": [
+"Let us decode the clues. She is rhesus negative, at thirty-four weeks.",
+"She was not known to be sensitised."
+]
+},
+{
+"img": "anti_d_inj",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The injection",
+"big": "Anti-D at 28 weeks",
+"sub": "Six weeks ago"
+},
+"lines": [
+"She had routine anti D at twenty-eight weeks.",
+"That was only six weeks ago."
+]
+},
+{
+"img": "lab_review",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "0.1 IU/mL",
+"sub": "Very low level"
+},
+"lines": [
+"The key clue: a very low level, zero point one.",
+"That is what is left of the injection."
+]
+},
+{
+"img": "anti_d_vial",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Management?? → passive vs immune anti-D",
+"rows": [
+[
+"After anti-D",
+"detectable up to ~8–12 weeks"
+],
+[
+"Passive",
+"low level, falling"
+],
+[
+"Immune",
+"high or rising level"
+],
+[
+"Passive → act",
+"routine care + postnatal anti-D"
+]
+],
+"hi": [
+1,
+3
+]
+},
+"lines": [
+"Here is passive versus immune anti D.",
+"After an injection, anti D can be detected for about eight to twelve weeks. Passive anti D is low, and falling. Immune anti D is high, or rising. Passive: routine care, and postnatal anti D."
+]
+},
+{
+"img": "anti_d_vial",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "C · Routine care, postnatal anti-D",
+"sub": "Low anti-D after prophylaxis → passive; carry on"
+},
+"lines": [
+"So the answer is C, routine care, with postnatal anti D.",
+"This is the injection still working, not sensitisation."
+]
+},
+{
+"img": "lab_review",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Check",
+"date + dose of last anti-D"
+],
+[
+"Passive",
+"low, falling level"
+],
+[
+"Plan",
+"routine care; no extra scans"
+],
+[
+"After birth",
+"cord group; anti-D if Rh+"
+]
+]
+},
+"lines": [
+"Now, the plan.",
+"Check the date and dose of her last anti D.",
+"A low, falling level fits passive anti D.",
+"Continue routine care, with no extra scans.",
+"After birth, check the baby's group, and give anti D if the baby is rhesus positive."
+]
+},
+{
+"img": "couple_plan",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "Referral: not needed",
+"sub": "Passive, not immune"
+},
+"lines": [
+"Now, why are the others wrong? A, refer to fetal medicine.",
+"This is passive anti D. She is not sensitised."
+]
+},
+{
+"img": "mca_doppler",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p3",
+"big": "Doppler: not needed",
+"sub": "Fetus not at risk"
+},
+"lines": [
+"B, weekly Doppler scans.",
+"Passive anti D does not cause fetal anaemia."
+]
+},
+{
+"img": "labour_ward",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p1",
+"big": "Induction: no reason",
+"sub": "Mother and fetus well"
+},
+"lines": [
+"D, induce labour now.",
+"There is no reason to deliver early."
+]
+},
+{
+"img": "anti_d_vial",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Recent anti-D",
+"PASSIVE",
+"#10b981"
+],
+[
+"Low + falling",
+"NO ALARM",
+"#3b82f6"
+],
+[
+"After birth",
+"GIVE AGAIN",
+"#8b5cf6"
+]
+],
+"note": "Always ask when the last anti-D was given"
+},
+"lines": [
+"Remember it like this. Recent anti D: passive. Low and falling: no alarm. After birth: give it again.",
+"Always ask when the last anti D was given."
+]
+},
+{
+"img": "anti_d_vial",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q6 · Bleeding at 30 weeks, Rh-negative"
+},
+"lines": [
+"Next: question six."
+]
+}
+]

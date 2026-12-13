@@ -1,0 +1,418 @@
+[
+{
+"img": "booking_visit",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Is the baby at risk?"
+},
+"lines": [
+"Alloimmunisation. Question two. Is the baby at risk?."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"30-year-old woman at 14 weeks",
+"p1",
+0
+],
+[
+" has ",
+null,
+0
+],
+[
+"anti-D antibodies",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"Her ",
+null,
+1
+],
+[
+"partner is Rh-positive, heterozygous",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"best way to know if the fetus is at risk",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Cell-free fetal DNA for RHD",
+"Amniocentesis for RHD",
+"Repeat antibody level only",
+"Cordocentesis now"
+],
+"ok": 0,
+"topic": "Alloimmunization",
+"n": 2
+},
+{
+"img": "booking_visit",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty year old woman, at fourteen weeks of pregnancy, has anti D antibodies.",
+"Her partner is rhesus positive, and heterozygous.",
+"What is the best way to know if the fetus is at risk?"
+]
+},
+{
+"img": "booking_visit",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Cell free fetal D N A for the fetal rhesus gene.",
+"B. Amniocentesis for the rhesus gene.",
+"C. Repeat the antibody level only.",
+"D. Cordocentesis now."
+]
+},
+{
+"img": "booking_visit",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Timing",
+"big": "14 weeks",
+"sub": "Fetal DNA now detectable"
+},
+"lines": [
+"Let us decode the clues. She is fourteen weeks pregnant.",
+"Fetal D N A is now easy to detect in her blood."
+]
+},
+{
+"img": "antibody_transfer",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Antibodies",
+"big": "Anti-D",
+"sub": "Harms only Rh+ fetus"
+},
+"lines": [
+"She has anti D antibodies.",
+"They only harm a fetus that is rhesus positive."
+]
+},
+{
+"img": "couple_plan",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Heterozygous",
+"sub": "50% chance fetus Rh-neg"
+},
+"lines": [
+"The key clue: the partner is heterozygous.",
+"There is a fifty percent chance the fetus is rhesus negative, and safe."
+]
+},
+{
+"img": "cffdna",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Fetus at risk?? → fetal RHD genotyping",
+"rows": [
+[
+"Partner Rh+",
+"may be hetero- or homozygous"
+],
+[
+"Fetal RHD",
+"cell-free DNA in maternal blood"
+],
+[
+"Fetus Rh-negative",
+"no risk: routine care"
+],
+[
+"Fetus Rh-positive",
+"monitor for anaemia"
+]
+],
+"hi": [
+1
+]
+},
+"lines": [
+"Here is fetal rhesus genotyping.",
+"A rhesus positive partner may be heterozygous or homozygous. Cell free D N A in the mother's blood gives the fetal rhesus type. Rhesus negative fetus: no risk, routine care. Rhesus positive fetus: monitor for anaemia."
+]
+},
+{
+"img": "cffdna",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "A · Cell-free fetal DNA for RHD",
+"sub": "Fetal Rh type → cell-free fetal DNA"
+},
+"lines": [
+"So the answer is A, cell free fetal D N A.",
+"A simple blood test from the mother, with no risk to the pregnancy."
+]
+},
+{
+"img": "lab_review",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Test",
+"maternal blood, fetal RHD gene"
+],
+[
+"Fetus RhD-neg",
+"no monitoring; no anti-D needed"
+],
+[
+"Fetus RhD-pos",
+"anti-D levels + MCA Doppler"
+],
+[
+"If unclear",
+"repeat test; treat as positive"
+]
+]
+},
+"lines": [
+"Now, the plan.",
+"Send her blood for the fetal rhesus gene.",
+"If the fetus is rhesus negative, no further monitoring is needed.",
+"If the fetus is rhesus positive, follow anti D levels, and middle cerebral artery Doppler scans.",
+"If the result is unclear, repeat it, and treat the fetus as positive meanwhile."
+]
+},
+{
+"img": "us_long",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p1",
+"big": "Amniocentesis: risky",
+"sub": "Miscarriage, more antibodies"
+},
+"lines": [
+"Now, why are the others wrong? B, amniocentesis.",
+"It risks miscarriage, and fetal bleeding that boosts antibodies."
+]
+},
+{
+"img": "lab_review",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p3",
+"big": "Level alone: incomplete",
+"sub": "Doesn't tell fetal type"
+},
+"lines": [
+"C, repeat the antibody level only.",
+"It does not tell you whether this fetus is rhesus positive."
+]
+},
+{
+"img": "iut",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p1",
+"big": "Cordocentesis: too invasive",
+"sub": "Only to treat anaemia"
+},
+"lines": [
+"D, cordocentesis now.",
+"It is invasive, and kept for when we may need to transfuse."
+]
+},
+{
+"img": "cffdna",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Partner Rh+",
+"CHECK FETUS",
+"#8b5cf6"
+],
+[
+"Test",
+"cfDNA",
+"#10b981"
+],
+[
+"Fetus Rh−",
+"NO RISK",
+"#3b82f6"
+]
+],
+"note": "Antibodies only harm an Rh-positive fetus"
+},
+"lines": [
+"Remember it like this. Partner rhesus positive: check the fetus. The test is cell free D N A. Fetus rhesus negative: no risk.",
+"Antibodies only harm a rhesus positive fetus."
+]
+},
+{
+"img": "cffdna",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q3 · Antibody level rising at 22 weeks"
+},
+"lines": [
+"Next: question three."
+]
+}
+]

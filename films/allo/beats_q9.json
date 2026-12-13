@@ -1,0 +1,414 @@
+[
+{
+"img": "newborn",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "A well baby with petechiae"
+},
+"lines": [
+"Alloimmunisation. Question nine. A well baby with petechiae."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"well term newborn",
+"p1",
+0
+],
+[
+" has ",
+null,
+0
+],
+[
+"widespread petechiae",
+"p2",
+0
+],
+[
+" at 6 hours. ",
+null,
+0
+],
+[
+"Platelets 18 × 10⁹/L; mother's platelets are normal",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"most likely diagnosis",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Neonatal sepsis",
+"Maternal ITP",
+"Neonatal alloimmune thrombocytopenia",
+"Haemophilia A"
+],
+"ok": 2,
+"topic": "Alloimmunization",
+"n": 9
+},
+{
+"img": "newborn",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A well term newborn has widespread petechiae at six hours.",
+"The baby's platelets are eighteen. The mother's platelets are normal.",
+"What is the most likely diagnosis?"
+]
+},
+{
+"img": "newborn",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Neonatal sepsis.",
+"B. Maternal immune thrombocytopenia.",
+"C. Neonatal alloimmune thrombocytopenia.",
+"D. Haemophilia A."
+]
+},
+{
+"img": "newborn",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · The baby",
+"big": "Well, term",
+"sub": "Not septic"
+},
+"lines": [
+"Let us decode the clues. The newborn is well, and at term.",
+"A well baby makes sepsis unlikely."
+]
+},
+{
+"img": "petechiae_baby",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The sign",
+"big": "Petechiae",
+"sub": "Low platelets"
+},
+"lines": [
+"There are widespread petechiae at six hours.",
+"That means very low platelets."
+]
+},
+{
+"img": "fnait",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Mother normal",
+"sub": "Antibodies to baby's platelets"
+},
+"lines": [
+"The key clue: the mother's platelets are normal.",
+"So her antibodies target a platelet antigen only the baby has."
+]
+},
+{
+"img": "fnait",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Diagnosis?? → alloimmune thrombocytopenia",
+"rows": [
+[
+"Cause",
+"maternal anti-HPA-1a antibodies"
+],
+[
+"Baby",
+"well, petechiae, platelets low"
+],
+[
+"Mother",
+"normal platelet count"
+],
+[
+"Danger",
+"intracranial haemorrhage"
+]
+],
+"hi": [
+1,
+2
+]
+},
+"lines": [
+"Here is neonatal alloimmune thrombocytopenia.",
+"The cause: maternal antibodies against H P A one a. The baby is well, with petechiae and very low platelets. The mother's count is normal. The danger is bleeding into the brain."
+]
+},
+{
+"img": "petechiae_baby",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "C · Neonatal alloimmune thrombocytopenia",
+"sub": "Well baby, low platelets, normal mother → NAIT"
+},
+"lines": [
+"So the answer is C, neonatal alloimmune thrombocytopenia.",
+"It is the platelet version of rhesus disease."
+]
+},
+{
+"img": "newborn",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Tests",
+"parents' HPA typing + antibodies"
+],
+[
+"Treat",
+"HPA-matched platelets; IVIG"
+],
+[
+"Check",
+"cranial ultrasound for bleeding"
+],
+[
+"Next pregnancy",
+"maternal IVIG from ~16 weeks"
+]
+]
+},
+"lines": [
+"Now, the workup and treatment.",
+"Type both parents' platelet antigens, and look for the mother's antibodies.",
+"Give matched platelets, or random ones if none are ready, with I V immunoglobulin.",
+"Do a cranial ultrasound to look for bleeding.",
+"In the next pregnancy, give the mother I V immunoglobulin, from about sixteen weeks."
+]
+},
+{
+"img": "iv_antibiotics",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p1",
+"big": "Sepsis: no",
+"sub": "Baby is well"
+},
+"lines": [
+"Now, why are the others wrong? A, neonatal sepsis.",
+"A septic baby would be unwell."
+]
+},
+{
+"img": "blood_test_preg",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p3",
+"big": "Maternal ITP: no",
+"sub": "Her platelets would be low"
+},
+"lines": [
+"B, maternal immune thrombocytopenia.",
+"Then the mother's platelets would be low too."
+]
+},
+{
+"img": "blood_products",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p2",
+"big": "Haemophilia: no",
+"sub": "Platelets are normal in it"
+},
+"lines": [
+"D, haemophilia A.",
+"It causes bleeding with a normal platelet count."
+]
+},
+{
+"img": "fnait",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Well baby",
+"LOW PLATELETS",
+"#ef4444"
+],
+[
+"Mother",
+"NORMAL",
+"#10b981"
+],
+[
+"Think",
+"NAIT",
+"#8b5cf6"
+]
+],
+"note": "Danger: brain bleed; next pregnancy: maternal IVIG"
+},
+"lines": [
+"Remember it like this. A well baby with low platelets, and a normal mother: think alloimmune thrombocytopenia.",
+"The danger is a brain bleed. In the next pregnancy, give the mother I V immunoglobulin."
+]
+},
+{
+"img": "fnait",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q10 · Bilirubin above the exchange line"
+},
+"lines": [
+"Next: question ten."
+]
+}
+]

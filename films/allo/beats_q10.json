@@ -1,0 +1,418 @@
+[
+{
+"img": "phototherapy",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Bilirubin above the exchange line"
+},
+"lines": [
+"Alloimmunisation. Question ten. Bilirubin above the exchange line."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"baby with rhesus disease, 30 hours old",
+"p1",
+0
+],
+[
+", is on intensive phototherapy. ",
+null,
+0
+],
+[
+"Bilirubin ",
+null,
+1
+],
+[
+"rose to 380 µmol/L, above the exchange line",
+"p2",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"He is ",
+null,
+2
+],
+[
+"lethargic, with a high-pitched cry",
+"p3",
+2
+],
+[
+". What is the ",
+null,
+2
+],
+[
+"next step",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Exchange transfusion",
+"Add more phototherapy",
+"IV immunoglobulin alone",
+"Oral phenobarbital"
+],
+"ok": 0,
+"topic": "Alloimmunization",
+"n": 10
+},
+{
+"img": "phototherapy",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A baby with rhesus disease, thirty hours old, is on intensive phototherapy.",
+"The bilirubin has risen to three hundred and eighty, above the exchange line.",
+"He is lethargic, with a high pitched cry. What is the next step?"
+]
+},
+{
+"img": "phototherapy",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Exchange transfusion.",
+"B. Add more phototherapy lights.",
+"C. I V immunoglobulin alone.",
+"D. Oral phenobarbital."
+]
+},
+{
+"img": "phototherapy",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Cause",
+"big": "Rhesus disease",
+"sub": "Ongoing haemolysis"
+},
+"lines": [
+"Let us decode the clues. This baby has rhesus disease, already on intensive phototherapy.",
+"Haemolysis is still going on."
+]
+},
+{
+"img": "lab_review",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The number",
+"big": "380 µmol/L",
+"sub": "Above exchange line"
+},
+"lines": [
+"The bilirubin is three hundred and eighty, above the exchange line.",
+"Phototherapy is not enough."
+]
+},
+{
+"img": "sleepy_newborn",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Lethargy + shrill cry",
+"sub": "Bilirubin encephalopathy"
+},
+"lines": [
+"The key clue: lethargy, and a high pitched cry.",
+"These are signs of acute bilirubin encephalopathy."
+]
+},
+{
+"img": "phototherapy",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Next step?? → severe neonatal jaundice",
+"rows": [
+[
+"Bilirubin",
+"plot on gestation chart"
+],
+[
+"Above photo line",
+"intensive phototherapy"
+],
+[
+"Rising fast",
+"add IV immunoglobulin"
+],
+[
+"Exchange line",
+"or encephalopathy → exchange"
+]
+],
+"hi": [
+3
+]
+},
+"lines": [
+"Here is severe neonatal jaundice.",
+"Plot the bilirubin on a gestation chart. Above the phototherapy line: intensive phototherapy. Rising fast: add I V immunoglobulin. Above the exchange line, or with encephalopathy: exchange transfusion."
+]
+},
+{
+"img": "exchange_tx",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "A · Exchange transfusion",
+"sub": "Above exchange line or encephalopathy → exchange"
+},
+"lines": [
+"So the answer is A, exchange transfusion.",
+"It removes bilirubin and antibodies, and corrects the anaemia, fast."
+]
+},
+{
+"img": "exchange_tx",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Now",
+"continue intensive phototherapy"
+],
+[
+"Exchange",
+"double-volume, via umbilical lines"
+],
+[
+"Blood",
+"O Rh-neg, crossmatched to mother"
+],
+[
+"After",
+"bilirubin 2 h; hearing test"
+]
+]
+},
+"lines": [
+"Now, the plan.",
+"Keep intensive phototherapy going while you prepare.",
+"Perform a double volume exchange, through umbilical lines.",
+"Use O rhesus negative blood, crossmatched against the mother.",
+"Recheck bilirubin within two hours, and arrange a hearing test later."
+]
+},
+{
+"img": "phototherapy",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p3",
+"big": "More lights: too slow",
+"sub": "Brain already affected"
+},
+"lines": [
+"Now, why are the others wrong? B, add more phototherapy.",
+"The brain is already affected. Lights alone are too slow."
+]
+},
+{
+"img": "injection",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p2",
+"big": "IVIG alone: not enough",
+"sub": "Adjunct, not rescue"
+},
+"lines": [
+"C, I V immunoglobulin alone.",
+"It slows haemolysis, but cannot rescue a baby with encephalopathy."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p2",
+"big": "Phenobarbital: no",
+"sub": "Slow; not used for this"
+},
+"lines": [
+"D, oral phenobarbital.",
+"It acts over days, and has no role here."
+]
+},
+{
+"img": "exchange_tx",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Above exchange line",
+"EXCHANGE",
+"#ef4444"
+],
+[
+"Encephalopathy",
+"EXCHANGE NOW",
+"#ef4444"
+],
+[
+"Rising fast",
+"ADD IVIG",
+"#8b5cf6"
+]
+],
+"note": "Kernicterus is permanent: act before it sets in"
+},
+"lines": [
+"Remember it like this. Above the exchange line: exchange. Encephalopathy: exchange now. Rising fast: add I V immunoglobulin.",
+"Kernicterus is permanent. Act before it sets in."
+]
+},
+{
+"img": "exchange_tx",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Topic complete",
+"acc": "Antibodies → monitor · MCA > 1.5 → transfuse · Kell → check partner"
+},
+"lines": [
+"That completes alloimmunisation. Remember: once antibodies are found, anti D is too late, so monitor and refer; cell free fetal D N A tells you if the fetus is rhesus positive; middle cerebral artery Doppler detects fetal anaemia; above one point five multiples of the median, sample and transfuse; low anti D after a recent injection is passive; after a bleed beyond twenty weeks, give anti D with a Kleihauer test; anti Kell matters at any titre, so check the partner; jaundice in the first day with an O mother suggests A B O incompatibility; a well baby with low platelets suggests alloimmune thrombocytopenia; and encephalopathy means exchange transfusion now."
+]
+}
+]

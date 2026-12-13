@@ -1,0 +1,419 @@
+[
+{
+"img": "newborn",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Yellow on day one"
+},
+"lines": [
+"Alloimmunisation. Question eight. Yellow on day one."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"term baby, 18 hours old",
+"p1",
+0
+],
+[
+", is ",
+null,
+0
+],
+[
+"visibly jaundiced",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"Mother is ",
+null,
+1
+],
+[
+"O Rh-positive; baby is A Rh-positive, DAT weakly positive",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"most likely diagnosis",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Physiological jaundice",
+"ABO incompatibility",
+"Rhesus disease",
+"Breast milk jaundice"
+],
+"ok": 1,
+"topic": "Alloimmunization",
+"n": 8
+},
+{
+"img": "newborn",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A term baby, eighteen hours old, is visibly jaundiced.",
+"The mother is O rhesus positive. The baby is A rhesus positive, with a weakly positive direct antiglobulin test.",
+"What is the most likely diagnosis?"
+]
+},
+{
+"img": "newborn",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Physiological jaundice.",
+"B. A B O incompatibility.",
+"C. Rhesus disease.",
+"D. Breast milk jaundice."
+]
+},
+{
+"img": "newborn",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Timing",
+"big": "18 hours",
+"sub": "Jaundice < 24 h = abnormal"
+},
+"lines": [
+"Let us decode the clues. The baby is only eighteen hours old.",
+"Jaundice in the first twenty-four hours is never physiological."
+]
+},
+{
+"img": "phototherapy",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The sign",
+"big": "Jaundiced",
+"sub": "Likely haemolysis"
+},
+"lines": [
+"The baby is visibly jaundiced.",
+"Early jaundice usually means haemolysis."
+]
+},
+{
+"img": "rh_cells",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "O mother, A baby",
+"sub": "DAT positive"
+},
+"lines": [
+"The key clue: an O mother, an A baby, and a positive direct antiglobulin test.",
+"Her anti A antibodies are coating the baby's cells."
+]
+},
+{
+"img": "antibody_transfer",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Diagnosis?? → ABO incompatibility",
+"rows": [
+[
+"Mother",
+"group O, anti-A/anti-B IgG"
+],
+[
+"Baby",
+"group A or B"
+],
+[
+"Course",
+"first pregnancy; usually mild"
+],
+[
+"Sign",
+"jaundice < 24 h, DAT +"
+]
+],
+"hi": [
+0,
+3
+]
+},
+"lines": [
+"Here is A B O incompatibility.",
+"The mother is group O, with I g G anti A and anti B. The baby is group A or B. It can occur in a first pregnancy, and is usually mild. The sign: jaundice in the first day, with a positive direct antiglobulin test."
+]
+},
+{
+"img": "phototherapy",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "B · ABO incompatibility",
+"sub": "O mother + A/B baby + early jaundice → ABO"
+},
+"lines": [
+"So the answer is B, A B O incompatibility.",
+"The commonest cause of haemolytic disease of the newborn today."
+]
+},
+{
+"img": "phototherapy",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Tests",
+"serum bilirubin, FBC, film, DAT"
+],
+[
+"Plot",
+"on gestation-specific chart"
+],
+[
+"Treat",
+"phototherapy; feed well"
+],
+[
+"If rising fast",
+"IVIG; exchange if above line"
+]
+]
+},
+"lines": [
+"Now, the workup and treatment.",
+"Check serum bilirubin, full blood count, film, and the direct antiglobulin test.",
+"Plot the bilirubin on a gestation specific chart.",
+"Start phototherapy if above the line, and keep feeding well.",
+"If it rises fast, add I V immunoglobulin. Above the exchange line: exchange transfusion."
+]
+},
+{
+"img": "newborn",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p1",
+"big": "Physiological: no",
+"sub": "Never in first 24 hours"
+},
+"lines": [
+"Now, why are the others wrong? A, physiological jaundice.",
+"Physiological jaundice never appears in the first twenty-four hours."
+]
+},
+{
+"img": "rh_cells",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p3",
+"big": "Rhesus: impossible",
+"sub": "Mother is Rh-positive"
+},
+"lines": [
+"C, rhesus disease.",
+"The mother is rhesus positive, so she cannot make anti D."
+]
+},
+{
+"img": "mother_baby_unit",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p1",
+"big": "Breast milk: too early",
+"sub": "Appears after the first week"
+},
+"lines": [
+"D, breast milk jaundice.",
+"That appears after the first week, in a well, thriving baby."
+]
+},
+{
+"img": "phototherapy",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Jaundice < 24 h",
+"HAEMOLYSIS",
+"#ef4444"
+],
+[
+"O mum + A/B baby",
+"ABO",
+"#f59e0b"
+],
+[
+"Treat",
+"PHOTOTHERAPY",
+"#3b82f6"
+]
+],
+"note": "ABO can affect the first baby; rhesus rarely does"
+},
+"lines": [
+"Remember it like this. Jaundice under twenty-four hours: haemolysis. An O mother with an A or B baby: A B O. Treat with phototherapy.",
+"A B O can affect the first baby. Rhesus rarely does."
+]
+},
+{
+"img": "phototherapy",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q9 · A well baby with petechiae"
+},
+"lines": [
+"Next: question nine."
+]
+}
+]

@@ -1,0 +1,419 @@
+[
+{
+"img": "aph_preg",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Bleeding at 30 weeks, Rh-negative"
+},
+"lines": [
+"Alloimmunisation. Question six. Bleeding at thirty weeks, rhesus negative."
+],
+"stem": [
+[
+"An ",
+null,
+0
+],
+[
+"Rh-negative woman at 30 weeks",
+"p1",
+0
+],
+[
+" has a ",
+null,
+0
+],
+[
+"small antepartum haemorrhage",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"She is ",
+null,
+1
+],
+[
+"not sensitised",
+"p3",
+1
+],
+[
+". Mother and fetus are stable. ",
+null,
+1
+],
+[
+"Besides anti-D, what ",
+null,
+2
+],
+[
+"test should be sent",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Kleihauer test",
+"Coagulation screen only",
+"Indirect Coombs on partner",
+"Fetal blood sampling"
+],
+"ok": 0,
+"topic": "Alloimmunization",
+"n": 6
+},
+{
+"img": "aph_preg",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A rhesus negative woman, at thirty weeks of pregnancy, has a small antepartum haemorrhage.",
+"She is not sensitised. Mother and fetus are stable.",
+"Besides anti D, what test should be sent?"
+]
+},
+{
+"img": "aph_preg",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. A Kleihauer test.",
+"B. A coagulation screen only.",
+"C. An indirect Coombs test on the partner.",
+"D. Fetal blood sampling."
+]
+},
+{
+"img": "aph_preg",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Timing",
+"big": "30 weeks",
+"sub": "After 20 weeks"
+},
+"lines": [
+"Let us decode the clues. She is thirty weeks pregnant.",
+"After twenty weeks, fetal bleeds can be large."
+]
+},
+{
+"img": "aph_preg",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The event",
+"big": "Bleeding",
+"sub": "Sensitising event"
+},
+"lines": [
+"She has an antepartum haemorrhage.",
+"That is a sensitising event: fetal cells may enter her blood."
+]
+},
+{
+"img": "rh_cells",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Not sensitised",
+"sub": "Prevention still works"
+},
+"lines": [
+"The key clue: she is not sensitised.",
+"So prevention still works, if the dose is enough."
+]
+},
+{
+"img": "kleihauer",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Test?? → sensitising event after 20 weeks",
+"rows": [
+[
+"Event ≥ 20 weeks",
+"anti-D at least 500 IU"
+],
+[
+"Within",
+"72 hours (up to 10 days)"
+],
+[
+"Kleihauer",
+"measures fetal bleed"
+],
+[
+"Large bleed",
+"give extra anti-D"
+]
+],
+"hi": [
+0,
+2
+]
+},
+"lines": [
+"Here is a sensitising event after twenty weeks.",
+"Give anti D, at least five hundred units, within seventy-two hours, and up to ten days. The Kleihauer test measures the size of the fetal bleed. A large bleed needs extra anti D."
+]
+},
+{
+"img": "kleihauer",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "A · Kleihauer test",
+"sub": "Sensitising event ≥ 20 wks → anti-D + Kleihauer"
+},
+"lines": [
+"So the answer is A, a Kleihauer test.",
+"It tells you whether one dose of anti D is enough."
+]
+},
+{
+"img": "anti_d_inj",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Give",
+"anti-D ≥ 500 IU within 72 h"
+],
+[
+"Send",
+"Kleihauer (FMH estimate)"
+],
+[
+"FMH > 4 mL",
+"extra anti-D; recheck 48–72 h"
+],
+[
+"Recurrent bleeding",
+"anti-D every 6 weeks"
+]
+]
+},
+"lines": [
+"Now, the plan.",
+"Give anti D, at least five hundred units, within seventy-two hours.",
+"Send a Kleihauer test to estimate the fetal bleed.",
+"If the bleed is more than four millilitres, give extra anti D, and recheck in two to three days.",
+"With repeated bleeding, give anti D at least every six weeks."
+]
+},
+{
+"img": "blood_test_preg",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p2",
+"big": "Clotting: not enough",
+"sub": "Doesn't size the fetal bleed"
+},
+"lines": [
+"Now, why are the others wrong? B, a coagulation screen only.",
+"Useful in heavy bleeding, but it does not size the fetal bleed."
+]
+},
+{
+"img": "couple_plan",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p3",
+"big": "Partner Coombs: no",
+"sub": "Irrelevant to the dose"
+},
+"lines": [
+"C, an indirect Coombs test on the partner.",
+"The partner's antibodies are irrelevant here."
+]
+},
+{
+"img": "iut",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p1",
+"big": "Fetal sampling: no",
+"sub": "Invasive, not indicated"
+},
+"lines": [
+"D, fetal blood sampling.",
+"Invasive, and not indicated. The fetus is stable."
+]
+},
+{
+"img": "kleihauer",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Event ≥ 20 wks",
+"ANTI-D 500+",
+"#8b5cf6"
+],
+[
+"Plus",
+"KLEIHAUER",
+"#3b82f6"
+],
+[
+"Big bleed",
+"TOP UP",
+"#ef4444"
+]
+],
+"note": "Before 20 weeks: 250 IU, no Kleihauer needed"
+},
+"lines": [
+"Remember it like this. An event after twenty weeks: anti D, at least five hundred units. Plus a Kleihauer. A big bleed: top up.",
+"Before twenty weeks: two hundred and fifty units, and no Kleihauer is needed."
+]
+},
+{
+"img": "kleihauer",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q7 · Anti-Kell antibodies"
+},
+"lines": [
+"Next: question seven."
+]
+}
+]

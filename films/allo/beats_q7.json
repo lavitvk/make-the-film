@@ -1,0 +1,413 @@
+[
+{
+"img": "booking_visit",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Anti-Kell antibodies"
+},
+"lines": [
+"Alloimmunisation. Question seven. Anti Kell antibodies."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"25-year-old woman at 16 weeks",
+"p1",
+0
+],
+[
+", who had a blood transfusion ",
+null,
+0
+],
+[
+"after a previous birth",
+"p2",
+1
+],
+[
+", has ",
+null,
+1
+],
+[
+"anti-Kell antibodies, titre 1:4",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"most appropriate next step",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Reassure: titre is low",
+"Give anti-D",
+"Repeat titre at 28 weeks",
+"Test partner's Kell status"
+],
+"ok": 3,
+"topic": "Alloimmunization",
+"n": 7
+},
+{
+"img": "booking_visit",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-five year old woman, at sixteen weeks of pregnancy, who had a blood transfusion after a previous birth, has anti Kell antibodies, with a titre of one in four.",
+"What is the most appropriate next step?"
+]
+},
+{
+"img": "booking_visit",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Reassure: the titre is low.",
+"B. Give anti D.",
+"C. Repeat the titre at twenty-eight weeks.",
+"D. Test the partner's Kell status."
+]
+},
+{
+"img": "booking_visit",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Timing",
+"big": "16 weeks",
+"sub": "Antibody screen result"
+},
+"lines": [
+"Let us decode the clues. She is sixteen weeks pregnant.",
+"Her antibody screen is back."
+]
+},
+{
+"img": "blood_products",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · History",
+"big": "Transfusion",
+"sub": "Common route to anti-Kell"
+},
+"lines": [
+"She had a blood transfusion after a previous birth.",
+"Transfusion is the commonest way women make anti Kell."
+]
+},
+{
+"img": "antibody_transfer",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Anti-Kell",
+"sub": "Low titre misleads"
+},
+"lines": [
+"The key clue: anti Kell antibodies.",
+"With Kell, a low titre does not mean low risk."
+]
+},
+{
+"img": "kell_marrow",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Next step?? → anti-Kell in pregnancy",
+"rows": [
+[
+"Anti-Kell",
+"suppresses fetal marrow"
+],
+[
+"Titre",
+"does not predict severity"
+],
+[
+"Partner",
+"Kell-negative in ~91%"
+],
+[
+"Partner Kell+",
+"MCA Doppler, any titre"
+]
+],
+"hi": [
+2,
+3
+]
+},
+"lines": [
+"Here is anti Kell in pregnancy.",
+"Anti Kell suppresses the fetal marrow, so red cells are not made. The titre does not predict severity. About ninety-one percent of partners are Kell negative, so the fetus is safe. If the partner is Kell positive: Doppler, at any titre."
+]
+},
+{
+"img": "couple_plan",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "D · Test partner's Kell status",
+"sub": "Anti-Kell → check partner's Kell status first"
+},
+"lines": [
+"So the answer is D, test the partner's Kell status.",
+"If he is Kell negative, the fetus cannot be affected."
+]
+},
+{
+"img": "fetal_med",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"First",
+"partner Kell phenotype"
+],
+[
+"Partner K-neg",
+"fetus safe; routine care"
+],
+[
+"Partner K-pos",
+"fetal Kell cfDNA; refer"
+],
+[
+"Monitor",
+"MCA Doppler from ~16–18 weeks"
+]
+]
+},
+"lines": [
+"Now, the plan.",
+"First, test the partner's Kell type.",
+"If he is Kell negative, the fetus is safe. Routine care.",
+"If he is Kell positive, test the fetal Kell type from her blood, and refer to fetal medicine.",
+"Monitor with middle cerebral artery Doppler from about sixteen to eighteen weeks."
+]
+},
+{
+"img": "gp_woman",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "Reassure: wrong",
+"sub": "Kell titre misleads"
+},
+"lines": [
+"Now, why are the others wrong? A, reassure because the titre is low.",
+"Kell causes severe anaemia even at low titres."
+]
+},
+{
+"img": "anti_d_inj",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p3",
+"big": "Anti-D: irrelevant",
+"sub": "Only prevents anti-D"
+},
+"lines": [
+"B, give anti D.",
+"Anti D only prevents rhesus sensitisation, not Kell."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p3",
+"big": "Waiting: unsafe",
+"sub": "Anaemia may appear early"
+},
+"lines": [
+"C, repeat the titre at twenty-eight weeks.",
+"Kell anaemia can start early, and titres do not warn you."
+]
+},
+{
+"img": "kell_marrow",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Anti-Kell",
+"ANY TITRE",
+"#ef4444"
+],
+[
+"First",
+"PARTNER KELL",
+"#8b5cf6"
+],
+[
+"Partner K+",
+"DOPPLER",
+"#3b82f6"
+]
+],
+"note": "Kell: marrow suppression, so less jaundice, more anaemia"
+},
+"lines": [
+"Remember it like this. Anti Kell matters at any titre. First, check the partner's Kell. Partner positive: Doppler.",
+"Kell suppresses the marrow, so there is less jaundice, but more anaemia."
+]
+},
+{
+"img": "kell_marrow",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q8 · Yellow on day one"
+},
+"lines": [
+"Next: question eight."
+]
+}
+]
