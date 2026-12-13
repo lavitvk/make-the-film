@@ -1,0 +1,418 @@
+[
+{
+"img": "dcda_twins",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Mode of birth for twins"
+},
+"lines": [
+"Multiple pregnancy. Question seven. Mode of birth for twins."
+],
+"stem": [
+[
+"A woman with ",
+null,
+0
+],
+[
+"dichorionic twins at 37 weeks",
+"p1",
+0
+],
+[
+" asks about birth. ",
+null,
+0
+],
+[
+"The ",
+null,
+1
+],
+[
+"first twin is cephalic",
+"p2",
+1
+],
+[
+" and the ",
+null,
+1
+],
+[
+"second twin is breech",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"most appropriate advice",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Elective caesarean section",
+"ECV of the second twin now",
+"Wait for labour until 40 weeks",
+"Planned vaginal birth"
+],
+"ok": 3,
+"topic": "Multifetal Gestation",
+"n": 7
+},
+{
+"img": "dcda_twins",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A woman with dichorionic twins, at thirty-seven weeks, asks about birth.",
+"The first twin is cephalic, and the second twin is breech.",
+"What is the most appropriate advice?"
+]
+},
+{
+"img": "dcda_twins",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Elective caesarean section.",
+"B. External version of the second twin now.",
+"C. Wait for labour until forty weeks.",
+"D. Planned vaginal birth."
+]
+},
+{
+"img": "dcda_twins",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Twins",
+"big": "DCDA, 37 weeks",
+"sub": "Time for birth"
+},
+"lines": [
+"Let us decode the clues. Dichorionic twins at thirty-seven weeks.",
+"It is time for birth."
+]
+},
+{
+"img": "labour_ward",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The key clue",
+"big": "Twin 1 cephalic",
+"sub": "Leads the way"
+},
+"lines": [
+"The key clue: the first twin is cephalic.",
+"The presenting twin decides the mode of birth."
+]
+},
+{
+"img": "big_baby",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · Second twin",
+"big": "Breech",
+"sub": "Can be managed in labour"
+},
+"lines": [
+"The second twin is breech.",
+"This can be managed after the first is born."
+]
+},
+{
+"img": "labour_ward",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Mode of birth?? → follow the first twin",
+"rows": [
+[
+"Twin 1 cephalic",
+"vaginal birth is reasonable"
+],
+[
+"Twin 1 not head",
+"offer caesarean"
+],
+[
+"Monoamniotic",
+"caesarean"
+],
+[
+"Labour",
+"CTG both twins, epidural advised"
+]
+],
+"hi": [
+0
+]
+},
+"lines": [
+"Here is the mode of birth for twins.",
+"If the first twin is cephalic, vaginal birth is reasonable. If the first twin is not cephalic, offer caesarean. Monoamniotic twins need caesarean. In labour, monitor both twins, and advise an epidural."
+]
+},
+{
+"img": "labour_ward",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "D · Planned vaginal birth",
+"sub": "Twin 1 cephalic → vaginal birth is reasonable"
+},
+"lines": [
+"So the answer is D, planned vaginal birth.",
+"Planned caesarean does not improve outcomes when the first twin is cephalic."
+]
+},
+{
+"img": "labour_ward",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Where",
+"consultant-led labour ward"
+],
+[
+"Monitor",
+"continuous C T G of both twins"
+],
+[
+"Epidural",
+"advised for manipulation"
+],
+[
+"Ready",
+"theatre, oxytocin, neonatal team"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Birth on a consultant-led labour ward.",
+"Monitor both twins continuously with C T G.",
+"Advise an epidural, in case the second twin needs manipulation.",
+"Have theatre, oxytocin, and the neonatal team ready."
+]
+},
+{
+"img": "theatre",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p2",
+"big": "Caesarean: not needed",
+"sub": "No benefit if twin 1 cephalic"
+},
+"lines": [
+"Now, why are the others wrong? A, elective caesarean section.",
+"It gives no benefit when the first twin is cephalic."
+]
+},
+{
+"img": "second_twin_version",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p3",
+"big": "E C V now: not done",
+"sub": "Not before twin 1 is born"
+},
+"lines": [
+"B, external version of the second twin now.",
+"It is not done before labour. The second twin is managed after the first is born."
+]
+},
+{
+"img": "postmature_baby",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p1",
+"big": "Wait to 40: unsafe",
+"sub": "DCDA birth from 37 weeks"
+},
+"lines": [
+"C, waiting for labour until forty weeks.",
+"For twins, stillbirth risk rises after thirty-seven weeks."
+]
+},
+{
+"img": "twins_us",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Twin 1 head down",
+"VAGINAL OK",
+"#10b981"
+],
+[
+"Twin 1 not head",
+"CAESAREAN",
+"#f59e0b"
+],
+[
+"One sac",
+"CAESAREAN",
+"#ef4444"
+]
+],
+"note": "The first twin decides the mode of birth"
+},
+"lines": [
+"Remember it like this. First twin head down: vaginal birth is fine. First twin not head down: caesarean. One sac: caesarean.",
+"The first twin decides."
+]
+},
+{
+"img": "twins_us",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q8 · The second twin"
+},
+"lines": [
+"Next: question eight."
+]
+}
+]

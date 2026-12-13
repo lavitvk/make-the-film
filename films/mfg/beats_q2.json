@@ -1,0 +1,418 @@
+[
+{
+"img": "booking_visit",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Monochorionic twins: surveillance"
+},
+"lines": [
+"Multiple pregnancy. Question two. Monochorionic twins, surveillance."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"29-year-old woman at 13 weeks",
+"p1",
+0
+],
+[
+" has twins. A thin membrane ",
+null,
+0
+],
+[
+"meets the placenta ",
+null,
+1
+],
+[
+"at a right angle",
+"p2",
+1
+],
+[
+", with ",
+null,
+1
+],
+[
+"one placenta",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"most appropriate scan plan",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Scan every 2 weeks from 16 weeks",
+"Scan every 4 weeks from 20 weeks",
+"Anomaly scan only",
+"Growth scan at 36 weeks"
+],
+"ok": 0,
+"topic": "Multifetal Gestation",
+"n": 2
+},
+{
+"img": "booking_visit",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-nine year old woman, at thirteen weeks of pregnancy, has twins.",
+"A thin membrane meets the placenta at a right angle, and there is one placenta.",
+"What is the most appropriate scan plan?"
+]
+},
+{
+"img": "booking_visit",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Scan every two weeks from sixteen weeks.",
+"B. Scan every four weeks from twenty weeks.",
+"C. The anomaly scan only.",
+"D. A growth scan at thirty-six weeks."
+]
+},
+{
+"img": "booking_visit",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Timing",
+"big": "13 weeks",
+"sub": "Chorionicity just assigned"
+},
+"lines": [
+"Let us decode the clues. She is thirteen weeks pregnant.",
+"Chorionicity has just been assigned."
+]
+},
+{
+"img": "t_sign",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The key clue",
+"big": "T sign",
+"sub": "Monochorionic diamniotic"
+},
+"lines": [
+"The key clue: a thin membrane at a right angle.",
+"This is the T sign, monochorionic diamniotic twins."
+]
+},
+{
+"img": "t_sign",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · Placenta",
+"big": "One placenta",
+"sub": "Shared blood vessels"
+},
+"lines": [
+"There is one placenta.",
+"The twins share connecting blood vessels."
+]
+},
+{
+"img": "twins_us",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Scan plan?? → monochorionic twins",
+"rows": [
+[
+"Shared placenta",
+"vessels connect both twins"
+],
+[
+"Risks",
+"TTTS, TAPS, sFGR, co-twin loss"
+],
+[
+"From 16 weeks",
+"scan every 2 weeks"
+],
+[
+"Each scan",
+"liquor, bladders, MCA Doppler"
+]
+],
+"hi": [
+2
+]
+},
+"lines": [
+"Here are monochorionic twins.",
+"The shared placenta has vessels joining both twins. This risks twin to twin transfusion, anaemia polycythaemia, growth restriction, and loss of a co-twin. So from sixteen weeks, scan every two weeks. Each scan checks liquor, bladders, and middle cerebral artery Doppler."
+]
+},
+{
+"img": "twins_us",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "A · Scan every 2 weeks from 16 weeks",
+"sub": "Monochorionic → scan every 2 weeks from 16"
+},
+"lines": [
+"So the answer is A, scan every two weeks from sixteen weeks.",
+"Twin to twin transfusion can appear and worsen within days."
+]
+},
+{
+"img": "fetal_med",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Care",
+"specialist twin clinic"
+],
+[
+"From 16 weeks",
+"fortnightly liquor + bladders"
+],
+[
+"From 20 weeks",
+"add growth + MCA Doppler"
+],
+[
+"Teach",
+"report sudden bump growth, breathless"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Book her with a specialist twin clinic.",
+"From sixteen weeks, check liquor and bladders every two weeks.",
+"From twenty weeks, add growth and middle cerebral artery Doppler.",
+"Teach her to report a suddenly growing bump, or breathlessness."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p2",
+"big": "Four-weekly: too slow",
+"sub": "That is for dichorionic twins"
+},
+"lines": [
+"Now, why are the others wrong? B, every four weeks from twenty weeks.",
+"That suits dichorionic twins. It would miss twin to twin transfusion."
+]
+},
+{
+"img": "us_long",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p3",
+"big": "Anomaly scan only: unsafe",
+"sub": "Misses transfusion problems"
+},
+"lines": [
+"C, the anomaly scan only.",
+"Monochorionic twins need repeated scans, not one."
+]
+},
+{
+"img": "big_baby",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "Scan at 36 wks: too late",
+"sub": "Problems start from 16 weeks"
+},
+"lines": [
+"D, a growth scan at thirty-six weeks.",
+"Far too late. Problems start from sixteen weeks."
+]
+},
+{
+"img": "t_sign",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"One placenta",
+"SHARED VESSELS",
+"#ef4444"
+],
+[
+"From 16 weeks",
+"EVERY 2 WEEKS",
+"#f59e0b"
+],
+[
+"Check",
+"LIQUOR + MCA",
+"#10b981"
+]
+],
+"note": "Monochorionic twins: fortnightly scans from 16 weeks"
+},
+"lines": [
+"Remember it like this. One placenta means shared vessels. From sixteen weeks, scan every two weeks. Check liquor, bladders, and Doppler.",
+"Monochorionic twins need fortnightly scans from sixteen weeks."
+]
+},
+{
+"img": "t_sign",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q3 · Twin-to-twin transfusion"
+},
+"lines": [
+"Next: question three."
+]
+}
+]

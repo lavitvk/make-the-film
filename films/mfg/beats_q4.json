@@ -1,0 +1,418 @@
+[
+{
+"img": "twins_us",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Monoamniotic twins"
+},
+"lines": [
+"Multiple pregnancy. Question four. Monoamniotic twins."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"31-year-old woman at 13 weeks",
+"p1",
+0
+],
+[
+" has twins with ",
+null,
+0
+],
+[
+"no dividing membrane",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"A later scan shows ",
+null,
+1
+],
+[
+"entangled umbilical cords",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"recommended plan for birth",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Vaginal birth at 37 weeks",
+"Caesarean at 32+0 to 33+6 weeks",
+"Induction at 36 weeks",
+"Caesarean at 39 weeks"
+],
+"ok": 1,
+"topic": "Multifetal Gestation",
+"n": 4
+},
+{
+"img": "twins_us",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty-one year old woman, at thirteen weeks of pregnancy, has twins with no dividing membrane.",
+"A later scan shows entangled umbilical cords.",
+"What is the recommended plan for birth?"
+]
+},
+{
+"img": "twins_us",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Vaginal birth at thirty-seven weeks.",
+"B. Caesarean birth between thirty-two and thirty-four weeks.",
+"C. Induction at thirty-six weeks.",
+"D. Caesarean at thirty-nine weeks."
+]
+},
+{
+"img": "twins_us",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Timing",
+"big": "13 weeks",
+"sub": "Membrane check"
+},
+"lines": [
+"Let us decode the clues. Thirteen weeks: the time to look for a membrane.",
+"Here, there is none."
+]
+},
+{
+"img": "cord",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The key clue",
+"big": "No membrane",
+"sub": "Monoamniotic"
+},
+"lines": [
+"The key clue: no dividing membrane.",
+"Both twins share one sac. They are monoamniotic."
+]
+},
+{
+"img": "cord",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · Cords",
+"big": "Entangled",
+"sub": "Risk of sudden death"
+},
+"lines": [
+"The cords are entangled.",
+"Tightening can cause sudden death of both twins."
+]
+},
+{
+"img": "cord",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Birth plan?? → monoamniotic twins",
+"rows": [
+[
+"One sac",
+"no dividing membrane"
+],
+[
+"Danger",
+"cord entanglement, sudden death"
+],
+[
+"Plan",
+"steroids, close monitoring"
+],
+[
+"Deliver",
+"caesarean at 32+0 to 33+6 wks"
+]
+],
+"hi": [
+3
+]
+},
+"lines": [
+"Here are monoamniotic twins.",
+"One sac, with no dividing membrane. The danger is cord entanglement and sudden death. Give steroids, and monitor closely. Deliver by caesarean between thirty-two and thirty-four weeks."
+]
+},
+{
+"img": "theatre",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "B · Caesarean at 32+0 to 33+6 weeks",
+"sub": "Monoamniotic → caesarean at 32+0 to 33+6"
+},
+"lines": [
+"So the answer is B, caesarean birth between thirty-two and thirty-four weeks.",
+"Caesarean avoids tightening the cords in labour."
+]
+},
+{
+"img": "fetal_med",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Care",
+"fetal medicine, frequent scans"
+],
+[
+"Steroids",
+"before planned preterm birth"
+],
+[
+"Monitor",
+"regular C T G as advised"
+],
+[
+"Deliver",
+"caesarean 32+0 to 33+6 weeks"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Care in fetal medicine, with frequent scans.",
+"Give corticosteroids before the planned preterm birth.",
+"Monitor with regular C T G, as the unit advises.",
+"Deliver by caesarean between thirty-two and thirty-four weeks."
+]
+},
+{
+"img": "labour_ward",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "Vaginal birth: unsafe",
+"sub": "Cords tighten in labour"
+},
+"lines": [
+"Now, why are the others wrong? A, vaginal birth at thirty-seven weeks.",
+"Labour can tighten the entangled cords. And thirty-seven weeks is too late."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p2",
+"big": "Induction at 36: too late",
+"sub": "Sudden death risk rises"
+},
+"lines": [
+"C, induction at thirty-six weeks.",
+"Too late, and labour is unsafe with one sac."
+]
+},
+{
+"img": "theatre",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p2",
+"big": "At 39 weeks: too late",
+"sub": "That is for singletons"
+},
+"lines": [
+"D, caesarean at thirty-nine weeks.",
+"The right method, but far too late for monoamniotic twins."
+]
+},
+{
+"img": "cord",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"One sac",
+"MCMA",
+"#ef4444"
+],
+[
+"Cords tangle",
+"SUDDEN DEATH",
+"#f59e0b"
+],
+[
+"Deliver",
+"CS 32–34 WKS",
+"#10b981"
+]
+],
+"note": "Monoamniotic twins: caesarean at 32+0 to 33+6 weeks"
+},
+"lines": [
+"Remember it like this. One sac: monoamniotic. Cords tangle: risk of sudden death. Deliver by caesarean at thirty-two to thirty-four weeks.",
+"Steroids first, then caesarean."
+]
+},
+{
+"img": "cord",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q5 · Timing of birth for twins"
+},
+"lines": [
+"Next: question five."
+]
+}
+]

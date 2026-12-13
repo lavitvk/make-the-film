@@ -1,0 +1,417 @@
+[
+{
+"img": "labour_ward",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "The second twin"
+},
+"lines": [
+"Multiple pregnancy. Question eight. The second twin."
+],
+"stem": [
+[
+"During ",
+null,
+0
+],
+[
+"vaginal twin birth",
+"p1",
+0
+],
+[
+", the ",
+null,
+0
+],
+[
+"first twin is born",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"The second twin is ",
+null,
+1
+],
+[
+"transverse with intact membranes",
+"p3",
+1
+],
+[
+"; C T G is ",
+null,
+1
+],
+[
+"normal. What is the ",
+null,
+2
+],
+[
+"most appropriate next step",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Immediate caesarean section",
+"Internal podalic version",
+"Start oxytocin and wait",
+"Rupture the membranes now"
+],
+"ok": 1,
+"topic": "Multifetal Gestation",
+"n": 8
+},
+{
+"img": "labour_ward",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"During vaginal twin birth, the first twin is born.",
+"The second twin is transverse, with intact membranes. The C T G is normal.",
+"What is the most appropriate next step?"
+]
+},
+{
+"img": "labour_ward",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Immediate caesarean section.",
+"B. Internal podalic version and breech extraction.",
+"C. Start oxytocin and wait.",
+"D. Rupture the membranes now."
+]
+},
+{
+"img": "labour_ward",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Setting",
+"big": "Vaginal twin birth",
+"sub": "Twin 1 born"
+},
+"lines": [
+"Let us decode the clues. A vaginal twin birth.",
+"The first twin is now born."
+]
+},
+{
+"img": "newborn",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Timing",
+"big": "After twin 1",
+"sub": "Check lie at once"
+},
+"lines": [
+"After the first twin, check the second twin's lie at once."
+]
+},
+{
+"img": "second_twin_version",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Transverse, intact",
+"sub": "Ideal for version"
+},
+"lines": [
+"The key clue: transverse, with intact membranes.",
+"Intact membranes make turning the baby easier."
+]
+},
+{
+"img": "second_twin_version",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Next step?? → delivering the second twin",
+"rows": [
+[
+"After twin 1",
+"check lie of twin 2 at once"
+],
+[
+"Longitudinal",
+"amniotomy when engaged"
+],
+[
+"Transverse",
+"IPV + breech extraction (or ECV)"
+],
+[
+"Interval",
+"aim under 30 minutes"
+]
+],
+"hi": [
+2
+]
+},
+"lines": [
+"Here is the second twin.",
+"After the first twin, check the lie at once. If longitudinal, rupture the membranes once the part is engaged. If transverse, do internal podalic version and breech extraction, or external version. Aim to deliver within about thirty minutes."
+]
+},
+{
+"img": "second_twin_version",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "B · Internal podalic version",
+"sub": "Transverse twin 2 → internal podalic version"
+},
+"lines": [
+"So the answer is B, internal podalic version and breech extraction.",
+"Grasp a foot through the intact membranes, turn, then deliver as a breech."
+]
+},
+{
+"img": "team",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Confirm",
+"lie by ultrasound or palpation"
+],
+[
+"Monitor",
+"C T G of twin 2"
+],
+[
+"Turn",
+"IPV under epidural, membranes intact"
+],
+[
+"If fails",
+"caesarean for twin 2"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Confirm the lie by ultrasound or palpation.",
+"Monitor the second twin with C T G.",
+"Do internal podalic version under epidural, with membranes intact.",
+"If it fails, deliver the second twin by caesarean."
+]
+},
+{
+"img": "theatre",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "Caesarean: not first",
+"sub": "Version usually succeeds"
+},
+"lines": [
+"Now, why are the others wrong? A, immediate caesarean section.",
+"Version usually succeeds. Caesarean is the backup."
+]
+},
+{
+"img": "mg_drip",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p3",
+"big": "Oxytocin: wrong lie",
+"sub": "Cannot deliver a transverse lie"
+},
+"lines": [
+"C, start oxytocin and wait.",
+"Contractions cannot deliver a transverse baby. It risks obstructed labour."
+]
+},
+{
+"img": "cord_prolapse_diag",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "Rupture now: dangerous",
+"sub": "Cord or arm prolapse"
+},
+"lines": [
+"D, rupture the membranes now.",
+"With a transverse lie, this risks cord or arm prolapse."
+]
+},
+{
+"img": "second_twin_version",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Twin 2 transverse",
+"TURN",
+"#f59e0b"
+],
+[
+"Membranes",
+"KEEP INTACT",
+"#ef4444"
+],
+[
+"Then",
+"BREECH OUT",
+"#10b981"
+]
+],
+"note": "Never rupture membranes over a transverse lie"
+},
+"lines": [
+"Remember it like this. Second twin transverse: turn the baby. Keep the membranes intact. Then deliver as a breech.",
+"Never rupture membranes over a transverse lie."
+]
+},
+{
+"img": "second_twin_version",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q9 · Anaemia–polycythaemia sequence"
+},
+"lines": [
+"Next: question nine."
+]
+}
+]

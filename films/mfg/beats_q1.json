@@ -1,0 +1,413 @@
+[
+{
+"img": "booking_visit",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Chorionicity on the first scan"
+},
+"lines": [
+"Multiple pregnancy. Question one. Chorionicity on the first scan."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"26-year-old woman at 12 weeks",
+"p1",
+0
+],
+[
+" has a scan showing ",
+null,
+0
+],
+[
+"twins",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"The dividing membrane is thick and meets the placenta in a ",
+null,
+1
+],
+[
+"triangular wedge",
+"p3",
+2
+],
+[
+". What is the ",
+null,
+2
+],
+[
+"chorionicity",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Monochorionic diamniotic",
+"Monochorionic monoamniotic",
+"Dichorionic diamniotic",
+"Conjoined twins"
+],
+"ok": 2,
+"topic": "Multifetal Gestation",
+"n": 1
+},
+{
+"img": "booking_visit",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-six year old woman, at twelve weeks of pregnancy, has a scan showing twins.",
+"The dividing membrane is thick, and meets the placenta in a triangular wedge.",
+"What is the chorionicity?"
+]
+},
+{
+"img": "booking_visit",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Monochorionic diamniotic.",
+"B. Monochorionic monoamniotic.",
+"C. Dichorionic diamniotic.",
+"D. Conjoined twins."
+]
+},
+{
+"img": "booking_visit",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Timing",
+"big": "12 weeks",
+"sub": "Best time to assign"
+},
+"lines": [
+"Let us decode the clues. She is twelve weeks pregnant.",
+"This is the best time to decide chorionicity."
+]
+},
+{
+"img": "twins_us",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Twins",
+"big": "Two fetuses",
+"sub": "Chorionicity drives care"
+},
+"lines": [
+"The scan shows twins.",
+"Chorionicity decides how she is monitored."
+]
+},
+{
+"img": "lambda_sign",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Triangular wedge",
+"sub": "Lambda sign"
+},
+"lines": [
+"The key clue: a thick membrane, with a triangular wedge of placenta.",
+"This is the lambda sign."
+]
+},
+{
+"img": "lambda_sign",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Chorionicity?? → read the membrane",
+"rows": [
+[
+"When",
+"11–14 weeks (before 14)"
+],
+[
+"Lambda sign",
+"thick wedge → dichorionic"
+],
+[
+"T sign",
+"thin, right angle → monochorionic"
+],
+[
+"No membrane",
+"monoamniotic"
+]
+],
+"hi": [
+1
+]
+},
+"lines": [
+"Here is how to read the membrane.",
+"Decide chorionicity at eleven to fourteen weeks. A lambda sign, a thick wedge, means dichorionic. A T sign, thin and at a right angle, means monochorionic. No membrane at all means monoamniotic."
+]
+},
+{
+"img": "dcda_twins",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "C · Dichorionic diamniotic",
+"sub": "Lambda sign → dichorionic diamniotic"
+},
+"lines": [
+"So the answer is C, dichorionic diamniotic.",
+"Two placentas, two sacs. The lowest risk type of twins."
+]
+},
+{
+"img": "twins_us",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Record",
+"chorionicity + amnionicity; save image"
+],
+[
+"Label",
+"twin positions for later scans"
+],
+[
+"Screen",
+"combined test; anomaly scan"
+],
+[
+"DCDA follow-up",
+"growth scans every 4 weeks from 20"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Record chorionicity and amnionicity, and save the image.",
+"Label the twins by position, so later scans compare the same baby.",
+"Offer the combined screening test, and the anomaly scan.",
+"For dichorionic twins, scan growth every four weeks from twenty weeks."
+]
+},
+{
+"img": "t_sign",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "MCDA: T sign",
+"sub": "Thin membrane, right angle"
+},
+"lines": [
+"Now, why are the others wrong? A, monochorionic diamniotic.",
+"That shows a thin membrane meeting the placenta at a right angle, the T sign."
+]
+},
+{
+"img": "cord",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p3",
+"big": "MCMA: no membrane",
+"sub": "One sac for both twins"
+},
+"lines": [
+"B, monochorionic monoamniotic.",
+"There would be no dividing membrane at all."
+]
+},
+{
+"img": "us_long",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p2",
+"big": "Conjoined: fused bodies",
+"sub": "No membrane, joined fetuses"
+},
+"lines": [
+"D, conjoined twins.",
+"The bodies would be joined, with no membrane between them."
+]
+},
+{
+"img": "lambda_sign",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Thick wedge",
+"LAMBDA",
+"#10b981"
+],
+[
+"Thin right angle",
+"T SIGN",
+"#f59e0b"
+],
+[
+"No membrane",
+"ONE SAC",
+"#ef4444"
+]
+],
+"note": "Assign chorionicity at 11–14 weeks"
+},
+"lines": [
+"Remember it like this. Thick wedge: lambda, two placentas. Thin right angle: T sign, one placenta. No membrane: one sac.",
+"Assign chorionicity at eleven to fourteen weeks."
+]
+},
+{
+"img": "lambda_sign",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q2 · Monochorionic twins: surveillance"
+},
+"lines": [
+"Next: question two."
+]
+}
+]

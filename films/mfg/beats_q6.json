@@ -1,0 +1,414 @@
+[
+{
+"img": "t_sign",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Death of one monochorionic twin"
+},
+"lines": [
+"Multiple pregnancy. Question six. Death of one monochorionic twin."
+],
+"stem": [
+[
+"A woman with ",
+null,
+0
+],
+[
+"monochorionic twins at 28 weeks",
+"p1",
+0
+],
+[
+" has a scan showing ",
+null,
+0
+],
+[
+"one twin has died",
+"p2",
+1
+],
+[
+". The ",
+null,
+1
+],
+[
+"survivor has a normal C T G",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"most appropriate management",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Monitor; MRI survivor brain later",
+"Immediate caesarean section",
+"Induce labour now",
+"Discharge to routine care"
+],
+"ok": 0,
+"topic": "Multifetal Gestation",
+"n": 6
+},
+{
+"img": "t_sign",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A woman with monochorionic twins, at twenty-eight weeks, has a scan showing one twin has died.",
+"The surviving twin has a normal C T G.",
+"What is the most appropriate management?"
+]
+},
+{
+"img": "t_sign",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Monitor closely, and image the survivor's brain later.",
+"B. Immediate caesarean section.",
+"C. Induce labour now.",
+"D. Discharge to routine care."
+]
+},
+{
+"img": "t_sign",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Twins",
+"big": "Monochorionic",
+"sub": "Shared circulation"
+},
+"lines": [
+"Let us decode the clues. Monochorionic twins at twenty-eight weeks.",
+"Their circulations are joined."
+]
+},
+{
+"img": "us_noheart",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The key clue",
+"big": "One twin died",
+"sub": "Acute bleed into dead twin"
+},
+"lines": [
+"The key clue: one twin has died.",
+"At that moment, the survivor bleeds into the dead twin."
+]
+},
+{
+"img": "ctg_monitor",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · Survivor",
+"big": "Normal C T G",
+"sub": "No acute distress"
+},
+"lines": [
+"The survivor has a normal C T G.",
+"There is no acute distress now."
+]
+},
+{
+"img": "us_noheart",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Management?? → single twin death",
+"rows": [
+[
+"Shared circulation",
+"survivor bleeds into dead twin"
+],
+[
+"Survivor risk",
+"death or brain injury"
+],
+[
+"Damage",
+"happens at the time of death"
+],
+[
+"So",
+"no rush to deliver; image brain"
+]
+],
+"hi": [
+2,
+3
+]
+},
+"lines": [
+"Here is the death of one monochorionic twin.",
+"The survivor bleeds into the dead twin through shared vessels. It risks death or brain injury. The damage happens at the time of death, so rushing to deliver does not prevent it. Do not rush. Image the brain later."
+]
+},
+{
+"img": "fetal_mri",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "A · Monitor; MRI survivor brain later",
+"sub": "Single MC twin death → monitor, image brain"
+},
+"lines": [
+"So the answer is A, monitor closely, and image the survivor's brain later.",
+"Early delivery only adds prematurity."
+]
+},
+{
+"img": "fetal_med",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Refer",
+"fetal medicine centre"
+],
+[
+"Check",
+"MCA Doppler for anaemia"
+],
+[
+"Brain M R I",
+"survivor, about 4–6 weeks later"
+],
+[
+"Support",
+"bereavement care, plan birth"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Refer to a fetal medicine centre.",
+"Check middle cerebral artery Doppler for anaemia.",
+"Do a brain M R I of the survivor about four to six weeks later.",
+"Offer bereavement support, and plan the birth."
+]
+},
+{
+"img": "theatre",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p3",
+"big": "Caesarean now: no benefit",
+"sub": "Injury already happened"
+},
+"lines": [
+"Now, why are the others wrong? B, immediate caesarean section.",
+"Any injury already happened. It only adds prematurity."
+]
+},
+{
+"img": "labour_ward",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p3",
+"big": "Induction now: no benefit",
+"sub": "Prematurity without gain"
+},
+"lines": [
+"C, induce labour now.",
+"The same problem: prematurity without benefit."
+]
+},
+{
+"img": "booking_visit",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p1",
+"big": "Routine care: unsafe",
+"sub": "Survivor needs specialist care"
+},
+"lines": [
+"D, discharge to routine care.",
+"The survivor is at high risk, and needs specialist follow up."
+]
+},
+{
+"img": "fetal_mri",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"MC twin dies",
+"SURVIVOR AT RISK",
+"#ef4444"
+],
+[
+"Rush delivery",
+"NO BENEFIT",
+"#f59e0b"
+],
+[
+"Later",
+"BRAIN M R I",
+"#10b981"
+]
+],
+"note": "Damage happens at the time of death"
+},
+"lines": [
+"Remember it like this. A monochorionic twin dies: the survivor is at risk. Rushing delivery gives no benefit. Later, image the brain.",
+"The damage happens at the time of death."
+]
+},
+{
+"img": "fetal_mri",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q7 · Mode of birth for twins"
+},
+"lines": [
+"Next: question seven."
+]
+}
+]

@@ -1,0 +1,413 @@
+[
+{
+"img": "t_sign",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Twin-to-twin transfusion"
+},
+"lines": [
+"Multiple pregnancy. Question three. Twin to twin transfusion."
+],
+"stem": [
+[
+"Monochorionic twins at 20 weeks",
+"p1",
+0
+],
+[
+"; ",
+null,
+0
+],
+[
+"rapidly enlarging abdomen",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"Scan: one twin polyhydramnios, the other ",
+null,
+1
+],
+[
+"oligohydramnios, no bladder",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"best management",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Serial amnioreduction only",
+"Immediate caesarean section",
+"Expectant, rescan in 4 weeks",
+"Fetoscopic laser ablation"
+],
+"ok": 3,
+"topic": "Multifetal Gestation",
+"n": 3
+},
+{
+"img": "t_sign",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A woman with monochorionic twins, at twenty weeks, has a rapidly enlarging abdomen.",
+"The scan shows polyhydramnios around one twin, and oligohydramnios with no visible bladder in the other.",
+"What is the best management?"
+]
+},
+{
+"img": "t_sign",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Serial amnioreduction only.",
+"B. Immediate caesarean section.",
+"C. Expectant care, rescan in four weeks.",
+"D. Fetoscopic laser ablation."
+]
+},
+{
+"img": "t_sign",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Twins",
+"big": "Monochorionic",
+"sub": "Shared vessels, 20 weeks"
+},
+"lines": [
+"Let us decode the clues. Monochorionic twins, at twenty weeks.",
+"They share placental vessels."
+]
+},
+{
+"img": "twin_mother",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Symptom",
+"big": "Big bump fast",
+"sub": "Polyhydramnios"
+},
+"lines": [
+"Her abdomen is enlarging fast.",
+"This suggests rapid fluid build up."
+]
+},
+{
+"img": "ttts_diagram",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Poly + oligo",
+"sub": "Twin-to-twin transfusion"
+},
+"lines": [
+"The key clue: one twin with too much fluid, one with too little and no bladder.",
+"This is twin to twin transfusion syndrome."
+]
+},
+{
+"img": "ttts_diagram",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Best management?? → twin-to-twin transfusion",
+"rows": [
+[
+"Donor",
+"small, oligohydramnios, no bladder"
+],
+[
+"Recipient",
+"polyhydramnios, big bladder"
+],
+[
+"Untreated",
+"very high loss of both twins"
+],
+[
+"16–26 weeks",
+"fetoscopic laser ablation"
+]
+],
+"hi": [
+3
+]
+},
+"lines": [
+"Here is twin to twin transfusion.",
+"The donor twin is small, with little fluid and no bladder. The recipient has too much fluid and a big bladder. Untreated, both twins are often lost. Between sixteen and twenty-six weeks, treat with fetoscopic laser ablation."
+]
+},
+{
+"img": "fetoscopic_laser",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "D · Fetoscopic laser ablation",
+"sub": "TTTS at 16–26 weeks → fetoscopic laser"
+},
+"lines": [
+"So the answer is D, fetoscopic laser ablation.",
+"The laser seals the connecting vessels, and treats the cause."
+]
+},
+{
+"img": "fetal_med",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Confirm",
+"deepest pockets, bladders, Doppler"
+],
+[
+"Stage",
+"Quintero staging"
+],
+[
+"Refer",
+"urgent fetal medicine centre"
+],
+[
+"Treat",
+"laser ablation of anastomoses"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Confirm with the deepest fluid pockets, bladders, and Doppler.",
+"Stage the disease, using Quintero staging.",
+"Refer urgently to a fetal medicine centre.",
+"Treat with laser ablation of the connecting vessels."
+]
+},
+{
+"img": "us_long",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "Amnioreduction: palliative",
+"sub": "Relieves fluid, not the cause"
+},
+"lines": [
+"Now, why are the others wrong? A, serial amnioreduction only.",
+"It drains fluid for comfort, but leaves the connecting vessels open."
+]
+},
+{
+"img": "theatre",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p1",
+"big": "Caesarean now: too early",
+"sub": "20 weeks is not viable"
+},
+"lines": [
+"B, immediate caesarean section.",
+"At twenty weeks, the babies cannot survive."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p3",
+"big": "Waiting: dangerous",
+"sub": "Disease progresses fast"
+},
+"lines": [
+"C, expectant care, rescanning in four weeks.",
+"This disease can progress in days, so waiting risks both twins."
+]
+},
+{
+"img": "fetoscopic_laser",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Poly + oligo",
+"TTTS",
+"#ef4444"
+],
+[
+"16 to 26 weeks",
+"LASER",
+"#10b981"
+],
+[
+"Fluid drain",
+"ONLY RELIEF",
+"#f59e0b"
+]
+],
+"note": "Fetoscopic laser treats the cause of TTTS"
+},
+"lines": [
+"Remember it like this. Polyhydramnios with oligohydramnios: twin to twin transfusion. Sixteen to twenty-six weeks: laser. Draining fluid only relieves symptoms.",
+"Fetoscopic laser treats the cause."
+]
+},
+{
+"img": "fetoscopic_laser",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q4 · Monoamniotic twins"
+},
+"lines": [
+"Next: question four."
+]
+}
+]

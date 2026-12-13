@@ -1,0 +1,413 @@
+[
+{
+"img": "gp_woman",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Antenatal care in twins"
+},
+"lines": [
+"Multiple pregnancy. Question ten. Antenatal care in twins."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"24-year-old primigravida",
+"p1",
+0
+],
+[
+" at ",
+null,
+0
+],
+[
+"12 weeks",
+"p2",
+0
+],
+[
+" has a ",
+null,
+0
+],
+[
+"dichorionic twin pregnancy",
+"p3",
+1
+],
+[
+". BP is 118/76. No other history. ",
+null,
+1
+],
+[
+"Which is the ",
+null,
+2
+],
+[
+"most appropriate addition to her care",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Aspirin 150 mg nightly to 36 weeks",
+"Routine cervical cerclage",
+"Bed rest from 20 weeks",
+"Vaginal progesterone"
+],
+"ok": 0,
+"topic": "Multifetal Gestation",
+"n": 10
+},
+{
+"img": "gp_woman",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-four year old woman in her first pregnancy, at twelve weeks, has a dichorionic twin pregnancy.",
+"Her blood pressure is normal. No other history.",
+"Which is the most appropriate addition to her care?"
+]
+},
+{
+"img": "gp_woman",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Aspirin each night until thirty-six weeks.",
+"B. Routine cervical cerclage.",
+"C. Bed rest from twenty weeks.",
+"D. Vaginal progesterone."
+]
+},
+{
+"img": "gp_woman",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Risk factor",
+"big": "Primigravida",
+"sub": "Moderate pre-eclampsia risk"
+},
+"lines": [
+"Let us decode the clues. Her first pregnancy.",
+"A moderate risk factor for pre eclampsia."
+]
+},
+{
+"img": "booking_visit",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Timing",
+"big": "12 weeks",
+"sub": "When aspirin starts"
+},
+"lines": [
+"She is twelve weeks.",
+"This is when aspirin should start."
+]
+},
+{
+"img": "twin_mother",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Twin pregnancy",
+"sub": "Second moderate risk"
+},
+"lines": [
+"The key clue: a twin pregnancy.",
+"A second moderate risk factor."
+]
+},
+{
+"img": "twin_mother",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Addition?? → risks in twin pregnancy",
+"rows": [
+[
+"Maternal",
+"pre-eclampsia, anaemia, GDM"
+],
+[
+"Fetal",
+"preterm birth, growth problems"
+],
+[
+"Aspirin",
+"≥ 2 moderate risks → 75–150 mg"
+],
+[
+"Not helpful",
+"bed rest, cerclage, progesterone"
+]
+],
+"hi": [
+2
+]
+},
+"lines": [
+"Here are the risks of twin pregnancy.",
+"For the mother: pre eclampsia, anaemia, and gestational diabetes. For the babies: preterm birth and growth problems. Two or more moderate risks mean aspirin. Bed rest, cerclage, and progesterone do not help."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "A · Aspirin 150 mg nightly to 36 weeks",
+"sub": "Twins + primigravida → aspirin from 12 weeks"
+},
+"lines": [
+"So the answer is A, aspirin each night until thirty-six weeks.",
+"Two moderate risks: twins and first pregnancy."
+]
+},
+{
+"img": "booking_visit",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Aspirin",
+"75–150 mg from 12 to 36 weeks"
+],
+[
+"Anaemia",
+"FBC at 20–24 wks, iron as needed"
+],
+[
+"Blood pressure",
+"and urine at every visit"
+],
+[
+"Preterm birth",
+"teach signs; steroids if threatened"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Aspirin, seventy-five to one hundred and fifty milligrams, from twelve to thirty-six weeks.",
+"Check a full blood count at twenty to twenty-four weeks, and give iron as needed.",
+"Check blood pressure and urine at every visit.",
+"Teach the signs of preterm labour. Give steroids if birth is threatened."
+]
+},
+{
+"img": "theatre",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p3",
+"big": "Cerclage: not routine",
+"sub": "No benefit in twins"
+},
+"lines": [
+"Now, why are the others wrong? B, routine cervical cerclage.",
+"It does not prevent preterm birth in twins, and may harm."
+]
+},
+{
+"img": "mother_baby_unit",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p3",
+"big": "Bed rest: no benefit",
+"sub": "Adds clot risk"
+},
+"lines": [
+"C, bed rest from twenty weeks.",
+"It does not prevent preterm birth, and raises clot risk."
+]
+},
+{
+"img": "pills",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "Progesterone: no benefit",
+"sub": "Not routine in twins"
+},
+"lines": [
+"D, vaginal progesterone.",
+"It does not prevent preterm birth in twins."
+]
+},
+{
+"img": "twin_mother",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Twins",
+"MODERATE RISK",
+"#f59e0b"
+],
+[
+"Plus primigravida",
+"TWO RISKS",
+"#ef4444"
+],
+[
+"So",
+"ASPIRIN",
+"#10b981"
+]
+],
+"note": "Two moderate risks → aspirin from 12 weeks"
+},
+"lines": [
+"Remember it like this. Twins are a moderate risk. Add first pregnancy: two risks. So, aspirin.",
+"Two moderate risks mean aspirin from twelve weeks."
+]
+},
+{
+"img": "twin_mother",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Topic complete",
+"acc": "Chorionicity 11–14 wks · MC → scan 2-weekly · twin 1 decides"
+},
+"lines": [
+"That completes multiple pregnancy. Remember: assign chorionicity at eleven to fourteen weeks, lambda for two placentas, T sign for one; monochorionic twins need scans every two weeks from sixteen weeks; polyhydramnios with oligohydramnios is twin to twin transfusion, treated by laser; monoamniotic twins need caesarean at thirty-two to thirty-four weeks; plan birth at thirty-seven weeks for dichorionic and thirty-six for monochorionic twins; after one monochorionic twin dies, do not rush, image the brain later; the first twin decides the mode of birth; turn a transverse second twin with membranes intact; unequal blood counts with normal fluid is anaemia polycythaemia sequence; and twins plus one more moderate risk means aspirin."
+]
+}
+]

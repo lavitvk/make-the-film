@@ -1,0 +1,413 @@
+[
+{
+"img": "preg28",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Timing of birth for twins"
+},
+"lines": [
+"Multiple pregnancy. Question five. Timing of birth for twins."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"30-year-old woman at 34 weeks",
+"p1",
+0
+],
+[
+" has uncomplicated ",
+null,
+0
+],
+[
+"dichorionic diamniotic twins",
+"p2",
+1
+],
+[
+". Growth and ",
+null,
+1
+],
+[
+"liquor are normal",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"When should ",
+null,
+2
+],
+[
+"planned birth be offered",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Now, at 34 weeks",
+"From 36+0 weeks",
+"From 37+0 weeks",
+"Await labour until 40 weeks"
+],
+"ok": 2,
+"topic": "Multifetal Gestation",
+"n": 5
+},
+{
+"img": "preg28",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty year old woman, at thirty-four weeks, has an uncomplicated dichorionic diamniotic twin pregnancy.",
+"Growth and liquor are normal.",
+"When should planned birth be offered?"
+]
+},
+{
+"img": "preg28",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Now, at thirty-four weeks.",
+"B. From thirty-six weeks.",
+"C. From thirty-seven weeks.",
+"D. Await labour until forty weeks."
+]
+},
+{
+"img": "preg28",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Timing",
+"big": "34 weeks",
+"sub": "Planning the birth"
+},
+"lines": [
+"Let us decode the clues. She is thirty-four weeks.",
+"Time to plan the birth."
+]
+},
+{
+"img": "dcda_twins",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The key clue",
+"big": "Dichorionic",
+"sub": "Two placentas"
+},
+"lines": [
+"The key clue: dichorionic diamniotic twins.",
+"Two placentas, so the lowest risk type."
+]
+},
+{
+"img": "twins_us",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · Status",
+"big": "All normal",
+"sub": "Uncomplicated"
+},
+"lines": [
+"Growth and liquor are normal.",
+"No reason for early birth."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Timing?? → planned birth for twins",
+"rows": [
+[
+"DCDA",
+"offer birth from 37+0 weeks"
+],
+[
+"MCDA",
+"offer birth from 36+0 weeks"
+],
+[
+"MCMA",
+"caesarean at 32+0 to 33+6"
+],
+[
+"Beyond these",
+"stillbirth risk rises"
+]
+],
+"hi": [
+0
+]
+},
+"lines": [
+"Here is the timing of birth for twins.",
+"Dichorionic twins: offer birth from thirty-seven weeks. Monochorionic diamniotic: from thirty-six weeks. Monoamniotic: caesarean at thirty-two to thirty-four weeks. Beyond these, stillbirth risk rises."
+]
+},
+{
+"img": "twin_babies",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "C · From 37+0 weeks",
+"sub": "Uncomplicated DCDA → offer birth from 37+0"
+},
+"lines": [
+"So the answer is C, from thirty-seven weeks.",
+"Continuing beyond thirty-seven weeks raises the stillbirth risk."
+]
+},
+{
+"img": "couple_plan",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Discuss",
+"timing and mode at 32–34 wks"
+],
+[
+"Plan",
+"birth from 37+0 weeks"
+],
+[
+"If declined",
+"weekly scan + fortnightly Doppler"
+],
+[
+"Birth",
+"labour ward, neonatal team"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Discuss timing and mode of birth at thirty-two to thirty-four weeks.",
+"Plan birth from thirty-seven weeks.",
+"If she declines, offer weekly scans and fortnightly Doppler.",
+"Deliver on the labour ward, with the neonatal team present."
+]
+},
+{
+"img": "small_newborn",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "Now: too early",
+"sub": "No complication to justify it"
+},
+"lines": [
+"Now, why are the others wrong? A, birth now at thirty-four weeks.",
+"Too early, with no complication to justify prematurity."
+]
+},
+{
+"img": "t_sign",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p2",
+"big": "36 weeks: monochorionic",
+"sub": "That is for MCDA twins"
+},
+"lines": [
+"B, from thirty-six weeks.",
+"That timing is for monochorionic diamniotic twins."
+]
+},
+{
+"img": "postmature_baby",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p1",
+"big": "Waiting to 40: unsafe",
+"sub": "Stillbirth risk rises"
+},
+"lines": [
+"D, awaiting labour until forty weeks.",
+"For twins, stillbirth risk rises after thirty-seven weeks."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"DCDA",
+"37 WEEKS",
+"#10b981"
+],
+[
+"MCDA",
+"36 WEEKS",
+"#f59e0b"
+],
+[
+"MCMA",
+"32–34 WEEKS",
+"#ef4444"
+]
+],
+"note": "Uncomplicated twins: plan birth, do not go past term"
+},
+"lines": [
+"Remember it like this. Dichorionic: thirty-seven weeks. Monochorionic diamniotic: thirty-six weeks. Monoamniotic: thirty-two to thirty-four weeks.",
+"Twins should not go past these points."
+]
+},
+{
+"img": "calendar",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q6 · Death of one monochorionic twin"
+},
+"lines": [
+"Next: question six."
+]
+}
+]
