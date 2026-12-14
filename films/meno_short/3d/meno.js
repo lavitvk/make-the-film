@@ -1,0 +1,346 @@
+// Menopause short: glossy procedural anatomy on a bright cyan stage (portrait 9:16).
+// Every scene is a pure function of local time lt (seconds since its beat began) -> deterministic frames.
+import * as THREE from './three.module.min.js';
+export {THREE};
+
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), sm=(a,b,x)=>{x=cl((x-a)/(b-a));return x*x*(3-2*x);};
+const rnd=s=>()=>{s|=0;s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};
+const hash=n=>{const x=Math.sin(n*127.1+311.7)*43758.5453;return x-Math.floor(x);};
+const V=(x,y,z)=>new THREE.Vector3(x,y,z);
+const lerp=(a,b,u)=>a+(b-a)*u;
+export const ASPECT=720/1280;
+
+const COL={bone:0xffc95c, boneDk:0xe8a640, uterus:0xe9788a, lining:0xb8243f, ovary:0xf7d6cf, skin:0xf2c2a2,
+  muscle:0xd8432f, gold:0xffd23f, pink:0xff7aa8, white:0xffffff, ghost:0xcff3ff, red:0xe0283c, purple:0x8b5cf6, blue:0x2563eb};
+function std(color,o={}){return new THREE.MeshPhysicalMaterial(Object.assign({color,roughness:.38,metalness:0,clearcoat:.85,clearcoatRoughness:.25,sheen:.3,sheenColor:new THREE.Color(0xffffff)},o));}
+function glass(color,op=.3,o={}){return new THREE.MeshPhysicalMaterial(Object.assign({color,roughness:.12,transparent:true,opacity:op,depthWrite:false,clearcoat:1,side:THREE.DoubleSide},o));}
+function glow(color,op=1){return new THREE.MeshBasicMaterial({color,transparent:true,opacity:op,depthWrite:false,blending:THREE.AdditiveBlending});}
+
+// ---------- stage: cyan gradient, bright studio light
+let BG=null;
+function bgTex(){const c=document.createElement('canvas');c.width=256;c.height=512;const g=c.getContext('2d');
+  const l=g.createLinearGradient(0,0,0,512);l.addColorStop(0,'#46d4f6');l.addColorStop(.55,'#17bdea');l.addColorStop(1,'#0aa0d4');g.fillStyle=l;g.fillRect(0,0,256,512);
+  const r=g.createRadialGradient(128,230,10,128,230,260);r.addColorStop(0,'rgba(255,255,255,.22)');r.addColorStop(1,'rgba(255,255,255,0)');g.fillStyle=r;g.fillRect(0,0,256,512);
+  const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;return t;}
+function stage(){const s=new THREE.Scene();BG=BG||bgTex();s.background=BG;
+  s.add(new THREE.HemisphereLight(0xffffff,0x4fb8d8,1.35));
+  const k=new THREE.DirectionalLight(0xfff3e2,2.6);k.position.set(3,5,6);s.add(k);
+  const r=new THREE.DirectionalLight(0xbdf2ff,1.8);r.position.set(-5,2,-4);s.add(r);
+  const f=new THREE.DirectionalLight(0xffffff,.7);f.position.set(-2,-3,5);s.add(f);
+  const cam=new THREE.PerspectiveCamera(40,ASPECT,.1,100);s.add(cam);s.userData.cam=cam;return {s,cam};}
+
+// ---------- white "marker" labels with a leader line and a ring on the target (like hand annotations)
+function textSprite(text,{color='#ffffff',size=.3,weight=800,accent=null}={}){
+  const c=document.createElement('canvas'),g=c.getContext('2d'),fs=72;g.font=`italic ${weight} ${fs}px Inter, sans-serif`;
+  const w=Math.ceil(g.measureText(text).width)+60;c.width=w;c.height=120;g.font=`italic ${weight} ${fs}px Inter, sans-serif`;g.textBaseline='middle';
+  if(accent){g.fillStyle=accent;g.beginPath();g.roundRect(6,10,w-12,100,50);g.fill();}
+  g.shadowColor='rgba(0,40,70,.55)';g.shadowBlur=14;g.shadowOffsetY=4;g.fillStyle=color;g.fillText(text,30,62);
+  const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=4;
+  const sp=new THREE.Sprite(new THREE.SpriteMaterial({map:t,transparent:true,depthTest:false,depthWrite:false}));sp.scale.set(size*w/120,size,1);sp.renderOrder=20;return sp;}
+function note(s,text,at,pos,o={}){
+  const sp=textSprite(text,o);sp.position.copy(pos);s.add(sp);const col=o.line||0xffffff;
+  const ln=new THREE.Line(new THREE.BufferGeometry().setFromPoints([at.clone(),pos.clone().add(V(0,-o.size*.45||-.14,0))]),new THREE.LineBasicMaterial({color:col,transparent:true,depthTest:false}));ln.renderOrder=19;s.add(ln);
+  const ring=new THREE.Mesh(new THREE.RingGeometry(o.ring||.1,(o.ring||.1)+.025,40),new THREE.MeshBasicMaterial({color:col,transparent:true,depthTest:false,side:THREE.DoubleSide}));ring.position.copy(at);ring.renderOrder=19;s.add(ring);
+  const items=o.noLine?[sp]:[sp,ln,ring];if(o.noLine){ln.visible=ring.visible=false;}
+  return {sp,set(v){items.forEach(m=>{m.material.opacity=v;m.visible=v>.01;});sp.scale.multiplyScalar(1);},face(cam){ring.quaternion.copy(cam.quaternion);}};}
+function wtitle(s,text,pos,o={}){const sp=textSprite(text,Object.assign({size:.36},o));sp.position.copy(pos);s.add(sp);return {sp,set(v){sp.material.opacity=v;sp.visible=v>.01;}};}
+function title(s,text,_p,o={}){const cam=s.userData.cam,sp=textSprite(text,Object.assign({},o,{size:o.size||.2}));const D=5,hh=D*Math.tan(20*Math.PI/180),hw=hh*ASPECT;
+  if(sp.scale.x>hw*1.84){const k=hw*1.84/sp.scale.x;sp.scale.multiplyScalar(k);}sp.position.set((o.nx||0)*hw,(o.ny||0)*hh,-D);cam.add(sp);return {sp,set(v){sp.material.opacity=v;sp.visible=v>.01;}};}
+const fade=(lt,t0,d=.8)=>sm(t0,t0+d,lt);
+
+// ---------- models
+function lathe(prof,seg=64,mat,p0=0,pl=Math.PI*2){return new THREE.Mesh(new THREE.LatheGeometry(prof.map(([x,y])=>new THREE.Vector2(x,y)),seg,p0,pl),mat);}
+function tube(pts,r,mat,seg=48){return new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts),seg,r,12),mat);}
+function bumpy(geo,amp,fr,seed=1){const p=geo.attributes.position,v=new THREE.Vector3();for(let i=0;i<p.count;i++){v.fromBufferAttribute(p,i);const n=v.clone().normalize();
+  const f=1+amp*(Math.sin(fr*n.x+seed)*Math.sin(fr*1.3*n.y+2*seed)*Math.sin(fr*.9*n.z+seed*.7));v.multiplyScalar(f);p.setXYZ(i,v.x,v.y,v.z);}geo.computeVertexNormals();return geo;}
+
+function pelvisBone(){const g=new THREE.Group(),m=std(COL.bone,{roughness:.45}),mi=std(COL.boneDk,{side:THREE.BackSide,roughness:.6});
+  // basin: flared bowl open at the front
+  const prof=[[.55,-.55],[.62,-.35],[.8,-.05],[1.15,.3],[1.42,.62],[1.5,.78]];
+  const bw=new THREE.Group();bw.scale.z=.72;g.add(bw);
+  const bowl=lathe(prof,72,m,Math.PI*.3,Math.PI*1.4);bw.add(bowl);
+  const inn=lathe(prof,72,mi,Math.PI*.3,Math.PI*1.4);inn.scale.setScalar(.97);bw.add(inn);
+  // iliac crest rim
+  const crest=new THREE.Mesh(new THREE.TorusGeometry(1.48,.07,12,80,Math.PI*1.4),m);crest.rotation.x=Math.PI/2;crest.rotation.z=Math.PI*.8;crest.position.y=.77;bw.add(crest);
+  // pubic arch at the front-bottom
+  const pub=new THREE.Mesh(new THREE.TorusGeometry(.62,.11,14,48,Math.PI*.7),m);pub.rotation.x=Math.PI/2-.35;pub.rotation.z=Math.PI*.15;pub.position.set(0,-.55,.05);g.add(pub);
+  for(const sx of [-1,1]){ // obturator ring + femur
+    const ob=new THREE.Mesh(new THREE.TorusGeometry(.2,.07,10,32),m);ob.position.set(sx*.62,-.72,.32);ob.rotation.y=sx*.5;g.add(ob);
+    const fh=new THREE.Mesh(new THREE.SphereGeometry(.24,32,24),m);fh.position.set(sx*.98,-.5,.12);g.add(fh);
+    const nk=new THREE.Mesh(new THREE.CylinderGeometry(.13,.15,.55,20),m);nk.position.set(sx*1.2,-.68,.12);nk.rotation.z=sx*1.0;g.add(nk);
+    const gt=new THREE.Mesh(new THREE.SphereGeometry(.2,24,16),m);gt.position.set(sx*1.42,-.72,.08);g.add(gt);
+    const sh=new THREE.Mesh(new THREE.CylinderGeometry(.14,.12,2.2,20),m);sh.position.set(sx*1.3,-1.9,.12);sh.rotation.z=-sx*.12;g.add(sh);}
+  // sacrum + lumbar spine
+  const sac=new THREE.Mesh(new THREE.ConeGeometry(.42,1.0,24,1,false),m);sac.rotation.x=Math.PI+.35;sac.position.set(0,-.05,-.72);g.add(sac);
+  for(let i=0;i<3;i++){const v=new THREE.Mesh(new THREE.CylinderGeometry(.3,.3,.24,28),m);v.position.set(0,.62+i*.33,-.78);g.add(v);
+    const d=new THREE.Mesh(new THREE.CylinderGeometry(.29,.29,.07,28),std(0xbfe6f2,{roughness:.3}));d.position.set(0,.79+i*.33,-.78);g.add(d);}
+  return g;}
+
+function ovary(R=.22,seed=3,col=COL.ovary){const geo=bumpy(new THREE.SphereGeometry(1,48,32),.05,7,seed);const m=new THREE.Mesh(geo,std(col,{roughness:.5}));m.scale.set(R*1.35,R,R*.95);return m;}
+function smallUterus(){const g=new THREE.Group(),m=std(COL.uterus,{roughness:.42});
+  const body=lathe([[0,-.62],[.14,-.62],[.17,-.42],[.24,-.18],[.36,.08],[.42,.32],[.36,.52],[.18,.62],[0,.64]],48,m);body.scale.z=.7;g.add(body);
+  const tubes=[];for(const sx of [-1,1]){const pts=[V(sx*.32,.45,0),V(sx*.5,.55,.04),V(sx*.66,.44,.08),V(sx*.76,.22,.1),V(sx*.7,.05,.12)];
+    const t=tube(pts,.035,m);g.add(t);tubes.push(t);
+    for(let k=0;k<6;k++){const f=new THREE.Mesh(new THREE.ConeGeometry(.025,.13,8),m);const a=k/6*Math.PI*2;f.position.set(sx*.69+Math.cos(a)*.05,-.04+Math.sin(a)*.03,.12);f.rotation.z=Math.PI+sx*(.4+.15*Math.sin(a));g.add(f);}
+    const lig=tube([V(sx*.3,.3,-.05),V(sx*.55,.15,-.02),V(sx*.66,.05,0)],.018,std(0xf0b7b7));g.add(lig);}
+  return g;}
+
+function ghostBody(){const g=new THREE.Group(),m=glass(COL.ghost,.32,{roughness:.05});
+  const prof=[[0,-2.6],[.55,-2.6],[.78,-2.0],[1.18,-1.2],[1.62,-.5],[1.72,-.05],[1.55,.55],[1.25,1.2],[1.18,1.8],[1.45,2.5],[1.5,3.0],[0,3.1]];
+  const b=lathe(prof,64,m);b.scale.z=.62;g.add(b);return g;}
+
+// woman figure (glossy mannequin) for the hot-flush scene
+function woman(){const g=new THREE.Group(),sk=std(COL.skin,{roughness:.45,clearcoat:.5});
+  const torso=lathe([[0,-.85],[.42,-.85],[.5,-.6],[.4,-.2],[.33,0],[.4,.3],[.5,.55],[.46,.75],[.18,.9],[0,.92]],48,sk);torso.scale.z=.62;g.add(torso);
+  const nk=new THREE.Mesh(new THREE.CylinderGeometry(.11,.12,.22,20),sk);nk.position.y=1.0;g.add(nk);
+  const hd=new THREE.Mesh(new THREE.SphereGeometry(.3,40,30),sk);hd.scale.set(.9,1.08,.95);hd.position.y=1.32;g.add(hd);
+  const hair=new THREE.Mesh(new THREE.SphereGeometry(.32,40,30,0,Math.PI*2,0,Math.PI*.55),std(0x3b2417,{roughness:.6}));hair.position.y=1.36;hair.rotation.x=-.3;hair.scale.set(.95,1.05,1.02);g.add(hair);
+  const bun=new THREE.Mesh(new THREE.SphereGeometry(.14,24,16),std(0x3b2417,{roughness:.6}));bun.position.set(0,1.42,-.3);g.add(bun);
+  for(const sx of [-1,1]){const ua=new THREE.Mesh(new THREE.CapsuleGeometry(.09,.55,8,16),sk);ua.position.set(sx*.56,.45,0);ua.rotation.z=sx*.18;g.add(ua);
+    const fa=new THREE.Mesh(new THREE.CapsuleGeometry(.075,.5,8,16),sk);fa.position.set(sx*.66,-.15,.05);fa.rotation.z=sx*.08;g.add(fa);
+    const lg=new THREE.Mesh(new THREE.CapsuleGeometry(.15,1.35,8,16),sk);lg.position.set(sx*.22,-1.65,0);g.add(lg);}
+  return {g,skin:sk,head:hd};}
+
+function brain(){const g=new THREE.Group(),m=std(0xf2a3b3,{roughness:.55,clearcoat:.5});
+  const geo=new THREE.SphereGeometry(1,96,72),p=geo.attributes.position,v=new THREE.Vector3();
+  for(let i=0;i<p.count;i++){v.fromBufferAttribute(p,i);const n=v.clone().normalize();const f=1+.055*Math.sin(9*n.x+2.1*Math.sin(7*n.y))*Math.sin(8*n.y+1.3)*Math.sin(10*n.z+.7)+.03*Math.sin(17*n.y+5*n.z);v.copy(n.multiplyScalar(f));p.setXYZ(i,v.x,v.y,v.z);}
+  geo.computeVertexNormals();for(const sx of [-1,1]){const h=new THREE.Mesh(geo,m);h.scale.set(.62,.78,1.05);h.position.x=sx*.36;g.add(h);}
+  const cb=new THREE.Mesh(new THREE.SphereGeometry(.42,32,20),std(0xe58c9d,{roughness:.7}));cb.scale.set(1.3,.6,.8);cb.position.set(0,-.62,-.62);g.add(cb);
+  return g;}
+
+function pill(){const g=new THREE.Group();const b=new THREE.Mesh(new THREE.BoxGeometry(1.1,.75,.06),std(0xdfe7ef,{metalness:.5,roughness:.25}));g.add(b);
+  for(let i=0;i<3;i++)for(let j=0;j<2;j++){const p=new THREE.Mesh(new THREE.SphereGeometry(.11,24,16),std(i===0&&j===0?0xffffff:0xf9a8d4,{clearcoat:1}));p.scale.z=.5;p.position.set(-.33+i*.33,-.17+j*.34,.06);g.add(p);}return g;}
+function patch(){const g=new THREE.Group();const s=new THREE.Shape();const w=.42,r=.14;s.moveTo(-w+r,-w);s.lineTo(w-r,-w);s.quadraticCurveTo(w,-w,w,-w+r);s.lineTo(w,w-r);s.quadraticCurveTo(w,w,w-r,w);s.lineTo(-w+r,w);s.quadraticCurveTo(-w,w,-w,w-r);s.lineTo(-w,-w+r);s.quadraticCurveTo(-w,-w,-w+r,-w);
+  const m=new THREE.Mesh(new THREE.ExtrudeGeometry(s,{depth:.04,bevelEnabled:true,bevelThickness:.015,bevelSize:.015,bevelSegments:3}),std(0xfde7d6,{roughness:.5}));g.add(m);
+  const c=new THREE.Mesh(new THREE.CircleGeometry(.22,40),std(0xf472b6,{roughness:.3}));c.position.z=.06;g.add(c);return g;}
+function gelTube(){const g=new THREE.Group();const b=new THREE.Mesh(new THREE.CapsuleGeometry(.16,.7,8,20),std(0xe0f2fe,{clearcoat:1}));b.scale.z=.55;g.add(b);
+  const cap=new THREE.Mesh(new THREE.CylinderGeometry(.08,.08,.16,20),std(0x2563eb));cap.position.y=.55;g.add(cap);return g;}
+function vial(col){const g=new THREE.Group();g.add(new THREE.Mesh(new THREE.CylinderGeometry(.16,.16,.75,28),glass(0xffffff,.45)));
+  const l=new THREE.Mesh(new THREE.CylinderGeometry(.14,.14,.45,28),std(col,{transparent:true,opacity:.92}));l.position.y=-.13;g.add(l);
+  const c=new THREE.Mesh(new THREE.CylinderGeometry(.18,.18,.14,28),std(0xef4444));c.position.y=.44;g.add(c);return g;}
+function probe(){const g=new THREE.Group(),m=std(0xf1f5f9,{roughness:.25});const h=new THREE.Mesh(new THREE.CapsuleGeometry(.09,1.0,8,16),m);g.add(h);
+  const t=new THREE.Mesh(new THREE.SphereGeometry(.11,20,14),std(0x94a3b8));t.position.y=.6;g.add(t);return g;}
+
+// non-pregnant uterus cut open (front quarter removed) with a red lining
+function uterusCut(scale=1){const g=new THREE.Group();
+  const prof=[[0,-1.25],[.2,-1.25],[.24,-.95],[.28,-.6],[.52,-.25],[.82,.15],[.95,.55],[.86,.92],[.55,1.12],[0,1.16]];
+  const cut=Math.PI*.55,ig=new THREE.Group();ig.scale.z=.75;g.add(ig);const outer=lathe(prof,80,std(COL.uterus,{roughness:.42}),cut*.5,Math.PI*2-cut);ig.add(outer);
+  const inside=lathe(prof,80,std(0xc2566c,{side:THREE.BackSide,roughness:.6}),cut*.5,Math.PI*2-cut);inside.scale.set(.97,.99,.97);ig.add(inside);
+  // cut faces (wall thickness) as flat bands
+  const cavity=[[0,-1.0],[.05,-.9],[.08,-.6],[.16,-.25],[.32,.15],[.42,.5],[.34,.74],[0,.78]];
+  const lin=lathe(cavity.map(([x,y])=>[x*1.35,y]),64,std(COL.lining,{roughness:.5,clearcoat:.9,emissive:0x5a0010,emissiveIntensity:0}));lin.scale.z=.6;ig.add(lin);
+  // flat wall faces at the cut
+  for(const a of [cut*.5,-cut*.5]){const sh=new THREE.Shape();
+    prof.forEach(([x,y],i)=>i?sh.lineTo(x,y):sh.moveTo(x,y));for(let i=cavity.length-1;i>=0;i--)sh.lineTo(cavity[i][0]*1.4+.02,cavity[i][1]);
+    const f=new THREE.Mesh(new THREE.ShapeGeometry(sh,24),std(0xf29aa8,{side:THREE.DoubleSide,roughness:.55}));f.rotation.y=a-Math.PI/2;ig.add(f);}
+  g.scale.setScalar(scale);return {g,lining:lin};}
+
+// ---------- scenes
+const SCENES={};
+
+// 1. pelvis: ghost body -> bones -> womb + ovaries, dolly in
+SCENES.pelvis=function(cues){const {s,cam}=stage();const gb=ghostBody();gb.position.y=-.1;s.add(gb);
+  const P=pelvisBone();s.add(P);const U=smallUterus();U.position.set(0,.05,-.05);U.scale.setScalar(1.05);s.add(U);
+  const OL=ovary(.17,2),OR=ovary(.17,5);OL.position.set(-.78,.06,.12);OR.position.set(.78,.06,.12);s.add(OL,OR);
+  const n1=note(s,'Pelvis',V(-1.2,.5,.2),V(-1.15,1.55,.6),{size:.3});const n2=note(s,'Womb',V(0,.3,.25),V(.15,1.25,.9),{size:.3});
+  const n3=note(s,'Ovary',V(.78,.06,.3),V(.95,-.45,1.2),{size:.2,ring:.18});
+  const pm=[],um=[];P.traverse(o=>{if(o.material){o.material=o.material.clone();o.material.transparent=true;pm.push(o.material);}});
+  [U,OL,OR].forEach(x=>x.traverse(o=>{if(o.material){o.material=o.material.clone();o.material.transparent=true;um.push(o.material);}}));
+  const c2=cues[1]||4;
+  return {s,cam,update(lt){const z=lerp(12,9.0,sm(0,c2,lt)),zz=lerp(z,4.2,sm(c2,c2+3.5,lt));
+    const fx=lerp(0,.78,sm(c2,c2+3.5,lt));cam.position.set(fx*.8+Math.sin(lt*.12)*.5*(1-sm(c2,c2+3,lt)),lerp(.6,.25,sm(0,c2,lt)),zz);cam.lookAt(fx*.95,lerp(.1,.08,sm(0,c2,lt)),0);
+    gb.children[0].material.opacity=lerp(.34,.05,sm(.6,2.2,lt));
+    const pb=sm(.5,1.8,lt);pm.forEach(m=>{m.opacity=pb;m.depthWrite=pb>.98;});P.position.y=lerp(-.3,0,pb);
+    const uv=sm(1.6,2.8,lt);um.forEach(m=>{m.opacity=uv;m.depthWrite=uv>.98;});
+    const ovp=1+.12*Math.sin(lt*2.2)*sm(c2,c2+1,lt);OR.scale.set(.17*1.35*ovp,.17*ovp,.17*.95*ovp);
+    n1.set(fade(lt,1.4)*(1-fade(lt,c2+.5)));n2.set(fade(lt,2.6)*(1-fade(lt,c2+.5)));n3.set(fade(lt,c2+1.6));n3.face(cam);n1.face(cam);n2.face(cam);}};};
+
+// shared ovary cut-face with follicles
+function ovaryCut(s,seed=11){const g=new THREE.Group();s.add(g);g.rotation.z=Math.PI/2;
+  const back=new THREE.Mesh(bumpy(new THREE.SphereGeometry(1,64,48,0,Math.PI*2,Math.PI*0,Math.PI),.03,6,3),std(COL.ovary,{roughness:.5,side:THREE.DoubleSide}));
+  back.scale.set(1.55,1.05,.9);g.add(back);
+  // cut the front: replace with flat face disc slightly in front of centre
+  const face=new THREE.Mesh(new THREE.CircleGeometry(1,96),std(0xfbe3da,{roughness:.6}));face.scale.set(1.55,1.05,1);face.position.z=.02;g.add(face);
+  const med=new THREE.Mesh(new THREE.CircleGeometry(1,64),std(0xf3b5ad,{roughness:.7}));med.scale.set(.75,.45,1);med.position.z=.03;g.add(med);
+  // hide front half of sphere: clip by a plane
+  back.material.clippingPlanes=[new THREE.Plane(V(0,0,-1),0)];
+  const r=rnd(seed),F=[];
+  for(let i=0;i<46;i++){let x,y,k=0;do{x=(r()*2-1);y=(r()*2-1);k++;}while((x*x+y*y>.86||x*x+y*y<.32)&&k<50);
+    const big=i<6, rad=big?.11+r()*.14:.035+r()*.035;
+    const f=new THREE.Group();const sac=new THREE.Mesh(new THREE.SphereGeometry(rad,28,20),glass(big?0xfff2c4:0xffe7d6,big?.75:.9,{side:THREE.FrontSide,depthWrite:true}));f.add(sac);
+    const egg=new THREE.Mesh(new THREE.SphereGeometry(rad*(big?.28:.45),20,14),std(0xfff7e0,{emissive:0xffcc55,emissiveIntensity:.25}));egg.position.set(rad*.2,-rad*.25,rad*.5);f.add(egg);
+    const ring=new THREE.Mesh(new THREE.TorusGeometry(rad,rad*.12,10,32),std(0xf4a6a0));f.add(ring);
+    f.position.set(x*1.5*.92,y*1.02*.92,.05);g.add(f);F.push({f,big,rad,o:hash(i*3.7+seed)});}
+  return {g,F,back,face,med};}
+
+// 2. ovary cutaway: follicles + oestrogen particles
+SCENES.ovary=function(cues){const {s,cam}=stage();const O=ovaryCut(s);O.g.updateMatrixWorld(true);const WP=x=>x.f.getWorldPosition(new THREE.Vector3());
+  const ps=[];for(let i=0;i<40;i++){const m=new THREE.Mesh(new THREE.SphereGeometry(.035+.02*hash(i),12,8),glow(COL.gold,.95));s.add(m);ps.push(m);}
+  const srcs=O.F.filter(x=>x.big).map(WP);
+  const n1=note(s,'Follicle',WP(O.F[0]).add(V(0,0,.12)),V(WP(O.F[0]).x>0?-.3:.3,-1.95,.6),{size:.3,ring:.22});
+  const n2=title(s,'Oestrogen',0,{size:.3,color:'#fff3a3',ny:.4});const c2=cues[1]||4;
+  return {s,cam,update(lt){cam.position.set(Math.sin(lt*.1)*.6,.1+Math.sin(lt*.08)*.15,lerp(6.4,7.2,sm(c2,c2+2,lt)));cam.lookAt(0,lerp(0,.5,sm(c2,c2+2,lt)),0);
+    O.F.forEach((x,i)=>{const gr=x.big?1+.18*sm(c2-1,c2+1.5,lt)*(1+.15*Math.sin(lt*2+i)):1;x.f.scale.setScalar(gr);});
+    const on=sm(c2,c2+1,lt);ps.forEach((m,i)=>{const src=srcs[i%srcs.length],u=((lt*.25+hash(i*9.1))%1);
+      m.position.set(src.x+Math.sin(u*6+i)*.3*u,src.y+u*2.6,src.z+.25+u*.6);m.material.opacity=on*(1-u)*.95;m.visible=on>.01;});
+    n1.set(fade(lt,.8)*(1-fade(lt,c2+2)));n1.face(cam);n2.set(fade(lt,c2+.8));}};};
+
+// 3. follicles run out, ovary shrinks and pales
+SCENES.deplete=function(cues){const {s,cam}=stage();const O=ovaryCut(s,13);const c2=cues[1]||4;
+  const ages=[['Age 20',0],['Age 35',.33],['Age 45',.66],['Age 51',1]].map(([t,u])=>({t:title(s,t,0,{size:.34,ny:.4}),u}));
+  const pale=new THREE.Color(0xe7e0da),pink=new THREE.Color(COL.ovary),tmp=new THREE.Color();
+  const last=title(s,'Empty, shrunken ovary',0,{ny:-.8});
+  return {s,cam,update(lt){cam.position.set(Math.sin(lt*.1)*.4,.1,6.6);cam.lookAt(0,0,0);
+    const P=sm(.3,c2+2.2,lt); // 0..1 life progress
+    O.F.forEach((x,i)=>{const gone=x.o*0.98<P;const k=gone?cl(1-(P-x.o*0.98)*14):1;x.f.scale.setScalar(Math.max(k,.001));x.f.visible=k>.01;});
+    const sh=lerp(1,.62,sm(c2,c2+2.4,lt));O.g.scale.set(sh,sh,sh);tmp.copy(pink).lerp(pale,sm(c2,c2+2.4,lt));O.back.material.color.copy(tmp);O.face.material.color.copy(tmp).offsetHSL(0,0,.04);
+    O.g.rotation.z=Math.sin(lt*.3)*.03;
+    ages.forEach((a,i)=>{const nx=ages[i+1]?ages[i+1].u:9;a.t.set(cl((P-a.u+.06)*12)*cl((nx-P-.02)*12));});last.set(fade(lt,c2+2));}};};
+
+// 4. brain-pituitary-ovary: FSH up, oestrogen down
+SCENES.axis=function(cues){const {s,cam}=stage();const c2=cues[1]||4;
+  const head=new THREE.Mesh(new THREE.SphereGeometry(1.25,48,36),glass(COL.ghost,.22));head.scale.set(.9,1.05,1);head.position.set(-.45,2.0,0);s.add(head);
+  const B=brain();B.scale.setScalar(.72);B.position.set(-.45,2.15,0);B.rotation.y=-.5;s.add(B);
+  const pit=new THREE.Mesh(new THREE.SphereGeometry(.13,24,16),std(0xff6f91,{emissive:0xff2d6f,emissiveIntensity:.3}));pit.position.set(-.3,1.35,.25);s.add(pit);
+  const ov=new THREE.Mesh(bumpy(new THREE.SphereGeometry(1,40,30),.06,7,4),std(0xe7e0da,{roughness:.6}));ov.scale.set(.42,.28,.28);ov.position.set(-.3,-1.45,.2);s.add(ov);
+  const path=new THREE.CatmullRomCurve3([V(-.3,1.2,.25),V(-.1,.4,.4),V(-.45,-.5,.35),V(-.3,-1.3,.25)]);
+  s.add(new THREE.Mesh(new THREE.TubeGeometry(path,60,.03,8),glass(0xffffff,.5)));
+  const fsh=[];for(let i=0;i<16;i++){const m=new THREE.Mesh(new THREE.SphereGeometry(.08,16,12),glow(COL.gold,.95));s.add(m);fsh.push(m);}
+  const est=[];for(let i=0;i<6;i++){const m=new THREE.Mesh(new THREE.SphereGeometry(.06,16,12),glow(COL.pink,.9));s.add(m);est.push(m);}
+  const bars=[];[[.85,COL.gold,'FSH'],[1.55,COL.pink,'Oestrogen']].forEach(([x,c,t],i)=>{const b=new THREE.Mesh(new THREE.CylinderGeometry(.22,.22,1,32),std(c,{clearcoat:1,roughness:.25}));b.position.set(x,-1.75,0);s.add(b);
+    const base=new THREE.Mesh(new THREE.CylinderGeometry(.3,.3,.06,32),std(0xffffff));base.position.set(x,-1.8,0);s.add(base);
+    bars.push({b,l:wtitle(s,t,V(x,-2.1,.3),{size:.2}),x});});
+  const arrow=wtitle(s,'▲',V(.85,.9,.3),{size:.4,color:'#fff3a3'}),dn=wtitle(s,'▼',V(1.55,-.6,.3),{size:.4,color:'#ffd0e0'});
+  const n1=note(s,'Pituitary',pit.position.clone(),V(-.75,.55,.6),{size:.22,ring:.17});
+  return {s,cam,update(lt){cam.position.set(.3+Math.sin(lt*.1)*.3,.55,7.9);cam.lookAt(.3,.55,0);
+    const up=sm(.4,c2+1.5,lt);const hF=lerp(.35,2.6,up),hE=lerp(1.9,.25,sm(.2,c2,lt));
+    bars[0].b.scale.y=hF;bars[0].b.position.y=-1.8+hF/2;bars[1].b.scale.y=hE;bars[1].b.position.y=-1.8+hE/2;
+    arrow.sp.position.y=-1.8+hF+.3;dn.sp.position.y=-1.8+hE+.3;arrow.set(fade(lt,1));dn.set(fade(lt,1));bars.forEach(b=>b.l.set(fade(lt,.5)));
+    const n=Math.round(lerp(4,16,up));fsh.forEach((m,i)=>{const u=((lt*.32+i/16)%1);m.position.copy(path.getPoint(u));m.visible=i<n;m.scale.setScalar(lerp(.8,1.5,up));m.material.opacity=.95*(1-sm(.85,1,u));});
+    est.forEach((m,i)=>{const u=1-((lt*.25+i/6)%1);m.position.copy(path.getPoint(u)).add(V(.18,0,0));m.material.opacity=.9*(1-sm(0,c2*.9,lt))*(1-sm(.7,1,1-u));});
+    pit.material.emissiveIntensity=.3+.9*up*(.5+.5*Math.sin(lt*5));pit.scale.setScalar(1+.25*up*(.5+.5*Math.sin(lt*5)));
+    n1.set(fade(lt,.8));n1.face(cam);}};};
+
+// 5. twelve months without a period
+SCENES.calendar=function(cues){const {s,cam}=stage();const c2=cues[1]||4;const U=uterusCut(.85);U.g.position.y=.75;s.add(U.g);U.g.rotation.y=.15;
+  const tiles=[];for(let i=0;i<12;i++){const cx=-.84+(i%4)*.56,cy=-.72-Math.floor(i/4)*.55;const t=new THREE.Mesh(new THREE.CylinderGeometry(.24,.24,.08,32),std(COL.red,{clearcoat:1,roughness:.25}));
+    t.rotation.x=Math.PI/2;t.position.set(cx,cy,0);s.add(t);
+    const d=new THREE.Mesh(new THREE.SphereGeometry(.09,20,14),std(0xffffff,{roughness:.2}));d.scale.set(.8,1.1,.5);d.position.copy(t.position).add(V(0,0,.07));s.add(d);tiles.push({t,d});}
+  const grey=new THREE.Color(0x9fb2bd),red=new THREE.Color(COL.red);
+  const t12=title(s,'12 months, no period',0,{ny:-.8});const tm=title(s,'Menopause',0,{size:.3,color:'#173a63',accent:'rgba(255,210,63,.95)',ny:.4});
+  const tag45=title(s,'Woman over 45',0,{size:.17,color:'#e8fbff',ny:-.9});
+  return {s,cam,update(lt){cam.position.set(Math.sin(lt*.1)*.4,-.25,7.6);cam.lookAt(0,-.25,0);
+    const P=sm(.4,cues[1]?cues[1]-.3:4,lt);
+    tiles.forEach((x,i)=>{const k=cl((P*12-i)*1.5);x.t.material.color.copy(red).lerp(grey,k);x.d.visible=k<.5;x.t.position.z=.12*Math.sin(Math.PI*k);});
+    t12.set(fade(lt,1.2));tag45.set(fade(lt,1.8));tm.set(fade(lt,c2-.6));
+    U.g.rotation.y=.15+Math.sin(lt*.2)*.2;}};};
+
+// 6. hot flush: narrowed thermostat, body flushes, night sweat
+SCENES.flush=function(cues){const {s,cam}=stage();const c2=cues[1]||4;const W=woman();W.g.position.set(-.55,-.35,0);s.add(W.g);
+  const dial=new THREE.Group();dial.position.set(1.3,.55,0);s.add(dial);
+  const face=new THREE.Mesh(new THREE.CylinderGeometry(.62,.62,.1,48),std(0xffffff,{roughness:.2}));face.rotation.x=Math.PI/2;dial.add(face);
+  const rim=new THREE.Mesh(new THREE.TorusGeometry(.62,.06,12,64),std(0x334155,{metalness:.5,roughness:.3}));dial.add(rim);
+  const zone=new THREE.Mesh(new THREE.TorusGeometry(.46,.08,10,64,1),std(0x22c55e,{roughness:.3}));zone.position.z=.07;dial.add(zone);
+  const needle=new THREE.Mesh(new THREE.BoxGeometry(.04,.44,.03),std(0xef4444));needle.geometry.translate(0,.22,0);needle.position.z=.1;dial.add(needle);
+  const hub=new THREE.Mesh(new THREE.SphereGeometry(.06,16,12),std(0x111827));hub.position.z=.1;dial.add(hub);
+  const thermo=wtitle(s,'Thermostat',V(1.3,-.3,.3),{size:.2});
+  const waves=[];for(let i=0;i<10;i++){const m=new THREE.Mesh(new THREE.TorusGeometry(.18,.025,8,32,Math.PI),glow(0xff6a3d,.8));s.add(m);waves.push(m);}
+  const drops=[];for(let i=0;i<10;i++){const m=new THREE.Mesh(new THREE.SphereGeometry(.045,16,12),glass(0x9be7ff,.9,{side:THREE.FrontSide}));m.scale.y=1.4;s.add(m);drops.push(m);}
+  const moon=new THREE.Mesh(new THREE.SphereGeometry(.28,32,24),std(0xfff6c8,{emissive:0xfff1a8,emissiveIntensity:.5}));moon.position.set(1.3,-1.05,-.3);s.add(moon);
+  const flushL=title(s,'Hot flush',0,{size:.3,color:'#ffffff',accent:'rgba(239,68,68,.92)',ny:.4}),sweat=wtitle(s,'Night sweats',V(1.3,-1.6,.4),{size:.22});
+  const skin=new THREE.Color(COL.skin),hot=new THREE.Color(0xf0644f);
+  return {s,cam,update(lt){cam.position.set(.38+Math.sin(lt*.1)*.3,-.35,8.2);cam.lookAt(.38,-.35,0);
+    const nar=sm(.5,2.8,lt);zone.geometry.dispose();zone.geometry=new THREE.TorusGeometry(.46,.08,10,64,lerp(2.2,.45,nar));zone.rotation.z=Math.PI/2-lerp(2.2,.45,nar)/2;
+    const wob=lt<c2?Math.sin(lt*1.4)*.15:.9+.15*Math.sin(lt*3);needle.rotation.z=-wob;
+    const F=sm(c2,c2+1.4,lt)*(1-.4*sm(c2+3.5,c2+5,lt));W.skin.color.copy(skin).lerp(hot,F*.75);
+    waves.forEach((m,i)=>{const u=((lt*.35+i/10)%1);m.position.set(-.55+Math.sin(i*2.3)*.35,.6+u*1.9,.4);m.scale.setScalar(.8+u);m.material.opacity=F*(1-u)*.85;m.visible=F>.02;});
+    const N=sm(c2+2.6,c2+3.6,lt);moon.visible=N>.01;moon.material.opacity=N;moon.material.transparent=true;
+    drops.forEach((m,i)=>{const u=((lt*.4+hash(i*4.1))%1);m.position.set(-.55+(hash(i*2.2)-.5)*.8,1.4-u*1.4,.35);m.material.opacity=N*(1-u)*.9;m.visible=N>.01;});
+    thermo.set(fade(lt,.6));flushL.set(fade(lt,c2+.6));sweat.set(N);}};};
+
+// 7. vaginal lining: thick moist layers -> thin dry
+SCENES.tissue=function(cues){const {s,cam}=stage();const c2=cues[1]||4;const g=new THREE.Group();g.rotation.set(.42,-.55,0);s.add(g);
+  const W=3.2,D=1.8;const stroma=new THREE.Mesh(new THREE.BoxGeometry(W,.9,D),std(0xf2a7a0,{roughness:.6}));stroma.position.y=-.45;g.add(stroma);
+  for(let i=0;i<5;i++){const v=tube([V(-W/2,-.3-i*.1,-.7+i*.35),V(-.5,-.15-i*.08,-.6+i*.33),V(.6,-.35-i*.06,-.75+i*.37),V(W/2,-.25-i*.1,-.7+i*.34)],.04,std(0xc0182c,{clearcoat:1}));g.add(v);}
+  const L=9,nx=13,nz=7,cells=[];const geo=new THREE.SphereGeometry(1,16,12);
+  for(let l=0;l<L;l++){const col=new THREE.Color(0xf9c2c8).lerp(new THREE.Color(0xffe3e6),l/L);const mat=std(col,{roughness:.35,clearcoat:1});
+    const im=new THREE.InstancedMesh(geo,mat,nx*nz);g.add(im);cells.push(im);}
+  const M=new THREE.Matrix4(),q=new THREE.Quaternion(),sc=new THREE.Vector3(),ps=new THREE.Vector3();
+  const drops=[];for(let i=0;i<14;i++){const m=new THREE.Mesh(new THREE.SphereGeometry(.07+.05*hash(i),20,14),glass(0xbdf0ff,.75,{side:THREE.FrontSide}));m.scale.y=.55;g.add(m);drops.push(m);}
+  const t1=title(s,'Before: thick, moist lining',0,{ny:-.72}),t2=title(s,'After: thin, dry lining',0,{size:.24,color:'#ffffff',accent:'rgba(239,68,68,.9)',ny:-.72});
+  const pale=new THREE.Color(0xe9d6d4),tmp=new THREE.Color();
+  return {s,cam,update(lt){cam.position.set(Math.sin(lt*.1)*.4,1.0,9.6);cam.lookAt(0,0,0);
+    const thin=sm(.8,c2+.5,lt);const keep=lerp(L,2.2,thin);
+    cells.forEach((im,l)=>{const k=cl(keep-l);const h=.11;
+      for(let i=0;i<nx;i++)for(let j=0;j<nz;j++){const x=-W/2+(i+.5+(l%2)*.5)*W/nx,z=-D/2+(j+.5)*D/nz;ps.set(Math.min(x,W/2-.1),.02+l*h*1.6*(.4+.6*k),z);
+        const r=.13*(1-.35*l/L)*Math.max(k,.001);sc.set(r*1.0,r*.55,r*1.0);M.compose(ps,q,sc);im.setMatrixAt(i*nz+j,M);}
+      im.instanceMatrix.needsUpdate=true;im.visible=k>.01;tmp.set(l<3?0xf9c2c8:0xffe3e6).lerp(pale,thin*.8);im.material.color.copy(tmp);});
+    const top=.02+keep*.11*1.6;drops.forEach((m,i)=>{m.position.set((hash(i*3.3)-.5)*W*.85,top+.05,(hash(i*7.7)-.5)*D*.8);m.material.opacity=.75*(1-sm(1,c2,lt));m.visible=m.material.opacity>.02;});
+    t1.set(fade(lt,.3)*(1-fade(lt,1.8)));t2.set(fade(lt,2.2));g.rotation.y=-.55+Math.sin(lt*.15)*.15;}};};
+
+// 8. bone: trabecular struts vanish -> osteoporosis + crack
+SCENES.bone=function(cues){const {s,cam}=stage();const c2=cues[1]||4;const g=new THREE.Group();s.add(g);g.rotation.z=-.08;
+  const bm=std(COL.bone,{roughness:.45,side:THREE.DoubleSide});
+  const shaft=new THREE.Mesh(new THREE.CylinderGeometry(.42,.38,3.2,48,1,true,Math.PI/2,Math.PI),bm);shaft.position.y=-1.6;g.add(shaft);
+  const head=new THREE.Mesh(new THREE.SphereGeometry(.62,48,36,Math.PI/2,Math.PI),bm);head.position.set(-.85,.95,0);g.add(head);
+  const neck=new THREE.Mesh(new THREE.CylinderGeometry(.33,.42,1.1,40,1,true,Math.PI/2,Math.PI),bm);neck.position.set(-.42,.55,0);neck.rotation.z=.95;g.add(neck);
+  const top=new THREE.Mesh(new THREE.SphereGeometry(.5,40,30,Math.PI/2,Math.PI),bm);top.position.set(.1,.05,0);g.add(top);
+  const marrow=new THREE.Mesh(new THREE.CylinderGeometry(.3,.27,2.2,32,1,false,Math.PI/2,Math.PI),std(0xe8a24a,{roughness:.7}));marrow.position.set(0,-2.0,-.05);g.add(marrow);
+  // trabeculae inside head/neck/top
+  const r=rnd(21),pts=[];const inside=p=>{const d1=p.distanceTo(V(-.85,.95,0))<.55,d2=p.distanceTo(V(.1,.05,0))<.45;const a=V(-.85,.95,0),b=V(.05,.1,0);const ab=b.clone().sub(a),t=cl(p.clone().sub(a).dot(ab)/ab.lengthSq()),cp=a.clone().add(ab.multiplyScalar(t));return (d1||d2||p.distanceTo(cp)<.32)&&p.z<0&&p.z>-.5;};
+  while(pts.length<170){const p=V(-1.5+r()*2.2,-.5+r()*2.1,-.5+r()*.5);if(inside(p))pts.push(p);}
+  const S=[];pts.forEach((p,i)=>{let n=0;for(let j=0;j<pts.length&&n<3;j++){if(j<=i)continue;const d=p.distanceTo(pts[j]);if(d<.28&&d>.06){S.push([p,pts[j],hash(i*7.3+j)]);n++;}}});
+  const cyl=new THREE.CylinderGeometry(1,1,1,6);cyl.translate(0,.5,0);const im=new THREE.InstancedMesh(cyl,std(0xf6d48a,{roughness:.5}),S.length);g.add(im);
+  const M=new THREE.Matrix4(),Q=new THREE.Quaternion(),up=V(0,1,0);
+  const ocl=[];for(let i=0;i<6;i++){const m=new THREE.Mesh(bumpy(new THREE.SphereGeometry(.09,20,14),.25,6,i),std(COL.purple,{emissive:0x5b21b6,emissiveIntensity:.3}));g.add(m);ocl.push(m);}
+  const crack=tube([V(-.62,.42,.05),V(-.5,.55,.08),V(-.42,.48,.08),V(-.3,.62,.08),V(-.2,.55,.08)],.022,glow(0xff2d2d,1),24);g.add(crack);
+  const t1=title(s,'Strong bone',0,{size:.24,ny:-.8}),t2=title(s,'Osteoporosis',0,{size:.3,color:'#ffffff',accent:'rgba(139,92,246,.92)',ny:-.8});
+  const n1=note(s,'Hip fracture',V(-.4,.55,.1),V(.4,-.2,.6),{size:.24,ring:.2,line:0xffd0d0});
+  return {s,cam,update(lt){cam.position.set(-.4+Math.sin(lt*.1)*.3,-.55,7.2);cam.lookAt(-.4,-.55,0);
+    const P=sm(.6,c2+3,lt);
+    S.forEach(([a,b,h],i)=>{const k=h<P*.75?cl(1-(P*.75-h)*10):1;const d=b.clone().sub(a),L=d.length();Q.setFromUnitVectors(up,d.clone().normalize());
+      const w=.018*Math.max(k,.0001);M.compose(a,Q,V(w,L*Math.max(k,.0001),w));im.setMatrixAt(i,M);});im.instanceMatrix.needsUpdate=true;
+    ocl.forEach((m,i)=>{const p=pts[(i*29+Math.floor(lt*.6))%pts.length],p2=pts[(i*29+Math.floor(lt*.6)+1)%pts.length];m.position.copy(p).lerp(p2,(lt*.6)%1);m.visible=sm(c2-.5,c2+.5,lt)>.01;m.scale.setScalar(sm(c2-.5,c2+.5,lt)*(1+.1*Math.sin(lt*6+i)));});
+    const C=sm(c2+3.6,c2+4.4,lt);crack.visible=C>.01;crack.material.opacity=C;crack.scale.setScalar(1);
+    t1.set(fade(lt,.4)*(1-fade(lt,c2)));t2.set(fade(lt,c2+.4));n1.set(C);n1.face(cam);g.rotation.y=Math.sin(lt*.12)*.15;}};};
+
+// 9. postmenopausal bleeding: alarm on the lining, drip, ultrasound probe
+SCENES.bleed=function(cues){const {s,cam}=stage();const c2=cues[1]||4;const U=uterusCut(1.1);s.add(U.g);U.g.position.y=.35;
+  const drops=[];for(let i=0;i<5;i++){const m=new THREE.Mesh(new THREE.SphereGeometry(.07,20,14),std(0xb3122e,{clearcoat:1,roughness:.15}));m.scale.y=1.35;s.add(m);drops.push(m);}
+  const ring=new THREE.Mesh(new THREE.RingGeometry(1.55,1.65,64),new THREE.MeshBasicMaterial({color:0xff2d2d,transparent:true,depthWrite:false}));ring.position.set(0,.4,.2);s.add(ring);
+  const flag=title(s,'Red flag',0,{size:.3,color:'#ffffff',accent:'rgba(220,38,38,.95)',ny:.4});
+  const pr=probe();pr.position.set(1.55,-1.4,.6);pr.rotation.z=.7;s.add(pr);
+  const lbl=title(s,'Ultrasound + biopsy',0,{ny:-.8});const ca=note(s,'Rule out cancer',V(0,.55,.35),V(-.85,-1.0,.9),{size:.22,ring:.25,line:0xffd0d0});
+  return {s,cam,update(lt){cam.position.set(Math.sin(lt*.1)*.4,-.1,8.8);cam.lookAt(0,-.1,0);
+    const A=sm(.5,1.3,lt);U.lining.material.emissiveIntensity=A*(.6+.6*Math.sin(lt*5));ring.material.opacity=A*(.35+.35*Math.sin(lt*5));ring.scale.setScalar(1+.05*Math.sin(lt*5));
+    drops.forEach((m,i)=>{const u=((lt*.35+i/5)%1);m.position.set(Math.sin(i*1.7)*.04,-.95-u*1.5,.15);m.visible=A>.01;m.material.transparent=true;m.material.opacity=A*(1-sm(.8,1,u));});
+    flag.set(fade(lt,.8));const P=sm(c2,c2+1.2,lt);pr.position.set(lerp(2.6,1.1,P),lerp(-2.4,-1.35,P),.6);pr.visible=P>.01;lbl.set(fade(lt,c2+.4));ca.set(fade(lt,c2+1.8));ca.face(cam);
+    U.g.rotation.y=Math.sin(lt*.18)*.25;}};};
+
+// 10. HRT + progestogen shield
+SCENES.treat=function(cues){const {s,cam}=stage();const c2=cues[1]||4;const U=uterusCut(.78);U.g.position.set(0,-.45,0);s.add(U.g);
+  const P=pill(),T=patch(),G=gelTube();P.position.set(-1.25,1.85,0);P.rotation.set(.2,.35,-.1);T.position.set(.05,2.05,0);T.rotation.set(.15,-.1,.15);G.position.set(1.25,1.8,0);G.rotation.set(.2,-.3,-.5);s.add(P,T,G);
+  const hrt=title(s,'HRT: tablet, patch or gel',0,{ny:-.68});
+  const shield=new THREE.Mesh(new THREE.SphereGeometry(1.35,48,36),glass(0x7dd3fc,.0,{emissive:0x38bdf8,emissiveIntensity:.25}));shield.scale.set(1,1.25,.9);shield.position.copy(U.g.position);s.add(shield);
+  const sh=title(s,'+ Progestogen',0,{size:.26,color:'#173a63',accent:'rgba(255,210,63,.95)',ny:-.82});
+  const n1=note(s,'Lining protected',V(.1,-.2,.3),V(1.0,-1.35,.7),{size:.24,ring:.22});
+  const est=[];for(let i=0;i<14;i++){const m=new THREE.Mesh(new THREE.SphereGeometry(.05,12,8),glow(COL.gold,.9));s.add(m);est.push(m);}
+  return {s,cam,update(lt){cam.position.set(Math.sin(lt*.1)*.4,.55,9.4);cam.lookAt(0,.55,0);
+    const A=fade(lt,.4,1.2);[P,T,G].forEach((o,i)=>{o.scale.setScalar(A*(1+.04*Math.sin(lt*1.5+i)));o.position.y=1.9+(i===1?.15:0)+Math.sin(lt*.9+i)*.06;});hrt.set(fade(lt,.8));
+    est.forEach((m,i)=>{const u=((lt*.3+i/14)%1);const src=[P,T,G][i%3].position;m.position.set(lerp(src.x,0,u),lerp(src.y-.3,-.2,u),.3);m.material.opacity=A*.9*(1-sm(.85,1,u));});
+    const S=sm(c2,c2+1.2,lt);shield.material.opacity=S*.28;shield.scale.set(1+.02*Math.sin(lt*2),1.25,.9);sh.set(fade(lt,c2+.3));n1.set(fade(lt,c2+1.5));n1.face(cam);
+    U.lining.material.emissiveIntensity=.25*Math.max(0,sm(.5,c2,lt)-S);U.lining.scale.set(1+.25*sm(.5,c2,lt)*(1-S),1,.55);U.g.rotation.y=Math.sin(lt*.2)*.3;}};};
+
+// 11. exam tip: under forty -> FSH twice -> POI
+SCENES.tip=function(cues){const {s,cam}=stage();const c2=cues[1]||4;
+  const O=new THREE.Mesh(bumpy(new THREE.SphereGeometry(1,48,36),.05,7,9),std(0xf2d9d3,{roughness:.5}));O.scale.set(.6,.42,.42);O.position.set(-.6,.1,0);s.add(O);
+  const V1=vial(0xfde047),V2=vial(0xfde047);V1.position.set(.45,.25,0);V2.position.set(.95,.25,0);s.add(V1,V2);
+  const head=title(s,'Exam tip',0,{size:.3,color:'#173a63',accent:'rgba(255,210,63,.95)',ny:.42});
+  const u40=title(s,'Periods stop before 40',0,{ny:.28}),f2=title(s,'FSH high, twice',0,{ny:-.52});
+  const poi=title(s,'Premature ovarian insufficiency',0,{size:.24,color:'#ffffff',accent:'rgba(139,92,246,.92)',ny:-.78});
+  const gap=title(s,'4 to 6 weeks apart',0,{size:.16,color:'#e8fbff',ny:-.62});
+  return {s,cam,update(lt){cam.position.set(.15+Math.sin(lt*.1)*.3,.2,7.0);cam.lookAt(.15,.2,0);
+    head.set(fade(lt,.2));u40.set(fade(lt,.8));const a=fade(lt,2.0),b=fade(lt,3.0);V1.scale.setScalar(Math.max(a,.001));V2.scale.setScalar(Math.max(b,.001));V1.rotation.z=Math.sin(lt)*.05;V2.rotation.z=-Math.sin(lt)*.05;
+    f2.set(fade(lt,3.2));gap.set(fade(lt,3.6));poi.set(fade(lt,c2+.3));O.rotation.y=lt*.15;}};};
+
+export function makeScene(name,cues){const f=SCENES[name];if(!f)throw new Error('no scene '+name);return f(cues);}

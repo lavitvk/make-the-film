@@ -1,0 +1,25 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;width:720px;height:1280px;overflow:hidden;background:#17bdea;font-family:Inter,sans-serif}
+#pic{position:absolute;inset:0}#pic canvas{position:absolute;left:0;top:0;width:720px!important;height:1280px!important}
+#cap{position:absolute;left:0;right:0;top:215px;text-align:center;z-index:5;font:900 62px 'Inter';letter-spacing:-.5px;color:#fff;
+ -webkit-text-stroke:9px #0b1b2e;paint-order:stroke fill;text-shadow:0 6px 0 rgba(11,27,46,.55)}
+#cap.k{color:#ffe14d}
+#tag{position:absolute;left:24px;top:28px;z-index:5;font:800 19px 'Inter';color:#0b3a52;background:rgba(255,255,255,.75);padding:7px 14px;border-radius:20px;letter-spacing:.4px}
+</style></head><body><div id="pic"></div><div id="cap"></div><div id="tag">MENOPAUSE · SMLE GP</div>
+<script type="module">
+import {makeScene,THREE} from './3d/meno.js';
+const ease=x=>x<0?0:x>1?1:x*x*(3-2*x);
+let TL,KEY,SC=[],R=[];
+window.ready=Promise.all([fetch('timeline.json').then(r=>r.json()),fetch('key.json').then(r=>r.json())]).then(([tl,k])=>{TL=tl;KEY=new Set(k);window.TOTAL=tl.total;
+  for(let i=0;i<2;i++){const r=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});r.setPixelRatio(1);r.setSize(720,1280,false);r.localClippingEnabled=true;
+    r.toneMapping=THREE.NeutralToneMapping;r.toneMappingExposure=1.0;r.outputColorSpace=THREE.SRGBColorSpace;document.getElementById('pic').appendChild(r.domElement);R.push(r);}
+  SC=tl.segs.map(sg=>makeScene(sg.scene,sg.lines.map(v=>v-sg.start)));});
+const cap=document.getElementById('cap');
+window.render=t=>{const S=TL.segs;let k=0;for(let i=0;i<S.length;i++)if(t>=S[i].start)k=i;
+  const lt=t-S[k].start,fin=k>0?ease(lt/0.45):1,cur=R[k%2],oth=R[(k+1)%2];
+  SC[k].update(lt);cur.render(SC[k].s,SC[k].cam);cur.domElement.style.display='block';cur.domElement.style.opacity=fin;cur.domElement.style.zIndex=2;
+  if(k>0&&fin<1){SC[k-1].update(t-S[k-1].start);oth.render(SC[k-1].s,SC[k-1].cam);oth.domElement.style.display='block';oth.domElement.style.opacity=1;oth.domElement.style.zIndex=1;}else oth.domElement.style.display='none';
+  let w=null;for(const x of TL.words){if(t>=x.t-0.02&&t<x.e+0.12)w=x;}
+  if(w){const bare=w.w.toLowerCase().replace(/[^a-z\-']/g,'');cap.textContent=w.w;cap.className=KEY.has(bare)||KEY.has(bare.replace(/'s$/,''))?'k':'';
+    const p=Math.min(1,(t-w.t+0.02)/0.09);cap.style.transform=`scale(${0.86+0.14*ease(p)})`;cap.style.opacity=1;}else cap.style.opacity=0;};
+</script></body></html>
