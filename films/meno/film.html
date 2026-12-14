@@ -3,21 +3,21 @@
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{width:1280px;height:720px;overflow:hidden;background:#0b1430;font-family:Inter,sans-serif;color:#fff}
-#left{position:absolute;left:0;top:0;width:540px;height:720px;background:linear-gradient(180deg,#0f1b3f,#0b1430);border-right:1px solid rgba(255,255,255,.08);z-index:3}
+#left{position:absolute;left:0;top:0;width:560px;height:720px;background:linear-gradient(180deg,#0f1b3f,#0b1430);border-right:1px solid rgba(255,255,255,.08);z-index:3}
 #hdr{position:absolute;left:34px;top:24px;font-size:14px;letter-spacing:.18em;text-transform:uppercase;color:#ffb3c7;font-weight:800}
-#stem{position:absolute;left:30px;top:56px;width:484px;font-size:21px;line-height:1.58;font-weight:500;color:#e8edfb}
+#stem{position:absolute;left:34px;top:56px;width:496px;font-size:21px;line-height:1.58;font-weight:500;color:#e8edfb}
 #stem span{transition:none;border-radius:6px}
 #stem .q{font-weight:800;color:#fff}
-#opts{position:absolute;left:30px;width:484px}
+#opts{position:absolute;left:34px;width:496px}
 .opt{display:flex;align-items:center;gap:14px;border-radius:12px;padding:8px 12px;margin-bottom:8px;font-size:20px;font-weight:700;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1)}
 .opt .l{min-width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-size:16px;font-weight:800;background:#1e2a55}
-#pic{position:absolute;left:902px;top:47px;width:352px;height:626px;border-radius:22px;overflow:hidden;box-shadow:0 14px 40px rgba(0,0,0,.5);z-index:2;border:3px solid rgba(255,255,255,.85);
+#pic{position:absolute;left:592px;top:28px;width:660px;height:372px;border-radius:18px;overflow:hidden;box-shadow:0 14px 40px rgba(0,0,0,.5);z-index:2;border:3px solid rgba(255,255,255,.85);
  background:radial-gradient(ellipse 80% 45% at 50% 45%,rgba(255,255,255,.22),rgba(255,255,255,0) 70%),linear-gradient(180deg,#46d4f6 0%,#17bdea 55%,#0aa0d4 100%)}
-#pic canvas{position:absolute;left:0;top:0;width:352px;height:626px;display:none}
-#cap{position:absolute;left:902px;width:352px;top:500px;text-align:center;z-index:6;font:900 40px Inter;letter-spacing:-.5px;color:#fff;
+#pic canvas{position:absolute;left:0;top:0;width:660px;height:372px;display:none}
+#cap{position:absolute;left:592px;width:660px;top:322px;text-align:center;z-index:6;font:900 40px Inter;letter-spacing:-.5px;color:#fff;
  -webkit-text-stroke:7px #0b1b2e;paint-order:stroke fill;text-shadow:0 4px 0 rgba(11,27,46,.5)}
-#tag3{position:absolute;left:916px;top:60px;z-index:6;font:900 11px Inter;letter-spacing:.14em;color:#0b3a52;background:rgba(255,255,255,.85);padding:5px 10px;border-radius:12px}
-#card{position:absolute;left:560px;top:40px;width:326px;height:640px;z-index:2}
+#tag3{position:absolute;left:606px;top:40px;z-index:6;font:900 11px Inter;letter-spacing:.14em;color:#0b3a52;background:rgba(255,255,255,.85);padding:5px 10px;border-radius:12px}
+#card{position:absolute;left:592px;top:418px;width:660px;height:276px;z-index:2}
 #fx{position:absolute;inset:0;z-index:5;pointer-events:none}
 .lbl{font-size:15px;letter-spacing:.16em;font-weight:800;text-transform:uppercase}
 .big{font-weight:800;line-height:1.12;letter-spacing:-.01em}
@@ -84,68 +84,68 @@ function render(t){
     e.style.opacity=op;e.style.background=bgc;e.style.borderColor=bd;e.style.color=tc;e.children[0].style.background=lc;e.children[0].textContent=mark;});
   // ---- right card + svg annotations
   let h='', fx='';
-  const pic={x:560,y:34,w:0,h:80};
+  const pic={x:592,y:28,w:660,h:372};
   switch(ty){
    case 'title':
     h=`<div style="opacity:${a(0.2)};transform:translateY(${(1-a(0.2))*20}px);padding:22px 6px">
       <div class="lbl" style="color:#ffb3c7">SMLE · General Practice · ${B[0].topic}</div>
-      <div class="big" style="font-size:54px;margin-top:12px">Question ${B[0].n}</div>
+      <div class="big" style="font-size:62px;margin-top:12px">Question ${B[0].n}</div>
       <div class="sub" style="font-size:26px;margin-top:12px">${o.sub}</div></div>`; break;
    case 'read':
     h=`<div style="opacity:${a(0.2)};padding:22px 6px"><div class="lbl" style="color:#ffb3c7">Step 1</div>
-      <div class="big" style="font-size:38px;margin-top:12px">Read the stem</div><div class="sub" style="font-size:24px;margin-top:12px">Every phrase is there for a reason.</div></div>`; break;
+      <div class="big" style="font-size:44px;margin-top:12px">Read the stem</div><div class="sub" style="font-size:24px;margin-top:12px">Every phrase is there for a reason.</div></div>`; break;
    case 'opts':
     h=`<div style="opacity:${a(0.2)};padding:22px 6px"><div class="lbl" style="color:#ffb3c7">Step 2</div>
-      <div class="big" style="font-size:38px;margin-top:12px">Four options</div><div class="sub" style="font-size:24px;margin-top:12px">Don't guess yet. Decode the clues first.</div></div>`; break;
+      <div class="big" style="font-size:44px;margin-top:12px">Four options</div><div class="sub" style="font-size:24px;margin-top:12px">Don't guess yet. Decode the clues first.</div></div>`; break;
    case 'phrase': {
     const rs=rectsOf(o.p), last=rs[rs.length-1], c=COL[o.p];
     fx+=ring(rs,'#ffd166',dr(0.15));
-    if(last){const src=rs.reduce((a,r)=>r.right>a.right?r:a); const low=src.right<440; fx+=arrow(Math.min(src.right+8,530),low?src.bottom+4:src.top+src.height/2,pic.x-4,pic.y+pic.h*0.45,'#ffd166',dr(0.15+DRAW*0.8),low);}
+    if(last){const src=rs.reduce((a,r)=>r.right>a.right?r:a); const low=src.right<440; fx+=arrow(Math.min(src.right+8,548),low?src.bottom+4:src.top+src.height/2,pic.x-6,pic.y+pic.h*0.45,'#ffd166',dr(0.15+DRAW*0.8),low);}
     const t1=S.lines.length>1?at(1):1.6;
     h=`<div style="opacity:${a(0.3)};transform:translateY(${(1-a(0.3))*16}px);padding:16px 6px">
       <span class="lbl pill" style="background:${c};color:#0b1430">${o.lbl}</span>
-      <div class="big" style="font-size:${o.big.length>24?28:34}px;margin-top:14px">${o.big}</div>
+      <div class="big" style="font-size:${o.big.length>30?34:40}px;margin-top:14px">${o.big}</div>
       <div class="sub" style="font-size:23px;margin-top:12px;opacity:${a(t1)}">→ ${o.sub}</div></div>`; break; }
    case 'concept': {
     const rs=rectsOf(o.p), last=rs[rs.length-1];
     fx+=ring(rs,'#ffd166',dr(0.15));
-    if(last){const src=rs.reduce((a,r)=>r.right>a.right?r:a); const low=src.right<440; fx+=arrow(Math.min(src.right+8,530),low?src.bottom+4:src.top+src.height/2,pic.x-4,pic.y+pic.h*0.45,'#ffd166',dr(0.15+DRAW*0.8),low);}
+    if(last){const src=rs.reduce((a,r)=>r.right>a.right?r:a); const low=src.right<440; fx+=arrow(Math.min(src.right+8,548),low?src.bottom+4:src.top+src.height/2,pic.x-6,pic.y+pic.h*0.45,'#ffd166',dr(0.15+DRAW*0.8),low);}
     const n=o.rows.length, t1=at(1), span=Math.max(2,(S.lines.length>1?(TL.segs[k].end_audio-S.lines[1]):3)*0.8), fs=n>3?19:22;
     h=`<div style="padding:4px 6px;opacity:${a(0.2)}"><div class="big" style="font-size:22px;color:#ffb3c7">${o.title}</div>`+
       o.rows.map(([nm,d],i)=>{const t0=t1+i*span/n, on=o.hi.includes(i), g=on?ease(cl((lt-t0-0.8)/0.5)):0;
         return `<div style="display:flex;align-items:center;gap:14px;margin-top:${n>3?6:8}px;padding:${n>3?5:7}px 12px;border-radius:12px;background:rgba(16,185,129,${0.85*g});border:1px solid rgba(255,255,255,${on?0.25:0.08});opacity:${a(t0)};transform:translateX(${(1-a(t0))*-24}px)">
-          <div><div style="font-size:${fs}px;font-weight:800;line-height:1.15">${on&&g>.5?'✓ ':''}${nm}</div>
-          <div style="font-size:${fs-4}px;font-weight:600;color:#e2e8f8;line-height:1.2;margin-top:2px">${d}</div></div></div>`;}).join('')+`</div>`; break; }
+          <div style="flex:0 0 ${n>3?215:300}px;font-size:${fs+1}px;font-weight:800;line-height:1.15;${n>3?"white-space:nowrap":""}">${on&&g>.5?'✓ ':''}${nm}</div>
+          <div style="font-size:${fs-2}px;font-weight:600;color:#e2e8f8;line-height:1.2">${d}</div></div>`;}).join('')+`</div>`; break; }
    case 'answer': {
     o.rings.forEach((pid,i)=>fx+=ring(rectsOf(pid),'#34d399',dr(0.3+i*0.5)));
     h=`<div style="padding:16px 6px;opacity:${a(0.2)};transform:scale(${P(0.2)});transform-origin:left center">
       <span class="lbl pill" style="background:#10b981">✓ Correct answer</span>
-      <div class="big" style="font-size:${o.big.length>18?30:38}px;margin-top:14px">${o.big}</div>
+      <div class="big" style="font-size:46px;margin-top:14px">${o.big}</div>
       <div class="sub" style="font-size:23px;margin-top:12px;opacity:${a(at(1))}">${o.sub}</div></div>`; break; }
    case 'mgmt': {
     const n=o.rows.length;
     h=`<div style="padding:4px 6px;opacity:${a(0.2)}"><span class="lbl pill" style="background:#3b82f6">${o.title}</span>`+
       o.rows.map(([nm,d],i)=>{const t0=at(i+1);
         return `<div style="display:flex;align-items:center;gap:14px;margin-top:9px;padding:7px 12px;border-radius:12px;background:rgba(59,130,246,.16);border:1px solid rgba(147,197,253,.35);opacity:${a(t0)};transform:translateX(${(1-a(t0))*-24}px)">
-          <div><div style="font-size:20px;font-weight:800;line-height:1.15;color:#bfdbfe">${nm}</div>
-          <div style="font-size:18px;font-weight:600;color:#fff;line-height:1.2;margin-top:2px">${d}</div></div></div>`;}).join('')+`</div>`; break; }
+          <div style="flex:0 0 205px;font-size:20px;font-weight:800;line-height:1.15;color:#bfdbfe">${nm}</div>
+          <div style="font-size:19px;font-weight:600;color:#fff;line-height:1.2">${d}</div></div>`;}).join('')+`</div>`; break; }
    case 'wrong': {
     const oe=document.getElementById('opts').children[o.o].getBoundingClientRect();
-    fx+=arrow(oe.right-4,oe.top+oe.height/2,pic.x-4,pic.y+pic.h*0.6,'#fca5a5',dr(0.3));
+    fx+=arrow(oe.right-4,oe.top+oe.height/2,pic.x-6,pic.y+pic.h*0.55,'#fca5a5',dr(0.3));
     if(o.p){const rs=rectsOf(o.p); fx+=ring(rs,'#f87171',dr(at(1)));}
     h=`<div style="padding:16px 6px;opacity:${a(0.2)};transform:translateY(${(1-a(0.2))*16}px)">
       <span class="lbl pill" style="background:#ef4444">✕ ${'ABCD'[o.o]} · ${B[0].opts[o.o]}</span>
-      <div class="big" style="font-size:${o.big.length>24?28:34}px;margin-top:14px">${o.big}</div>
+      <div class="big" style="font-size:${o.big.length>30?34:40}px;margin-top:14px">${o.big}</div>
       <div class="sub" style="font-size:22px;margin-top:12px;opacity:${a(at(1))}">→ ${o.sub}</div></div>`; break; }
    case 'rule':
     h=`<div style="padding:4px 6px"><div class="lbl" style="color:#ffb3c7;opacity:${a(0.1)}">Remember</div>`+
-      o.items.map(([s,r,c],i)=>{const t0=0.4+i*(at(1)-0.6)/o.items.length;return `<div style="margin-top:12px;opacity:${a(t0)};transform:scale(${P(t0)});transform-origin:left center">
-        <div style="font-size:21px;font-weight:700">${s}</div>
-        <div class="pill" style="background:${c};font-weight:800;font-size:${r.length>16?15:18}px;margin-top:5px;white-space:nowrap">→ ${r}</div></div>`}).join('')+
+      o.items.map(([s,r,c],i)=>{const t0=0.4+i*(at(1)-0.6)/o.items.length;return `<div style="display:flex;align-items:center;gap:12px;margin-top:9px;opacity:${a(t0)};transform:scale(${P(t0)});transform-origin:left center">
+        <div style="width:330px;font-size:22px;font-weight:700">${s}</div><div style="font-size:24px;font-weight:800">→</div>
+        <div class="pill" style="background:${c};font-weight:800;font-size:${r.length>12?17:21}px;min-width:150px;text-align:center;white-space:nowrap">${r}</div></div>`}).join('')+
       `<div class="sub" style="font-size:22px;margin-top:14px;color:#fff;opacity:${a(at(1))}">${o.note}</div></div>`; break;
    case 'outro':
     h=`<div style="padding:22px 6px;opacity:${a(0.2)}"><div class="lbl" style="color:#ffb3c7">${o.big}</div>
-      <div class="big" style="font-size:${o.acc.length>24?30:40}px;margin-top:12px;color:#6ee7b7">${o.acc}</div></div>`; break;
+      <div class="big" style="font-size:${o.acc.length>24?40:56}px;margin-top:12px;color:#6ee7b7">${o.acc}</div></div>`; break;
   }
   const PH=o.ph&&(ty==='phrase'||ty==='answer'||ty==='wrong')?o.ph:null;
   if(PH) h=`<div style="width:${ty==='answer'?400:395}px">${h}</div>`;
@@ -178,13 +178,13 @@ window.ready=Promise.all([fetch('timeline_q'+QN+'.json').then(r=>r.json()),fetch
 <script>window.S3Dready=new Promise(r=>window._s3d=r);</script>
 <script type="module">
 import {makeScene,setMode,THREE} from './3d/meno.js';
-const W=352,H=626; let R=[],SC=[];setMode(W/H,false,0.68);
+const W=660,H=372; let R=[],SC=[];setMode(W/H,false,1.15);
 window._s3d({init(pic,b,tl){
   const dpr=Math.max(1,window.devicePixelRatio||1);
   for(let i=0;i<2;i++){const r=new THREE.WebGLRenderer({antialias:true,alpha:true,preserveDrawingBuffer:true});r.setPixelRatio(dpr);r.setSize(W,H,false);r.localClippingEnabled=true;r.setClearColor(0x000000,0);
     r.toneMapping=THREE.NeutralToneMapping;r.toneMappingExposure=1.0;r.outputColorSpace=THREE.SRGBColorSpace;pic.appendChild(r.domElement);R.push(r);}
   SC=b.map((x,k)=>makeScene(x.img,tl.segs[k].lines.map(v=>v-tl.segs[k].start)));
-  SC.forEach((c,k)=>{if(/^(steps|vein|scan|snri|breast)/.test(b[k].img)){c.cam.zoom=0.5;c.cam.updateProjectionMatrix();}});
+  SC.forEach((c,k)=>{if(/^(steps|vein|scan|snri|breast)/.test(b[k].img)){c.cam.zoom=1.05;c.cam.updateProjectionMatrix();}});
   window.S3D={draw(k,lt,op,plt){
     const cur=R[k%2],oth=R[(k+1)%2];
     SC[k].update(lt); cur.render(SC[k].s,SC[k].cam); cur.domElement.style.display='block'; cur.domElement.style.opacity=op; cur.domElement.style.zIndex=2;
