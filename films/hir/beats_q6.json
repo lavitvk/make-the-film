@@ -159,7 +159,14 @@ null,
 "p": "p2",
 "lbl": "Clue 2 · The problem",
 "big": "Facial hair",
-"sub": "Treat the hirsutism"
+"sub": "Treat the hirsutism",
+"ph": {
+"src": "photos/hirsutism_chin.jpg",
+"cap": "Coarse terminal hair on the chin",
+"cr": "Photo: Drhan9394 · CC0 · Wikimedia Commons",
+"pos": "center 80%",
+"tag": ""
+}
 },
 "lines": [
 "She is distressed by facial hair.",

@@ -181,7 +181,14 @@ null,
 "p": "p3",
 "lbl": "Clue 3 · The key clue",
 "big": "Acne + chin hair",
-"sub": "Clinical hyperandrogenism"
+"sub": "Clinical hyperandrogenism",
+"ph": {
+"src": "photos/hirsutism_chin.jpg",
+"cap": "Coarse terminal hair on the chin",
+"cr": "Photo: Drhan9394 · CC0 · Wikimedia Commons",
+"pos": "center 80%",
+"tag": ""
+}
 },
 "lines": [
 "The key clue: acne and coarse chin hair.",
@@ -248,7 +255,14 @@ null,
 "p3"
 ],
 "big": "C · Polycystic ovary syndrome",
-"sub": "Anovulation + androgen signs → PCOS"
+"sub": "Anovulation + androgen signs → PCOS",
+"ph": {
+"src": "photos/pcos_ultrasound.jpg",
+"cap": "Polycystic ovary on transvaginal scan",
+"cr": "Photo: Schomynv · CC0 · Wikimedia Commons",
+"pos": "center",
+"tag": "Real scan"
+}
 },
 "lines": [
 "So the answer is C, polycystic ovary syndrome.",

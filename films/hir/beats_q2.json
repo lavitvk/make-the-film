@@ -148,7 +148,14 @@ null,
 "p": "p2",
 "lbl": "Clue 1 · The speed",
 "big": "Rapid: 4 months",
-"sub": "Red flag"
+"sub": "Red flag",
+"ph": {
+"src": "photos/hirsutism_chin.jpg",
+"cap": "Coarse terminal hair on the chin",
+"cr": "Photo: Drhan9394 · CC0 · Wikimedia Commons",
+"pos": "center 80%",
+"tag": ""
+}
 },
 "lines": [
 "Let us decode the clues. The hair growth is rapid, over just four months.",

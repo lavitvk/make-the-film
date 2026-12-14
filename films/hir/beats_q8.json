@@ -137,7 +137,14 @@ null,
 "p": "p1",
 "lbl": "Clue 1 · The cause",
 "big": "PCOS",
-"sub": "Anovulation"
+"sub": "Anovulation",
+"ph": {
+"src": "photos/pcos_ultrasound.jpg",
+"cap": "Polycystic ovary on transvaginal scan",
+"cr": "Photo: Schomynv · CC0 · Wikimedia Commons",
+"pos": "center",
+"tag": "Real scan"
+}
 },
 "lines": [
 "Let us decode the clues. She has P C O S.",
@@ -248,7 +255,14 @@ null,
 "p3"
 ],
 "big": "D · Endometrial carcinoma",
-"sub": "Anovulation + obesity → endometrial cancer"
+"sub": "Anovulation + obesity → endometrial cancer",
+"ph": {
+"src": "photos/endometrial_hyperplasia.jpg",
+"cap": "Endometrial hyperplasia (biopsy)",
+"cr": "Image: Nephron · CC BY-SA 3.0 · Wikimedia Commons",
+"pos": "center",
+"tag": "Real biopsy"
+}
 },
 "lines": [
 "So the answer is D, endometrial carcinoma.",

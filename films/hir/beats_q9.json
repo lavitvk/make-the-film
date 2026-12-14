@@ -143,7 +143,14 @@ null,
 "p": "p1",
 "lbl": "Clue 1 · The cause",
 "big": "PCOS",
-"sub": "Androgen + anovulation"
+"sub": "Androgen + anovulation",
+"ph": {
+"src": "photos/pcos_ultrasound.jpg",
+"cap": "Polycystic ovary on transvaginal scan",
+"cr": "Photo: Schomynv · CC0 · Wikimedia Commons",
+"pos": "center",
+"tag": "Real scan"
+}
 },
 "lines": [
 "Let us decode the clues. She has P C O S.",
@@ -187,7 +194,14 @@ null,
 "p": "p3",
 "lbl": "Clue 3 · The key clue",
 "big": "Acanthosis nigricans",
-"sub": "Sign of insulin resistance"
+"sub": "Sign of insulin resistance",
+"ph": {
+"src": "photos/acanthosis.jpg",
+"cap": "Dark, thick, velvety skin",
+"cr": "Photo: Vassia Atanassova (Spiritia) · CC BY-SA 4.0 · Wikimedia Commons",
+"pos": "center 65%",
+"tag": ""
+}
 },
 "lines": [
 "The key clue: dark velvety skin on her neck.",

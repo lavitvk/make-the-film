@@ -22,7 +22,7 @@ html,body{width:1280px;height:720px;overflow:hidden;background:#0b1430;font-fami
 </style></head>
 <body>
 <div id="left"><div id="hdr"></div><div id="stem"></div><div id="opts"></div></div>
-<div id="pic"></div><div id="card"></div><svg id="fx" width="1280" height="720"></svg>
+<div id="pic"></div><div id="card"></div><div id="phs" style="position:absolute;left:1002px;top:430px;width:250px;z-index:2"></div><svg id="fx" width="1280" height="720"></svg>
 <script>
 let TL=null,B=null; const QN=new URLSearchParams(location.search).get('q')||'1';
 const SP=0.6; // picture speed
@@ -141,6 +141,10 @@ function render(t){
     h=`<div style="padding:22px 6px;opacity:${a(0.2)}"><div class="lbl" style="color:#ffb3c7">${o.big}</div>
       <div class="big" style="font-size:${o.acc.length>24?40:56}px;margin-top:12px;color:#6ee7b7">${o.acc}</div></div>`; break;
   }
+  const PH=o.ph&&(ty==='phrase'||ty==='answer'||ty==='wrong')?o.ph:null;
+  if(PH) h=`<div style="width:${ty==='answer'?400:395}px">${h}</div>`;
+  document.querySelectorAll('#phs > div').forEach(e=>{const on=PH&&e.dataset.src===PH.src, g=on?a(0.7)*out:0;
+    e.style.display=g>0.001?'block':'none'; e.style.opacity=g; e.style.transform=`translateY(${(1-a(0.7))*18}px) scale(${0.96+0.04*a(0.7)})`;});
   const cd=document.getElementById('card'); cd.innerHTML=h; cd.style.opacity=ty==='outro'?1:out;
   const f=document.getElementById('fx'); f.innerHTML=fx; f.style.opacity=out;
   document.body.style.opacity=Math.max(0,Math.min(t/0.8,(TL.total-t)/1.5,1));
@@ -150,7 +154,16 @@ window.ready=Promise.all([fetch('timeline_q'+QN+'.json').then(r=>r.json()),fetch
   document.getElementById('hdr').textContent=`${b[0].topic} · Question ${QN} of 10`; {const hd=document.getElementById('hdr'); if(hd.textContent.length>44){hd.style.whiteSpace='nowrap';hd.style.fontSize='12px';hd.style.letterSpacing='.08em';}}
   document.getElementById('stem').innerHTML=b[0].stem.map(([s,p,si])=>`<span data-s="${si}"${p?` data-p="${p}"`:''}${si===5?' class="q"':''}>${s}</span>`).join('');
   document.getElementById('opts').innerHTML=b[0].opts.map(s=>`<div class="opt"><div class="l"></div><div>${s}</div></div>`).join('');
-  return window.S3Dready.then(api=>api.init(document.getElementById('pic'),b,tl));});
+  const phs={};b.forEach(x=>{if(x.ov.ph) phs[x.ov.ph.src]=x.ov.ph;});
+  const box=document.getElementById('phs');
+  box.innerHTML=Object.values(phs).map(p=>`<div data-src="${p.src}" style="position:absolute;left:0;top:0;width:250px;display:none">
+    <div style="width:250px;height:196px;border-radius:14px;overflow:hidden;border:2px solid rgba(255,255,255,.28);box-shadow:0 10px 28px rgba(0,0,0,.45);position:relative;background:#000">
+    <img src="${p.src}" style="width:100%;height:100%;object-fit:cover;object-position:${p.pos||'center'}">
+    <span class="lbl pill" style="position:absolute;left:8px;top:8px;background:rgba(11,20,48,.86);font-size:11px;letter-spacing:.12em;padding:4px 9px;color:#ffd166">${p.tag||'Real patient'}</span></div>
+    <div style="font-size:15px;font-weight:800;margin-top:7px;line-height:1.2">${p.cap}</div>
+    <div style="font-size:10px;color:#9fb0d8;margin-top:3px;line-height:1.25">${p.cr}</div></div>`).join('');
+  const dec=[...box.querySelectorAll('img')].map(im=>im.decode().catch(()=>{}));
+  return Promise.all(dec).then(()=>window.S3Dready).then(api=>api.init(document.getElementById('pic'),b,tl));});
 </script>
 <script>window.S3Dready=new Promise(r=>window._s3d=r);</script>
 <script type="module">

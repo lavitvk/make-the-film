@@ -191,7 +191,14 @@ null,
 "p": "p4",
 "lbl": "Clue 3 · The key clue",
 "big": "No virilisation",
-"sub": "No red flags"
+"sub": "No red flags",
+"ph": {
+"src": "photos/hirsutism_chin.jpg",
+"cap": "Coarse terminal hair on the chin",
+"cr": "Photo: Drhan9394 · CC0 · Wikimedia Commons",
+"pos": "center 80%",
+"tag": ""
+}
 },
 "lines": [
 "The key clue: no virilisation.",

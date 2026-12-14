@@ -21,9 +21,16 @@ WT = [['Lose', '5 to 10% of body weight'], ['Insulin falls', 'less ovarian andro
       ['Benefits', 'ovulation, hair, diabetes risk'], ['Add', 'metformin if glucose abnormal']]
 CUS = [['Screen', '1 mg overnight dexamethasone'], ['Or', '24 h urine cortisol, night saliva'],
        ['Normal', 'morning cortisol suppressed'], ["Cushing's", 'cortisol stays high']]
+PHOTO = {
+ 'chin': ('photos/hirsutism_chin.jpg', 'Coarse terminal hair on the chin', 'Photo: Drhan9394 · CC0 · Wikimedia Commons', 'center 80%'),
+ 'pcos': ('photos/pcos_ultrasound.jpg', 'Polycystic ovary on transvaginal scan', 'Photo: Schomynv · CC0 · Wikimedia Commons', 'center', 'Real scan'),
+ 'acn': ('photos/acanthosis.jpg', 'Dark, thick, velvety skin', 'Photo: Vassia Atanassova (Spiritia) · CC BY-SA 4.0 · Wikimedia Commons', 'center 65%'),
+ 'cush': ('photos/cushing_striae.jpg', 'Purple striae + abdominal hair', 'Photo: Celik O, Niyazoglu M, Soylu H, Kadioglu P · CC BY 2.5 · Wikimedia Commons', 'center 85%'),
+ 'endo': ('photos/endometrial_hyperplasia.jpg', 'Endometrial hyperplasia (biopsy)', 'Image: Nephron · CC BY-SA 3.0 · Wikimedia Commons', 'center', 'Real biopsy'),
+}
 Q = []
 
-Q.append(dict(n=1, topic='Polycystic ovary syndrome', stopic='Polycystic ovary syndrome',
+Q.append(dict(n=1, photos={'p3':'chin','answer':'pcos'}, topic='Polycystic ovary syndrome', stopic='Polycystic ovary syndrome',
  stem=['A [24-year-old woman](p1) has had [irregular periods since menarche](p2).',
        'She has [acne and coarse chin hair](p3); her BMI is 31.',
        'What is the [most likely diagnosis](p4)?'],
@@ -59,7 +66,7 @@ Q.append(dict(n=1, topic='Polycystic ovary syndrome', stopic='Polycystic ovary s
    ['Remember it like this. Slow onset with irregular cycles: P C O S. Rapid virilisation: think tumour. High seventeen hydroxy progesterone: C A H.',
     'P C O S needs two of three criteria, after excluding the rest.'])))
 
-Q.append(dict(n=2, topic='Androgen-secreting ovarian tumour', stopic='Androgen secreting ovarian tumour',
+Q.append(dict(n=2, photos={'p2':'chin'}, topic='Androgen-secreting ovarian tumour', stopic='Androgen secreting ovarian tumour',
  stem=['A [29-year-old woman](p1) has [rapidly worsening hair growth](p2) over 4 months.',
        'She has [a deep voice, temporal balding and clitoromegaly](p3).',
        '[Testosterone is markedly raised](p4); DHEA-S is normal.',
@@ -169,7 +176,7 @@ Q.append(dict(n=4, topic='Non-classic CAH', stopic='Non classic congenital adren
    ['Remember it like this. High seventeen hydroxy progesterone: twenty one hydroxylase. Borderline: do a synacthen test. With hypertension: eleven beta hydroxylase.',
     'Non classic C A H mimics P C O S.'])))
 
-Q.append(dict(n=5, topic='Initial test for hirsutism', stopic='The initial test for hirsutism',
+Q.append(dict(n=5, photos={'p4':'chin'}, topic='Initial test for hirsutism', stopic='The initial test for hirsutism',
  stem=['A [26-year-old woman](p1) has [hirsutism for 3 years](p2); her FG score is 16.',
        'Her [periods are regular](p3) and there is [no virilisation](p4).',
        'What is the [initial blood test](p5)?'],
@@ -205,7 +212,7 @@ Q.append(dict(n=5, topic='Initial test for hirsutism', stopic='The initial test 
    ['Remember it like this. A score of eight or more: test testosterone. Normal testosterone with regular cycles: idiopathic. Very high testosterone: find the tumour.',
     'Start with an early morning testosterone.'])))
 
-Q.append(dict(n=6, topic='First-line drug for hirsutism', stopic='The first line drug for hirsutism',
+Q.append(dict(n=6, photos={'p2':'chin'}, topic='First-line drug for hirsutism', stopic='The first line drug for hirsutism',
  stem=['A [22-year-old woman with PCOS](p1) is [distressed by facial hair](p2).',
        'She [does not want pregnancy now](p3); her BMI is 24.',
        'What is the [first-line drug treatment](p4)?'],
@@ -277,7 +284,7 @@ Q.append(dict(n=7, topic='When the pill is not enough', stopic='When the pill is
    ['Remember it like this. After six months of the pill: review. Poor response: add spironolactone. And always: contraception.',
     'An anti androgen always needs contraception.'])))
 
-Q.append(dict(n=8, topic='Long-term risk in PCOS', stopic='Long term risk in P C O S',
+Q.append(dict(n=8, photos={'p1':'pcos','answer':'endo'}, topic='Long-term risk in PCOS', stopic='Long term risk in P C O S',
  stem=['A [33-year-old woman with PCOS](p1) has [only 3 periods a year](p2).',
        'She is [obese and takes no treatment](p3).',
        'Which [long-term risk](p4) is most increased?'],
@@ -313,7 +320,7 @@ Q.append(dict(n=8, topic='Long-term risk in PCOS', stopic='Long term risk in P C
    ['Remember it like this. Fewer than four bleeds a year: protect the lining. Unopposed oestrogen: endometrial risk. A progestogen sheds the lining.',
     'No ovulation means no progesterone, and a cancer risk.'])))
 
-Q.append(dict(n=9, topic='First step in obese PCOS', stopic='The first step in obese P C O S',
+Q.append(dict(n=9, photos={'p1':'pcos','p3':'acn'}, topic='First step in obese PCOS', stopic='The first step in obese P C O S',
  stem=['A [27-year-old woman with PCOS](p1) has a [BMI of 34](p2).',
        'She has [dark velvety skin on the back of her neck](p3).',
        'Her hirsutism and irregular cycles are her main concerns.',
@@ -351,7 +358,7 @@ Q.append(dict(n=9, topic='First step in obese PCOS', stopic='The first step in o
    ['Remember it like this. Obese P C O S: lose five to ten percent. Abnormal glucose: metformin. Wants a baby: letrozole.',
     'Weight loss breaks the insulin loop.'])))
 
-Q.append(dict(n=10, topic="Hirsutism with Cushing's signs", stopic="Hirsutism with Cushing's signs",
+Q.append(dict(n=10, photos={'p3':'cush'}, topic="Hirsutism with Cushing's signs", stopic="Hirsutism with Cushing's signs",
  stem=['A [38-year-old woman](p1) has [new hirsutism and central weight gain](p2).',
        'She has [purple abdominal striae](p3) and [easy bruising](p4).',
        'What is the [best initial test](p5)?'],

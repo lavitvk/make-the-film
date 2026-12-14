@@ -1,6 +1,6 @@
 # spec.py -> beats_q{n}.json + lines_q{n}.json (stem-on-screen MCQ films)
 import json, re, sys
-from spec import Q
+from spec import Q, PHOTO
 TOPIC = 'Hirsutism and Virilization'
 STOPIC = 'Hirsutism and virilization'
 NUM = 'one two three four five six seven eight nine ten'.split()
@@ -42,6 +42,13 @@ for q in Q:
     nxt = f"Next: question {NUM[n]}." if n < len(Q) else "That completes hirsutism and virilization. Remember: slow onset with irregular cycles is usually P C O S, but rapid change or virilisation is a tumour until proven otherwise; high testosterone with normal D H E A sulphate points to the ovary, a high D H E A sulphate to the adrenal; a high seventeen hydroxy progesterone means non classic C A H; the first test is an early morning testosterone; treat with the combined pill first, add spironolactone after six months with contraception, and protect the endometrium in women who rarely bleed."
     beat(r[2], {'type': 'outro', 'big': 'Next' if n < len(Q) else 'Topic complete',
                 'acc': f"Q{n+1} · {Q[n]['topic']}" if n < len(Q) else 'COC first · DHEA-S = adrenal · rapid = tumour'}, [nxt])
+    PHQ = q.get('photos', {})
+    for b in B:
+        key = b['ov'].get('p') if b['ov']['type'] == 'phrase' else b['ov']['type']
+        if b['ov']['type'] == 'wrong': key = 'w%d' % b['ov']['o']
+        if key in PHQ:
+            src, cap, cr, *rest = PHOTO[PHQ[key]]
+            b['ov']['ph'] = dict(src=src, cap=cap, cr=cr, pos=(rest + ['center'])[0], tag=(rest + ['', 'Real patient'])[1])
     B[0].update(stem=parse(q['stem']), opts=q['opts'], ok=q['ok'], topic=TOPIC, n=n)
     json.dump(B, open(f'beats_q{n}.json', 'w'), ensure_ascii=False, indent=0)
     L = [l for b in B for l in b['lines']]

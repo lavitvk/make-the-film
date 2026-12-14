@@ -169,7 +169,14 @@ null,
 "p": "p3",
 "lbl": "Clue 2 · The skin",
 "big": "Purple striae",
-"sub": "Specific sign"
+"sub": "Specific sign",
+"ph": {
+"src": "photos/cushing_striae.jpg",
+"cap": "Purple striae + abdominal hair",
+"cr": "Photo: Celik O, Niyazoglu M, Soylu H, Kadioglu P · CC BY 2.5 · Wikimedia Commons",
+"pos": "center 85%",
+"tag": ""
+}
 },
 "lines": [
 "She has purple abdominal striae.",
