@@ -361,7 +361,7 @@ Q.append(dict(n=10, topic="Hirsutism with Cushing's signs", stopic="Hirsutism wi
  opts=['1 mg overnight dexamethasone test', 'Random serum cortisol', 'CT of the adrenal glands', 'Serum ACTH'],
  sopts=['A one milligram overnight dexamethasone test', 'A random serum cortisol', 'A C T of the adrenal glands', 'Serum A C T H'], ok=0,
  clues=[
-  ('p2', 'body|cush=1|zones=chin|lab=Central weight gain', 'Clue 1 · The body', 'Central weight gain', 'Not simple obesity',
+  ('p2', 'body|cush=1|lab=Central weight gain', 'Clue 1 · The body', 'Central weight gain', 'Not simple obesity',
    ["Let us decode the clues. New hirsutism with central weight gain.", 'Fat gathers on the trunk, not the limbs.']),
   ('p3', 'body|cush=1|lab=Purple striae', 'Clue 2 · The skin', 'Purple striae', 'Specific sign',
    ['She has purple abdominal striae.', "Wide purple stretch marks are typical of Cushing's."]),

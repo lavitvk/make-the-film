@@ -520,8 +520,8 @@ function head(o={}){const g=new THREE.Group(),sk=std(C.skin,{roughness:.55,clear
   const hairM=std(0x3b2416,{roughness:.7,side:THREE.DoubleSide});
   const capT=o.bald?Math.PI*.30:Math.PI*.40;
   const cap=new THREE.Mesh(new THREE.SphereGeometry(1.05,64,40,0,Math.PI*2,0,capT),hairM);cap.scale.set(.84,1.02,.9);cap.rotation.x=-.32;g.add(cap);
-  const back=new THREE.Mesh(new THREE.SphereGeometry(1.06,48,32,Math.PI*.55,Math.PI*.9,0,Math.PI*.78),hairM);back.scale.set(.86,1.04,.92);g.add(back);
-  if(!o.bald){const fr=new THREE.Mesh(new THREE.SphereGeometry(1.06,48,24,-Math.PI*.12+Math.PI*1.5,Math.PI*.24,Math.PI*.18,Math.PI*.14),hairM);fr.scale.set(.84,1.02,.9);g.add(fr);}
+  const back=new THREE.Mesh(new THREE.SphereGeometry(1.06,48,32,Math.PI*1.03,Math.PI*.94,0,Math.PI*.78),hairM);back.scale.set(.86,1.04,.92);g.add(back);
+  if(!o.bald){const fr=new THREE.Mesh(new THREE.SphereGeometry(1.06,48,24,Math.PI*.38,Math.PI*.24,Math.PI*.18,Math.PI*.14),hairM);fr.scale.set(.84,1.02,.9);g.add(fr);}
   return g;}
 function figure(col=0xf2c4a8,o={}){const g=new THREE.Group(),m=std(col,{roughness:.55,clearcoat:.2}),w=o.wide||1;
   const hd=new THREE.Mesh(new THREE.SphereGeometry(.3,32,24),m);hd.scale.set(o.moon?1.15:1,1.08,1);hd.position.y=1.42;g.add(hd);
@@ -530,7 +530,7 @@ function figure(col=0xf2c4a8,o={}){const g=new THREE.Group(),m=std(col,{roughnes
   const hip=new THREE.Mesh(new THREE.SphereGeometry(.4,24,16),m);hip.scale.set(1.05,.6,.7);hip.position.y=-.12;g.add(hip);
   for(const s of[-1,1]){const ar=new THREE.Mesh(new THREE.CapsuleGeometry(.09,.85,6,12),m);ar.position.set(s*(.5*w+.06),.42,0);ar.rotation.z=s*.12;g.add(ar);
     const lg=new THREE.Mesh(new THREE.CapsuleGeometry(.14,1.15,6,12),m);lg.position.set(s*.2,-.9,0);g.add(lg);}
-  const hairM=std(0x3b2416,{roughness:.7});const hc=new THREE.Mesh(new THREE.SphereGeometry(.32,32,16,0,Math.PI*2,0,Math.PI*.55),hairM);hc.position.y=1.47;hc.rotation.x=-.25;g.add(hc);
+  const hairM=std(0x3b2416,{roughness:.7});const hc=new THREE.Mesh(new THREE.SphereGeometry(.32,32,16,0,Math.PI*2,0,Math.PI*.55),hairM);hc.position.set(0,1.47,-.03);hc.rotation.x=-.35;g.add(hc);
   return g;}
 const ZONES={lip:[V(0,1.31,.27),V(0,0,1),[.16,.03]],chin:[V(0,1.17,.2),V(0,-.3,1),[.18,.06]],chest:[V(0,.72,.24),V(0,0,1),[.4,.25]],
   abd:[V(0,.28,.24),V(0,0,1),[.3,.22]],low:[V(0,-.05,.25),V(0,0,1),[.22,.16]],arm:[V(.56,.55,.06),V(1,0,.4),[.05,.4]],
@@ -543,26 +543,26 @@ Object.assign(SCENES,{
     const ZF={lip:[V(0,-.33,.8),V(0,-.15,1),[.36,.06,.05],40],chin:[V(0,-.9,.55),V(0,-.7,.7),[.5,.18,.2],70],cheek:[V(.46,-.45,.58),V(.6,-.2,.8),[.16,.3,.1],30],
       cheekL:[V(-.46,-.45,.58),V(-.6,-.2,.8),[.16,.3,.1],30]};
     zs.forEach((z,i)=>{const d=ZF[z];if(d)T.push(hairTufts(h,d[0],d[1],d[3],d[2],11+i,.08,.011));if(z==='cheek'){const e=ZF.cheekL;T.push(hairTufts(h,e[0],e[1],e[3],e[2],31,.08,.011));}});
-    const acne=[];if(k.acne){const r=rnd(5);for(let i=0;i<16;i++){const sd=i%2?1:-1,p=V(sd*(.3+r()*.25),-.2+r()*.6,0);p.z=Math.sqrt(Math.max(.01,1-(p.x/.82)**2-(p.y)**2))*.88+.01;
+    const acne=[];if(k.acne){const r=rnd(5);for(let i=0;i<16;i++){const sd=i%2?1:-1,p=V(sd*(.28+r()*.22),-.45+r()*.38,0);p.z=Math.sqrt(Math.max(.01,1-(p.x/.82)**2-(p.y)**2))*.88+.01;
       const b=new THREE.Mesh(new THREE.SphereGeometry(.035+r()*.02,10,8),std(0xd63a4a,{emissive:0x7f1d1d,emissiveIntensity:.3}));b.position.copy(p);h.add(b);acne.push(b);}}
-    const waves=[];if(k.voice){for(let i=0;i<3;i++){const w=new THREE.Mesh(new THREE.TorusGeometry(.25+i*.18,.02,8,32,Math.PI*.7),glow(0x60a5fa,.8));w.rotation.set(0,Math.PI/2,Math.PI*.15);w.position.set(.3,-.46,.95);s.add(w);waves.push(w);}}
-    let rec=null;if(k.bald){rec=[];for(const sd of[-1,1]){const r2=new THREE.Mesh(new THREE.SphereGeometry(.14,16,12),glow(0xffd166,.0));r2.position.set(sd*.45,.78,.55);h.add(r2);rec.push(r2);}}
+    const waves=[];if(k.voice){for(let i=0;i<3;i++){const w=new THREE.Mesh(new THREE.TorusGeometry(.25+i*.18,.02,8,32,Math.PI*.7),glow(0x60a5fa,.8));w.rotation.set(0,Math.PI/2,Math.PI*.15);w.position.set(.9,-.46,.55);s.add(w);waves.push(w);}}
+    let rec=null;if(false){rec=[];for(const sd of[-1,1]){const r2=new THREE.Mesh(new THREE.SphereGeometry(.14,16,12),glow(0xffd166,.0));r2.position.set(sd*.45,.78,.55);h.add(r2);rec.push(r2);}}
     const t=k.lab?label(k.lab,{border:k.bad?'#ef4444':'#ffd166',size:.3}):null;if(t){t.position.set(0,1.45,0);s.add(t);}
-    return {cam,s,update(lt){camOrbit(cam,lt,{r:6.2,y:.25,a0:.35,amp:.3,spd:.08,look:V(0,0,0)});const p=sm(.5,5,lt);T.forEach(x=>x.set(p));
+    return {cam,s,update(lt){camOrbit(cam,lt,{r:6.2,y:.25,a0:.2,amp:.2,spd:.08,look:V(.25,0,0)});const p=sm(.5,5,lt);T.forEach(x=>x.set(p));
       acne.forEach((b,i)=>{b.scale.setScalar(sm(.6+i*.15,1.4+i*.15,lt));});
-      waves.forEach((w,i)=>{const u=((lt*.6)+i/3)%1;w.scale.setScalar(.6+u*1.2);w.material.opacity=.8*(1-u)*sm(.5,1.5,lt);w.position.x=.3+u*.8;});
+      waves.forEach((w,i)=>{const u=((lt*.6)+i/3)%1;w.scale.setScalar(.6+u*1.2);w.material.opacity=.8*(1-u)*sm(.5,1.5,lt);w.position.x=.9+u*.9;});
       if(rec)rec.forEach(r2=>{r2.material.opacity=.45*sm(1,2.5,lt)*(.7+.3*Math.sin(lt*3));});
       if(t)t.material.opacity=fadeIn(lt,1.2);}};},
   // whole body: androgen-sensitive zones light up with hair; cushing body option
   body(a,cues,k){const s=stage(),cam=cam32();floor(s,-1.75,5,3);const f=figure(C.skin,{wide:k.cush?1.35:1,moon:!!k.cush});s.add(f);
     const zs=(k.zones||'').split(',').filter(Boolean),T=[],G=[];
-    zs.forEach((z,i)=>{const d=ZONES[z];if(!d)return;T.push(hairTufts(f,d[0],d[1],Math.round(40*d[2][0]*d[2][1]/.02)+14,[d[2][0],d[2][1],.02],50+i,.06,.008));
+    zs.forEach((z,i)=>{const d=ZONES[z];if(!d)return;T.push(hairTufts(f,d[0],d[1],Math.round(8*d[2][0]*d[2][1]/.02)+10,[d[2][0],d[2][1],.02],50+i,.06,.008));
       const gl=new THREE.Mesh(new THREE.SphereGeometry(1,24,16),glow(0xffd166,0));gl.scale.set(d[2][0]*.8+.06,d[2][1]*.8+.06,.05);gl.position.copy(d[0]).add(d[1].clone().multiplyScalar(.03));f.add(gl);G.push(gl);
       if(z!=='lip'&&z!=='chin'&&z!=='back'&&d[0].x!==0){}});
     const strI=[];if(k.cush){for(const sd of[-1,1])for(let j=0;j<3;j++){const st=new THREE.Mesh(new THREE.CapsuleGeometry(.012,.22,4,6),std(0x8b2c8f,{emissive:0x581c87,emissiveIntensity:.4}));st.position.set(sd*(.22+j*.07),.15+j*.06,.24);st.rotation.z=sd*.5;f.add(st);strI.push(st);}}
-    const t=k.lab?tag(s,k.lab,zs[0]&&ZONES[zs[0]]?ZONES[zs[0]][0].clone():V(0,.4,.3),V(1.5,1.45,.4),{border:k.bad?'#ef4444':'#ffd166'}):null;
-    return {cam,s,update(lt){camOrbit(cam,lt,{r:7.2,y:.5,a0:-.15,amp:.35,spd:.09,look:V(0,-.05,0)});const p=sm(.5,5,lt);T.forEach(x=>x.set(p));
-      G.forEach((g2,i)=>{g2.material.opacity=.28*sm(.4+i*.5,1.2+i*.5,lt)*(.75+.25*Math.sin(lt*2+i));});strI.forEach(x=>x.scale.y=sm(1,3,lt)+.001);if(t)t.set(fadeIn(lt,1.4));}};},
+    const t=k.lab?tag(s,k.lab,zs[0]&&ZONES[zs[0]]?ZONES[zs[0]][0].clone():V(0,.4,.3),V(1.25,1.05,.4),{border:k.bad?'#ef4444':'#ffd166'}):null;
+    return {cam,s,update(lt){camOrbit(cam,lt,{r:7.0,y:.5,a0:-.15,amp:.3,spd:.09,look:V(.3,0,0)});const p=sm(.5,5,lt);T.forEach(x=>x.set(p));
+      G.forEach((g2,i)=>{g2.material.opacity=.12*sm(.4+i*.5,1.2+i*.5,lt)*(.75+.25*Math.sin(lt*2+i));});strI.forEach(x=>x.scale.y=sm(1,3,lt)+.001);if(t)t.set(fadeIn(lt,1.4));}};},
   // Ferriman-Gallwey bars: 9 areas, 0-4 each
   fg(a,cues,k){const s=stage(),cam=cam32();floor(s,-1.3,9,3);const names=['Lip','Chin','Chest','Up abd','Low abd','Arm','Thigh','Up back','Low back'];
     const v=(k.v||'2,2,1,2,2,1,2,2,2').split(',').map(Number),tot=v.reduce((x,y)=>x+y,0),bars=[];
@@ -582,9 +582,9 @@ Object.assign(SCENES,{
     const rec=[];for(let i=0;i<4;i++){const r=new THREE.Mesh(new THREE.SphereGeometry(.05,10,8),std(0x34d399,{emissive:0x065f46,emissiveIntensity:.5}));const a2=i/4*Math.PI*2;r.position.set(Math.cos(a2)*.27,-.62+Math.sin(a2)*.1,.81+Math.sin(a2)*.12);g.add(r);rec.push(r);}
     const ps=[];for(let i=0;i<10;i++){const p=new THREE.Mesh(new THREE.SphereGeometry(.07,12,8),glow(0xffd166,.95));s.add(p);ps.push(p);}
     const block=k.drug?new THREE.Mesh(new THREE.TorusGeometry(.42,.05,10,40),glow(0x60a5fa,.0)):null;if(block){block.position.set(0,-.62,.81);s.add(block);}
-    const t=k.lab?tag(s,k.lab,V(0,-.62,.95),V(1.7,-1.35,.9),{border:k.bad?'#ef4444':'#ffd166'}):null;
+    const t=k.lab?tag(s,k.lab,V(0,-.62,.95),V(1.45,1.35,.9),{border:k.bad?'#ef4444':'#ffd166'}):null;
     const tA=label('Androgen',{border:'#ffd166',size:.22});tA.position.set(-1.9,-1.35,.9);s.add(tA);
-    return {cam,s,update(lt){camOrbit(cam,lt,{r:6.2,y:.6,a0:.2,amp:.25,look:V(0,-.15,.4)});
+    return {cam,s,update(lt){camOrbit(cam,lt,{r:7.6,y:.6,a0:.2,amp:.25,look:V(0,.1,.4)});
       const grow=k.drug?(1-sm(3,7,lt))*.8+.2:sm(1,6,lt);const th=.018+.05*grow,L=.6+1.3*grow;hair.scale.set(th,L,th);hair.position.set(0,-.55+L/2,.81);hair.material.color.setHex(grow>.5?0x2a1a12:0xb08968);
       ps.forEach((p,i)=>{const u=((lt*.18)+i/ps.length)%1;const x=-2.2+u*2.2, y=-.95+Math.sin(u*3)*.1;const stop=k.drug&&lt>2.5?Math.min(x,-.55):x;p.position.set(stop,y+(k.drug&&x>-.55&&lt>2.5?.35*Math.sin(i):0),.95);p.material.opacity=.9*Math.min(1,u*6,(1-u)*6);});
       rec.forEach(r=>r.scale.setScalar(1+.3*Math.sin(lt*3)*(k.drug?1-sm(2,3,lt):1)));if(block)block.material.opacity=.9*sm(2,3,lt);tA.material.opacity=fadeIn(lt,.6);if(t)t.set(fadeIn(lt,1.5));}};},
@@ -625,7 +625,7 @@ Object.assign(SCENES,{
     for(const key in P){s.add(new THREE.Mesh(new THREE.TubeGeometry(P[key],30,.025,8),std(0x475569)));}
     const F={};for(const key in P){F[key]=flowParticles(s,P[key],key==='mn'&&blk?12:6,key==='mn'?0xfbbf24:key==='ma'?0x60a5fa:key==='mc'?0x34d399:0xe2e8f0,.06);}
     const gates=[];if(blk){for(const key of['ma','mc']){const gp=P[key].getPointAt(.45);const x=label('✕',{color:'#fff',bg:'rgba(239,68,68,.95)',border:'#fecaca',size:.34});x.position.copy(gp).add(V(0,0,.3));s.add(x);gates.push(x);}
-      const en=label('21-hydroxylase',{border:'#ef4444',size:.22,color:'#fecaca'});en.position.set(-1.2,-.25,.4);s.add(en);gates.push(en);}
+      const en=label('21-hydroxylase',{border:'#ef4444',size:.22,color:'#fecaca'});en.position.set(-1.75,.05,.4);s.add(en);gates.push(en);}
     const t=k.lab?label(k.lab,{border:k.bad?'#ef4444':'#ffd166',size:.28}):null;if(t){t.position.set(-1.9,1.45,0);s.add(t);}
     return {cam,s,update(lt){cam.position.set(Math.sin(lt*.09)*1.2,.4,7.4);cam.lookAt(0,.1,0);const g=blk?sm(2,4,lt):0;
       F.cm.set(lt,.09,1);F.ma.set(lt,.09,1-g*.97);F.mc.set(lt,.09,1-g*.97);F.mn.set(lt,.09+.08*g,blk?.4+.6*g:1);
@@ -643,7 +643,7 @@ Object.assign(SCENES,{
     const acth=label(k.mode==='cah'?'ACTH ↑↑':'ACTH',{border:'#f472b6',size:.24});acth.position.set(.95,-.1,.3);s.add(acth);
     const out=k.mode==='cah'?label('Androgens ↑',{border:'#fbbf24',size:.26}):null;if(out){out.position.set(0,-1.65,.4);s.add(out);}
     const t=k.lab?label(k.lab,{border:k.bad?'#ef4444':'#ffd166',size:.28}):null;if(t){t.position.set(1.6,1.5,0);s.add(t);}
-    return {cam,s,update(lt){camOrbit(cam,lt,{r:6.6,y:.3,amp:.3,look:V(0,.1,0)});f1.set(lt,.15,1);const c=k.mode==='cah';f2.set(lt,c?.2:.12,1);ff.set(lt,.1,c?.25:1);
+    return {cam,s,update(lt){camOrbit(cam,lt,{r:7.6,y:.3,amp:.3,look:V(0,.0,0)});f1.set(lt,.15,1);const c=k.mode==='cah';f2.set(lt,c?.2:.12,1);ff.set(lt,.1,c?.25:1);
       ad.scale.setScalar(1+(c?.35*sm(1,5,lt):0));ad.rotation.y=lt*.2;if(out)out.material.opacity=fadeIn(lt,3);if(t)t.material.opacity=fadeIn(lt,1);}};},
   // PCOS venn of 3 glass spheres
   venn(a,cues,k){const s=stage(),cam=cam32();const D=[['Hirsutism · acne',0x38bdf8,V(-.65,.35,0)],['Anovulation',0xf87171,V(.65,.35,0)],['Obesity · insulin',0xfacc15,V(0,-.6,0)]],sp=[];
@@ -676,11 +676,11 @@ Object.assign(SCENES,{
   neck(a,cues,k){const s=stage(),cam=cam32();floor(s,-1.6,5,3);const m=std(C.skin,{roughness:.6});
     const nk=new THREE.Mesh(new THREE.CylinderGeometry(.75,.85,1.6,48),m);nk.position.y=-.2;s.add(nk);
     const sh=new THREE.Mesh(new THREE.SphereGeometry(1.6,48,24,0,Math.PI*2,0,Math.PI/2),m);sh.scale.set(1.3,.35,.8);sh.position.y=-1.0;s.add(sh);
-    const hd=head();hd.position.y=1.15;hd.rotation.y=Math.PI;hd.scale.setScalar(.95);s.add(hd);
-    const geo=new THREE.CylinderGeometry(.762,.79,.7,64,8,true,Math.PI*.15,Math.PI*1.7),p=geo.attributes.position,v=new THREE.Vector3();for(let i=0;i<p.count;i++){v.fromBufferAttribute(p,i);const r=1+.012*Math.sin(v.y*40);p.setXYZ(i,v.x*r,v.y,v.z*r);}geo.computeVertexNormals();
-    const an=new THREE.Mesh(geo,std(0x5b3a24,{roughness:.95,transparent:true,opacity:0}));an.position.y=.05;an.rotation.y=Math.PI;s.add(an);
+    const hd=head();hd.position.y=1.15;hd.scale.setScalar(.95);s.add(hd);
+    const geo=new THREE.CylinderGeometry(.795,.83,.7,64,8,true,Math.PI*.15,Math.PI*1.7),p=geo.attributes.position,v=new THREE.Vector3();for(let i=0;i<p.count;i++){v.fromBufferAttribute(p,i);const r=1+.012*Math.sin(v.y*40);p.setXYZ(i,v.x*r,v.y,v.z*r);}geo.computeVertexNormals();
+    const an=new THREE.Mesh(geo,std(0x5b3a24,{roughness:.95,transparent:true,opacity:0}));an.position.y=.05;s.add(an);
     const t=tag(s,k.lab||'Velvety dark skin',V(0,.05,-.8),V(1.6,1.3,-.5),{border:'#ffd166'});
-    return {cam,s,update(lt){camOrbit(cam,lt,{r:6.4,y:.5,a0:Math.PI,amp:.35,look:V(0,.1,0)});an.material.opacity=.92*sm(.8,4,lt);t.set(fadeIn(lt,2));}};},
+    return {cam,s,update(lt){camOrbit(cam,lt,{r:7.2,y:.7,a0:Math.PI*.9,amp:.3,look:V(0,.35,0)});an.material.opacity=.92*sm(.8,4,lt);t.set(fadeIn(lt,2));}};},
   // endometrium: thick = unopposed oestrogen ; protect = progestogen sheds lining
   endo(a,cues,k){const s=stage(),cam=cam32();floor(s,-2.2,5,3);const U=uterus();U.g.children.slice(2).forEach(c=>c.visible=false);U.g.scale.setScalar(.82);s.add(U.g);
     const lin=new THREE.Mesh(new THREE.SphereGeometry(.7,40,30,Math.PI*.31,Math.PI*1.38),std(0xb91c3c,{roughness:.8,side:THREE.DoubleSide,emissive:0x450a0a,emissiveIntensity:.2}));lin.scale.set(.8,1.2,.8);lin.position.y=.25;U.g.add(lin);
