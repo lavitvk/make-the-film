@@ -173,7 +173,7 @@ null,
 ]
 },
 {
-"img": "neck|lab=Acanthosis nigricans",
+"img": "acn|lab=Acanthosis nigricans",
 "cam": [
 1.08,
 1.0,
@@ -191,7 +191,8 @@ null,
 },
 "lines": [
 "The key clue: dark velvety skin on her neck.",
-"Acanthosis nigricans, a sign of insulin resistance."
+"This is acanthosis nigricans: dark, thick, velvety patches in skin folds, such as the neck, armpits, elbows, knuckles, groin, and knees.",
+"It is a sign of insulin resistance."
 ]
 },
 {

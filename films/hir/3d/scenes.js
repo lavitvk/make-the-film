@@ -722,6 +722,35 @@ Object.assign(OBJ,{pill:blister,cream:tubeCream,laser:laserPen,apple,ct:ctRing,o
   bars:()=>{const g=new THREE.Group();[.4,.9,.6].forEach((h,i)=>{const b=new THREE.Mesh(new THREE.BoxGeometry(.22,h,.22),std([0x60a5fa,0xf87171,0x34d399][i]));b.position.set(-.3+i*.3,h/2,0);g.add(b);});return g;},
   face:()=>{const h=head();h.scale.setScalar(.45);return h;}});
 
+
+// acanthosis nigricans: dark velvety patches at the classic sites + magnified velvety skin
+function velvet(r,seed){const geo=new THREE.SphereGeometry(r,32,20),p=geo.attributes.position,v=new THREE.Vector3(),R=rnd(seed);const ph=R()*6;
+  for(let i=0;i<p.count;i++){v.fromBufferAttribute(p,i);const n=1+.04*Math.sin(v.x*40+ph)*Math.sin(v.y*36);p.setXYZ(i,v.x*n,v.y*n,v.z*.35);}
+  geo.computeVertexNormals();return new THREE.Mesh(geo,std(0x3d2617,{roughness:1,clearcoat:0}));}
+SCENES.acn=function(a,cues,k){const s=stage(),cam=cam32();floor(s,-1.75,7,3);const f=figure(C.skin,{wide:1.15});f.position.x=-1.2;s.add(f);
+  const SITES=[['Neck',[[0,1.06,.13,.2,.09,0]],V(-2.75,1.25,.4)],['Armpit',[[-.52,.84,.1,.08,.13,0],[.52,.84,.1,.08,.13,0]],V(-2.85,.75,.4)],
+    ['Elbow',[[-.66,.42,.08,.07,.1,0],[.66,.42,.08,.07,.1,0]],V(-2.85,.25,.4)],['Knuckles',[[-.71,-.02,.07,.06,.06,0],[.71,-.02,.07,.06,.06,0]],V(-2.85,-.25,.4)],
+    ['Groin',[[-.15,-.25,.26,.09,.07,.5],[.15,-.25,.26,.09,.07,-.5]],V(.35,-.55,.4)],['Knee',[[-.2,-.85,.14,.11,.11,0],[.2,-.85,.14,.11,.11,0]],V(.35,-1.05,.4)]];
+  const P=[];SITES.forEach(([n,list,lp],i)=>{const ms=list.map(([x,y,z,rx,ry,rz],j)=>{const m=velvet(1,i*7+j);m.scale.set(rx,ry,1);m.position.set(x,y,z);m.rotation.z=rz;f.add(m);return m;});
+    if(n==='Neck'){const ring=new THREE.Mesh(new THREE.CylinderGeometry(.122,.135,.14,40,1,true),ms[0].material);ring.position.y=1.06;f.add(ring);}
+    let ring=null;if(n==='Neck')ring=f.children[f.children.length-1];const at=V(list[0][0]-1.2,list[0][1],list[0][2]);const t=tag(s,n,at,lp,{border:'#a78b6d',size:.2});P.push([ms.concat(ring?[ring]:[]),t,i,list]);});
+  // magnified skin block
+  const W=1.7,D=1.1,geo=new THREE.PlaneGeometry(W,D,90,60);geo.rotateX(-Math.PI/2);const base=geo.attributes.position.array.slice();
+  const top=new THREE.Mesh(geo,new THREE.MeshPhysicalMaterial({color:C.skin,roughness:.95,vertexColors:false}));const sk=new THREE.Group();sk.position.set(2.15,.3,0);sk.rotation.set(.55,-.35,0);s.add(sk);top.position.set(0,.25,0);sk.add(top);
+  const blk=new THREE.Mesh(new THREE.BoxGeometry(W,.55,D),std(0xe9b79c,{roughness:.8}));blk.position.set(0,-.03,0);sk.add(blk);
+  const der=new THREE.Mesh(new THREE.BoxGeometry(W+.002,.22,D+.002),std(0xf3e2b5,{roughness:.8}));der.position.set(0,-.25,0);sk.add(der);
+  const lens=new THREE.Mesh(new THREE.TorusGeometry(.26,.02,10,40),glow(0xffd166,.9));lens.position.set(-1.2,1.06,.3);s.add(lens);
+  const link=new THREE.BufferGeometry().setFromPoints([V(-1.02,1.1,.3),V(1.3,.75,0)]);const ln=new THREE.Line(link,new THREE.LineBasicMaterial({color:0xffd166,transparent:true,opacity:0}));s.add(ln);
+  const zl=label('Magnified: thick, velvety',{border:'#ffd166',size:.22});zl.position.set(2.15,1.25,0);s.add(zl);
+  const t=k.lab?label(k.lab,{border:'#ffd166',size:.3}):null;if(t){t.position.set(-.2,1.95,0);s.add(t);}
+  const dark=new THREE.Color(0x3d2617),light=new THREE.Color(C.skin);
+  return {cam,s,update(lt){cam.position.set(.45+Math.sin(lt*.08)*.6,.45,8.6);cam.lookAt(.45,.05,0);
+    P.forEach(([ms,tg,i,list])=>{const g=sm(.6+i*.55,1.4+i*.55,lt);ms.forEach((m,j)=>{m.visible=g>.01;if(list[j])m.scale.set(list[j][3]*g,list[j][4]*g,g);else m.scale.set(1,g,1);});tg.set(g);});
+    const g=sm(1,6,lt),pa=top.geometry.attributes.position;for(let i=0;i<pa.count;i++){const x=base[i*3],z=base[i*3+2];
+      const h=g*1.1*(.045*Math.abs(Math.sin(x*26+Math.sin(z*9)*1.4))+.025*Math.abs(Math.sin(z*34+x*6))+.012*Math.sin(x*80)*Math.sin(z*70));pa.setY(i,h);}
+    pa.needsUpdate=true;top.geometry.computeVertexNormals();top.material.color.copy(light).lerp(dark,.85*g);
+    lens.material.opacity=.9*sm(.5,1.2,lt);ln.material.opacity=.8*sm(.8,1.6,lt);zl.material.opacity=sm(1,2,lt);if(t)t.material.opacity=fadeIn(lt,.5);}};};
+
 SCENES.steps=function(a,cues){const s=stage(),cam=cam32(); floor(s,-1.0,9,2.6);
   const items=a.map(x=>x.includes(':')?x.split(':'):[x,null]); const defs=[lungs,ivBag,()=>gauge().g,baby];
   const objs=items.map(([n,o],i)=>o&&OBJ[o]?OBJ[o]():defs[i%4]()), X=[-2.7,-.9,.9,2.7], rings=[], baseY=[];
