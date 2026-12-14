@@ -1,0 +1,418 @@
+[
+{
+"img": "weeks|here=36|lab=36 weeks, first baby",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Breech at 36 weeks"
+},
+"lines": [
+"Obstetric procedures. Question four. Breech at thirty-six weeks."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"nulliparous woman at 36 weeks",
+"p1",
+0
+],
+[
+" has an ",
+null,
+0
+],
+[
+"uncomplicated pregnancy",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"Ultrasound confirms a ",
+null,
+1
+],
+[
+"breech presentation",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"most appropriate next step",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Elective caesarean now",
+"Wait for spontaneous labour",
+"External cephalic version",
+"Induce labour at 37 weeks"
+],
+"ok": 2,
+"topic": "Obstetrics Procedures",
+"n": 4
+},
+{
+"img": "weeks|here=36|lab=36 weeks, first baby",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A nulliparous woman, at thirty-six weeks, has an uncomplicated pregnancy.",
+"Ultrasound confirms a breech presentation.",
+"What is the most appropriate next step?"
+]
+},
+{
+"img": "weeks|here=36|lab=36 weeks, first baby",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Elective caesarean now.",
+"B. Wait for spontaneous labour.",
+"C. External cephalic version.",
+"D. Induce labour at thirty-seven weeks."
+]
+},
+{
+"img": "weeks|here=36|lab=36 weeks, first baby",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Timing",
+"big": "36 weeks, nullip",
+"sub": "Time to act"
+},
+"lines": [
+"Let us decode the clues. Her first baby, at thirty-six weeks.",
+"This is when we act on a breech."
+]
+},
+{
+"img": "womb|wk=36|lab=Low risk",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Background",
+"big": "Uncomplicated",
+"sub": "No contraindications"
+},
+"lines": [
+"Her pregnancy is uncomplicated.",
+"So nothing stops us from trying to turn the baby."
+]
+},
+{
+"img": "womb|wk=36|pres=breech|lab=Bottom first",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Breech",
+"sub": "Bottom first"
+},
+"lines": [
+"The key clue: breech presentation.",
+"The bottom is coming first."
+]
+},
+{
+"img": "womb|wk=36|tool=ecv|lab=Turn to head-down",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Next step?? → breech at 36 weeks",
+"rows": [
+[
+"Offer",
+"36 wks nullip; 37 wks multip"
+],
+[
+"Success",
+"about 50%"
+],
+[
+"Done with",
+"scan + CTG; tocolysis helps"
+],
+[
+"If it fails",
+"planned caesarean or breech birth"
+]
+],
+"hi": [
+0
+]
+},
+"lines": [
+"Here is external cephalic version.",
+"Offer it at thirty-six weeks in a first pregnancy, and thirty-seven weeks otherwise. It works about half the time. It is done with a scan and C T G, and tocolysis helps. If it fails, plan a caesarean or a breech birth."
+]
+},
+{
+"img": "womb|wk=36|tool=ecv|lab=External cephalic version",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "C · External cephalic version",
+"sub": "Breech at 36 weeks → offer ECV"
+},
+"lines": [
+"So the answer is C, external cephalic version.",
+"Turning the baby gives her the best chance of a vaginal birth."
+]
+},
+{
+"img": "steps|Scan:scan|CTG:ctg|Turn:hands|Anti-D:vial",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Confirm",
+"scan: breech, liquor, placenta"
+],
+[
+"Before",
+"CTG and consent"
+],
+[
+"Turn",
+"with tocolysis (terbutaline)"
+],
+[
+"After",
+"CTG; anti-D if Rh-negative"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Confirm the breech, the liquor, and the placenta on scan.",
+"Do a C T G and take consent first.",
+"Turn the baby, with tocolysis such as terbutaline.",
+"Afterwards, repeat the C T G, and give anti D if she is rhesus negative."
+]
+},
+{
+"img": "csection|lab=Surgery first?|bad=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p2",
+"big": "Caesarean: not yet",
+"sub": "Try ECV first"
+},
+"lines": [
+"Now, why are the others wrong? A, elective caesarean now.",
+"We should offer to turn the baby first."
+]
+},
+{
+"img": "womb|wk=36|pres=breech|lab=Breech labour risks|bad=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p3",
+"big": "Waiting: risky",
+"sub": "Breech labour, cord prolapse"
+},
+"lines": [
+"B, wait for spontaneous labour.",
+"She would labour with a breech, risking cord prolapse."
+]
+},
+{
+"img": "womb|wk=36|pres=breech|lab=Still breech|bad=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "Induction: no",
+"sub": "The baby stays breech"
+},
+"lines": [
+"D, induce labour at thirty-seven weeks.",
+"Induction does not turn a breech baby."
+]
+},
+{
+"img": "womb|wk=36|tool=ecv",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Breech, 36 wks nullip",
+"OFFER ECV",
+"#10b981"
+],
+[
+"Breech, 37 wks multip",
+"OFFER ECV",
+"#10b981"
+],
+[
+"ECV fails",
+"PLAN BIRTH",
+"#f59e0b"
+]
+],
+"note": "Try to turn before planning a caesarean"
+},
+"lines": [
+"Remember it like this. Breech at thirty-six weeks, first baby: offer E C V. Thirty-seven weeks if she has had a baby: offer E C V. If it fails: plan the birth.",
+"Try to turn the baby before planning a caesarean."
+]
+},
+{
+"img": "womb|wk=36|tool=ecv",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q5 · When not to turn a breech"
+},
+"lines": [
+"Next: question five."
+]
+}
+]

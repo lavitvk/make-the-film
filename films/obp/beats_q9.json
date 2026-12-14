@@ -1,0 +1,419 @@
+[
+{
+"img": "weeks|here=32|lab=32 weeks: preterm",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Assisted birth at 32 weeks"
+},
+"lines": [
+"Obstetric procedures. Question nine. Assisted birth at thirty-two weeks."
+],
+"stem": [
+[
+"A woman in ",
+null,
+0
+],
+[
+"preterm labour at 32 weeks",
+"p1",
+0
+],
+[
+" is ",
+null,
+0
+],
+[
+"fully dilated",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"There is ",
+null,
+1
+],
+[
+"delay in the second stage",
+"p3",
+1
+],
+[
+" with a suspicious CTG. ",
+null,
+1
+],
+[
+"Which ",
+null,
+2
+],
+[
+"assisted birth method",
+"p4",
+2
+],
+[
+" is preferred? ",
+null,
+2
+]
+],
+"opts": [
+"Ventouse (vacuum) delivery",
+"Fundal pressure",
+"Forceps delivery",
+"Wait 2 more hours"
+],
+"ok": 2,
+"topic": "Obstetrics Procedures",
+"n": 9
+},
+{
+"img": "weeks|here=32|lab=32 weeks: preterm",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A woman in preterm labour, at thirty-two weeks, is fully dilated.",
+"There is delay in the second stage, with a suspicious C T G.",
+"Which assisted birth method is preferred?"
+]
+},
+{
+"img": "weeks|here=32|lab=32 weeks: preterm",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. A ventouse delivery.",
+"B. Fundal pressure.",
+"C. A forceps delivery.",
+"D. Wait two more hours."
+]
+},
+{
+"img": "weeks|here=32|lab=32 weeks: preterm",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Timing",
+"big": "32 weeks",
+"sub": "Preterm baby"
+},
+"lines": [
+"Let us decode the clues. She is thirty-two weeks.",
+"The baby is preterm."
+]
+},
+{
+"img": "dilation|cm=10|lab=Fully dilated",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Cervix",
+"big": "Fully dilated",
+"sub": "Assisted birth possible"
+},
+"lines": [
+"She is fully dilated.",
+"So an assisted birth is possible."
+]
+},
+{
+"img": "ctg|mode=decel|lab=Suspicious CTG",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Delay + CTG",
+"sub": "Needs birth soon"
+},
+"lines": [
+"The key clue: delay, with a suspicious C T G.",
+"The baby needs to be born soon."
+]
+},
+{
+"img": "womb|wk=32|tool=ventouse|bad=1|lab=No vacuum under 34 wks",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Method?? → preterm assisted birth",
+"rows": [
+[
+"Ventouse",
+"avoid under 34 weeks"
+],
+[
+"Why",
+"scalp bleeding, cephalhaematoma"
+],
+[
+"Forceps",
+"preferred if preterm"
+],
+[
+"Also",
+"face, after-coming breech head"
+]
+],
+"hi": [
+0,
+2
+]
+},
+"lines": [
+"Here is how to choose the instrument.",
+"Avoid the ventouse under thirty-four weeks. The preterm scalp bleeds easily, with cephalhaematoma. Forceps are preferred when preterm. They are also used for a face presentation and the after coming head of a breech."
+]
+},
+{
+"img": "womb|wk=32|tool=forceps|lab=Forceps cradle the head",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "C · Forceps delivery",
+"sub": "Preterm assisted birth → forceps"
+},
+"lines": [
+"So the answer is C, a forceps delivery.",
+"The blades protect the soft preterm head."
+]
+},
+{
+"img": "steps|Team:team|Check:hands|Forceps:forceps|Baby:baby",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Team",
+"senior obstetrician, neonatologist"
+],
+[
+"Check",
+"full dilatation, exact position"
+],
+[
+"Forceps",
+"pull with contractions"
+],
+[
+"After",
+"check for tears; neonatal care"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Call a senior obstetrician and the neonatologist.",
+"Check full dilatation and the exact position.",
+"Apply the forceps and pull with contractions.",
+"Afterwards, check for tears, and hand the baby to neonatal care."
+]
+},
+{
+"img": "womb|wk=32|tool=ventouse|bad=1|lab=Fragile preterm scalp",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p1",
+"big": "Ventouse: avoid",
+"sub": "Preterm scalp bleeds"
+},
+"lines": [
+"Now, why are the others wrong? A, a ventouse delivery.",
+"Under thirty-four weeks, the scalp can bleed badly."
+]
+},
+{
+"img": "womb|wk=32|tool=push|bad=1|lab=Never push the fundus",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p2",
+"big": "Fundal pressure: unsafe",
+"sub": "Risk of uterine rupture"
+},
+"lines": [
+"B, fundal pressure.",
+"It is unsafe and can rupture the uterus."
+]
+},
+{
+"img": "ctg|mode=decel|lab=Already suspicious|bad=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "Waiting: harmful",
+"sub": "The CTG is already suspicious"
+},
+"lines": [
+"D, wait two more hours.",
+"The C T G is already suspicious, so delay harms the baby."
+]
+},
+{
+"img": "womb|wk=32|tool=forceps",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Under 34 weeks",
+"FORCEPS",
+"#10b981"
+],
+[
+"Under 34 weeks",
+"NO VENTOUSE",
+"#ef4444"
+],
+[
+"Fundal pressure",
+"NEVER",
+"#ef4444"
+]
+],
+"note": "Preterm head → forceps, not vacuum"
+},
+"lines": [
+"Remember it like this. Under thirty-four weeks: forceps. Under thirty-four weeks: no ventouse. Fundal pressure: never.",
+"A preterm head gets forceps, not a vacuum."
+]
+},
+{
+"img": "womb|wk=32|tool=forceps",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q10 · Category 1 caesarean"
+},
+"lines": [
+"Next: question ten."
+]
+}
+]

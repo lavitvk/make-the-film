@@ -1,0 +1,418 @@
+[
+{
+"img": "dilation|cm=7|lab=7 cm: not fully",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Category 1 caesarean"
+},
+"lines": [
+"Obstetric procedures. Question ten. Category one caesarean."
+],
+"stem": [
+[
+"A woman in labour at ",
+null,
+0
+],
+[
+"term, 7 cm dilated",
+"p1",
+0
+],
+[
+", has a ",
+null,
+0
+],
+[
+"fetal heart of 60",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"It has ",
+null,
+1
+],
+[
+"not recovered for 8 minutes",
+"p3",
+1
+],
+[
+", despite left lateral. ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"target decision-to-birth time",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"30 minutes",
+"75 minutes",
+"2 hours",
+"24 hours"
+],
+"ok": 0,
+"topic": "Obstetrics Procedures",
+"n": 10
+},
+{
+"img": "dilation|cm=7|lab=7 cm: not fully",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A woman in labour at term, seven centimetres dilated, has a fetal heart rate of sixty.",
+"It has not recovered for eight minutes, despite the left lateral position.",
+"What is the target decision to birth time?"
+]
+},
+{
+"img": "dilation|cm=7|lab=7 cm: not fully",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Thirty minutes.",
+"B. Seventy-five minutes.",
+"C. Two hours.",
+"D. Twenty-four hours."
+]
+},
+{
+"img": "dilation|cm=7|lab=7 cm: not fully",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Labour",
+"big": "7 cm",
+"sub": "Not fully dilated"
+},
+"lines": [
+"Let us decode the clues. She is seven centimetres.",
+"Not fully dilated, so no instrument can help."
+]
+},
+{
+"img": "ctg|mode=brady|lab=Heart rate 60",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · CTG",
+"big": "Bradycardia 60",
+"sub": "Severe fetal distress"
+},
+"lines": [
+"The fetal heart is sixty beats a minute.",
+"That is a severe bradycardia."
+]
+},
+{
+"img": "clock|min=8|unit=min|lab=8 minutes, no recovery",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "No recovery",
+"sub": "Immediate threat to life"
+},
+"lines": [
+"The key clue: no recovery after eight minutes.",
+"This is an immediate threat to the baby's life."
+]
+},
+{
+"img": "clock|min=30|unit=min|lab=Category 1: 30 minutes",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Target?? → caesarean urgency",
+"rows": [
+[
+"Category 1",
+"immediate threat: within 30 min"
+],
+[
+"Category 2",
+"compromise, not immediate: 75 min"
+],
+[
+"Category 3",
+"needs early birth"
+],
+[
+"Category 4",
+"at a time to suit"
+]
+],
+"hi": [
+0
+]
+},
+"lines": [
+"Here are the caesarean categories.",
+"Category one is an immediate threat to life: birth within thirty minutes. Category two is compromise that is not immediate: within seventy five minutes. Category three needs early birth. Category four is at a time to suit."
+]
+},
+{
+"img": "csection|lab=Category 1 caesarean",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "A · 30 minutes",
+"sub": "Immediate threat to life → birth within 30 minutes"
+},
+"lines": [
+"So the answer is A, thirty minutes.",
+"This is a category one caesarean."
+]
+},
+{
+"img": "steps|Call:team|Position:hands|Anaesthesia:iv|Deliver:baby",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Call",
+"emergency team; theatre now"
+],
+[
+"Meanwhile",
+"left lateral, stop oxytocin"
+],
+[
+"Anaesthesia",
+"spinal if quick, else general"
+],
+[
+"Deliver",
+"within 30 minutes"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Call the emergency team and go to theatre now.",
+"Meanwhile, keep her left lateral and stop any oxytocin.",
+"Use a spinal if it is quick, otherwise a general anaesthetic.",
+"Deliver the baby within thirty minutes."
+]
+},
+{
+"img": "clock|min=75|unit=min|lab=Category 2|bad=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p3",
+"big": "75 minutes: category 2",
+"sub": "Not for immediate threat"
+},
+"lines": [
+"Now, why are the others wrong? B, seventy-five minutes.",
+"That is category two, for compromise that is not immediate."
+]
+},
+{
+"img": "clock|min=120|unit=min|lab=Far too slow|bad=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p2",
+"big": "2 hours: far too slow",
+"sub": "The baby may die"
+},
+"lines": [
+"C, two hours.",
+"Far too slow. The baby could die."
+]
+},
+{
+"img": "clock|min=24|unit=h|lab=Elective timing|bad=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p2",
+"big": "24 hours: elective",
+"sub": "This is an emergency"
+},
+"lines": [
+"D, twenty-four hours.",
+"That is elective timing, not an emergency."
+]
+},
+{
+"img": "csection|lab=30 minutes",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Category 1",
+"30 MIN",
+"#ef4444"
+],
+[
+"Category 2",
+"75 MIN",
+"#f59e0b"
+],
+[
+"Category 3–4",
+"PLANNED",
+"#10b981"
+]
+],
+"note": "Immediate threat → birth in 30 minutes"
+},
+"lines": [
+"Remember it like this. Category one: thirty minutes. Category two: seventy five minutes. Categories three and four: planned.",
+"An immediate threat means birth within thirty minutes."
+]
+},
+{
+"img": "csection|lab=30 minutes",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Topic complete",
+"acc": "CVS 11–14 · amnio 15+ · ECV 36–37 · cat 1 = 30 min"
+},
+"lines": [
+"That completes obstetric procedures. Remember: C V S from eleven to fourteen weeks, amniocentesis from fifteen; give anti D to rhesus negative women after any invasive test; offer external cephalic version for breech at thirty-six weeks, or thirty-seven if she has had a baby before, but never with placenta praevia; history-indicated cerclage goes in at twelve to fourteen weeks, and comes out at once if labour starts; ventouse only when the cervix is fully dilated, and never below thirty-four weeks, where forceps are preferred; and a category one caesarean means birth within thirty minutes."
+]
+}
+]

@@ -1,0 +1,418 @@
+[
+{
+"img": "weeks|here=16|lab=16 weeks",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Amniocentesis"
+},
+"lines": [
+"Obstetric procedures. Question two. Amniocentesis."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"38-year-old woman at 16 weeks",
+"p1",
+0
+],
+[
+" has a ",
+null,
+0
+],
+[
+"high-risk quadruple test",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"She wants a ",
+null,
+1
+],
+[
+"definitive answer",
+"p3",
+1
+],
+[
+" about Down syndrome. ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"most appropriate procedure",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Chorionic villus sampling",
+"Cordocentesis",
+"Amniocentesis",
+"Repeat the quadruple test"
+],
+"ok": 2,
+"topic": "Obstetrics Procedures",
+"n": 2
+},
+{
+"img": "weeks|here=16|lab=16 weeks",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty-eight year old woman, at sixteen weeks, has a high risk quadruple test.",
+"She wants a definitive answer about Down syndrome.",
+"What is the most appropriate procedure?"
+]
+},
+{
+"img": "weeks|here=16|lab=16 weeks",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Chorionic villus sampling.",
+"B. Cordocentesis.",
+"C. Amniocentesis.",
+"D. Repeat the quadruple test."
+]
+},
+{
+"img": "weeks|here=16|lab=16 weeks",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Timing",
+"big": "16 weeks",
+"sub": "Second trimester"
+},
+"lines": [
+"Let us decode the clues. She is sixteen weeks.",
+"Now in the second trimester."
+]
+},
+{
+"img": "risk|lab=High risk: 1 in 50",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Screening",
+"big": "High-risk screen",
+"sub": "Needs a diagnostic test"
+},
+"lines": [
+"Her quadruple test is high risk.",
+"A positive screen needs a diagnostic test."
+]
+},
+{
+"img": "chromo|lab=Trisomy 21?",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Definitive answer",
+"sub": "Karyotype from fetal cells"
+},
+"lines": [
+"The key clue: she wants a definitive answer.",
+"Only fetal cells can give a karyotype."
+]
+},
+{
+"img": "weeks|here=16|win=15-22|lab=Amnio from 15 weeks",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Procedure?? → definitive test at 16 weeks",
+"rows": [
+[
+"Timing",
+"from 15 weeks"
+],
+[
+"Samples",
+"amniotic fluid (fetal cells)"
+],
+[
+"Guided by",
+"continuous ultrasound"
+],
+[
+"Miscarriage risk",
+"about 0.5%"
+]
+],
+"hi": [
+0
+]
+},
+"lines": [
+"Here is amniocentesis.",
+"It is done from fifteen weeks. It samples amniotic fluid, which holds fetal cells, under continuous ultrasound. The miscarriage risk is about half a percent."
+]
+},
+{
+"img": "womb|wk=16|tool=amnio|lab=Needle into fluid pocket",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "C · Amniocentesis",
+"sub": "Definitive test from 15 weeks → amniocentesis"
+},
+"lines": [
+"So the answer is C, amniocentesis.",
+"At sixteen weeks, it is the standard diagnostic test."
+]
+},
+{
+"img": "steps|Counsel:consent|Scan:scan|Sample:needle|Anti-D:vial",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Counsel",
+"procedure, risk, results"
+],
+[
+"Scan",
+"placenta, fetus, fluid pocket"
+],
+[
+"Sample",
+"ultrasound-guided, about 15 mL"
+],
+[
+"After",
+"anti-D if Rh-negative"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Counsel her about the procedure, the risk, and the results.",
+"Scan to find the placenta, the fetus, and a clear pocket of fluid.",
+"Take about fifteen millilitres, with the needle under ultrasound guidance.",
+"Afterwards, give anti D if she is rhesus negative."
+]
+},
+{
+"img": "weeks|here=16|win=11-14|lab=CVS: 11–14 weeks|bad=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p1",
+"big": "CVS: window passed",
+"sub": "Best at 11 to 14 weeks"
+},
+"lines": [
+"Now, why are the others wrong? A, chorionic villus sampling.",
+"Its window is eleven to fourteen weeks."
+]
+},
+{
+"img": "womb|wk=20|tool=cordo|lab=Needle into cord|bad=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p3",
+"big": "Cordocentesis: no",
+"sub": "Higher risk, later use"
+},
+"lines": [
+"B, cordocentesis.",
+"It samples cord blood, with a higher risk, and is kept for special cases."
+]
+},
+{
+"img": "risk|lab=Still only a risk|bad=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p2",
+"big": "Repeat screen: no",
+"sub": "Screening never diagnoses"
+},
+"lines": [
+"D, repeat the quadruple test.",
+"A repeat screen still gives only a risk."
+]
+},
+{
+"img": "womb|wk=16|tool=amnio",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"From 15 weeks",
+"AMNIOCENTESIS",
+"#10b981"
+],
+[
+"11–14 weeks",
+"CVS",
+"#8b5cf6"
+],
+[
+"Screening",
+"NOT DIAGNOSIS",
+"#ef4444"
+]
+],
+"note": "Amniocentesis: fluid, from 15 weeks"
+},
+"lines": [
+"Remember it like this. From fifteen weeks: amniocentesis. Eleven to fourteen weeks: C V S. Screening is not a diagnosis.",
+"Amniocentesis samples fluid, from fifteen weeks."
+]
+},
+{
+"img": "womb|wk=16|tool=amnio",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q3 · Anti-D after an invasive test"
+},
+"lines": [
+"Next: question three."
+]
+}
+]

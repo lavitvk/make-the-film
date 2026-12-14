@@ -1,0 +1,418 @@
+[
+{
+"img": "weeks|here=37|lab=37 weeks",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "When not to turn a breech"
+},
+"lines": [
+"Obstetric procedures. Question five. When not to turn a breech."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"woman at 37 weeks",
+"p1",
+0
+],
+[
+" with a ",
+null,
+0
+],
+[
+"breech baby",
+"p2",
+0
+],
+[
+" asks about ECV. ",
+null,
+0
+],
+[
+"She would like a ",
+null,
+1
+],
+[
+"vaginal birth",
+"p3",
+1
+],
+[
+" if possible. ",
+null,
+1
+],
+[
+"Which finding is an ",
+null,
+2
+],
+[
+"absolute contraindication",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"One previous caesarean",
+"Placenta praevia",
+"Nulliparity",
+"Rh-negative blood group"
+],
+"ok": 1,
+"topic": "Obstetrics Procedures",
+"n": 5
+},
+{
+"img": "weeks|here=37|lab=37 weeks",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A woman at thirty-seven weeks, with a breech baby, asks about E C V.",
+"She would like a vaginal birth if possible.",
+"Which finding is an absolute contraindication?"
+]
+},
+{
+"img": "weeks|here=37|lab=37 weeks",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. One previous caesarean.",
+"B. Placenta praevia.",
+"C. Nulliparity.",
+"D. A rhesus negative blood group."
+]
+},
+{
+"img": "weeks|here=37|lab=37 weeks",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Timing",
+"big": "37 weeks",
+"sub": "ECV can be offered"
+},
+"lines": [
+"Let us decode the clues. She is thirty-seven weeks.",
+"E C V can be offered now."
+]
+},
+{
+"img": "womb|wk=37|pres=breech|lab=Breech",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Presentation",
+"big": "Breech",
+"sub": "ECV is considered"
+},
+"lines": [
+"Her baby is breech.",
+"So E C V is being considered."
+]
+},
+{
+"img": "womb|wk=37|lab=Vaginal birth?",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Vaginal birth",
+"sub": "Only if birth canal is clear"
+},
+"lines": [
+"The key clue: she wants a vaginal birth.",
+"That is only possible if the birth canal is clear."
+]
+},
+{
+"img": "womb|wk=37|pres=breech|pl=praevia|lab=Placenta over cervix",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Contraindication?? → ECV",
+"rows": [
+[
+"Absolute",
+"caesarean needed anyway: praevia"
+],
+[
+"Bleeding",
+"APH in the last 7 days"
+],
+[
+"Fetal",
+"abnormal CTG, ruptured membranes"
+],
+[
+"Not absolute",
+"one previous caesarean"
+]
+],
+"hi": [
+0
+]
+},
+"lines": [
+"Here are the contraindications to E C V.",
+"Absolute: a caesarean is needed anyway, such as placenta praevia. Also, bleeding in the last seven days, an abnormal C T G, or ruptured membranes. One previous caesarean is not absolute."
+]
+},
+{
+"img": "womb|wk=37|pres=breech|pl=praevia|lab=Placenta praevia",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "B · Placenta praevia",
+"sub": "Placenta praevia → no ECV, plan caesarean"
+},
+"lines": [
+"So the answer is B, placenta praevia.",
+"She needs a caesarean whatever the presentation, so E C V is pointless."
+]
+},
+{
+"img": "steps|Scan:scan|Plan CS:scalpel|No VE:hands|Blood:blood",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Scan",
+"placenta site and liquor"
+],
+[
+"Praevia",
+"planned caesarean at 36–37 wks"
+],
+[
+"Avoid",
+"vaginal examinations"
+],
+[
+"If bleeding",
+"admit; cross-match blood"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Scan to confirm the placenta site and liquor.",
+"With praevia, plan a caesarean at thirty-six to thirty-seven weeks.",
+"Avoid vaginal examinations.",
+"If she bleeds, admit her and cross-match blood."
+]
+},
+{
+"img": "womb|wk=37|pres=breech|scar=1|lab=One scar|bad=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p2",
+"big": "One scar: relative",
+"sub": "ECV can still be offered"
+},
+"lines": [
+"Now, why are the others wrong? A, one previous caesarean.",
+"It is a relative caution, not absolute."
+]
+},
+{
+"img": "womb|wk=37|tool=ecv|lab=Lower success only|bad=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p1",
+"big": "Nulliparity: fine",
+"sub": "Just lower success"
+},
+"lines": [
+"C, nulliparity.",
+"E C V is offered; it simply works less often."
+]
+},
+{
+"img": "rh|mode=antid|lab=Give anti-D|bad=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p2",
+"big": "Rh-negative: fine",
+"sub": "Give anti-D afterwards"
+},
+"lines": [
+"D, a rhesus negative blood group.",
+"Just give anti D afterwards."
+]
+},
+{
+"img": "womb|wk=37|pres=breech|pl=praevia",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Placenta praevia",
+"NO ECV",
+"#ef4444"
+],
+[
+"One previous scar",
+"RELATIVE",
+"#f59e0b"
+],
+[
+"Rh-negative",
+"ANTI-D AFTER",
+"#10b981"
+]
+],
+"note": "Caesarean needed anyway → no ECV"
+},
+"lines": [
+"Remember it like this. Placenta praevia: no E C V. One previous scar: relative caution only. Rhesus negative: anti D afterwards.",
+"If a caesarean is needed anyway, do not turn."
+]
+},
+{
+"img": "womb|wk=37|pres=breech|pl=praevia",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q6 · History-indicated cerclage"
+},
+"lines": [
+"Next: question six."
+]
+}
+]

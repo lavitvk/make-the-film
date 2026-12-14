@@ -1,0 +1,419 @@
+[
+{
+"img": "weeks|here=16|lab=16 weeks",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Anti-D after an invasive test"
+},
+"lines": [
+"Obstetric procedures. Question three. Anti D after an invasive test."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"27-year-old woman at 16 weeks",
+"p1",
+0
+],
+[
+" has just had an ",
+null,
+0
+],
+[
+"amniocentesis",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"Her blood group is ",
+null,
+1
+],
+[
+"O Rh-negative",
+"p3",
+1
+],
+[
+" and she is not sensitised. ",
+null,
+1
+],
+[
+"What should be ",
+null,
+2
+],
+[
+"given now",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Anti-D immunoglobulin",
+"Oral antibiotics",
+"A tocolytic drug",
+"Nothing; review in 1 week"
+],
+"ok": 0,
+"topic": "Obstetrics Procedures",
+"n": 3
+},
+{
+"img": "weeks|here=16|lab=16 weeks",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-seven year old woman, at sixteen weeks, has just had an amniocentesis.",
+"Her blood group is O, rhesus negative, and she is not sensitised.",
+"What should be given now?"
+]
+},
+{
+"img": "weeks|here=16|lab=16 weeks",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Anti D immunoglobulin.",
+"B. Oral antibiotics.",
+"C. A tocolytic drug.",
+"D. Nothing, and review in a week."
+]
+},
+{
+"img": "weeks|here=16|lab=16 weeks",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Timing",
+"big": "16 weeks",
+"sub": "Under 20 weeks"
+},
+"lines": [
+"Let us decode the clues. She is sixteen weeks.",
+"Under twenty weeks, which sets the dose."
+]
+},
+{
+"img": "womb|wk=16|tool=amnio|lab=Needle crosses placenta?",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The event",
+"big": "Amniocentesis",
+"sub": "A sensitising event"
+},
+"lines": [
+"She has just had an amniocentesis.",
+"Any invasive test can let fetal blood into the mother."
+]
+},
+{
+"img": "rh|mode=mix|lab=Fetal Rh+ cells",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Rh-negative",
+"sub": "Can make antibodies"
+},
+"lines": [
+"The key clue: she is rhesus negative.",
+"Rhesus positive fetal cells could make her form antibodies."
+]
+},
+{
+"img": "rh|mode=antid|lab=Anti-D clears them",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Given now?? → Rh-negative after a test",
+"rows": [
+[
+"Risk",
+"fetal Rh+ cells enter mother"
+],
+[
+"Anti-D",
+"clears fetal cells first"
+],
+[
+"Give",
+"within 72 hours of the event"
+],
+[
+"Events",
+"invasive test, bleeding, ECV"
+]
+],
+"hi": [
+1,
+2
+]
+},
+"lines": [
+"Here is how anti D works.",
+"Fetal rhesus positive cells enter her blood. Anti D clears them before she makes her own antibodies. Give it within seventy two hours, after any invasive test, bleeding, or E C V."
+]
+},
+{
+"img": "rh|mode=antid|lab=Anti-D",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "A · Anti-D immunoglobulin",
+"sub": "Rh-negative + invasive test → anti-D"
+},
+"lines": [
+"So the answer is A, anti D immunoglobulin.",
+"It prevents sensitisation and protects future babies."
+]
+},
+{
+"img": "steps|Check:vial|Anti-D:needle|72 hours:clock|Record:consent",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Check",
+"blood group and antibody screen"
+],
+[
+"Give",
+"anti-D 250 IU IM if under 20 wks"
+],
+[
+"Within",
+"72 hours of the event"
+],
+[
+"Record",
+"dose, batch, date"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Check her blood group and antibody screen.",
+"Give anti D, two hundred and fifty units intramuscularly, before twenty weeks.",
+"Give it within seventy two hours of the event.",
+"Record the dose, the batch, and the date."
+]
+},
+{
+"img": "pills|lab=Antibiotics|bad=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p2",
+"big": "Antibiotics: no",
+"sub": "There is no infection"
+},
+"lines": [
+"Now, why are the others wrong? B, oral antibiotics.",
+"There is no sign of infection."
+]
+},
+{
+"img": "ctg|mode=quiet|lab=No contractions|bad=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p2",
+"big": "Tocolysis: no",
+"sub": "She is not contracting"
+},
+"lines": [
+"C, a tocolytic drug.",
+"She is not contracting, so it has no role."
+]
+},
+{
+"img": "clock|min=72|unit=h|lab=Within 72 hours|bad=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "Waiting: harmful",
+"sub": "Must give within 72 hours"
+},
+"lines": [
+"D, nothing, and review in a week.",
+"The seventy two hour window would be lost."
+]
+},
+{
+"img": "rh|mode=antid",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Rh-negative",
+"ANTI-D",
+"#10b981"
+],
+[
+"Invasive test",
+"WITHIN 72 H",
+"#f59e0b"
+],
+[
+"Already sensitised",
+"NO ANTI-D",
+"#ef4444"
+]
+],
+"note": "Every sensitising event → anti-D"
+},
+"lines": [
+"Remember it like this. Rhesus negative: anti D. After an invasive test: within seventy two hours. Already sensitised: anti D will not help.",
+"Every sensitising event needs anti D."
+]
+},
+{
+"img": "rh|mode=antid",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q4 · Breech at 36 weeks"
+},
+"lines": [
+"Next: question four."
+]
+}
+]

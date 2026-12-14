@@ -1,0 +1,419 @@
+[
+{
+"img": "weeks|here=10|lab=10 weeks",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "History-indicated cerclage"
+},
+"lines": [
+"Obstetric procedures. Question six. History indicated cerclage."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"woman at 10 weeks",
+"p1",
+0
+],
+[
+" has had ",
+null,
+0
+],
+[
+"3 second-trimester losses",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"Each began with ",
+null,
+1
+],
+[
+"painless opening of the cervix",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"most appropriate plan",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Cerclage at 12 to 14 weeks",
+"Bed rest from 20 weeks",
+"Cerclage only if she bleeds",
+"Caesarean at 28 weeks"
+],
+"ok": 0,
+"topic": "Obstetrics Procedures",
+"n": 6
+},
+{
+"img": "weeks|here=10|lab=10 weeks",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A woman at ten weeks has had three second trimester losses.",
+"Each began with painless opening of the cervix.",
+"What is the most appropriate plan?"
+]
+},
+{
+"img": "weeks|here=10|lab=10 weeks",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. A cerclage at twelve to fourteen weeks.",
+"B. Bed rest from twenty weeks.",
+"C. A cerclage only if she bleeds.",
+"D. A caesarean at twenty-eight weeks."
+]
+},
+{
+"img": "weeks|here=10|lab=10 weeks",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Timing",
+"big": "10 weeks",
+"sub": "Time to plan"
+},
+"lines": [
+"Let us decode the clues. She is ten weeks.",
+"There is time to plan ahead."
+]
+},
+{
+"img": "weeks|here=10|win=16-24|lab=Losses here|bad=1",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · History",
+"big": "3 mid-trimester losses",
+"sub": "A strong pattern"
+},
+"lines": [
+"She has had three second trimester losses.",
+"That is a strong pattern."
+]
+},
+{
+"img": "cervix|mode=open|lab=Painless opening",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Painless opening",
+"sub": "Cervical insufficiency"
+},
+"lines": [
+"The key clue: painless opening of the cervix.",
+"This is cervical insufficiency."
+]
+},
+{
+"img": "cervix|mode=stitch|lab=Purse-string stitch",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Plan?? → cervical insufficiency",
+"rows": [
+[
+"History-indicated",
+"3+ second-trimester losses"
+],
+[
+"Timing",
+"12 to 14 weeks"
+],
+[
+"Scan-indicated",
+"short cervix, 25 mm or less"
+],
+[
+"Rescue",
+"dilated cervix, intact sac"
+]
+],
+"hi": [
+0,
+1
+]
+},
+"lines": [
+"Here are the types of cerclage.",
+"History indicated, after three or more second trimester losses, placed at twelve to fourteen weeks. Scan indicated, for a short cervix of twenty-five millimetres or less. And rescue cerclage, for a dilated cervix with an intact sac."
+]
+},
+{
+"img": "cervix|mode=stitch|lab=Cerclage at 12–14 weeks",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "A · Cerclage at 12 to 14 weeks",
+"sub": "3+ mid-trimester losses → cerclage 12–14 weeks"
+},
+"lines": [
+"So the answer is A, a cerclage at twelve to fourteen weeks.",
+"It supports the weak cervix before it opens."
+]
+},
+{
+"img": "steps|Scan:scan|Suture:stitch|Follow-up:scan|Remove:scissors",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Scan first",
+"viability; 11–14 week screening"
+],
+[
+"Suture",
+"transvaginal, 12–14 weeks"
+],
+[
+"Follow",
+"cervical length scans"
+],
+[
+"Remove",
+"at 36–37 weeks"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Scan first, for viability and the eleven to fourteen week screening.",
+"Place a transvaginal suture at twelve to fourteen weeks.",
+"Follow up with cervical length scans.",
+"Remove it at thirty-six to thirty-seven weeks."
+]
+},
+{
+"img": "bed|lab=Bed rest|bad=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p3",
+"big": "Bed rest: no benefit",
+"sub": "Raises clot risk"
+},
+"lines": [
+"Now, why are the others wrong? B, bed rest from twenty weeks.",
+"It does not help, and raises the risk of clots."
+]
+},
+{
+"img": "cervix|mode=open|lab=Opens without warning|bad=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p3",
+"big": "Waiting: too late",
+"sub": "Opening is painless, silent"
+},
+"lines": [
+"C, a cerclage only if she bleeds.",
+"The cervix opens silently, often without bleeding."
+]
+},
+{
+"img": "weeks|here=28|win=16-24|lab=Losses come earlier|bad=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p2",
+"big": "Caesarean: irrelevant",
+"sub": "Losses occur earlier"
+},
+"lines": [
+"D, a caesarean at twenty-eight weeks.",
+"Her losses happen well before that."
+]
+},
+{
+"img": "cervix|mode=stitch",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"3+ mid-trimester losses",
+"CERCLAGE 12–14",
+"#10b981"
+],
+[
+"Short cervix on scan",
+"SCAN-INDICATED",
+"#f59e0b"
+],
+[
+"Bed rest",
+"NO",
+"#ef4444"
+]
+],
+"note": "A weak cervix needs a stitch, early"
+},
+"lines": [
+"Remember it like this. Three or more mid trimester losses: cerclage at twelve to fourteen weeks. Short cervix on scan: scan indicated cerclage. Bed rest: no.",
+"A weak cervix needs a stitch, early."
+]
+},
+{
+"img": "cervix|mode=stitch",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q7 · Labour with a cerclage"
+},
+"lines": [
+"Next: question seven."
+]
+}
+]

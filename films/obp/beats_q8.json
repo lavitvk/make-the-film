@@ -1,0 +1,418 @@
+[
+{
+"img": "womb|wk=40|lab=First baby",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Before a ventouse"
+},
+"lines": [
+"Obstetric procedures. Question eight. Before a ventouse."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"nulliparous woman",
+"p1",
+0
+],
+[
+" has been pushing for ",
+null,
+0
+],
+[
+"3 hours",
+"p2",
+0
+],
+[
+" and is exhausted. ",
+null,
+0
+],
+[
+"The head is ",
+null,
+1
+],
+[
+"OA, 0/5 palpable, at station +1",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What must be ",
+null,
+2
+],
+[
+"confirmed before a ventouse",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Membranes ruptured for 24 h",
+"Epidural in place",
+"Episiotomy already done",
+"Cervix fully dilated"
+],
+"ok": 3,
+"topic": "Obstetrics Procedures",
+"n": 8
+},
+{
+"img": "womb|wk=40|lab=First baby",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A nulliparous woman has been pushing for three hours, and is exhausted.",
+"The head is occiput anterior, nought fifths palpable, at station plus one.",
+"What must be confirmed before a ventouse?"
+]
+},
+{
+"img": "womb|wk=40|lab=First baby",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Membranes ruptured for a day.",
+"B. An epidural in place.",
+"C. An episiotomy already done.",
+"D. The cervix is fully dilated."
+]
+},
+{
+"img": "womb|wk=40|lab=First baby",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Parity",
+"big": "Nulliparous",
+"sub": "Longer second stage"
+},
+"lines": [
+"Let us decode the clues. This is her first baby.",
+"The second stage can be longer."
+]
+},
+{
+"img": "clock|min=180|unit=min|lab=3 hours pushing",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Delay",
+"big": "3 hours",
+"sub": "Delay in second stage"
+},
+"lines": [
+"She has been pushing for three hours.",
+"That is delay in the second stage."
+]
+},
+{
+"img": "station|st=1|lab=Head at +1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Head low, OA",
+"sub": "Ready for assisted birth"
+},
+"lines": [
+"The key clue: the head is low, occiput anterior, at plus one.",
+"This is suitable for an assisted birth."
+]
+},
+{
+"img": "dilation|cm=10|lab=Fully dilated: 10 cm",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Confirm?? → before a ventouse",
+"rows": [
+[
+"Cervix",
+"fully dilated"
+],
+[
+"Head",
+"0/5 palpable, at or below spines"
+],
+[
+"Position",
+"known exactly"
+],
+[
+"Also",
+"empty bladder, consent, analgesia"
+]
+],
+"hi": [
+0
+]
+},
+"lines": [
+"Here are the prerequisites for an assisted birth.",
+"The cervix must be fully dilated. The head must be nought fifths palpable, at or below the spines. The position must be known exactly. Also, an empty bladder, consent, and analgesia."
+]
+},
+{
+"img": "womb|wk=40|tool=ventouse|lab=Pull with contractions",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "D · Cervix fully dilated",
+"sub": "Assisted birth → cervix fully dilated first"
+},
+"lines": [
+"So the answer is D, the cervix is fully dilated.",
+"Pulling through a partly open cervix can tear it badly."
+]
+},
+{
+"img": "steps|Check:hands|Prepare:consent|Ventouse:cup|Stop rule:clock",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Check",
+"full dilatation, station, position"
+],
+[
+"Prepare",
+"consent, analgesia, empty bladder"
+],
+[
+"Ventouse",
+"pull with contractions"
+],
+[
+"Stop",
+"no descent after 3 pulls"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Check full dilatation, the station, and the position.",
+"Get consent, give analgesia, and empty the bladder.",
+"Apply the ventouse and pull with contractions.",
+"Stop if there is no descent after three pulls."
+]
+},
+{
+"img": "clock|min=24|unit=h|lab=Not a requirement|bad=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p2",
+"big": "Not required",
+"sub": "Membranes just need to be ruptured"
+},
+"lines": [
+"Now, why are the others wrong? A, membranes ruptured for a day.",
+"They must be ruptured, but timing does not matter."
+]
+},
+{
+"img": "needle|lab=Pudendal block works|bad=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p3",
+"big": "Epidural: not essential",
+"sub": "A pudendal block is enough"
+},
+"lines": [
+"B, an epidural in place.",
+"Good analgesia is needed, but a pudendal block can work."
+]
+},
+{
+"img": "perineum|lab=Only if needed|bad=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p3",
+"big": "Episiotomy: not routine",
+"sub": "Only if needed"
+},
+"lines": [
+"C, an episiotomy already done.",
+"It is cut only if needed, not before."
+]
+},
+{
+"img": "dilation|cm=10",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Not fully dilated",
+"NO VENTOUSE",
+"#ef4444"
+],
+[
+"Head 0/5, at spines",
+"OK TO PULL",
+"#10b981"
+],
+[
+"3 pulls, no descent",
+"STOP",
+"#f59e0b"
+]
+],
+"note": "Full dilatation before any pull"
+},
+"lines": [
+"Remember it like this. Not fully dilated: no ventouse. Head nought fifths, at the spines: it is safe to pull. Three pulls with no descent: stop.",
+"Full dilatation comes before any pull."
+]
+},
+{
+"img": "dilation|cm=10",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q9 · Assisted birth at 32 weeks"
+},
+"lines": [
+"Next: question nine."
+]
+}
+]

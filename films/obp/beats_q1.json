@@ -1,0 +1,418 @@
+[
+{
+"img": "weeks|here=12|lab=12 weeks",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Chorionic villus sampling"
+},
+"lines": [
+"Obstetric procedures. Question one. Chorionic villus sampling."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"35-year-old woman at 12 weeks",
+"p1",
+0
+],
+[
+" has a ",
+null,
+0
+],
+[
+"high-risk combined test",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"She wants a ",
+null,
+1
+],
+[
+"definitive diagnosis as early as possible",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"most appropriate procedure",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Amniocentesis now",
+"Chorionic villus sampling",
+"Repeat the combined test",
+"Detailed scan at 20 weeks"
+],
+"ok": 1,
+"topic": "Obstetrics Procedures",
+"n": 1
+},
+{
+"img": "weeks|here=12|lab=12 weeks",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty-five year old woman, at twelve weeks, has a high risk combined test.",
+"She wants a definitive diagnosis as early as possible.",
+"What is the most appropriate procedure?"
+]
+},
+{
+"img": "weeks|here=12|lab=12 weeks",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Amniocentesis now.",
+"B. Chorionic villus sampling.",
+"C. Repeat the combined test.",
+"D. A detailed scan at twenty weeks."
+]
+},
+{
+"img": "weeks|here=12|lab=12 weeks",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Timing",
+"big": "12 weeks",
+"sub": "First trimester"
+},
+"lines": [
+"Let us decode the clues. She is twelve weeks.",
+"Still in the first trimester."
+]
+},
+{
+"img": "risk|lab=High risk: 1 in 40",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · Screening",
+"big": "High-risk screen",
+"sub": "A risk, not a diagnosis"
+},
+"lines": [
+"Her combined test is high risk.",
+"But screening only gives a chance, never a diagnosis."
+]
+},
+{
+"img": "chromo|lab=Karyotype = definitive",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Definitive + early",
+"sub": "Needs fetal cells now"
+},
+"lines": [
+"The key clue: she wants a definitive answer, early.",
+"That needs fetal cells, sampled now."
+]
+},
+{
+"img": "weeks|here=12|win=11-14|lab=CVS window",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Procedure?? → early definitive test",
+"rows": [
+[
+"Timing",
+"11 to 14 weeks"
+],
+[
+"Samples",
+"placental villi (chorion)"
+],
+[
+"Route",
+"transabdominal or transcervical"
+],
+[
+"Miscarriage risk",
+"about 0.5%"
+]
+],
+"hi": [
+0
+]
+},
+"lines": [
+"Here is chorionic villus sampling.",
+"It is done from eleven to fourteen weeks. It samples the placental villi, through the abdomen or the cervix. The miscarriage risk is about half a percent."
+]
+},
+{
+"img": "womb|wk=12|tool=cvs|lab=Needle into placenta",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "B · Chorionic villus sampling",
+"sub": "Definitive test at 11–14 weeks → CVS"
+},
+"lines": [
+"So the answer is B, chorionic villus sampling.",
+"At twelve weeks, it is the earliest definitive test."
+]
+},
+{
+"img": "steps|Counsel:consent|Blood group:vial|Scan + CVS:needle|Results:dna",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Counsel",
+"risks, results, options"
+],
+[
+"Blood group",
+"Rh-negative → anti-D after"
+],
+[
+"Procedure",
+"ultrasound-guided CVS"
+],
+[
+"Results",
+"rapid PCR in 2–3 days"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Counsel her about the risks, the results, and her options.",
+"Check her blood group. If rhesus negative, give anti D afterwards.",
+"Do the C V S under ultrasound guidance.",
+"Rapid results come back in two to three days."
+]
+},
+{
+"img": "weeks|here=12|win=15-22|lab=Amnio from 15 weeks|bad=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p1",
+"big": "Amniocentesis: too early",
+"sub": "Not before 15 weeks"
+},
+"lines": [
+"Now, why are the others wrong? A, amniocentesis now.",
+"It is not done before fifteen weeks."
+]
+},
+{
+"img": "risk|lab=Still only a risk|bad=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p2",
+"big": "Repeat screen: no",
+"sub": "Screening never diagnoses"
+},
+"lines": [
+"C, repeat the combined test.",
+"Another screen still gives only a risk."
+]
+},
+{
+"img": "weeks|here=20|lab=20 weeks: late|bad=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "Waiting: too late",
+"sub": "She wants an early answer"
+},
+"lines": [
+"D, a detailed scan at twenty weeks.",
+"That delays the answer she wants now."
+]
+},
+{
+"img": "womb|wk=12|tool=cvs",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"11–14 weeks",
+"CVS",
+"#10b981"
+],
+[
+"From 15 weeks",
+"AMNIOCENTESIS",
+"#8b5cf6"
+],
+[
+"Screen positive",
+"DIAGNOSE",
+"#f59e0b"
+]
+],
+"note": "CVS is the earliest definitive test"
+},
+"lines": [
+"Remember it like this. Eleven to fourteen weeks: C V S. From fifteen weeks: amniocentesis. A positive screen needs a diagnostic test.",
+"C V S is the earliest definitive test."
+]
+},
+{
+"img": "womb|wk=12|tool=cvs",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q2 · Amniocentesis"
+},
+"lines": [
+"Next: question two."
+]
+}
+]
