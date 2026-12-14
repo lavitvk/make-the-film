@@ -312,7 +312,7 @@ Object.assign(SCENES,{
     const sp=label(k.lab||'',{border:k.bad?'#ef4444':'#ffd166',size:.3}); s.add(sp);
     const trims=[['1st',6.5],['2nd',20],['3rd',33.5]].map(([t,w])=>{const l=label(t+' trimester',{border:'#475569',size:.21,color:'#cbd5e1'});l.position.set(X(w),-.66,.55);s.add(l);return l;});
     return {cam,s,update(lt){cam.position.set(Math.sin(lt*.08)*.6,1.35,6.3);cam.lookAt(0,.05,0);
-      const w=here*sm(.4,2.6,lt); pin.position.x=X(w); sp.position.set(cl(X(w),-2.2,2.2),1.55,0); sp.material.opacity=fadeIn(lt,2.4);
+      const w=here*sm(.4,2.6,lt); pin.position.x=X(w); {const hw=Math.max(.1,2.95-sp.scale.x/2); sp.position.set(cl(X(w),-hw,hw),1.55,0);}; sp.material.opacity=fadeIn(lt,2.4);
       if(win) win.material.opacity=.32*(fadeIn(lt,1.2))*(.8+.2*Math.sin(lt*2));}};},
   // 1 in N risk grid
   risk(a,cues,k){const s=stage(),cam=cam32(); floor(s,-1.1,8,3);
