@@ -27,10 +27,18 @@ PHOTO = {
  'acn': ('photos/acanthosis.jpg', 'Dark, thick, velvety skin', 'Photo: Vassia Atanassova (Spiritia) · CC BY-SA 4.0 · Wikimedia Commons', 'center 65%'),
  'cush': ('photos/cushing_striae.jpg', 'Purple striae + abdominal hair', 'Photo: Celik O, Niyazoglu M, Soylu H, Kadioglu P · CC BY 2.5 · Wikimedia Commons', 'center 85%'),
  'endo': ('photos/endometrial_hyperplasia.jpg', 'Endometrial hyperplasia (biopsy)', 'Image: Nephron · CC BY-SA 3.0 · Wikimedia Commons', 'center', 'Real biopsy'),
+ 'acneface': ('photos/pdf_acne_face.jpg', 'Acne in hyperandrogenism', 'Source: hirsutism lecture PDF'),
+ 'chinneck': ('photos/pdf_chin_neck_hair.jpg', 'Terminal hair on chin and neck', 'Source: hirsutism lecture PDF', 'center 60%'),
+ 'bald': ('photos/pdf_temporal_balding.jpg', 'Temporal balding: virilisation', 'Source: hirsutism lecture PDF'),
+ 'virile': ('photos/pdf_ovarian_tumour_virilism.jpg', 'Ovarian tumour: marked virilism', 'Source: lecture PDF (Besser & Thorner, Comprehensive Clinical Endocrinology)', 'center 35%'),
+ 'pcosus': ('photos/pdf_pcos_ultrasound.jpg', 'PCOS ovary: peripheral follicles', 'Source: hirsutism lecture PDF', 'center', 'Real scan'),
+ 'obese': ('photos/pdf_obese_pcos.jpg', 'Obese woman with PCOS', 'Source: hirsutism lecture PDF', 'center 40%'),
+ 'obesebody': ('photos/pdf_obese_body.jpg', 'Central obesity in PCOS', 'Source: hirsutism lecture PDF', 'center 30%'),
+ 'fgchart': ('photos/pdf_fg_chart.jpg', 'Ferriman-Gallwey: 9 areas, 0 to 4', 'Source: hirsutism lecture PDF', 'contain', 'Scoring chart'),
 }
 Q = []
 
-Q.append(dict(n=1, photos={'p3':'chin','answer':'pcos'}, topic='Polycystic ovary syndrome', stopic='Polycystic ovary syndrome',
+Q.append(dict(n=1, photos={'p3':'acneface','answer':'pcos'}, topic='Polycystic ovary syndrome', stopic='Polycystic ovary syndrome',
  stem=['A [24-year-old woman](p1) has had [irregular periods since menarche](p2).',
        'She has [acne and coarse chin hair](p3); her BMI is 31.',
        'What is the [most likely diagnosis](p4)?'],
@@ -66,7 +74,7 @@ Q.append(dict(n=1, photos={'p3':'chin','answer':'pcos'}, topic='Polycystic ovary
    ['Remember it like this. Slow onset with irregular cycles: P C O S. Rapid virilisation: think tumour. High seventeen hydroxy progesterone: C A H.',
     'P C O S needs two of three criteria, after excluding the rest.'])))
 
-Q.append(dict(n=2, photos={'p2':'chin'}, topic='Androgen-secreting ovarian tumour', stopic='Androgen secreting ovarian tumour',
+Q.append(dict(n=2, photos={'p2':'chinneck','p3':'bald','answer':'virile'}, topic='Androgen-secreting ovarian tumour', stopic='Androgen secreting ovarian tumour',
  stem=['A [29-year-old woman](p1) has [rapidly worsening hair growth](p2) over 4 months.',
        'She has [a deep voice, temporal balding and clitoromegaly](p3).',
        '[Testosterone is markedly raised](p4); DHEA-S is normal.',
@@ -104,7 +112,7 @@ Q.append(dict(n=2, photos={'p2':'chin'}, topic='Androgen-secreting ovarian tumou
    ['Remember it like this. High testosterone alone: ovary. High D H E A sulphate: adrenal. Rapid change with a deep voice: red flag.',
     'Rapid virilisation means a tumour until proven otherwise.'])))
 
-Q.append(dict(n=3, topic='Adrenal source of androgen', stopic='Adrenal source of androgen',
+Q.append(dict(n=3, photos={'p2':'bald'}, topic='Adrenal source of androgen', stopic='Adrenal source of androgen',
  stem=['A [34-year-old woman](p1) has [hirsutism and virilisation over 6 months](p2).',
        'Her [DHEA-S is markedly raised](p3) and [testosterone is high](p4).',
        'What is the [best next investigation](p5)?'],
@@ -140,7 +148,7 @@ Q.append(dict(n=3, topic='Adrenal source of androgen', stopic='Adrenal source of
    ['Remember it like this. High D H E A sulphate: C T of the adrenals. High testosterone alone: pelvic scan. Rapid onset: red flag.',
     'D H E A sulphate is the adrenal marker.'])))
 
-Q.append(dict(n=4, topic='Non-classic CAH', stopic='Non classic congenital adrenal hyperplasia',
+Q.append(dict(n=4, photos={'p1':'acneface'}, topic='Non-classic CAH', stopic='Non classic congenital adrenal hyperplasia',
  stem=['A [19-year-old woman](p1) has [hirsutism since puberty](p2) and irregular periods.',
        'Her [early-morning 17-hydroxyprogesterone is high](p3).',
        'Which [enzyme deficiency](p4) is most likely?'],
@@ -176,7 +184,7 @@ Q.append(dict(n=4, topic='Non-classic CAH', stopic='Non classic congenital adren
    ['Remember it like this. High seventeen hydroxy progesterone: twenty one hydroxylase. Borderline: do a synacthen test. With hypertension: eleven beta hydroxylase.',
     'Non classic C A H mimics P C O S.'])))
 
-Q.append(dict(n=5, photos={'p4':'chin'}, topic='Initial test for hirsutism', stopic='The initial test for hirsutism',
+Q.append(dict(n=5, photos={'p2':'fgchart','p4':'chin'}, topic='Initial test for hirsutism', stopic='The initial test for hirsutism',
  stem=['A [26-year-old woman](p1) has [hirsutism for 3 years](p2); her FG score is 16.',
        'Her [periods are regular](p3) and there is [no virilisation](p4).',
        'What is the [initial blood test](p5)?'],
@@ -212,7 +220,7 @@ Q.append(dict(n=5, photos={'p4':'chin'}, topic='Initial test for hirsutism', sto
    ['Remember it like this. A score of eight or more: test testosterone. Normal testosterone with regular cycles: idiopathic. Very high testosterone: find the tumour.',
     'Start with an early morning testosterone.'])))
 
-Q.append(dict(n=6, photos={'p2':'chin'}, topic='First-line drug for hirsutism', stopic='The first line drug for hirsutism',
+Q.append(dict(n=6, photos={'p2':'chinneck'}, topic='First-line drug for hirsutism', stopic='The first line drug for hirsutism',
  stem=['A [22-year-old woman with PCOS](p1) is [distressed by facial hair](p2).',
        'She [does not want pregnancy now](p3); her BMI is 24.',
        'What is the [first-line drug treatment](p4)?'],
@@ -248,7 +256,7 @@ Q.append(dict(n=6, photos={'p2':'chin'}, topic='First-line drug for hirsutism', 
    ['Remember it like this. First line: the combined pill. After six months: add an anti androgen if needed. Never: flutamide.',
     'Combined pill first, and judge it at six months.'])))
 
-Q.append(dict(n=7, topic='When the pill is not enough', stopic='When the pill is not enough',
+Q.append(dict(n=7, photos={'p3':'chin'}, topic='When the pill is not enough', stopic='When the pill is not enough',
  stem=['A [25-year-old woman with PCOS](p1) has used the [COC pill for 8 months](p2).',
        'Her [hirsutism has barely improved](p3).',
        'What is the [most appropriate next step](p4)?'],
@@ -284,7 +292,7 @@ Q.append(dict(n=7, topic='When the pill is not enough', stopic='When the pill is
    ['Remember it like this. After six months of the pill: review. Poor response: add spironolactone. And always: contraception.',
     'An anti androgen always needs contraception.'])))
 
-Q.append(dict(n=8, photos={'p1':'pcos','answer':'endo'}, topic='Long-term risk in PCOS', stopic='Long term risk in P C O S',
+Q.append(dict(n=8, photos={'p1':'pcosus','p3':'obese','answer':'endo'}, topic='Long-term risk in PCOS', stopic='Long term risk in P C O S',
  stem=['A [33-year-old woman with PCOS](p1) has [only 3 periods a year](p2).',
        'She is [obese and takes no treatment](p3).',
        'Which [long-term risk](p4) is most increased?'],
@@ -320,7 +328,7 @@ Q.append(dict(n=8, photos={'p1':'pcos','answer':'endo'}, topic='Long-term risk i
    ['Remember it like this. Fewer than four bleeds a year: protect the lining. Unopposed oestrogen: endometrial risk. A progestogen sheds the lining.',
     'No ovulation means no progesterone, and a cancer risk.'])))
 
-Q.append(dict(n=9, photos={'p1':'pcos','p3':'acn'}, topic='First step in obese PCOS', stopic='The first step in obese P C O S',
+Q.append(dict(n=9, photos={'p1':'pcos','p2':'obesebody','p3':'acn'}, topic='First step in obese PCOS', stopic='The first step in obese P C O S',
  stem=['A [27-year-old woman with PCOS](p1) has a [BMI of 34](p2).',
        'She has [dark velvety skin on the back of her neck](p3).',
        'Her hirsutism and irregular cycles are her main concerns.',

@@ -172,7 +172,14 @@ null,
 "p": "p2",
 "lbl": "Clue 2 · The weight",
 "big": "BMI 34",
-"sub": "Insulin resistance"
+"sub": "Insulin resistance",
+"ph": {
+"src": "photos/pdf_obese_body.jpg",
+"cap": "Central obesity in PCOS",
+"cr": "Source: hirsutism lecture PDF",
+"pos": "center 30%",
+"tag": ""
+}
 },
 "lines": [
 "Her body mass index is thirty-four.",

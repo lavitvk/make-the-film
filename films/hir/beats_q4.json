@@ -137,7 +137,14 @@ null,
 "p": "p1",
 "lbl": "Clue 1 · The patient",
 "big": "Young woman",
-"sub": "Mild, long-standing"
+"sub": "Mild, long-standing",
+"ph": {
+"src": "photos/pdf_acne_face.jpg",
+"cap": "Acne in hyperandrogenism",
+"cr": "Source: hirsutism lecture PDF",
+"pos": "center",
+"tag": "Real patient"
+}
 },
 "lines": [
 "Let us decode the clues. A young woman.",

@@ -161,10 +161,10 @@ null,
 "big": "Facial hair",
 "sub": "Treat the hirsutism",
 "ph": {
-"src": "photos/hirsutism_chin.jpg",
-"cap": "Coarse terminal hair on the chin",
-"cr": "Photo: Drhan9394 · CC0 · Wikimedia Commons",
-"pos": "center 80%",
+"src": "photos/pdf_chin_neck_hair.jpg",
+"cap": "Terminal hair on chin and neck",
+"cr": "Source: hirsutism lecture PDF",
+"pos": "center 60%",
 "tag": ""
 }
 },

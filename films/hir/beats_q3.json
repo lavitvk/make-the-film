@@ -147,7 +147,14 @@ null,
 "p": "p2",
 "lbl": "Clue 1 · The speed",
 "big": "Six months",
-"sub": "Rapid: red flag"
+"sub": "Rapid: red flag",
+"ph": {
+"src": "photos/pdf_temporal_balding.jpg",
+"cap": "Temporal balding: virilisation",
+"cr": "Source: hirsutism lecture PDF",
+"pos": "center",
+"tag": "Real patient"
+}
 },
 "lines": [
 "Let us decode the clues. Hirsutism and virilisation over six months.",

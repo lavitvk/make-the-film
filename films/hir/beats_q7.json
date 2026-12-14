@@ -181,7 +181,14 @@ null,
 "p": "p3",
 "lbl": "Clue 3 · The key clue",
 "big": "Barely improved",
-"sub": "Needs a second drug"
+"sub": "Needs a second drug",
+"ph": {
+"src": "photos/hirsutism_chin.jpg",
+"cap": "Coarse terminal hair on the chin",
+"cr": "Photo: Drhan9394 · CC0 · Wikimedia Commons",
+"pos": "center 80%",
+"tag": ""
+}
 },
 "lines": [
 "The key clue: her hirsutism has barely improved.",

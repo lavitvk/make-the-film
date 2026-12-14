@@ -147,7 +147,14 @@ null,
 "p": "p2",
 "lbl": "Clue 1 · The score",
 "big": "FG score 16",
-"sub": "Over 15: moderate"
+"sub": "Over 15: moderate",
+"ph": {
+"src": "photos/pdf_fg_chart.jpg",
+"cap": "Ferriman-Gallwey: 9 areas, 0 to 4",
+"cr": "Source: hirsutism lecture PDF",
+"pos": "contain",
+"tag": "Scoring chart"
+}
 },
 "lines": [
 "Let us decode the clues. Her Ferriman Gallwey score is sixteen.",

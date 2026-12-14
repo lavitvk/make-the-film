@@ -183,11 +183,11 @@ null,
 "big": "Acne + chin hair",
 "sub": "Clinical hyperandrogenism",
 "ph": {
-"src": "photos/hirsutism_chin.jpg",
-"cap": "Coarse terminal hair on the chin",
-"cr": "Photo: Drhan9394 · CC0 · Wikimedia Commons",
-"pos": "center 80%",
-"tag": ""
+"src": "photos/pdf_acne_face.jpg",
+"cap": "Acne in hyperandrogenism",
+"cr": "Source: hirsutism lecture PDF",
+"pos": "center",
+"tag": "Real patient"
 }
 },
 "lines": [

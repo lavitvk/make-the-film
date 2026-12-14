@@ -150,10 +150,10 @@ null,
 "big": "Rapid: 4 months",
 "sub": "Red flag",
 "ph": {
-"src": "photos/hirsutism_chin.jpg",
-"cap": "Coarse terminal hair on the chin",
-"cr": "Photo: Drhan9394 · CC0 · Wikimedia Commons",
-"pos": "center 80%",
+"src": "photos/pdf_chin_neck_hair.jpg",
+"cap": "Terminal hair on chin and neck",
+"cr": "Source: hirsutism lecture PDF",
+"pos": "center 60%",
 "tag": ""
 }
 },
@@ -177,7 +177,14 @@ null,
 "p": "p3",
 "lbl": "Clue 2 · Virilisation",
 "big": "Voice, balding, clitoris",
-"sub": "Very high androgen"
+"sub": "Very high androgen",
+"ph": {
+"src": "photos/pdf_temporal_balding.jpg",
+"cap": "Temporal balding: virilisation",
+"cr": "Source: hirsutism lecture PDF",
+"pos": "center",
+"tag": "Real patient"
+}
 },
 "lines": [
 "She has a deep voice, temporal balding, and clitoromegaly.",
@@ -265,7 +272,14 @@ null,
 "p4"
 ],
 "big": "A · Androgen-secreting ovarian tumour",
-"sub": "Rapid virilisation + ovarian pattern → tumour"
+"sub": "Rapid virilisation + ovarian pattern → tumour",
+"ph": {
+"src": "photos/pdf_ovarian_tumour_virilism.jpg",
+"cap": "Ovarian tumour: marked virilism",
+"cr": "Source: lecture PDF (Besser & Thorner, Comprehensive Clinical Endocrinology)",
+"pos": "center 35%",
+"tag": ""
+}
 },
 "lines": [
 "So the answer is A, an androgen secreting ovarian tumour.",

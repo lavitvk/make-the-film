@@ -139,9 +139,9 @@ null,
 "big": "PCOS",
 "sub": "Anovulation",
 "ph": {
-"src": "photos/pcos_ultrasound.jpg",
-"cap": "Polycystic ovary on transvaginal scan",
-"cr": "Photo: Schomynv · CC0 · Wikimedia Commons",
+"src": "photos/pdf_pcos_ultrasound.jpg",
+"cap": "PCOS ovary: peripheral follicles",
+"cr": "Source: hirsutism lecture PDF",
 "pos": "center",
 "tag": "Real scan"
 }
@@ -188,7 +188,14 @@ null,
 "p": "p3",
 "lbl": "Clue 3 · The key clue",
 "big": "Obese, untreated",
-"sub": "More oestrogen, no protection"
+"sub": "More oestrogen, no protection",
+"ph": {
+"src": "photos/pdf_obese_pcos.jpg",
+"cap": "Obese woman with PCOS",
+"cr": "Source: hirsutism lecture PDF",
+"pos": "center 40%",
+"tag": ""
+}
 },
 "lines": [
 "The key clue: she is obese and untreated.",
