@@ -1,0 +1,429 @@
+[
+{
+"img": "deplete",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Premature ovarian insufficiency"
+},
+"lines": [
+"Menopause. Question seven. Premature ovarian insufficiency."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"34-year-old woman",
+"p1",
+0
+],
+[
+" has had ",
+null,
+0
+],
+[
+"no period for 6 months",
+"p2",
+0
+],
+[
+" ",
+null,
+0
+],
+[
+"with ",
+null,
+1
+],
+[
+"hot flushes",
+"p3",
+1
+],
+[
+". Pregnancy test is negative. ",
+null,
+1
+],
+[
+"FSH is raised on two occasions",
+"p4",
+2
+],
+[
+", 6 weeks apart. ",
+null,
+2
+],
+[
+"What is the ",
+null,
+3
+],
+[
+"most likely diagnosis",
+"p5",
+3
+],
+[
+"? ",
+null,
+3
+]
+],
+"opts": [
+"Polycystic ovary syndrome",
+"Premature ovarian insufficiency",
+"Hyperprolactinaemia",
+"Asherman's syndrome"
+],
+"ok": 1,
+"topic": "Menopause",
+"n": 7
+},
+{
+"img": "deplete",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty-four year old woman has had no period for six months,",
+"with hot flushes. A pregnancy test is negative.",
+"F S H is raised on two occasions, six weeks apart.",
+"What is the most likely diagnosis?"
+]
+},
+{
+"img": "deplete",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Polycystic ovary syndrome.",
+"B. Premature ovarian insufficiency.",
+"C. Hyperprolactinaemia.",
+"D. Asherman's syndrome."
+]
+},
+{
+"img": "deplete",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · The age",
+"big": "Age 34",
+"sub": "Under 40"
+},
+"lines": [
+"Let us decode the clues. She is only thirty-four.",
+"Ovarian failure under forty is not normal menopause."
+]
+},
+{
+"img": "flush",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · The symptoms",
+"big": "Amenorrhoea + flushes",
+"sub": "Low oestrogen"
+},
+"lines": [
+"Six months with no period, and hot flushes.",
+"Flushes mean her oestrogen is low."
+]
+},
+{
+"img": "tip",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · The key clue",
+"big": "FSH high twice",
+"sub": "Ovary not answering"
+},
+"lines": [
+"The key clue: F S H is high, on two tests, weeks apart.",
+"The brain is shouting, but the ovaries are not answering."
+]
+},
+{
+"img": "tip",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p5",
+"title": "Diagnosis?? → POI",
+"rows": [
+[
+"Age",
+"under 40"
+],
+[
+"Periods",
+"stopped 4 months or more"
+],
+[
+"FSH",
+"high on two tests"
+],
+[
+"Gap",
+"4 to 6 weeks apart"
+]
+],
+"hi": [
+0,
+2
+]
+},
+"lines": [
+"Premature ovarian insufficiency means ovarian failure before forty.",
+"Periods stop for four months or more, with a high F S H on two tests, four to six weeks apart."
+]
+},
+{
+"img": "tip",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p4"
+],
+"big": "B · Premature ovarian insufficiency",
+"sub": "Under 40 + high FSH → POI"
+},
+"lines": [
+"So the answer is B, premature ovarian insufficiency.",
+"Her age, absent periods, flushes, and a repeatedly high F S H all fit."
+]
+},
+{
+"img": "steps|Check:vial|Replace:pill|Protect:bone|Support:brain",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Check",
+"karyotype, thyroid, autoantibodies"
+],
+[
+"Replace",
+"HRT or COC until age 51"
+],
+[
+"Protect",
+"DEXA scan, heart risk"
+],
+[
+"Support",
+"fertility: egg donation"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Check her karyotype, thyroid, and adrenal antibodies.",
+"Replace hormones, with H R T or the combined pill, until about age fifty-one.",
+"Protect her bones with a scan, and lower her heart risk.",
+"Support her fertility wishes. Egg donation offers the best chance."
+]
+},
+{
+"img": "ovary|bad=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p4",
+"big": "PCOS: FSH normal",
+"sub": "LH high, no flushes"
+},
+"lines": [
+"Now, why are the others wrong? A, polycystic ovary syndrome.",
+"F S H is normal, oestrogen is preserved, and there are no flushes."
+]
+},
+{
+"img": "axis|bad=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p4",
+"big": "Prolactin: FSH low",
+"sub": "Galactorrhoea, headache"
+},
+"lines": [
+"C, hyperprolactinaemia.",
+"High prolactin suppresses F S H. Here, F S H is high."
+]
+},
+{
+"img": "bleed|bad=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "Asherman's: hormones normal",
+"sub": "Scarred uterus"
+},
+"lines": [
+"D, Asherman's syndrome.",
+"Scarring in the uterus stops periods, but hormones and F S H stay normal, with no flushes."
+]
+},
+{
+"img": "tip",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Under 40, no periods",
+"CHECK FSH",
+"#f59e0b"
+],
+[
+"FSH high x2",
+"POI",
+"#8b5cf6"
+],
+[
+"POI",
+"HRT UNTIL 51",
+"#10b981"
+]
+],
+"note": "POI: replace hormones, protect bones"
+},
+"lines": [
+"Remember it like this. Under forty with no periods: check F S H. High twice: premature ovarian insufficiency.",
+"Treat with hormones until fifty-one, to protect bones and heart."
+]
+},
+{
+"img": "tip",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q8 · Postmenopausal osteoporosis"
+},
+"lines": [
+"Next: question eight."
+]
+}
+]

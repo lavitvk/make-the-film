@@ -1,0 +1,418 @@
+[
+{
+"img": "bleed",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Postmenopausal bleeding"
+},
+"lines": [
+"Menopause. Question five. Postmenopausal bleeding."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"61-year-old woman",
+"p1",
+0
+],
+[
+" has ",
+null,
+0
+],
+[
+"vaginal bleeding",
+"p2",
+0
+],
+[
+", ",
+null,
+0
+],
+[
+"nine years after her ",
+null,
+1
+],
+[
+"last period",
+"p3",
+1
+],
+[
+". She is not on HRT. ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"most appropriate first investigation",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Cervical smear",
+"Transvaginal ultrasound",
+"Serum CA-125",
+"Dilatation and curettage"
+],
+"ok": 1,
+"topic": "Menopause",
+"n": 5
+},
+{
+"img": "bleed",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A sixty-one year old woman has vaginal bleeding,",
+"nine years after her last period. She is not on hormone therapy.",
+"What is the most appropriate first investigation?"
+]
+},
+{
+"img": "bleed",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. A cervical smear.",
+"B. A transvaginal ultrasound.",
+"C. Serum C A one two five.",
+"D. Dilatation and curettage."
+]
+},
+{
+"img": "bleed",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · The key clue",
+"big": "Postmenopausal bleed",
+"sub": "Red flag"
+},
+"lines": [
+"Let us decode the clues. The key clue: bleeding after menopause.",
+"This is a red flag. Endometrial cancer must be ruled out."
+]
+},
+{
+"img": "calendar|m=12",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · The timing",
+"big": "Years after menopause",
+"sub": "Not normal at any time"
+},
+"lines": [
+"It started nine years after her last period.",
+"Any bleeding more than a year after menopause is abnormal."
+]
+},
+{
+"img": "bleed",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 3 · The risk",
+"big": "Age 61",
+"sub": "Peak age for cancer"
+},
+"lines": [
+"She is sixty-one.",
+"Endometrial cancer peaks after menopause, so the risk is real."
+]
+},
+{
+"img": "scan|thick=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "First test?? → scan the lining",
+"rows": [
+[
+"First test",
+"transvaginal ultrasound"
+],
+[
+"Lining 4 mm or less",
+"cancer unlikely"
+],
+[
+"Over 4 mm",
+"endometrial biopsy"
+],
+[
+"Persistent bleed",
+"hysteroscopy"
+]
+],
+"hi": [
+0,
+2
+]
+},
+"lines": [
+"The first investigation is a transvaginal ultrasound, to measure the endometrial thickness.",
+"Four millimetres or less makes cancer unlikely. Over four millimetres needs an endometrial biopsy. If bleeding persists, hysteroscopy."
+]
+},
+{
+"img": "scan|thick=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3"
+],
+"big": "B · Transvaginal ultrasound",
+"sub": "PMB → transvaginal ultrasound"
+},
+"lines": [
+"So the answer is B, a transvaginal ultrasound.",
+"It is quick, painless, and tells us who needs a biopsy."
+]
+},
+{
+"img": "steps|Refer:calendar|Scan:probe|Biopsy:vial|Treat:shield",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Refer",
+"urgent 2-week cancer pathway"
+],
+[
+"Scan",
+"TVUS: lining thickness"
+],
+[
+"Biopsy",
+"if over 4 mm, or ongoing"
+],
+[
+"If cancer",
+"hysterectomy + ovaries"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Refer her urgently, on the two week cancer pathway.",
+"Scan the lining with a transvaginal ultrasound.",
+"Biopsy if it is over four millimetres, or bleeding continues.",
+"If cancer is found, the usual treatment is hysterectomy with removal of both ovaries."
+]
+},
+{
+"img": "tissue|bad=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p2",
+"big": "Smear: screens cervix",
+"sub": "Misses the lining"
+},
+"lines": [
+"Now, why are the others wrong? A, a cervical smear.",
+"It screens the cervix. It cannot see the endometrium."
+]
+},
+{
+"img": "ovary|bad=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p2",
+"big": "CA-125: ovarian marker",
+"sub": "Not for the womb"
+},
+"lines": [
+"C, C A one two five.",
+"It is an ovarian cancer marker, not a test for endometrial cancer."
+]
+},
+{
+"img": "bleed|bad=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p4",
+"big": "D&C: outdated, invasive",
+"sub": "Scan first"
+},
+"lines": [
+"D, dilatation and curettage.",
+"It is invasive, needs anaesthesia, and is no longer the first step."
+]
+},
+{
+"img": "scan|thick=1",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Postmenopausal bleed",
+"TVUS FIRST",
+"#10b981"
+],
+[
+"Lining over 4 mm",
+"BIOPSY",
+"#ef4444"
+],
+[
+"Persistent bleed",
+"HYSTEROSCOPY",
+"#8b5cf6"
+]
+],
+"note": "PMB is cancer until proven otherwise"
+},
+"lines": [
+"Remember it like this. Postmenopausal bleeding: transvaginal ultrasound first. Lining over four millimetres: biopsy.",
+"Persistent bleeding: hysteroscopy."
+]
+},
+{
+"img": "scan|thick=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q6 · Vaginal dryness"
+},
+"lines": [
+"Next: question six."
+]
+}
+]

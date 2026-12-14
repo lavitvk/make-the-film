@@ -1,0 +1,418 @@
+[
+{
+"img": "flush",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "HRT with a uterus"
+},
+"lines": [
+"Menopause. Question two. Hormone replacement therapy with a uterus."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"50-year-old woman",
+"p1",
+0
+],
+[
+" has ",
+null,
+0
+],
+[
+"troublesome hot flushes",
+"p2",
+0
+],
+[
+" that disturb her sleep. ",
+null,
+0
+],
+[
+"She has ",
+null,
+1
+],
+[
+"an intact uterus",
+"p3",
+1
+],
+[
+" and no contraindications. ",
+null,
+1
+],
+[
+"Her last period was 14 months ago. What is the ",
+null,
+2
+],
+[
+"best treatment",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Oestrogen-only HRT",
+"Combined oestrogen + progestogen",
+"Clonidine",
+"Vaginal oestrogen cream"
+],
+"ok": 1,
+"topic": "Menopause",
+"n": 2
+},
+{
+"img": "flush",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A fifty year old woman has troublesome hot flushes that disturb her sleep.",
+"She has an intact uterus, and no contraindications.",
+"Her last period was fourteen months ago. What is the best treatment?"
+]
+},
+{
+"img": "flush",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Oestrogen only H R T.",
+"B. Combined oestrogen and progestogen.",
+"C. Clonidine.",
+"D. Vaginal oestrogen cream."
+]
+},
+{
+"img": "flush",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · The problem",
+"big": "Troublesome flushes",
+"sub": "Vasomotor symptoms"
+},
+"lines": [
+"Let us decode the clues. Her hot flushes are troublesome, and wake her at night.",
+"These vasomotor symptoms respond best to hormone therapy."
+]
+},
+{
+"img": "treat|mode=combined",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · The key clue",
+"big": "Intact uterus",
+"sub": "Lining needs protecting"
+},
+"lines": [
+"The key clue: she still has her uterus.",
+"Oestrogen alone would make the lining grow, risking hyperplasia and cancer."
+]
+},
+{
+"img": "calendar|m=12",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 3 · The stage",
+"big": "Postmenopausal",
+"sub": "14 months, no period"
+},
+"lines": [
+"Her last period was over a year ago.",
+"So she is postmenopausal, and can take continuous combined therapy."
+]
+},
+{
+"img": "treat|mode=combined",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Best treatment?? → HRT",
+"rows": [
+[
+"Has a uterus",
+"oestrogen + progestogen"
+],
+[
+"No uterus",
+"oestrogen alone"
+],
+[
+"Why progestogen",
+"protects the lining"
+],
+[
+"Best for",
+"flushes and night sweats"
+]
+],
+"hi": [
+0,
+2
+]
+},
+"lines": [
+"Hormone replacement therapy is the most effective treatment for hot flushes.",
+"With a uterus, give oestrogen plus a progestogen. Without a uterus, oestrogen alone. The progestogen protects the lining."
+]
+},
+{
+"img": "treat|mode=combined",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3"
+],
+"big": "B · Combined oestrogen + progestogen",
+"sub": "Uterus present → add progestogen"
+},
+"lines": [
+"So the answer is B, combined oestrogen and progestogen.",
+"It treats her flushes, and the progestogen protects her endometrium."
+]
+},
+{
+"img": "steps|Assess:vial|Start:pill|Review:calendar|Bleeding:probe",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Assess",
+"BP, BMI, breast, clot risk"
+],
+[
+"Start",
+"continuous combined HRT"
+],
+[
+"Review",
+"at 3 months, then yearly"
+],
+[
+"Bleeding after 6m",
+"scan the lining"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Assess her blood pressure, weight, breasts, and clot risk.",
+"Start continuous combined hormone replacement therapy.",
+"Review at three months, then every year.",
+"If bleeding persists after six months, scan the lining."
+]
+},
+{
+"img": "bleed|bad=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "Oestrogen alone: unsafe",
+"sub": "Lining overgrows"
+},
+"lines": [
+"Now, why are the others wrong? A, oestrogen only.",
+"With a uterus, unopposed oestrogen causes hyperplasia, and endometrial cancer."
+]
+},
+{
+"img": "flush|bad=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p4",
+"big": "Clonidine: weaker",
+"sub": "Only if hormones banned"
+},
+"lines": [
+"C, clonidine.",
+"It works less well, and is kept for women who cannot take hormones."
+]
+},
+{
+"img": "tissue|bad=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p2",
+"big": "Vaginal cream: local only",
+"sub": "Won't stop flushes"
+},
+"lines": [
+"D, vaginal oestrogen.",
+"It treats vaginal dryness only. It does not reach the brain, so flushes continue."
+]
+},
+{
+"img": "treat|mode=combined",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Uterus present",
+"E + P",
+"#10b981"
+],
+[
+"No uterus",
+"E ALONE",
+"#3b82f6"
+],
+[
+"Hormones banned",
+"NON-HORMONAL",
+"#f59e0b"
+]
+],
+"note": "Progestogen protects the lining"
+},
+"lines": [
+"Remember it like this. Uterus present: oestrogen plus progestogen. No uterus: oestrogen alone.",
+"If hormones are banned, use non hormonal options."
+]
+},
+{
+"img": "treat|mode=combined",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q3 · HRT after hysterectomy"
+},
+"lines": [
+"Next: question three."
+]
+}
+]

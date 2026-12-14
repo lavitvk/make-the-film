@@ -1,0 +1,418 @@
+[
+{
+"img": "deplete",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Postmenopausal osteoporosis"
+},
+"lines": [
+"Menopause. Question eight. Postmenopausal osteoporosis."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"63-year-old woman",
+"p1",
+0
+],
+[
+" ",
+null,
+0
+],
+[
+"fractured her wrist",
+"p2",
+0
+],
+[
+" after a fall from standing. ",
+null,
+0
+],
+[
+"A ",
+null,
+1
+],
+[
+"DEXA scan shows a T-score of -2.8",
+"p3",
+1
+],
+[
+" at the hip. ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"most appropriate first-line treatment",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Oral alendronate",
+"Calcitonin",
+"Combined HRT",
+"Calcium alone"
+],
+"ok": 0,
+"topic": "Menopause",
+"n": 8
+},
+{
+"img": "deplete",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A sixty-three year old woman fractured her wrist, after a fall from standing.",
+"A dexa scan shows a T score of minus two point eight at the hip.",
+"What is the most appropriate first line treatment?"
+]
+},
+{
+"img": "deplete",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Oral alendronate.",
+"B. Calcitonin.",
+"C. Combined H R T.",
+"D. Calcium alone."
+]
+},
+{
+"img": "deplete",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · The cause",
+"big": "Postmenopausal",
+"sub": "Oestrogen loss"
+},
+"lines": [
+"Let us decode the clues. She is sixty-three, years past menopause.",
+"Losing oestrogen speeds up bone loss."
+]
+},
+{
+"img": "bone",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The fracture",
+"big": "Low-trauma wrist fracture",
+"sub": "Fragility fracture"
+},
+"lines": [
+"She broke her wrist falling from standing.",
+"That is a fragility fracture: weak bone, minor fall."
+]
+},
+{
+"img": "bone|dexa=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "T-score -2.8",
+"sub": "Osteoporosis"
+},
+"lines": [
+"The key clue: a T score of minus two point eight.",
+"Minus two point five or lower means osteoporosis."
+]
+},
+{
+"img": "bone|dexa=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "First line?? → bisphosphonate",
+"rows": [
+[
+"DEXA T-score",
+"-2.5 or lower"
+],
+[
+"First line",
+"oral bisphosphonate"
+],
+[
+"Plus",
+"calcium and vitamin D"
+],
+[
+"Take it",
+"empty stomach, upright"
+]
+],
+"hi": [
+0,
+1
+]
+},
+"lines": [
+"First line is an oral bisphosphonate, such as alendronate, once a week.",
+"Add calcium and vitamin D. Take it on an empty stomach, with water, staying upright for thirty minutes."
+]
+},
+{
+"img": "bone|dexa=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3"
+],
+"big": "A · Oral alendronate",
+"sub": "Osteoporosis → alendronate"
+},
+"lines": [
+"So the answer is A, oral alendronate.",
+"It slows the bone eating cells, and cuts future fractures."
+]
+},
+{
+"img": "steps|Assess:bone|Treat:pill|Add:vial|Prevent:calendar",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Assess",
+"FRAX, falls, vitamin D"
+],
+[
+"Treat",
+"alendronate weekly"
+],
+[
+"Add",
+"calcium + vitamin D"
+],
+[
+"Prevent",
+"falls, exercise, stop smoking"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Assess her fracture risk, falls, and vitamin D.",
+"Treat with alendronate, once a week.",
+"Add calcium and vitamin D.",
+"Prevent falls, with exercise, home safety, and stopping smoking."
+]
+},
+{
+"img": "bone|bad=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p3",
+"big": "Calcitonin: weak",
+"sub": "Cancer risk, rarely used"
+},
+"lines": [
+"Now, why are the others wrong? B, calcitonin.",
+"It is weak, carries a cancer risk, and is rarely used."
+]
+},
+{
+"img": "breast|mode=risk|bad=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p1",
+"big": "HRT: not first line at 63",
+"sub": "Risks outweigh benefits"
+},
+"lines": [
+"C, combined H R T.",
+"It protects bone, but at sixty-three, breast and clot risks outweigh the benefit."
+]
+},
+{
+"img": "bone|bad=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "Calcium alone: too weak",
+"sub": "Only a supplement"
+},
+"lines": [
+"D, calcium alone.",
+"It supports treatment, but cannot treat osteoporosis on its own."
+]
+},
+{
+"img": "bone|dexa=1",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"T-score -2.5 or lower",
+"OSTEOPOROSIS",
+"#8b5cf6"
+],
+[
+"First line",
+"BISPHOSPHONATE",
+"#10b981"
+],
+[
+"Always add",
+"CALCIUM + VIT D",
+"#f59e0b"
+]
+],
+"note": "Fragility fracture: check DEXA"
+},
+"lines": [
+"Remember it like this. T score of minus two point five or lower: osteoporosis. First line: a bisphosphonate.",
+"Always add calcium and vitamin D."
+]
+},
+{
+"img": "bone|dexa=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q9 · HRT and clot risk"
+},
+"lines": [
+"Next: question nine."
+]
+}
+]

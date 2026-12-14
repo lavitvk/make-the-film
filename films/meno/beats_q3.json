@@ -1,0 +1,418 @@
+[
+{
+"img": "treat|mode=nouterus",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "HRT after hysterectomy"
+},
+"lines": [
+"Menopause. Question three. Hormone replacement therapy after hysterectomy."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"48-year-old woman",
+"p1",
+0
+],
+[
+" had a ",
+null,
+0
+],
+[
+"total hysterectomy",
+"p2",
+0
+],
+[
+" for fibroids last year. ",
+null,
+0
+],
+[
+"She now has ",
+null,
+1
+],
+[
+"severe hot flushes and low mood",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"Which is the ",
+null,
+2
+],
+[
+"most appropriate HRT",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Continuous combined HRT",
+"Oestrogen alone",
+"Progestogen alone",
+"Cyclical combined HRT"
+],
+"ok": 1,
+"topic": "Menopause",
+"n": 3
+},
+{
+"img": "treat|mode=nouterus",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A forty-eight year old woman had a total hysterectomy for fibroids last year.",
+"She now has severe hot flushes, and low mood.",
+"Which is the most appropriate hormone replacement therapy?"
+]
+},
+{
+"img": "treat|mode=nouterus",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Continuous combined H R T.",
+"B. Oestrogen alone.",
+"C. Progestogen alone.",
+"D. Cyclical combined H R T."
+]
+},
+{
+"img": "treat|mode=nouterus",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · The key clue",
+"big": "No uterus",
+"sub": "No lining to protect"
+},
+"lines": [
+"Let us decode the clues. The key clue: she has had a total hysterectomy.",
+"With no uterus, there is no lining to protect."
+]
+},
+{
+"img": "flush",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · The symptoms",
+"big": "Flushes + low mood",
+"sub": "Needs oestrogen"
+},
+"lines": [
+"She has severe hot flushes, and low mood.",
+"Both improve when oestrogen is replaced."
+]
+},
+{
+"img": "deplete",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 3 · The age",
+"big": "Age 48",
+"sub": "Natural menopause"
+},
+"lines": [
+"She is forty-eight.",
+"Her ovaries are failing naturally, even though her uterus is gone."
+]
+},
+{
+"img": "treat|mode=nouterus",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Which HRT?? → oestrogen alone",
+"rows": [
+[
+"Oestrogen alone",
+"no lining to protect"
+],
+[
+"Adding progestogen",
+"only adds side effects"
+],
+[
+"Exception",
+"endometriosis history"
+],
+[
+"Route",
+"tablet, patch or gel"
+]
+],
+"hi": [
+0,
+1
+]
+},
+"lines": [
+"Without a uterus, give oestrogen alone.",
+"A progestogen is only there to protect the lining. With no lining, it only adds side effects. The exception is a history of endometriosis."
+]
+},
+{
+"img": "treat|mode=nouterus",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3"
+],
+"big": "B · Oestrogen alone",
+"sub": "No uterus → oestrogen alone"
+},
+"lines": [
+"So the answer is B, oestrogen alone.",
+"It treats her symptoms, without the side effects of a progestogen."
+]
+},
+{
+"img": "steps|Assess:vial|Start:patch|Review:calendar|Check:breast",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Assess",
+"BP, BMI, clot and breast risk"
+],
+[
+"Start",
+"oestrogen: tablet, patch or gel"
+],
+[
+"Review",
+"at 3 months, then yearly"
+],
+[
+"Screen",
+"breast screening as usual"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Assess her blood pressure, weight, clot risk, and breast risk.",
+"Start oestrogen alone, as a tablet, patch, or gel.",
+"Review at three months, then every year.",
+"Keep up routine breast screening."
+]
+},
+{
+"img": "treat|mode=combined|bad=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p2",
+"big": "Combined: not needed",
+"sub": "Adds side effects"
+},
+"lines": [
+"Now, why are the others wrong? A, continuous combined H R T.",
+"The progestogen is unnecessary without a uterus, and adds side effects."
+]
+},
+{
+"img": "flush|bad=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p3",
+"big": "Progestogen alone: weak",
+"sub": "Poor for flushes"
+},
+"lines": [
+"C, progestogen alone.",
+"It does little for flushes, and does not replace oestrogen."
+]
+},
+{
+"img": "calendar|m=0|bad=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p2",
+"big": "Cyclical: for periods",
+"sub": "No uterus, no bleeds"
+},
+"lines": [
+"D, cyclical combined H R T.",
+"Cyclical regimens give monthly bleeds in women with a uterus. She has none."
+]
+},
+{
+"img": "treat|mode=nouterus",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Hysterectomy",
+"E ALONE",
+"#10b981"
+],
+[
+"Uterus present",
+"E + P",
+"#3b82f6"
+],
+[
+"Endometriosis",
+"E + P",
+"#f59e0b"
+]
+],
+"note": "Progestogen only protects a lining"
+},
+"lines": [
+"Remember it like this. After hysterectomy: oestrogen alone. Uterus present: oestrogen plus progestogen.",
+"Past endometriosis is the exception: add a progestogen."
+]
+},
+{
+"img": "treat|mode=nouterus",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q4 · Flushes after breast cancer"
+},
+"lines": [
+"Next: question four."
+]
+}
+]

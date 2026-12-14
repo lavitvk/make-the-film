@@ -1,0 +1,429 @@
+[
+{
+"img": "tissue",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Vaginal dryness"
+},
+"lines": [
+"Menopause. Question six. Genitourinary syndrome of menopause."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"58-year-old woman",
+"p1",
+0
+],
+[
+" has ",
+null,
+0
+],
+[
+"vaginal dryness and pain during sex",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"She also has ",
+null,
+1
+],
+[
+"recurrent urinary infections",
+"p3",
+1
+],
+[
+"; she has ",
+null,
+1
+],
+[
+"no hot flushes",
+"p4",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"most appropriate treatment",
+"p5",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Systemic combined HRT",
+"Vaginal oestrogen",
+"Oral antibiotics only",
+"Testosterone gel"
+],
+"ok": 1,
+"topic": "Menopause",
+"n": 6
+},
+{
+"img": "tissue",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A fifty-eight year old woman has vaginal dryness, and pain during sex.",
+"She also has recurrent urinary infections. She has no hot flushes.",
+"What is the most appropriate treatment?"
+]
+},
+{
+"img": "tissue",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Systemic combined H R T.",
+"B. Vaginal oestrogen.",
+"C. Oral antibiotics only.",
+"D. Testosterone gel."
+]
+},
+{
+"img": "tissue",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · The key clue",
+"big": "Dryness + painful sex",
+"sub": "Thin vaginal lining"
+},
+"lines": [
+"Let us decode the clues. The key clue: dryness and pain during sex.",
+"Low oestrogen thins the vaginal wall. This is genitourinary syndrome of menopause."
+]
+},
+{
+"img": "tissue",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · The bladder",
+"big": "Recurrent UTIs",
+"sub": "Same oestrogen loss"
+},
+"lines": [
+"She also has recurrent urinary infections.",
+"The urethra and bladder lose oestrogen too, so infections recur."
+]
+},
+{
+"img": "flush|bad=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · What is missing",
+"big": "No hot flushes",
+"sub": "Local problem only"
+},
+"lines": [
+"She has no hot flushes.",
+"So her problem is local, and needs local treatment."
+]
+},
+{
+"img": "tissue",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p5",
+"title": "Treatment?? → local oestrogen",
+"rows": [
+[
+"Low oestrogen",
+"thin, dry vaginal wall"
+],
+[
+"Symptoms",
+"dryness, pain, urgency, UTI"
+],
+[
+"First line",
+"vaginal oestrogen"
+],
+[
+"No progestogen",
+"tiny dose, safe lining"
+]
+],
+"hi": [
+2,
+3
+]
+},
+"lines": [
+"First line is vaginal oestrogen, as a cream, tablet, or ring.",
+"The dose is tiny, so no progestogen is needed, and it can be used long term. Lubricants and moisturisers help too."
+]
+},
+{
+"img": "tissue",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3",
+"p4"
+],
+"big": "B · Vaginal oestrogen",
+"sub": "Local symptoms → vaginal oestrogen"
+},
+"lines": [
+"So the answer is B, vaginal oestrogen.",
+"It rebuilds the vaginal lining, and cuts urinary infections."
+]
+},
+{
+"img": "steps|Examine:probe|Treat:cream|Add:gel|Review:calendar",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Examine",
+"pale, thin, dry vaginal wall"
+],
+[
+"Treat",
+"vaginal oestrogen cream or pessary"
+],
+[
+"Add",
+"lubricant and moisturiser"
+],
+[
+"Review",
+"at 3 months; long term is fine"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Examine: the vaginal wall is pale, thin, and dry.",
+"Treat with vaginal oestrogen, as a cream or pessary.",
+"Add a lubricant and a moisturiser.",
+"Review at three months. It can be used long term."
+]
+},
+{
+"img": "treat|mode=combined|bad=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p4",
+"big": "Systemic HRT: overkill",
+"sub": "No flushes to treat"
+},
+"lines": [
+"Now, why are the others wrong? A, systemic combined H R T.",
+"She has no flushes, so a whole body dose brings risk without benefit."
+]
+},
+{
+"img": "tissue|bad=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p3",
+"big": "Antibiotics: not the cause",
+"sub": "UTIs will return"
+},
+"lines": [
+"C, antibiotics only.",
+"They treat each infection, but not the thin lining that causes them."
+]
+},
+{
+"img": "tissue|bad=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p2",
+"big": "Testosterone: for libido",
+"sub": "Not for dryness"
+},
+"lines": [
+"D, testosterone.",
+"It may help low libido, but it does not rebuild the vaginal lining."
+]
+},
+{
+"img": "tissue",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Local symptoms",
+"VAGINAL E",
+"#10b981"
+],
+[
+"Flushes too",
+"SYSTEMIC HRT",
+"#3b82f6"
+],
+[
+"Vaginal oestrogen",
+"NO PROGESTOGEN",
+"#f59e0b"
+]
+],
+"note": "Treat local with local"
+},
+"lines": [
+"Remember it like this. Local symptoms: vaginal oestrogen. Flushes as well: systemic H R T.",
+"Vaginal oestrogen needs no progestogen."
+]
+},
+{
+"img": "tissue",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q7 · Premature ovarian insufficiency"
+},
+"lines": [
+"Next: question seven."
+]
+}
+]

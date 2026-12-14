@@ -1,0 +1,428 @@
+[
+{
+"img": "vein|mode=oral",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "HRT and clot risk"
+},
+"lines": [
+"Menopause. Question nine. Hormone replacement therapy and clot risk."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"51-year-old woman",
+"p1",
+0
+],
+[
+" with ",
+null,
+0
+],
+[
+"troublesome hot flushes",
+"p2",
+0
+],
+[
+" wants HRT. ",
+null,
+0
+],
+[
+"She had a ",
+null,
+1
+],
+[
+"deep vein thrombosis",
+"p3",
+1
+],
+[
+" after surgery, and her ",
+null,
+1
+],
+[
+"BMI is 34",
+"p4",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"She has a uterus. What is the ",
+null,
+2
+],
+[
+"safest option",
+"p5",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Oral combined HRT",
+"Transdermal oestrogen + progestogen",
+"Oral oestrogen alone",
+"Tibolone"
+],
+"ok": 1,
+"topic": "Menopause",
+"n": 9
+},
+{
+"img": "vein|mode=oral",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A fifty-one year old woman with troublesome hot flushes wants hormone therapy.",
+"She had a deep vein thrombosis after surgery, and her body mass index is thirty-four.",
+"She has a uterus. What is the safest option?"
+]
+},
+{
+"img": "vein|mode=oral",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Oral combined H R T.",
+"B. Transdermal oestrogen, plus a progestogen.",
+"C. Oral oestrogen alone.",
+"D. Tibolone."
+]
+},
+{
+"img": "vein|mode=oral",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 1 · The key clue",
+"big": "Past DVT",
+"sub": "Clot risk"
+},
+"lines": [
+"Let us decode the clues. The key clue: a past deep vein thrombosis.",
+"Oral oestrogen raises clot risk, by making the liver produce clotting factors."
+]
+},
+{
+"img": "vein|mode=oral",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 2 · Another risk",
+"big": "BMI 34",
+"sub": "Obesity adds clot risk"
+},
+"lines": [
+"Her body mass index is thirty-four.",
+"Obesity adds to her clot risk."
+]
+},
+{
+"img": "treat|mode=combined",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p5",
+"lbl": "Clue 3 · The uterus",
+"big": "Uterus present",
+"sub": "Still needs progestogen"
+},
+"lines": [
+"She has a uterus.",
+"So whatever route we choose, she still needs a progestogen."
+]
+},
+{
+"img": "vein|mode=patch",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p5",
+"title": "Safest?? → skip the liver",
+"rows": [
+[
+"Oral oestrogen",
+"liver makes clot factors"
+],
+[
+"Transdermal",
+"bypasses the liver"
+],
+[
+"VTE risk",
+"not increased"
+],
+[
+"Use for",
+"clot risk, obesity, migraine"
+]
+],
+"hi": [
+1,
+2
+]
+},
+"lines": [
+"Oral oestrogen passes through the liver first, which makes more clotting factors.",
+"A patch or gel goes straight into the blood, bypasses the liver, and does not increase clot risk."
+]
+},
+{
+"img": "vein|mode=patch",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p3",
+"p4"
+],
+"big": "B · Transdermal oestrogen + progestogen",
+"sub": "Clot risk → transdermal route"
+},
+"lines": [
+"So the answer is B, transdermal oestrogen with a progestogen.",
+"It treats her flushes, protects the lining, and avoids extra clot risk."
+]
+},
+{
+"img": "steps|Assess:vial|Start:patch|Protect:pill|Review:calendar",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Assess",
+"clot history, thrombophilia"
+],
+[
+"Start",
+"oestrogen patch or gel"
+],
+[
+"Protect",
+"progestogen or Mirena coil"
+],
+[
+"Review",
+"at 3 months, then yearly"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Assess her clot history, and consider thrombophilia testing.",
+"Start an oestrogen patch or gel.",
+"Protect the lining with a progestogen, or a hormonal coil.",
+"Review at three months, then every year."
+]
+},
+{
+"img": "vein|mode=oral|bad=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "Oral HRT: raises clots",
+"sub": "Liver effect"
+},
+"lines": [
+"Now, why are the others wrong? A, oral combined H R T.",
+"The oral route raises her clot risk."
+]
+},
+{
+"img": "bleed|bad=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p5",
+"big": "Oral oestrogen alone: double risk",
+"sub": "Clots + lining"
+},
+"lines": [
+"C, oral oestrogen alone.",
+"It raises clot risk, and with a uterus, risks endometrial cancer."
+]
+},
+{
+"img": "vein|mode=oral|bad=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "Tibolone: not safer",
+"sub": "Oral, raises stroke risk"
+},
+"lines": [
+"D, tibolone.",
+"It is taken by mouth, and raises stroke risk, so it is not the safer choice."
+]
+},
+{
+"img": "vein|mode=patch",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Clot risk",
+"PATCH OR GEL",
+"#10b981"
+],
+[
+"Uterus present",
+"ADD PROGESTOGEN",
+"#3b82f6"
+],
+[
+"Oral oestrogen",
+"RAISES VTE",
+"#ef4444"
+]
+],
+"note": "Transdermal bypasses the liver"
+},
+"lines": [
+"Remember it like this. Clot risk: patch or gel. Uterus present: add a progestogen.",
+"Oral oestrogen raises clot risk."
+]
+},
+{
+"img": "vein|mode=patch",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q10 · Contraception near menopause"
+},
+"lines": [
+"Next: question ten."
+]
+}
+]

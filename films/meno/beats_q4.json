@@ -1,0 +1,418 @@
+[
+{
+"img": "breast|mode=cancer",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Flushes after breast cancer"
+},
+"lines": [
+"Menopause. Question four. Hot flushes after breast cancer."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"54-year-old woman",
+"p1",
+0
+],
+[
+" is on ",
+null,
+0
+],
+[
+"tamoxifen after breast cancer",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"She has ",
+null,
+1
+],
+[
+"frequent, distressing hot flushes",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"most appropriate treatment",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Combined HRT",
+"Tibolone",
+"Venlafaxine",
+"Transdermal oestrogen"
+],
+"ok": 2,
+"topic": "Menopause",
+"n": 4
+},
+{
+"img": "breast|mode=cancer",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A fifty-four year old woman is on tamoxifen, after breast cancer.",
+"She has frequent, distressing hot flushes.",
+"What is the most appropriate treatment?"
+]
+},
+{
+"img": "breast|mode=cancer",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Combined H R T.",
+"B. Tibolone.",
+"C. Venlafaxine.",
+"D. Transdermal oestrogen."
+]
+},
+{
+"img": "breast|mode=cancer",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · The key clue",
+"big": "Breast cancer",
+"sub": "Hormones are contraindicated"
+},
+"lines": [
+"Let us decode the clues. The key clue: she has had breast cancer.",
+"Most breast cancers are fed by oestrogen, so hormone therapy is contraindicated."
+]
+},
+{
+"img": "breast|mode=tamoxifen",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The drug",
+"big": "On tamoxifen",
+"sub": "Blocks oestrogen in the breast"
+},
+"lines": [
+"She takes tamoxifen.",
+"It blocks oestrogen receptors in the breast, and often makes flushes worse."
+]
+},
+{
+"img": "flush",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The problem",
+"big": "Distressing flushes",
+"sub": "Needs non-hormonal help"
+},
+"lines": [
+"Her flushes are frequent and distressing.",
+"So she needs a non hormonal treatment."
+]
+},
+{
+"img": "snri",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Treatment?? → non-hormonal",
+"rows": [
+[
+"Breast cancer",
+"avoid all hormones"
+],
+[
+"Venlafaxine",
+"SNRI, eases flushes"
+],
+[
+"Also",
+"gabapentin, clonidine, CBT"
+],
+[
+"Avoid",
+"paroxetine with tamoxifen"
+]
+],
+"hi": [
+1,
+3
+]
+},
+"lines": [
+"After breast cancer, avoid all hormones.",
+"Venlafaxine, a serotonin noradrenaline reuptake inhibitor, reduces flushes. Gabapentin, clonidine, and talking therapy also help. Avoid paroxetine and fluoxetine with tamoxifen."
+]
+},
+{
+"img": "snri",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3"
+],
+"big": "C · Venlafaxine",
+"sub": "Breast cancer → venlafaxine"
+},
+"lines": [
+"So the answer is C, venlafaxine.",
+"It eases flushes, without feeding the cancer, and is safe with tamoxifen."
+]
+},
+{
+"img": "steps|Liaise:breast|Start:pill|Support:brain|Review:calendar",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Liaise",
+"with her oncology team"
+],
+[
+"Start",
+"venlafaxine, low dose"
+],
+[
+"Support",
+"CBT, cool room, layers"
+],
+[
+"Review",
+"at 4 to 6 weeks"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Liaise with her oncology team.",
+"Start venlafaxine at a low dose.",
+"Add support: cognitive behavioural therapy, a cool room, and layered clothing.",
+"Review her in four to six weeks."
+]
+},
+{
+"img": "breast|mode=cancer|bad=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p2",
+"big": "Combined HRT: banned",
+"sub": "Feeds the cancer"
+},
+"lines": [
+"Now, why are the others wrong? A, combined H R T.",
+"Hormones can stimulate breast cancer to return."
+]
+},
+{
+"img": "breast|mode=cancer|bad=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p2",
+"big": "Tibolone: also unsafe",
+"sub": "Raises recurrence"
+},
+"lines": [
+"B, tibolone.",
+"It is a synthetic hormone, and increases breast cancer recurrence."
+]
+},
+{
+"img": "vein|mode=patch|bad=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p2",
+"big": "Patch: still oestrogen",
+"sub": "Route does not help"
+},
+"lines": [
+"D, transdermal oestrogen.",
+"A patch is still oestrogen. Changing the route does not make it safe for her."
+]
+},
+{
+"img": "snri",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Breast cancer",
+"NO HORMONES",
+"#ef4444"
+],
+[
+"Flushes",
+"VENLAFAXINE",
+"#10b981"
+],
+[
+"On tamoxifen",
+"NO PAROXETINE",
+"#f59e0b"
+]
+],
+"note": "Non-hormonal first after breast cancer"
+},
+"lines": [
+"Remember it like this. Breast cancer: no hormones. Distressing flushes: venlafaxine.",
+"On tamoxifen: avoid paroxetine and fluoxetine."
+]
+},
+{
+"img": "snri",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q5 · Postmenopausal bleeding"
+},
+"lines": [
+"Next: question five."
+]
+}
+]
