@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Menopause — portrait explainer MCQ</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:720px;height:1280px;overflow:hidden;font-family:Inter,sans-serif;color:#0f2a44;
+ background:radial-gradient(ellipse 80% 45% at 50% 45%,rgba(255,255,255,.22),rgba(255,255,255,0) 70%),linear-gradient(180deg,#46d4f6 0%,#17bdea 55%,#0aa0d4 100%)}
+#hdr{position:absolute;left:22px;top:20px;z-index:6;font:800 15px Inter;letter-spacing:.12em;color:#0b3a52;background:rgba(255,255,255,.8);padding:7px 14px;border-radius:18px}
+#stem{position:absolute;left:22px;top:62px;width:676px;z-index:4;background:rgba(255,255,255,.93);border-radius:22px;padding:14px 20px;
+ font-size:22px;line-height:1.45;font-weight:600;color:#12304d;box-shadow:0 10px 28px rgba(0,60,90,.22)}
+#stem span{border-radius:6px}
+#pic{position:absolute;left:0;top:262px;width:720px;height:600px;z-index:2}
+#pic canvas{position:absolute;left:0;top:0;width:720px;height:600px;display:none}
+#cap{position:absolute;left:0;right:0;top:800px;text-align:center;z-index:5;font:900 50px Inter;letter-spacing:-.5px;color:#fff;
+ -webkit-text-stroke:8px #0b1b2e;paint-order:stroke fill;text-shadow:0 5px 0 rgba(11,27,46,.5)}
+#card{position:absolute;left:22px;top:878px;width:676px;height:380px;z-index:4}
+#opts{position:absolute;left:22px;width:676px;z-index:4}
+.opt{display:flex;align-items:center;gap:14px;border-radius:16px;padding:9px 14px;margin-top:9px;font-size:21px;font-weight:800;background:rgba(255,255,255,.93);color:#12304d;border:2px solid rgba(255,255,255,.95);box-shadow:0 6px 16px rgba(0,60,90,.15)}
+.opt .l{min-width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-size:17px;font-weight:900;background:#d8f3fb;color:#0b3a52}
+#fx{position:absolute;left:0;top:0;z-index:5;pointer-events:none}
+.box{background:rgba(255,255,255,.93);border-radius:22px;padding:16px 20px;box-shadow:0 10px 28px rgba(0,60,90,.22)}
+.pill{display:inline-block;border-radius:12px;padding:6px 14px;font-weight:900;font-size:15px;letter-spacing:.12em;text-transform:uppercase;color:#fff}
+.big{font-weight:900;line-height:1.12;letter-spacing:-.01em;color:#0f2a44}
+.sub{color:#2b4a66;font-weight:700;line-height:1.3}
+#ttl{position:absolute;left:0;right:0;top:440px;z-index:5;text-align:center}
+#ttl .q{font:900 92px Inter;color:#fff;-webkit-text-stroke:10px #0b1b2e;paint-order:stroke fill;text-shadow:0 6px 0 rgba(11,27,46,.5)}
+#ttl .t{display:inline-block;margin-top:14px;font:900 28px Inter;color:#0f2a44;background:#ffd23f;border-radius:16px;padding:8px 18px}
+#phs{position:absolute;right:22px;top:600px;width:210px;z-index:4}
+</style></head>
+<body>
+<div id="hdr"></div><div id="stem"></div><div id="pic"></div><div id="cap"></div><div id="ttl"></div><div id="card"></div><div id="opts"></div><div id="phs"></div>
+<svg id="fx" width="720" height="1280"></svg>
+<script>
+let TL=null,B=null; const QN=new URLSearchParams(location.search).get('q')||'1';
+const SP=0.6, cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), ease=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const lerp=(a,b,p)=>a+(b-a)*p, pop=x=>{x=cl(x);const c=1.2;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const FADE=0.35/SP, POP=0.45/SP, XF=0.7/SP, DRAW=0.6/SP;
+const PAL=['#f59e0b','#8b5cf6','#10b981','#ef4444','#3b82f6','#ec4899']; const COL=p=>PAL[(parseInt(String(p).slice(1))-1)%PAL.length];
+function seg(t){let k=0;for(let i=0;i<TL.segs.length;i++) if(t>=TL.segs[i].start) k=i; return k;}
+function segEnd(k){return TL.segs[k+1]?TL.segs[k+1].start:TL.total;}
+function doneBefore(k){const s=new Set();for(let i=0;i<k;i++){const o=B[i].ov;if(o.type==='phrase'||o.type==='concept') s.add(o.p);}return s;}
+function rectsOf(pid){const el=document.querySelector(`#stem [data-p="${pid}"]`);return el?[...el.getClientRects()]:[];}
+function ring(rs,col,g,wid=3.5){return rs.map((r,i)=>{const x=r.left-6,y=r.top-3,w=r.width+12,h=r.height+6,rx=h/2,L=2*(w+h);
+  return `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" fill="none" stroke="${col}" stroke-width="${wid}" stroke-linecap="round"
+   stroke-dasharray="${L}" stroke-dashoffset="${L*(1-cl(g*rs.length-i))}" transform="rotate(${i%2?0.6:-0.6} ${x+w/2} ${y+h/2})"/>`;}).join('');}
+function arrow(x0,y0,x1,y1,col,g){if(g<=0)return '';const cx=(x0+x1)/2+(x1>x0?-60:60),cy=(y0+y1)/2,d=`M${x0},${y0} Q${cx},${cy} ${x1},${y1}`,L=Math.hypot(x1-x0,y1-y0)*1.25;
+  const ang=Math.atan2(y1-cy,x1-cx),hx=a=>x1-16*Math.cos(ang+a),hy=a=>y1-16*Math.sin(ang+a);
+  return `<path d="${d}" fill="none" stroke="#0b1b2e" stroke-width="9" stroke-linecap="round" stroke-dasharray="${L}" stroke-dashoffset="${L*(1-g)}" opacity=".55"/>
+   <path d="${d}" fill="none" stroke="${col}" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="${L}" stroke-dashoffset="${L*(1-g)}"/>
+   ${g>0.95?`<path d="M${hx(0.45)},${hy(0.45)} L${x1},${y1} L${hx(-0.45)},${hy(-0.45)}" fill="none" stroke="${col}" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>`:''}`;}
+function keyset(o){const t=[o.big,o.sub,o.title,o.lbl,(o.items||[]).map(x=>x.join(' ')).join(' ')].join(' ').toLowerCase();
+  return new Set(t.split(/[^a-z\-']+/).filter(w=>w.length>3));}
+function render(t){
+  if(!TL) return; t=Math.min(t,TL.total-0.01);
+  const k=seg(t), b=B[k], o=b.ov, S=TL.segs[k], lt=t-S.start, ty=o.type;
+  const at=(l,d=0)=>(S.lines[l]??S.lines[0])-S.start+d-0.15, a=x=>ease(cl((lt-x)/FADE)), P=x=>pop((lt-x)/POP), dr=x=>ease(cl((lt-x)/DRAW));
+  const out=1-ease(cl((lt-(segEnd(k)-S.start-0.45))/0.45));
+  const fin=k>0?cl(lt/XF):1; window.S3D.draw(k,lt,ease(fin),k>0&&fin<1?t-TL.segs[k-1].start:null);
+  // stem
+  const kRead=B.findIndex(x=>x.ov.type==='read'), done=doneBefore(k), readK=TL.segs[kRead], sd=document.getElementById('stem');
+  sd.style.opacity=k<kRead?0:(k===kRead?a(0):1);
+  document.querySelectorAll('#stem span').forEach(sp=>{const si=+sp.dataset.s,pid=sp.dataset.p;let op=1,bgc='transparent',ul='none';
+    if(k===kRead) op=t>=readK.lines[si]-0.2?lerp(0.3,1,ease(cl((t-readK.lines[si]+0.2)/FADE))):0.3;
+    if(pid&&done.has(pid)) ul=`3px solid ${COL(pid)}`;
+    if(pid&&o.p===pid&&(ty==='phrase'||ty==='concept')) bgc='rgba(255,210,63,.6)';
+    if(pid&&o.p===pid&&ty==='wrong') bgc='rgba(239,68,68,.28)';
+    if(ty==='answer'&&o.rings.includes(pid)) bgc='rgba(16,185,129,.32)';
+    sp.style.opacity=op;sp.style.background=bgc;sp.style.borderBottom=ul;});
+  // options: shown on opts / answer / wrong beats
+  const kOpt=B.findIndex(x=>x.ov.type==='opts'), kAns=B.findIndex(x=>x.ov.type==='answer'), od=document.getElementById('opts');
+  const showO=ty==='opts'||ty==='answer'||ty==='wrong'; od.style.display=showO?'block':'none';
+  od.style.top=(ty==='opts'?898:1040-(B[0].opts.length-4)*0)+'px';
+  [...od.children].forEach((e,i)=>{let op=1,bgc='rgba(255,255,255,.93)',lc='#d8f3fb',mark='ABCD'[i],tc='#12304d',bd='rgba(255,255,255,.95)',lt2='#0b3a52';
+    if(ty==='opts') op=a(at(i)); if(ty!=='opts'){e.style.padding='6px 14px';e.style.marginTop='6px';e.style.fontSize='19px';}else{e.style.padding='';e.style.marginTop='';e.style.fontSize='';}
+    if(k>=kAns&&i===B[0].ok){const g=k===kAns?ease(cl((lt-0.2)/(0.6/SP))):1;bgc=`rgba(16,185,129,${0.2+0.75*g})`;lc=g>.5?'#065f46':lc;lt2=g>.5?'#fff':lt2;mark=g>.5?'✓':mark;bd='#10b981';tc=g>.5?'#fff':tc;}
+    B.forEach((x,j)=>{if(x.ov.type==='wrong'&&x.ov.o===i&&k>=j){const g=k===j?ease(cl((lt-0.2)/(0.6/SP))):1;
+      bgc=k===j?`rgba(239,68,68,${0.2+0.75*g})`:'rgba(255,255,255,.55)';lc=g>.5?'#7f1d1d':lc;lt2=g>.5?'#fff':lt2;mark=g>.5?'✕':mark;bd='#ef4444';tc=k===j&&g>.5?'#fff':(k>j?'rgba(18,48,77,.5)':tc);}});
+    e.style.opacity=op*out;e.style.background=bgc;e.style.borderColor=bd;e.style.color=tc;e.children[0].style.background=lc;e.children[0].style.color=lt2;e.children[0].textContent=mark;});
+  // bottom card + annotations
+  let h='',fx='';const win={x:360,y:300};
+  const toWin=(pid,col,g0)=>{const rs=rectsOf(pid);if(!rs.length)return '';const r=rs.reduce((a,r)=>r.bottom>a.bottom?r:a);return arrow(r.left+r.width/2,r.bottom+4,win.x+(r.left+r.width/2>360?60:-60),win.y+40,col,dr(g0));};
+  const tt=document.getElementById('ttl');tt.innerHTML='';
+  switch(ty){
+   case 'title': tt.innerHTML=`<div style="opacity:${a(0.2)*out};transform:scale(${P(0.2)})"><div class="q">Question ${B[0].n}</div><div class="t">${o.sub}</div></div>`;break;
+   case 'read': h=`<div class="box" style="opacity:${a(0.2)}"><span class="pill" style="background:#0ea5e9">Step 1</span><div class="big" style="font-size:34px;margin-top:10px">Read the stem</div><div class="sub" style="font-size:21px;margin-top:8px">Every phrase is there for a reason.</div></div>`;break;
+   case 'opts': h=`<div style="opacity:${a(0.2)};font:900 17px Inter;letter-spacing:.14em;color:#0b3a52">STEP 2 · FOUR OPTIONS</div>`;break;
+   case 'phrase': {const c=COL(o.p);fx+=ring(rectsOf(o.p),'#f59e0b',dr(0.15))+toWin(o.p,'#f59e0b',0.15+DRAW*0.8);const t1=S.lines.length>1?at(1):1.6;
+    h=`<div class="box" style="opacity:${a(0.3)};transform:translateY(${(1-a(0.3))*20}px)"><span class="pill" style="background:${c}">${o.lbl}</span>
+      <div class="big" style="font-size:${o.big.length>24?36:42}px;margin-top:12px">${o.big}</div><div class="sub" style="font-size:23px;margin-top:10px;opacity:${a(t1)}">→ ${o.sub}</div></div>`;break;}
+   case 'concept': {fx+=ring(rectsOf(o.p),'#f59e0b',dr(0.15));const n=o.rows.length,t1=at(1),span=Math.max(2,(S.lines.length>1?(S.end_audio-S.lines[1]):3)*0.8);
+    h=`<div class="box" style="opacity:${a(0.2)};padding:14px 16px"><div class="big" style="font-size:24px;color:#be185d">${o.title}</div>`+
+     o.rows.map(([nm,d],i)=>{const t0=t1+i*span/n,on=o.hi.includes(i),g=on?ease(cl((lt-t0-0.8)/0.5)):0;
+      return `<div style="display:flex;align-items:center;gap:12px;margin-top:8px;padding:8px 12px;border-radius:14px;background:rgba(16,185,129,${0.12+0.8*g});color:${g>.5?'#fff':'#12304d'};opacity:${a(t0)};transform:translateX(${(1-a(t0))*-24}px)">
+       <div style="flex:0 0 250px;font-size:21px;font-weight:900">${on&&g>.5?'✓ ':''}${nm}</div><div style="font-size:19px;font-weight:700">${d}</div></div>`;}).join('')+`</div>`;break;}
+   case 'answer': o.rings.forEach((pid,i)=>fx+=ring(rectsOf(pid),'#10b981',dr(0.3+i*0.5)));
+    h=`<div class="box" style="opacity:${a(0.2)};transform:scale(${P(0.2)});transform-origin:center;padding:12px 18px"><span class="pill" style="background:#10b981">✓ Correct answer</span>
+      <div class="sub" style="font-size:22px;margin-top:8px;color:#0f2a44">${o.sub}</div></div>`;break;
+   case 'mgmt': h=`<div class="box" style="opacity:${a(0.2)};padding:14px 16px"><span class="pill" style="background:#3b82f6">${o.title}</span>`+
+     o.rows.map(([nm,d],i)=>{const t0=at(i+1);return `<div style="display:flex;align-items:center;gap:12px;margin-top:8px;padding:8px 12px;border-radius:14px;background:rgba(59,130,246,.13);opacity:${a(t0)};transform:translateX(${(1-a(t0))*-24}px)">
+       <div style="flex:0 0 200px;font-size:21px;font-weight:900;color:#1d4ed8">${nm}</div><div style="font-size:19px;font-weight:700">${d}</div></div>`;}).join('')+`</div>`;break;
+   case 'wrong': {if(o.p) fx+=ring(rectsOf(o.p),'#ef4444',dr(at(1)));
+    h=`<div class="box" style="opacity:${a(0.2)};transform:translateY(${(1-a(0.2))*16}px);padding:12px 18px"><div class="big" style="font-size:${o.big.length>26?27:31}px">✕ ${o.big}</div>
+      <div class="sub" style="font-size:21px;margin-top:6px;opacity:${a(at(1))}">→ ${o.sub}</div></div>`;break;}
+   case 'rule': h=`<div class="box" style="padding:14px 16px"><span class="pill" style="background:#be185d;opacity:${a(0.1)}">Remember</span>`+
+     o.items.map(([s,r,c],i)=>{const t0=0.4+i*(at(1)-0.6)/o.items.length;return `<div style="display:flex;align-items:center;gap:10px;margin-top:10px;opacity:${a(t0)};transform:scale(${P(t0)});transform-origin:left center">
+      <div style="width:290px;font-size:21px;font-weight:800">${s}</div><div style="font-size:22px;font-weight:900">→</div>
+      <div class="pill" style="background:${c};font-size:${r.length>13?14:16}px;min-width:200px;text-align:center;white-space:nowrap;letter-spacing:.06em">${r}</div></div>`}).join('')+
+     `<div class="sub" style="font-size:21px;margin-top:12px;color:#0f2a44;opacity:${a(at(1))}">${o.note}</div></div>`;break;
+   case 'outro': h=`<div class="box" style="opacity:${a(0.2)}"><span class="pill" style="background:#0ea5e9">${o.big}</span><div class="big" style="font-size:${o.acc.length>28?30:38}px;margin-top:12px;color:#047857">${o.acc}</div></div>`;break;
+  }
+  const cd=document.getElementById('card');cd.innerHTML=h;cd.style.opacity=ty==='outro'?1:out;cd.style.top=(ty==='opts'?868:(ty==='answer'||ty==='wrong'?884:880))+'px';
+  const f=document.getElementById('fx');f.innerHTML=fx;f.style.opacity=out;
+  // photos
+  const PH=o.ph&&(ty==='phrase'||ty==='answer'||ty==='wrong')?o.ph:null;
+  document.querySelectorAll('#phs > div').forEach(e=>{const on=PH&&e.dataset.src===PH.src,g=on?a(0.7)*out:0;e.style.display=g>0.001?'block':'none';e.style.opacity=g;});
+  // word captions (not while the stem/options are being read)
+  const cap=document.getElementById('cap');let w=null;
+  if(ty!=='read'&&ty!=='opts'&&ty!=='title') for(const x of TL.words){if(x.k===k&&t>=x.t-0.02&&t<x.e+0.12)w=x;}
+  if(w){const bare=w.w.toLowerCase().replace(/[^a-z\-']/g,'');cap.textContent=w.w;cap.style.color=keyset(o).has(bare)?'#ffe14d':'#fff';
+    cap.style.transform=`scale(${0.86+0.14*ease((t-w.t+0.02)/0.09)})`;cap.style.opacity=1;}else cap.style.opacity=0;
+  document.body.style.opacity=Math.max(0,Math.min(t/0.6,(TL.total-t)/1.2,1));
+}
+window.render=render;
+window.ready=Promise.all([fetch('timeline_q'+QN+'.json').then(r=>r.json()),fetch('beats_q'+QN+'.json').then(r=>r.json())]).then(([tl,b])=>{TL=tl;B=b;window.TOTAL=tl.total;
+  const b0=b[0];document.getElementById('hdr').textContent=`MENOPAUSE · Q${b0.n} OF 10`;
+  document.getElementById('stem').innerHTML=b0.stem.map(([txt,pid,si])=>`<span data-s="${si}"${pid?` data-p="${pid}"`:''}>${txt}</span>`).join('');
+  document.getElementById('opts').innerHTML=b0.opts.map((x,i)=>`<div class="opt"><div class="l">${'ABCD'[i]}</div><div>${x}</div></div>`).join('');
+  const seen=new Set(),dec=[];b.forEach(x=>{const p=x.ov.ph;if(!p||seen.has(p.src))return;seen.add(p.src);const d=document.createElement('div');d.dataset.src=p.src;d.style.display='none';
+    d.innerHTML=`<div style="position:relative;width:210px;height:170px;border-radius:16px;overflow:hidden;border:3px solid #fff;box-shadow:0 8px 22px rgba(0,40,70,.35);background:#fff"><img src="${p.src}" style="width:100%;height:100%;object-fit:${p.pos==='contain'?'contain':'cover'};object-position:${p.pos==='contain'?'center':p.pos}">
+      <div style="position:absolute;left:8px;top:8px;font:900 11px Inter;letter-spacing:.1em;background:#0f2a44;color:#ffd23f;padding:3px 8px;border-radius:8px">${p.tag.toUpperCase()}</div></div>
+      <div style="font:800 14px Inter;color:#0f2a44;margin-top:6px;background:rgba(255,255,255,.85);border-radius:10px;padding:5px 8px">${p.cap}<div style="font:600 9.5px Inter;color:#475569;margin-top:2px">${p.cr}</div></div>`;
+    document.getElementById('phs').appendChild(d);dec.push(d.querySelector('img').decode().catch(()=>{}));});
+  return Promise.all(dec).then(()=>window.S3Dready).then(api=>api.init(document.getElementById('pic'),b,tl));});
+</script>
+<script>window.S3Dready=new Promise(r=>window._s3d=r);</script>
+<script type="module">
+import {makeScene,setMode,THREE} from './3d/meno.js';
+const W=720,H=600;let R=[],SC=[];setMode(W/H,false);
+window._s3d({init(pic,b,tl){
+  for(let i=0;i<2;i++){const r=new THREE.WebGLRenderer({antialias:true,alpha:true,preserveDrawingBuffer:true});r.setPixelRatio(1);r.setSize(W,H,false);r.localClippingEnabled=true;r.setClearColor(0x000000,0);
+    r.toneMapping=THREE.NeutralToneMapping;r.toneMappingExposure=1.0;r.outputColorSpace=THREE.SRGBColorSpace;pic.appendChild(r.domElement);R.push(r);}
+  SC=b.map((x,k)=>makeScene(x.img,tl.segs[k].lines.map(v=>v-tl.segs[k].start)));
+  window.S3D={draw(k,lt,op,plt){const cur=R[k%2],oth=R[(k+1)%2];
+    SC[k].update(lt);cur.render(SC[k].s,SC[k].cam);cur.domElement.style.display='block';cur.domElement.style.opacity=op;cur.domElement.style.zIndex=2;
+    if(plt!==null){SC[k-1].update(plt);oth.render(SC[k-1].s,SC[k-1].cam);oth.domElement.style.display='block';oth.domElement.style.opacity=1-op;oth.domElement.style.zIndex=1;}
+    else oth.domElement.style.display='none';}};
+}});
+</script></body></html>

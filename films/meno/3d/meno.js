@@ -9,7 +9,8 @@ const hash=n=>{const x=Math.sin(n*127.1+311.7)*43758.5453;return x-Math.floor(x)
 const V=(x,y,z)=>new THREE.Vector3(x,y,z);
 const lerp=(a,b,u)=>a+(b-a)*u;
 export let ASPECT=720/1280, HUD=true;
-export function setMode(aspect,hud){ASPECT=aspect;HUD=hud;}
+export let ZOOM=1.22;
+export function setMode(aspect,hud,zoom){ASPECT=aspect;HUD=hud;if(zoom!==undefined)ZOOM=zoom;}
 
 const COL={bone:0xffc95c, boneDk:0xe8a640, uterus:0xe9788a, lining:0xb8243f, ovary:0xf7d6cf, skin:0xf2c2a2,
   muscle:0xd8432f, gold:0xffd23f, pink:0xff7aa8, white:0xffffff, ghost:0xcff3ff, red:0xe0283c, purple:0x8b5cf6, blue:0x2563eb};
@@ -28,7 +29,7 @@ function stage(){const s=new THREE.Scene();BG=BG||bgTex();s.background=HUD?BG:nu
   const k=new THREE.DirectionalLight(0xfff3e2,2.6);k.position.set(3,5,6);s.add(k);
   const r=new THREE.DirectionalLight(0xbdf2ff,1.8);r.position.set(-5,2,-4);s.add(r);
   const f=new THREE.DirectionalLight(0xffffff,.7);f.position.set(-2,-3,5);s.add(f);
-  const cam=new THREE.PerspectiveCamera(40,ASPECT,.1,100);if(!HUD){cam.zoom=1.22;cam.updateProjectionMatrix();}s.add(cam);s.userData.cam=cam;return {s,cam};}
+  const cam=new THREE.PerspectiveCamera(40,ASPECT,.1,100);if(!HUD){cam.zoom=ZOOM;cam.updateProjectionMatrix();}s.add(cam);s.userData.cam=cam;return {s,cam};}
 
 // ---------- white "marker" labels with a leader line and a ring on the target (like hand annotations)
 function textSprite(text,{color='#ffffff',size=.3,weight=800,accent=null}={}){
