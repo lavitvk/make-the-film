@@ -1,0 +1,419 @@
+[
+{
+"img": "ovary|mode=pcos|lab=PCOS",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "First-line drug for hirsutism"
+},
+"lines": [
+"Hirsutism and virilization. Question six. The first line drug for hirsutism."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"22-year-old woman with PCOS",
+"p1",
+0
+],
+[
+" is ",
+null,
+0
+],
+[
+"distressed by facial hair",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"She ",
+null,
+1
+],
+[
+"does not want pregnancy now",
+"p3",
+1
+],
+[
+"; her BMI is 24. ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"first-line drug treatment",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Combined oral contraceptive pill",
+"Flutamide",
+"Metformin",
+"Dexamethasone"
+],
+"ok": 0,
+"topic": "Hirsutism and Virilization",
+"n": 6
+},
+{
+"img": "ovary|mode=pcos|lab=PCOS",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-two year old woman with P C O S is distressed by facial hair.",
+"She does not want pregnancy now. Her body mass index is twenty-four.",
+"What is the first line drug treatment?"
+]
+},
+{
+"img": "ovary|mode=pcos|lab=PCOS",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. The combined oral contraceptive pill.",
+"B. Flutamide.",
+"C. Metformin.",
+"D. Dexamethasone."
+]
+},
+{
+"img": "ovary|mode=pcos|lab=PCOS",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · The cause",
+"big": "PCOS",
+"sub": "Ovarian androgen"
+},
+"lines": [
+"Let us decode the clues. She has P C O S.",
+"Her ovaries make too much androgen."
+]
+},
+{
+"img": "face|hair=lip,chin,cheek|lab=Facial hair",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The problem",
+"big": "Facial hair",
+"sub": "Treat the hirsutism"
+},
+"lines": [
+"She is distressed by facial hair.",
+"So we treat the hirsutism itself."
+]
+},
+{
+"img": "follicle|drug=ocp|lab=Pill = contraception too",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "No pregnancy wanted",
+"sub": "Needs contraception"
+},
+"lines": [
+"The key clue: she does not want pregnancy.",
+"So one drug can treat the hair and prevent pregnancy."
+]
+},
+{
+"img": "follicle|drug=ocp|lab=Less free androgen",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "First-line?? → the combined pill",
+"rows": [
+[
+"Raises SHBG",
+"less free testosterone"
+],
+[
+"Suppresses LH",
+"less ovarian androgen"
+],
+[
+"Also gives",
+"regular bleeds, contraception"
+],
+[
+"Judge it at",
+"6 months (hair cycle)"
+]
+],
+"hi": [
+0,
+1
+]
+},
+"lines": [
+"Here is how the combined pill works.",
+"It raises S H B G, so less testosterone is free. It suppresses L H, so the ovary makes less androgen. Judge it after six months, because hair grows slowly."
+]
+},
+{
+"img": "follicle|drug=ocp|lab=COC",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "A · Combined oral contraceptive pill",
+"sub": "PCOS hirsutism, no pregnancy wish → COC"
+},
+"lines": [
+"So the answer is A, the combined oral contraceptive pill.",
+"It is the first line drug for hirsutism."
+]
+},
+{
+"img": "steps|Cosmetic:laser|COC:pill|6 months:clock|Review:face",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Cosmetic",
+"laser, waxing, eflornithine cream"
+],
+[
+"Drug",
+"combined pill, first line"
+],
+[
+"Review",
+"after at least 6 months"
+],
+[
+"If poor",
+"add an anti-androgen"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Offer cosmetic measures, such as laser, waxing, or eflornithine cream.",
+"Start the combined pill as the first line drug.",
+"Review her after at least six months.",
+"If the response is poor, add an anti androgen."
+]
+},
+{
+"img": "follicle|drug=anti|lab=Liver toxicity|bad=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p4",
+"big": "Flutamide: not advised",
+"sub": "Liver toxicity"
+},
+"lines": [
+"Now, why are the others wrong? B, flutamide.",
+"It can damage the liver, so it is not recommended."
+]
+},
+{
+"img": "loop|lab=Not for hair alone|bad=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p2",
+"big": "Metformin: weak",
+"sub": "Not for hirsutism alone"
+},
+"lines": [
+"C, metformin.",
+"It helps insulin resistance, but is not advised for hirsutism alone."
+]
+},
+{
+"img": "axis|lab=Only for non-classic CAH|bad=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p1",
+"big": "Steroids: no",
+"sub": "Only for non-classic CAH"
+},
+"lines": [
+"D, dexamethasone.",
+"Steroids are only used in non classic C A H."
+]
+},
+{
+"img": "follicle|drug=ocp",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"First line",
+"COC",
+"#10b981"
+],
+[
+"After 6 months",
+"ADD ANTI-ANDRO",
+"#f59e0b"
+],
+[
+"Never",
+"FLUTAMIDE",
+"#ef4444"
+]
+],
+"note": "COC first, judge at 6 months"
+},
+"lines": [
+"Remember it like this. First line: the combined pill. After six months: add an anti androgen if needed. Never: flutamide.",
+"Combined pill first, and judge it at six months."
+]
+},
+{
+"img": "follicle|drug=ocp",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q7 · When the pill is not enough"
+},
+"lines": [
+"Next: question seven."
+]
+}
+]

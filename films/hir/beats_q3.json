@@ -1,0 +1,429 @@
+[
+{
+"img": "body|zones=lip,chin,chest,abd|lab=6 months: rapid",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Adrenal source of androgen"
+},
+"lines": [
+"Hirsutism and virilization. Question three. Adrenal source of androgen."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"34-year-old woman",
+"p1",
+0
+],
+[
+" has ",
+null,
+0
+],
+[
+"hirsutism and virilisation over 6 months",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"Her ",
+null,
+1
+],
+[
+"DHEA-S is markedly raised",
+"p3",
+1
+],
+[
+" and ",
+null,
+1
+],
+[
+"testosterone is high",
+"p4",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"best next investigation",
+"p5",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Pelvic ultrasound",
+"CT scan of the adrenal glands",
+"Karyotype",
+"Serum LH and FSH"
+],
+"ok": 1,
+"topic": "Hirsutism and Virilization",
+"n": 3
+},
+{
+"img": "body|zones=lip,chin,chest,abd|lab=6 months: rapid",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty-four year old woman has hirsutism and virilisation over six months.",
+"Her D H E A sulphate is markedly raised, and testosterone is high.",
+"What is the best next investigation?"
+]
+},
+{
+"img": "body|zones=lip,chin,chest,abd|lab=6 months: rapid",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. A pelvic ultrasound.",
+"B. A C T scan of the adrenal glands.",
+"C. A karyotype.",
+"D. Serum L H and F S H."
+]
+},
+{
+"img": "body|zones=lip,chin,chest,abd|lab=6 months: rapid",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · The speed",
+"big": "Six months",
+"sub": "Rapid: red flag"
+},
+"lines": [
+"Let us decode the clues. Hirsutism and virilisation over six months.",
+"That is rapid, so we look for a tumour."
+]
+},
+{
+"img": "pie|ovary=25|adrenal=25|periph=50|lab=T from many sources",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 2 · Testosterone",
+"big": "Testosterone high",
+"sub": "Many sources"
+},
+"lines": [
+"Testosterone is high.",
+"But testosterone can come from the ovary, the adrenal, or peripheral conversion."
+]
+},
+{
+"img": "bars|Testosterone=1.8|DHEA-S=3|lab=DHEA-S very high",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "DHEA-S very high",
+"sub": "Adrenal marker"
+},
+"lines": [
+"The key clue: D H E A sulphate is markedly raised.",
+"D H E A sulphate is made almost only by the adrenal."
+]
+},
+{
+"img": "adrenal|mode=tumour|lab=Adrenal mass",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p5",
+"title": "Investigation?? → DHEA-S means adrenal",
+"rows": [
+[
+"DHEA-S source",
+"adrenal glands only"
+],
+[
+"Very high DHEA-S",
+"adrenal tumour likely"
+],
+[
+"Best imaging",
+"CT or MRI of the adrenals"
+],
+[
+"Normal DHEA-S",
+"image the ovaries instead"
+]
+],
+"hi": [
+1,
+2
+]
+},
+"lines": [
+"Here is the adrenal clue.",
+"A very high D H E A sulphate points to an adrenal tumour. So image the adrenals, with C T or M R I. If D H E A sulphate were normal, we would image the ovaries."
+]
+},
+{
+"img": "adrenal|mode=tumour|lab=Adrenal tumour",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3",
+"p4"
+],
+"big": "B · CT scan of the adrenal glands",
+"sub": "Rapid + very high DHEA-S → CT adrenals"
+},
+"lines": [
+"So the answer is B, a C T scan of the adrenal glands.",
+"It looks for an adrenal tumour."
+]
+},
+{
+"img": "steps|Confirm:tube|CT:ct|Cortisol:bars|Surgery:scalpel",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Confirm",
+"repeat DHEA-S and testosterone"
+],
+[
+"Image",
+"CT of the adrenal glands"
+],
+[
+"Also",
+"check cortisol (co-secretion)"
+],
+[
+"Treat",
+"adrenalectomy"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Confirm with repeat D H E A sulphate and testosterone.",
+"Image the adrenal glands with C T.",
+"Also check cortisol, because adrenal tumours can make it too.",
+"Treat with adrenalectomy."
+]
+},
+{
+"img": "ovary|mode=normal|lab=Not the source|bad=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "Pelvic scan: wrong organ",
+"sub": "DHEA-S is adrenal"
+},
+"lines": [
+"Now, why are the others wrong? A, a pelvic ultrasound.",
+"It looks at the ovaries, but D H E A sulphate points to the adrenal."
+]
+},
+{
+"img": "pathway|lab=Not a chromosome problem|bad=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p2",
+"big": "Karyotype: no",
+"sub": "Not a genetic sex issue"
+},
+"lines": [
+"C, a karyotype.",
+"This is a new, acquired problem, not a chromosome one."
+]
+},
+{
+"img": "bars|LH=1|FSH=1|lab=Will not find a tumour|bad=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p5",
+"big": "LH and FSH: unhelpful",
+"sub": "Cannot locate a tumour"
+},
+"lines": [
+"D, serum L H and F S H.",
+"They will not locate a tumour."
+]
+},
+{
+"img": "adrenal|mode=tumour",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"High DHEA-S",
+"CT ADRENALS",
+"#10b981"
+],
+[
+"High T alone",
+"PELVIC SCAN",
+"#8b5cf6"
+],
+[
+"Rapid onset",
+"RED FLAG",
+"#ef4444"
+]
+],
+"note": "DHEA-S = adrenal marker"
+},
+"lines": [
+"Remember it like this. High D H E A sulphate: C T of the adrenals. High testosterone alone: pelvic scan. Rapid onset: red flag.",
+"D H E A sulphate is the adrenal marker."
+]
+},
+{
+"img": "adrenal|mode=tumour",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q4 · Non-classic CAH"
+},
+"lines": [
+"Next: question four."
+]
+}
+]

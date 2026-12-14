@@ -1,0 +1,419 @@
+[
+{
+"img": "ovary|mode=pcos|lab=PCOS",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Long-term risk in PCOS"
+},
+"lines": [
+"Hirsutism and virilization. Question eight. Long term risk in P C O S."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"33-year-old woman with PCOS",
+"p1",
+0
+],
+[
+" has ",
+null,
+0
+],
+[
+"only 3 periods a year",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"She is ",
+null,
+1
+],
+[
+"obese and takes no treatment",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"Which ",
+null,
+2
+],
+[
+"long-term risk",
+"p4",
+2
+],
+[
+" is most increased? ",
+null,
+2
+]
+],
+"opts": [
+"Ovarian carcinoma",
+"Cervical carcinoma",
+"Breast fibroadenoma",
+"Endometrial carcinoma"
+],
+"ok": 3,
+"topic": "Hirsutism and Virilization",
+"n": 8
+},
+{
+"img": "ovary|mode=pcos|lab=PCOS",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty-three year old woman with P C O S has only three periods a year.",
+"She is obese, and takes no treatment.",
+"Which long term risk is most increased?"
+]
+},
+{
+"img": "ovary|mode=pcos|lab=PCOS",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Ovarian carcinoma.",
+"B. Cervical carcinoma.",
+"C. Breast fibroadenoma.",
+"D. Endometrial carcinoma."
+]
+},
+{
+"img": "ovary|mode=pcos|lab=PCOS",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · The cause",
+"big": "PCOS",
+"sub": "Anovulation"
+},
+"lines": [
+"Let us decode the clues. She has P C O S.",
+"She rarely ovulates."
+]
+},
+{
+"img": "endo|mode=thick|lab=No progesterone",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The cycles",
+"big": "3 periods a year",
+"sub": "No progesterone"
+},
+"lines": [
+"She has only three periods a year.",
+"Without ovulation, there is no progesterone to shed the lining."
+]
+},
+{
+"img": "body|zones=chin|lab=Obese: more oestrogen",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Obese, untreated",
+"sub": "More oestrogen, no protection"
+},
+"lines": [
+"The key clue: she is obese and untreated.",
+"Fat makes more oestrogen, and nothing protects the lining."
+]
+},
+{
+"img": "endo|mode=thick|lab=Lining keeps growing",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Long-term risk?? → unopposed oestrogen",
+"rows": [
+[
+"Anovulation",
+"no progesterone made"
+],
+[
+"Oestrogen alone",
+"lining keeps growing"
+],
+[
+"Result",
+"hyperplasia, then cancer"
+],
+[
+"Also",
+"diabetes, sleep apnoea, heart risk"
+]
+],
+"hi": [
+1,
+2
+]
+},
+"lines": [
+"Here is unopposed oestrogen.",
+"Without progesterone, the endometrium keeps growing. That leads to hyperplasia, and then cancer. P C O S also raises the risk of diabetes, sleep apnoea, and heart disease."
+]
+},
+{
+"img": "endo|mode=thick|lab=Endometrial hyperplasia",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "D · Endometrial carcinoma",
+"sub": "Anovulation + obesity → endometrial cancer"
+},
+"lines": [
+"So the answer is D, endometrial carcinoma.",
+"From years of unopposed oestrogen."
+]
+},
+{
+"img": "steps|Protect:pill|Scan:scan|Weight:apple|Screen:tube",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Protect",
+"COC, cyclic progestogen, or LNG-IUS"
+],
+[
+"Bleed",
+"at least every 3 to 4 months"
+],
+[
+"Investigate",
+"scan + biopsy if thick or bleeding"
+],
+[
+"Screen",
+"glucose, lipids, BP, weight"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Protect the endometrium with the combined pill, a cyclic progestogen, or a hormonal coil.",
+"Make sure she has a bleed at least every three to four months.",
+"Scan, and biopsy if the lining is thick or the bleeding is abnormal.",
+"Screen her glucose, lipids, blood pressure, and weight."
+]
+},
+{
+"img": "ovary|mode=pcos|lab=Not clearly raised|bad=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p1",
+"big": "Ovarian: not clearly raised",
+"sub": "Weak link"
+},
+"lines": [
+"Now, why are the others wrong? A, ovarian carcinoma.",
+"It is not clearly increased in P C O S."
+]
+},
+{
+"img": "endo|mode=protect|lab=Cervix: HPV|bad=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p2",
+"big": "Cervical: no",
+"sub": "Caused by HPV"
+},
+"lines": [
+"B, cervical carcinoma.",
+"It is caused by H P V, not hormones."
+]
+},
+{
+"img": "body|lab=Benign lump|bad=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p3",
+"big": "Fibroadenoma: no",
+"sub": "Benign, unrelated"
+},
+"lines": [
+"C, breast fibroadenoma.",
+"It is a benign lump, not linked to P C O S."
+]
+},
+{
+"img": "endo|mode=protect|lab=Lining shed",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Rare periods",
+"PROTECT",
+"#f59e0b"
+],
+[
+"Unopposed E",
+"ENDOMETRIUM",
+"#ef4444"
+],
+[
+"Progestogen",
+"SHED LINING",
+"#10b981"
+]
+],
+"note": "No ovulation = no progesterone = cancer risk"
+},
+"lines": [
+"Remember it like this. Fewer than four bleeds a year: protect the lining. Unopposed oestrogen: endometrial risk. A progestogen sheds the lining.",
+"No ovulation means no progesterone, and a cancer risk."
+]
+},
+{
+"img": "endo|mode=protect|lab=Lining shed",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q9 · First step in obese PCOS"
+},
+"lines": [
+"Next: question nine."
+]
+}
+]

@@ -1,0 +1,419 @@
+[
+{
+"img": "face|hair=chin|acne=1|lab=Young woman",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Non-classic CAH"
+},
+"lines": [
+"Hirsutism and virilization. Question four. Non classic congenital adrenal hyperplasia."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"19-year-old woman",
+"p1",
+0
+],
+[
+" has ",
+null,
+0
+],
+[
+"hirsutism since puberty",
+"p2",
+0
+],
+[
+" and irregular periods. ",
+null,
+0
+],
+[
+"Her ",
+null,
+1
+],
+[
+"early-morning 17-hydroxyprogesterone is high",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"Which ",
+null,
+2
+],
+[
+"enzyme deficiency",
+"p4",
+2
+],
+[
+" is most likely? ",
+null,
+2
+]
+],
+"opts": [
+"11β-hydroxylase",
+"21-hydroxylase",
+"17α-hydroxylase",
+"Aromatase"
+],
+"ok": 1,
+"topic": "Hirsutism and Virilization",
+"n": 4
+},
+{
+"img": "face|hair=chin|acne=1|lab=Young woman",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A nineteen year old woman has hirsutism since puberty, and irregular periods.",
+"Her early morning seventeen hydroxy progesterone is high.",
+"Which enzyme deficiency is most likely?"
+]
+},
+{
+"img": "face|hair=chin|acne=1|lab=Young woman",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Eleven beta hydroxylase.",
+"B. Twenty one hydroxylase.",
+"C. Seventeen alpha hydroxylase.",
+"D. Aromatase."
+]
+},
+{
+"img": "face|hair=chin|acne=1|lab=Young woman",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · The patient",
+"big": "Young woman",
+"sub": "Mild, long-standing"
+},
+"lines": [
+"Let us decode the clues. A young woman.",
+"Her symptoms are mild and long standing."
+]
+},
+{
+"img": "body|zones=lip,chin,abd|lab=Since puberty",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The onset",
+"big": "Since puberty",
+"sub": "Late-onset, not at birth"
+},
+"lines": [
+"It started at puberty.",
+"So this is a late, mild form, not a problem from birth."
+]
+},
+{
+"img": "bars|17-OHP=3|Cortisol=0.9|lab=17-OHP high",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "High 17-OHP",
+"sub": "The CAH marker"
+},
+"lines": [
+"The key clue: a high early morning seventeen hydroxy progesterone.",
+"That is the marker of C A H."
+]
+},
+{
+"img": "pathway|block=21|lab=Blocked step",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Enzyme?? → 17-OHP builds up",
+"rows": [
+[
+"Commonest",
+"21-hydroxylase, over 90%"
+],
+[
+"The block",
+"17-OHP builds up"
+],
+[
+"Diverted to",
+"androgens"
+],
+[
+"Non-classic",
+"late, mild, cortisol normal"
+]
+],
+"hi": [
+0,
+1
+]
+},
+"lines": [
+"Here is the steroid pathway.",
+"When twenty one hydroxylase is blocked, seventeen hydroxy progesterone cannot become cortisol or aldosterone. It builds up, and spills into androgens."
+]
+},
+{
+"img": "axis|mode=cah|lab=ACTH drives androgens",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "B · 21-hydroxylase",
+"sub": "High 17-OHP → 21-hydroxylase"
+},
+"lines": [
+"So the answer is B, twenty one hydroxylase deficiency.",
+"It causes over ninety percent of C A H."
+]
+},
+{
+"img": "steps|17-OHP:tube|Synacthen:needle|Treat:pill|Counsel:dna",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Screen",
+"early-morning follicular 17-OHP"
+],
+[
+"Confirm",
+"ACTH (Synacthen) stimulation"
+],
+[
+"Treat",
+"COC; low-dose steroid for fertility"
+],
+[
+"Counsel",
+"genetic testing, partner too"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Screen with an early morning seventeen hydroxy progesterone, in the follicular phase.",
+"If borderline, confirm with an A C T H stimulation test.",
+"Treat hirsutism with the combined pill. A low dose steroid helps if she wants fertility.",
+"Offer genetic counselling, and test her partner."
+]
+},
+{
+"img": "bars|BP=3|lab=Causes hypertension|bad=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "11β: hypertension",
+"sub": "Rare; BP rises"
+},
+"lines": [
+"Now, why are the others wrong? A, eleven beta hydroxylase.",
+"It is rare, and causes high blood pressure."
+]
+},
+{
+"img": "bars|Androgens=0.3|lab=Androgens low|bad=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p2",
+"big": "17α: no androgens",
+"sub": "No hirsutism"
+},
+"lines": [
+"C, seventeen alpha hydroxylase.",
+"It blocks androgen production, so there is no hirsutism."
+]
+},
+{
+"img": "bars|17-OHP=1|lab=17-OHP normal|bad=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "Aromatase: very rare",
+"sub": "17-OHP not raised"
+},
+"lines": [
+"D, aromatase.",
+"It is very rare, and does not raise seventeen hydroxy progesterone."
+]
+},
+{
+"img": "pathway|block=21",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"High 17-OHP",
+"21-HYDROXYLASE",
+"#10b981"
+],
+[
+"Borderline",
+"SYNACTHEN TEST",
+"#f59e0b"
+],
+[
+"Hypertension",
+"11β-OH",
+"#8b5cf6"
+]
+],
+"note": "Non-classic CAH mimics PCOS"
+},
+"lines": [
+"Remember it like this. High seventeen hydroxy progesterone: twenty one hydroxylase. Borderline: do a synacthen test. With hypertension: eleven beta hydroxylase.",
+"Non classic C A H mimics P C O S."
+]
+},
+{
+"img": "pathway|block=21",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q5 · Initial test for hirsutism"
+},
+"lines": [
+"Next: question five."
+]
+}
+]

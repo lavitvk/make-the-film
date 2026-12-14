@@ -1,0 +1,425 @@
+[
+{
+"img": "ovary|mode=pcos|lab=PCOS",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "First step in obese PCOS"
+},
+"lines": [
+"Hirsutism and virilization. Question nine. The first step in obese P C O S."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"27-year-old woman with PCOS",
+"p1",
+0
+],
+[
+" has a ",
+null,
+0
+],
+[
+"BMI of 34",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"She has ",
+null,
+1
+],
+[
+"dark velvety skin on the back of her neck",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"Her hirsutism and irregular cycles are her main concerns. ",
+null,
+2
+],
+[
+"What is the ",
+null,
+3
+],
+[
+"most appropriate first step",
+"p4",
+3
+],
+[
+"? ",
+null,
+3
+]
+],
+"opts": [
+"Laparoscopic ovarian drilling",
+"Dexamethasone",
+"Diet and exercise to lose 5–10%",
+"Clomiphene citrate"
+],
+"ok": 2,
+"topic": "Hirsutism and Virilization",
+"n": 9
+},
+{
+"img": "ovary|mode=pcos|lab=PCOS",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-seven year old woman with P C O S has a body mass index of thirty-four.",
+"She has dark velvety skin on the back of her neck.",
+"Her hirsutism and irregular cycles are her main concerns.",
+"What is the most appropriate first step?"
+]
+},
+{
+"img": "ovary|mode=pcos|lab=PCOS",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Laparoscopic ovarian drilling.",
+"B. Dexamethasone.",
+"C. Diet and exercise, to lose five to ten percent.",
+"D. Clomiphene citrate."
+]
+},
+{
+"img": "ovary|mode=pcos|lab=PCOS",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · The cause",
+"big": "PCOS",
+"sub": "Androgen + anovulation"
+},
+"lines": [
+"Let us decode the clues. She has P C O S.",
+"Androgen excess, and irregular ovulation."
+]
+},
+{
+"img": "loop|lab=Insulin and androgen",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The weight",
+"big": "BMI 34",
+"sub": "Insulin resistance"
+},
+"lines": [
+"Her body mass index is thirty-four.",
+"Obesity drives insulin up, and insulin drives the ovary to make androgen."
+]
+},
+{
+"img": "neck|lab=Acanthosis nigricans",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Acanthosis nigricans",
+"sub": "Sign of insulin resistance"
+},
+"lines": [
+"The key clue: dark velvety skin on her neck.",
+"Acanthosis nigricans, a sign of insulin resistance."
+]
+},
+{
+"img": "scale|lab=Lose 5–10%",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "First step?? → weight loss",
+"rows": [
+[
+"Lose",
+"5 to 10% of body weight"
+],
+[
+"Insulin falls",
+"less ovarian androgen"
+],
+[
+"Benefits",
+"ovulation, hair, diabetes risk"
+],
+[
+"Add",
+"metformin if glucose abnormal"
+]
+],
+"hi": [
+0,
+1
+]
+},
+"lines": [
+"Here is why weight loss comes first.",
+"Losing five to ten percent of body weight lowers insulin, so the ovary makes less androgen. Ovulation, hair, and diabetes risk all improve."
+]
+},
+{
+"img": "loop|cut=Weight loss breaks the loop",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "C · Diet and exercise to lose 5–10%",
+"sub": "Obese PCOS → lifestyle first"
+},
+"lines": [
+"So the answer is C, diet and exercise, to lose five to ten percent.",
+"It is the first step in overweight women with P C O S."
+]
+},
+{
+"img": "steps|Lifestyle:apple|Screen:tube|Hair:laser|Metformin:pill",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Lifestyle",
+"diet + 150 min exercise a week"
+],
+[
+"Screen",
+"OGTT or HbA1c, lipids, BP"
+],
+[
+"Hair",
+"cosmetic + combined pill"
+],
+[
+"Metformin",
+"if glucose is abnormal"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Diet, and one hundred and fifty minutes of exercise a week.",
+"Screen with a glucose tolerance test or H b A one c, lipids, and blood pressure.",
+"Treat the hair with cosmetic measures and the combined pill.",
+"Add metformin if her glucose is abnormal."
+]
+},
+{
+"img": "ovary|mode=pcos|lab=For infertility only|bad=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p4",
+"big": "Drilling: no",
+"sub": "For resistant infertility"
+},
+"lines": [
+"Now, why are the others wrong? A, laparoscopic ovarian drilling.",
+"It is for infertility that does not respond to drugs."
+]
+},
+{
+"img": "axis|lab=Only for non-classic CAH|bad=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p1",
+"big": "Steroids: no",
+"sub": "Only for non-classic CAH"
+},
+"lines": [
+"B, dexamethasone.",
+"Steroids are only for non classic C A H."
+]
+},
+{
+"img": "ovary|mode=normal|lab=Ovulation induction|bad=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p2",
+"big": "Clomiphene: no",
+"sub": "Only if she wants pregnancy"
+},
+"lines": [
+"D, clomiphene citrate.",
+"It induces ovulation, for women who want pregnancy."
+]
+},
+{
+"img": "scale|lab=Lose 5–10%",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Obese PCOS",
+"LOSE 5–10%",
+"#10b981"
+],
+[
+"High glucose",
+"METFORMIN",
+"#8b5cf6"
+],
+[
+"Wants baby",
+"LETROZOLE",
+"#f59e0b"
+]
+],
+"note": "Weight loss breaks the insulin loop"
+},
+"lines": [
+"Remember it like this. Obese P C O S: lose five to ten percent. Abnormal glucose: metformin. Wants a baby: letrozole.",
+"Weight loss breaks the insulin loop."
+]
+},
+{
+"img": "scale|lab=Lose 5–10%",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q10 · Hirsutism with Cushing's signs"
+},
+"lines": [
+"Next: question ten."
+]
+}
+]

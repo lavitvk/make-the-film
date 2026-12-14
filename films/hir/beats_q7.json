@@ -1,0 +1,419 @@
+[
+{
+"img": "ovary|mode=pcos|lab=PCOS",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "When the pill is not enough"
+},
+"lines": [
+"Hirsutism and virilization. Question seven. When the pill is not enough."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"25-year-old woman with PCOS",
+"p1",
+0
+],
+[
+" has used the ",
+null,
+0
+],
+[
+"COC pill for 8 months",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"Her ",
+null,
+1
+],
+[
+"hirsutism has barely improved",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"most appropriate next step",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Stop COC; start flutamide",
+"Add a GnRH agonist",
+"Add spironolactone to the COC",
+"Switch to pioglitazone"
+],
+"ok": 2,
+"topic": "Hirsutism and Virilization",
+"n": 7
+},
+{
+"img": "ovary|mode=pcos|lab=PCOS",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-five year old woman with P C O S has used the combined pill for eight months.",
+"Her hirsutism has barely improved.",
+"What is the most appropriate next step?"
+]
+},
+{
+"img": "ovary|mode=pcos|lab=PCOS",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Stop the pill, and start flutamide.",
+"B. Add a G n R H agonist.",
+"C. Add spironolactone to the pill.",
+"D. Switch to pioglitazone."
+]
+},
+{
+"img": "ovary|mode=pcos|lab=PCOS",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · The cause",
+"big": "PCOS",
+"sub": "Ovarian androgen"
+},
+"lines": [
+"Let us decode the clues. She has P C O S.",
+"Her hirsutism comes from ovarian androgen."
+]
+},
+{
+"img": "follicle|drug=ocp|lab=8 months of COC",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The trial",
+"big": "COC for 8 months",
+"sub": "A fair trial: over 6"
+},
+"lines": [
+"She has used the combined pill for eight months.",
+"That is a fair trial, more than six months."
+]
+},
+{
+"img": "fg|v=2,2,1,2,1,1,2,2,1|lab=Still score 14",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Barely improved",
+"sub": "Needs a second drug"
+},
+"lines": [
+"The key clue: her hirsutism has barely improved.",
+"So we add a second drug."
+]
+},
+{
+"img": "follicle|drug=anti|lab=Receptor blocked",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Next step?? → add an anti-androgen",
+"rows": [
+[
+"Spironolactone",
+"blocks the androgen receptor"
+],
+[
+"Others",
+"cyproterone, finasteride"
+],
+[
+"Must have",
+"reliable contraception"
+],
+[
+"Why",
+"can feminise a male fetus"
+]
+],
+"hi": [
+0,
+2
+]
+},
+"lines": [
+"Here is an anti androgen.",
+"Spironolactone blocks the androgen receptor in the hair follicle. Others are cyproterone and finasteride. She must have reliable contraception, because these drugs can feminise a male fetus."
+]
+},
+{
+"img": "follicle|drug=anti|lab=Spironolactone",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "C · Add spironolactone to the COC",
+"sub": "Poor response after 6 months → add spironolactone"
+},
+"lines": [
+"So the answer is C, add spironolactone to the pill.",
+"The pill also gives the contraception she needs."
+]
+},
+{
+"img": "steps|Add:pill|Keep COC:pill|Check K:tube|Review:clock",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Add",
+"spironolactone, 100 mg daily"
+],
+[
+"Keep",
+"COC as contraception"
+],
+[
+"Check",
+"potassium and blood pressure"
+],
+[
+"Review",
+"after another 6 months"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Add spironolactone, about one hundred milligrams daily.",
+"Keep the combined pill, as her contraception.",
+"Check potassium and blood pressure.",
+"Review after another six months."
+]
+},
+{
+"img": "follicle|drug=anti|lab=Liver toxicity|bad=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p4",
+"big": "Flutamide: no",
+"sub": "Liver toxicity; no pill"
+},
+"lines": [
+"Now, why are the others wrong? A, stop the pill and start flutamide.",
+"Flutamide can damage the liver, and stopping the pill removes her contraception."
+]
+},
+{
+"img": "axis|lab=Menopause side effects|bad=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p3",
+"big": "GnRH agonist: no",
+"sub": "Not for routine use"
+},
+"lines": [
+"B, add a G n R H agonist.",
+"It causes menopause like effects, and is not advised for routine use."
+]
+},
+{
+"img": "loop|lab=Not advised|bad=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p1",
+"big": "Pioglitazone: no",
+"sub": "Not advised"
+},
+"lines": [
+"D, switch to pioglitazone.",
+"Glitazones are not recommended for hirsutism."
+]
+},
+{
+"img": "follicle|drug=anti",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"6 months COC",
+"REVIEW",
+"#f59e0b"
+],
+[
+"Poor response",
+"SPIRONOLACTONE",
+"#10b981"
+],
+[
+"Always",
+"CONTRACEPTION",
+"#ef4444"
+]
+],
+"note": "Anti-androgen + contraception, always"
+},
+"lines": [
+"Remember it like this. After six months of the pill: review. Poor response: add spironolactone. And always: contraception.",
+"An anti androgen always needs contraception."
+]
+},
+{
+"img": "follicle|drug=anti",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q8 · Long-term risk in PCOS"
+},
+"lines": [
+"Next: question eight."
+]
+}
+]

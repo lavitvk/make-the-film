@@ -1,0 +1,428 @@
+[
+{
+"img": "fg|v=2,2,2,2,2,1,2,2,1|lab=Score 16",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Initial test for hirsutism"
+},
+"lines": [
+"Hirsutism and virilization. Question five. The initial test for hirsutism."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"26-year-old woman",
+"p1",
+0
+],
+[
+" has ",
+null,
+0
+],
+[
+"hirsutism for 3 years",
+"p2",
+0
+],
+[
+"; her FG score is 16. ",
+null,
+0
+],
+[
+"Her ",
+null,
+1
+],
+[
+"periods are regular",
+"p3",
+1
+],
+[
+" and there is ",
+null,
+1
+],
+[
+"no virilisation",
+"p4",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"initial blood test",
+"p5",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"24-hour urinary free cortisol",
+"Serum oestradiol",
+"Karyotype",
+"Early-morning total testosterone"
+],
+"ok": 3,
+"topic": "Hirsutism and Virilization",
+"n": 5
+},
+{
+"img": "fg|v=2,2,2,2,2,1,2,2,1|lab=Score 16",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-six year old woman has hirsutism for three years. Her Ferriman Gallwey score is sixteen.",
+"Her periods are regular, and there is no virilisation.",
+"What is the initial blood test?"
+]
+},
+{
+"img": "fg|v=2,2,2,2,2,1,2,2,1|lab=Score 16",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Twenty four hour urinary free cortisol.",
+"B. Serum oestradiol.",
+"C. A karyotype.",
+"D. Early morning total testosterone."
+]
+},
+{
+"img": "fg|v=2,2,2,2,2,1,2,2,1|lab=Score 16",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · The score",
+"big": "FG score 16",
+"sub": "Over 15: moderate"
+},
+"lines": [
+"Let us decode the clues. Her Ferriman Gallwey score is sixteen.",
+"Nine body areas, each scored nought to four. Over fifteen is moderate."
+]
+},
+{
+"img": "ovary|mode=normal|lab=Regular cycles",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · The cycles",
+"big": "Regular periods",
+"sub": "Still needs testing"
+},
+"lines": [
+"Her periods are regular.",
+"But a score this high still needs an androgen test."
+]
+},
+{
+"img": "face|hair=lip,chin|lab=No virilisation",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · The key clue",
+"big": "No virilisation",
+"sub": "No red flags"
+},
+"lines": [
+"The key clue: no virilisation.",
+"No red flags, so we start with one simple test."
+]
+},
+{
+"img": "bars|Testosterone=1.4|lab=Measure testosterone",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p5",
+"title": "Initial test?? → Endocrine Society",
+"rows": [
+[
+"First test",
+"early-morning total testosterone"
+],
+[
+"If raised",
+"DHEA-S, 17-OHP, TSH, prolactin"
+],
+[
+"FG 8 to 15",
+"mild hirsutism"
+],
+[
+"FG over 15",
+"moderate to severe"
+]
+],
+"hi": [
+0
+]
+},
+"lines": [
+"Here is the Endocrine Society approach.",
+"For a score of eight or more, check an early morning total testosterone first. If raised, go on to D H E A sulphate, seventeen hydroxy progesterone, thyroid, and prolactin."
+]
+},
+{
+"img": "follicle|lab=Androgen drives hair",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3",
+"p4"
+],
+"big": "D · Early-morning total testosterone",
+"sub": "FG 8 or more → early-morning testosterone"
+},
+"lines": [
+"So the answer is D, an early morning total testosterone.",
+"It is the first test for hirsutism."
+]
+},
+{
+"img": "steps|Testosterone:tube|Also:bars|If normal:face|Treat:pill",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Test",
+"total T, early morning, days 4 to 10"
+],
+[
+"Also",
+"SHBG, TSH, prolactin"
+],
+[
+"If all normal",
+"idiopathic hirsutism"
+],
+[
+"Treat",
+"cosmetic + combined pill"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Check total testosterone, early in the morning, on days four to ten of the cycle.",
+"Add S H B G, thyroid function, and prolactin.",
+"If all are normal, this is idiopathic hirsutism.",
+"Treat with cosmetic measures and the combined pill."
+]
+},
+{
+"img": "body|cush=1|lab=Only if Cushing signs|bad=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p4",
+"big": "Cortisol: not first",
+"sub": "Only if Cushing's signs"
+},
+"lines": [
+"Now, why are the others wrong? A, twenty four hour urinary free cortisol.",
+"It is only for suspected Cushing's syndrome."
+]
+},
+{
+"img": "bars|Oestradiol=1|lab=Not an androgen|bad=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p5",
+"big": "Oestradiol: no",
+"sub": "Does not measure androgen"
+},
+"lines": [
+"B, serum oestradiol.",
+"It does not measure androgen excess."
+]
+},
+{
+"img": "pathway|lab=Not a chromosome problem|bad=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p3",
+"big": "Karyotype: no",
+"sub": "For primary amenorrhoea"
+},
+"lines": [
+"C, a karyotype.",
+"It is for primary amenorrhoea or ambiguous genitalia."
+]
+},
+{
+"img": "fg|v=2,2,2,2,2,1,2,2,1|lab=Score 16",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"FG 8 or more",
+"TEST T",
+"#10b981"
+],
+[
+"Normal T, cycles",
+"IDIOPATHIC",
+"#8b5cf6"
+],
+[
+"T very high",
+"FIND TUMOUR",
+"#ef4444"
+]
+],
+"note": "Start with early-morning testosterone"
+},
+"lines": [
+"Remember it like this. A score of eight or more: test testosterone. Normal testosterone with regular cycles: idiopathic. Very high testosterone: find the tumour.",
+"Start with an early morning testosterone."
+]
+},
+{
+"img": "fg|v=2,2,2,2,2,1,2,2,1|lab=Score 16",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q6 · First-line drug for hirsutism"
+},
+"lines": [
+"Next: question six."
+]
+}
+]

@@ -1,0 +1,419 @@
+[
+{
+"img": "body|zones=lip,chin|lab=Young, gradual onset",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Polycystic ovary syndrome"
+},
+"lines": [
+"Hirsutism and virilization. Question one. Polycystic ovary syndrome."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"24-year-old woman",
+"p1",
+0
+],
+[
+" has had ",
+null,
+0
+],
+[
+"irregular periods since menarche",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"She has ",
+null,
+1
+],
+[
+"acne and coarse chin hair",
+"p3",
+1
+],
+[
+"; her BMI is 31. ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"most likely diagnosis",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Non-classic CAH",
+"Androgen-secreting tumour",
+"Polycystic ovary syndrome",
+"Cushing's syndrome"
+],
+"ok": 2,
+"topic": "Hirsutism and Virilization",
+"n": 1
+},
+{
+"img": "body|zones=lip,chin|lab=Young, gradual onset",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-four year old woman has had irregular periods since menarche.",
+"She has acne and coarse chin hair. Her body mass index is thirty-one.",
+"What is the most likely diagnosis?"
+]
+},
+{
+"img": "body|zones=lip,chin|lab=Young, gradual onset",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Non classic congenital adrenal hyperplasia.",
+"B. An androgen secreting tumour.",
+"C. Polycystic ovary syndrome.",
+"D. Cushing's syndrome."
+]
+},
+{
+"img": "body|zones=lip,chin|lab=Young, gradual onset",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · The patient",
+"big": "Young, slow onset",
+"sub": "Usually benign"
+},
+"lines": [
+"Let us decode the clues. She is young, and it started slowly, around puberty.",
+"A slow course points to a benign cause."
+]
+},
+{
+"img": "ovary|mode=pcos|lab=No regular ovulation",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The cycles",
+"big": "Irregular since menarche",
+"sub": "Anovulation"
+},
+"lines": [
+"Her periods have been irregular since menarche.",
+"That means she is not ovulating regularly."
+]
+},
+{
+"img": "face|hair=lip,chin|acne=1|lab=Androgen excess",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "Acne + chin hair",
+"sub": "Clinical hyperandrogenism"
+},
+"lines": [
+"The key clue: acne and coarse chin hair.",
+"These are signs of too much androgen."
+]
+},
+{
+"img": "venn|lab=PCOS",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Diagnosis?? → Rotterdam: any 2 of 3",
+"rows": [
+[
+"Anovulation",
+"irregular or absent periods"
+],
+[
+"Hyperandrogenism",
+"clinical or blood androgens"
+],
+[
+"Polycystic ovary",
+"many small follicles on scan"
+],
+[
+"Exclude first",
+"CAH, tumour, thyroid, prolactin"
+]
+],
+"hi": [
+0,
+1
+]
+},
+"lines": [
+"Here are the Rotterdam criteria. Any two of three make the diagnosis.",
+"Anovulation, signs of androgen excess, and polycystic ovaries on scan. But first, exclude C A H, a tumour, thyroid disease, and high prolactin."
+]
+},
+{
+"img": "ovary|mode=pcos|lab=String of pearls",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "C · Polycystic ovary syndrome",
+"sub": "Anovulation + androgen signs → PCOS"
+},
+"lines": [
+"So the answer is C, polycystic ovary syndrome.",
+"She has two of the three criteria already, with a slow, benign course."
+]
+},
+{
+"img": "steps|Bloods:tube|Exclude:bars|Scan:scan|Treat:apple",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Bloods",
+"testosterone, SHBG, LH and FSH"
+],
+[
+"Exclude",
+"TSH, prolactin, 17-OHP"
+],
+[
+"Scan",
+"transvaginal ultrasound"
+],
+[
+"Treat",
+"weight loss, COC, check glucose"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Check testosterone, S H B G, L H and F S H.",
+"Exclude thyroid disease, high prolactin, and C A H with seventeen hydroxy progesterone.",
+"Scan the ovaries with a transvaginal ultrasound.",
+"Treat with weight loss and the combined pill, and check her glucose."
+]
+},
+{
+"img": "pathway|block=21|bad=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "CAH: needs high 17-OHP",
+"sub": "Not given here"
+},
+"lines": [
+"Now, why are the others wrong? A, non classic C A H.",
+"It looks similar, but needs a high seventeen hydroxy progesterone, which we are not told."
+]
+},
+{
+"img": "ovary|mode=tumour|lab=Rapid, virilising|bad=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p1",
+"big": "Tumour: too slow here",
+"sub": "Tumours virilise fast"
+},
+"lines": [
+"B, an androgen secreting tumour.",
+"Tumours cause rapid change and virilisation, not years of slow symptoms."
+]
+},
+{
+"img": "body|cush=1|lab=No striae, no moon face|bad=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "Cushing's: no signs",
+"sub": "No striae or moon face"
+},
+"lines": [
+"D, Cushing's syndrome.",
+"There are no purple striae, moon face, or muscle weakness."
+]
+},
+{
+"img": "venn|lab=PCOS",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Slow + cycles",
+"PCOS",
+"#10b981"
+],
+[
+"Rapid virilising",
+"TUMOUR",
+"#ef4444"
+],
+[
+"High 17-OHP",
+"CAH",
+"#8b5cf6"
+]
+],
+"note": "PCOS = 2 of 3, after excluding others"
+},
+"lines": [
+"Remember it like this. Slow onset with irregular cycles: P C O S. Rapid virilisation: think tumour. High seventeen hydroxy progesterone: C A H.",
+"P C O S needs two of three criteria, after excluding the rest."
+]
+},
+{
+"img": "venn|lab=PCOS",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q2 · Androgen-secreting ovarian tumour"
+},
+"lines": [
+"Next: question two."
+]
+}
+]

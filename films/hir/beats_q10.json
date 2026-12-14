@@ -1,0 +1,428 @@
+[
+{
+"img": "body|cush=1|zones=chin|lab=Central weight gain",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Hirsutism with Cushing's signs"
+},
+"lines": [
+"Hirsutism and virilization. Question ten. Hirsutism with Cushing's signs."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"38-year-old woman",
+"p1",
+0
+],
+[
+" has ",
+null,
+0
+],
+[
+"new hirsutism and central weight gain",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"She has ",
+null,
+1
+],
+[
+"purple abdominal striae",
+"p3",
+1
+],
+[
+" and ",
+null,
+1
+],
+[
+"easy bruising",
+"p4",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"best initial test",
+"p5",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"1 mg overnight dexamethasone test",
+"Random serum cortisol",
+"CT of the adrenal glands",
+"Serum ACTH"
+],
+"ok": 0,
+"topic": "Hirsutism and Virilization",
+"n": 10
+},
+{
+"img": "body|cush=1|zones=chin|lab=Central weight gain",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty-eight year old woman has new hirsutism and central weight gain.",
+"She has purple abdominal striae, and easy bruising.",
+"What is the best initial test?"
+]
+},
+{
+"img": "body|cush=1|zones=chin|lab=Central weight gain",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. A one milligram overnight dexamethasone test.",
+"B. A random serum cortisol.",
+"C. A C T of the adrenal glands.",
+"D. Serum A C T H."
+]
+},
+{
+"img": "body|cush=1|zones=chin|lab=Central weight gain",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · The body",
+"big": "Central weight gain",
+"sub": "Not simple obesity"
+},
+"lines": [
+"Let us decode the clues. New hirsutism with central weight gain.",
+"Fat gathers on the trunk, not the limbs."
+]
+},
+{
+"img": "body|cush=1|lab=Purple striae",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · The skin",
+"big": "Purple striae",
+"sub": "Specific sign"
+},
+"lines": [
+"She has purple abdominal striae.",
+"Wide purple stretch marks are typical of Cushing's."
+]
+},
+{
+"img": "bars|Cortisol=2.6|lab=Too much cortisol",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · The key clue",
+"big": "Easy bruising",
+"sub": "Thin skin: cortisol"
+},
+"lines": [
+"The key clue: easy bruising.",
+"Thin, fragile skin from too much cortisol. This is Cushing's syndrome."
+]
+},
+{
+"img": "axis|lab=Feedback test",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p5",
+"title": "Initial test?? → suspected Cushing's",
+"rows": [
+[
+"Screen",
+"1 mg overnight dexamethasone"
+],
+[
+"Or",
+"24 h urine cortisol, night saliva"
+],
+[
+"Normal",
+"morning cortisol suppressed"
+],
+[
+"Cushing's",
+"cortisol stays high"
+]
+],
+"hi": [
+0
+]
+},
+"lines": [
+"Here is how to screen for Cushing's.",
+"Give one milligram of dexamethasone at night. Normally, morning cortisol is suppressed. In Cushing's, it stays high. Urine cortisol or late night saliva cortisol are alternatives."
+]
+},
+{
+"img": "bars|Cortisol=2.6|lab=Not suppressed",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3",
+"p4"
+],
+"big": "A · 1 mg overnight dexamethasone test",
+"sub": "Cushing's signs → overnight dex test"
+},
+"lines": [
+"So the answer is A, a one milligram overnight dexamethasone test.",
+"It is the best screening test for Cushing's."
+]
+},
+{
+"img": "steps|Dex test:pill|ACTH:tube|Imaging:ct|Treat:scalpel",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Screen",
+"overnight dexamethasone test"
+],
+[
+"If positive",
+"ACTH level: source?"
+],
+[
+"Then image",
+"pituitary MRI or adrenal CT"
+],
+[
+"Treat",
+"remove the cause"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Screen with the overnight dexamethasone test.",
+"If positive, check A C T H to find the source.",
+"Then image: M R I of the pituitary, or C T of the adrenals.",
+"Treat by removing the cause."
+]
+},
+{
+"img": "axis|lab=Varies through the day|bad=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p5",
+"big": "Random cortisol: no",
+"sub": "Varies through the day"
+},
+"lines": [
+"Now, why are the others wrong? B, a random serum cortisol.",
+"Cortisol varies through the day, so a single value is unreliable."
+]
+},
+{
+"img": "adrenal|mode=tumour|lab=Image only after tests|bad=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p5",
+"big": "CT: too early",
+"sub": "Image after biochemistry"
+},
+"lines": [
+"C, a C T of the adrenal glands.",
+"Imaging comes only after the diagnosis is confirmed."
+]
+},
+{
+"img": "bars|ACTH=1|lab=Second step|bad=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p5",
+"big": "ACTH: second step",
+"sub": "Only after confirming"
+},
+"lines": [
+"D, serum A C T H.",
+"It finds the source, after Cushing's is confirmed."
+]
+},
+{
+"img": "axis|lab=Feedback test",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Cushing's signs",
+"DEX TEST",
+"#10b981"
+],
+[
+"Confirmed",
+"ACTH LEVEL",
+"#8b5cf6"
+],
+[
+"Then",
+"IMAGE",
+"#f59e0b"
+]
+],
+"note": "Confirm first, then find the source"
+},
+"lines": [
+"Remember it like this. Cushing signs: dexamethasone test. Confirmed: check A C T H. Then: image.",
+"Confirm first, then find the source."
+]
+},
+{
+"img": "axis|lab=Feedback test",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Topic complete",
+"acc": "COC first · DHEA-S = adrenal · rapid = tumour"
+},
+"lines": [
+"That completes hirsutism and virilization. Remember: slow onset with irregular cycles is usually P C O S, but rapid change or virilisation is a tumour until proven otherwise; high testosterone with normal D H E A sulphate points to the ovary, a high D H E A sulphate to the adrenal; a high seventeen hydroxy progesterone means non classic C A H; the first test is an early morning testosterone; treat with the combined pill first, add spironolactone after six months with contraception, and protect the endometrium in women who rarely bleed."
+]
+}
+]

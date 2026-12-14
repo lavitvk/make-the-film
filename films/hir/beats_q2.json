@@ -1,0 +1,429 @@
+[
+{
+"img": "face|hair=lip,chin,cheek|lab=Over 4 months",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Androgen-secreting ovarian tumour"
+},
+"lines": [
+"Hirsutism and virilization. Question two. Androgen secreting ovarian tumour."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"29-year-old woman",
+"p1",
+0
+],
+[
+" has ",
+null,
+0
+],
+[
+"rapidly worsening hair growth",
+"p2",
+0
+],
+[
+" over 4 months. ",
+null,
+0
+],
+[
+"She has ",
+null,
+1
+],
+[
+"a deep voice, temporal balding and clitoromegaly",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"Testosterone is markedly raised",
+"p4",
+2
+],
+[
+"; DHEA-S is normal. ",
+null,
+2
+],
+[
+"What is the ",
+null,
+3
+],
+[
+"most likely cause",
+"p5",
+3
+],
+[
+"? ",
+null,
+3
+]
+],
+"opts": [
+"Androgen-secreting ovarian tumour",
+"Adrenal carcinoma",
+"Polycystic ovary syndrome",
+"Non-classic CAH"
+],
+"ok": 0,
+"topic": "Hirsutism and Virilization",
+"n": 2
+},
+{
+"img": "face|hair=lip,chin,cheek|lab=Over 4 months",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-nine year old woman has rapidly worsening hair growth over four months.",
+"She has a deep voice, temporal balding, and clitoromegaly.",
+"Testosterone is markedly raised. D H E A sulphate is normal.",
+"What is the most likely cause?"
+]
+},
+{
+"img": "face|hair=lip,chin,cheek|lab=Over 4 months",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. An androgen secreting ovarian tumour.",
+"B. Adrenal carcinoma.",
+"C. Polycystic ovary syndrome.",
+"D. Non classic C A H."
+]
+},
+{
+"img": "face|hair=lip,chin,cheek|lab=Over 4 months",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · The speed",
+"big": "Rapid: 4 months",
+"sub": "Red flag"
+},
+"lines": [
+"Let us decode the clues. The hair growth is rapid, over just four months.",
+"Rapid onset is a red flag."
+]
+},
+{
+"img": "face|hair=lip,chin|bald=1|voice=1|lab=Virilisation",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · Virilisation",
+"big": "Voice, balding, clitoris",
+"sub": "Very high androgen"
+},
+"lines": [
+"She has a deep voice, temporal balding, and clitoromegaly.",
+"That is virilisation, not just hirsutism."
+]
+},
+{
+"img": "bars|Testosterone=2.8|DHEA-S=0.8|lab=T high, DHEA-S normal",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · The key clue",
+"big": "High T, normal DHEA-S",
+"sub": "Points to the ovary"
+},
+"lines": [
+"The key clue: testosterone is very high, but D H E A sulphate is normal.",
+"So the source is the ovary, not the adrenal."
+]
+},
+{
+"img": "pie|ovary=25|adrenal=25|periph=50|lab=Testosterone sources",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p5",
+"title": "Cause?? → where androgens come from",
+"rows": [
+[
+"Testosterone",
+"25% ovary, 25% adrenal, 50% skin/fat"
+],
+[
+"DHEA-S",
+"almost all from the adrenal"
+],
+[
+"Normal DHEA-S",
+"with high T: think ovary"
+],
+[
+"Very high DHEA-S",
+"think adrenal source"
+]
+],
+"hi": [
+2
+]
+},
+"lines": [
+"Here is where androgens come from.",
+"Testosterone comes a quarter from the ovary, a quarter from the adrenal, and half from conversion in skin and fat. D H E A sulphate comes almost only from the adrenal."
+]
+},
+{
+"img": "ovary|mode=tumour|lab=Solid ovarian mass",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3",
+"p4"
+],
+"big": "A · Androgen-secreting ovarian tumour",
+"sub": "Rapid virilisation + ovarian pattern → tumour"
+},
+"lines": [
+"So the answer is A, an androgen secreting ovarian tumour.",
+"Like a Sertoli Leydig cell tumour."
+]
+},
+{
+"img": "steps|Scan:scan|Bloods:tube|Surgery:scalpel|Follow-up:bars",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Image",
+"pelvic ultrasound, then MRI"
+],
+[
+"Bloods",
+"T, DHEA-S, 17-OHP, cortisol"
+],
+[
+"Treat",
+"surgical removal of the tumour"
+],
+[
+"Follow-up",
+"testosterone falls to normal"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Image with a pelvic ultrasound, then M R I.",
+"Check testosterone, D H E A sulphate, seventeen hydroxy progesterone, and cortisol.",
+"Treat by removing the tumour surgically.",
+"Testosterone should fall back to normal."
+]
+},
+{
+"img": "adrenal|mode=tumour|lab=Would raise DHEA-S|bad=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p4",
+"big": "Adrenal: DHEA-S normal",
+"sub": "Adrenal raises DHEA-S"
+},
+"lines": [
+"Now, why are the others wrong? B, adrenal carcinoma.",
+"An adrenal tumour would raise D H E A sulphate."
+]
+},
+{
+"img": "ovary|mode=pcos|lab=Slow, mild|bad=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p2",
+"big": "PCOS: too mild, too slow",
+"sub": "No virilisation"
+},
+"lines": [
+"C, polycystic ovary syndrome.",
+"It is slow and mild, and does not cause virilisation."
+]
+},
+{
+"img": "pathway|block=21|bad=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p2",
+"big": "CAH: gradual, mild",
+"sub": "Starts at puberty"
+},
+"lines": [
+"D, non classic C A H.",
+"It begins around puberty and progresses slowly."
+]
+},
+{
+"img": "ovary|mode=tumour",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"High T only",
+"OVARY",
+"#10b981"
+],
+[
+"High DHEA-S",
+"ADRENAL",
+"#f59e0b"
+],
+[
+"Rapid + voice",
+"RED FLAG",
+"#ef4444"
+]
+],
+"note": "Rapid virilisation = tumour until proven otherwise"
+},
+"lines": [
+"Remember it like this. High testosterone alone: ovary. High D H E A sulphate: adrenal. Rapid change with a deep voice: red flag.",
+"Rapid virilisation means a tumour until proven otherwise."
+]
+},
+{
+"img": "ovary|mode=tumour",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q3 · Adrenal source of androgen"
+},
+"lines": [
+"Next: question three."
+]
+}
+]
