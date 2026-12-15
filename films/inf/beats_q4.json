@@ -1,0 +1,419 @@
+[
+{
+"img": "cycle|cl=1",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Checking the tubes"
+},
+"lines": [
+"Infertility. Question four. Checking tubal patency."
+],
+"stem": [
+[
+"A 32-year-old woman has been trying to conceive for 15 months. ",
+null,
+0
+],
+[
+"Ovulation is confirmed",
+"p1",
+0
+],
+[
+" and ",
+null,
+0
+],
+[
+"semen analysis is normal",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"She has ",
+null,
+1
+],
+[
+"no history of pelvic infection, ectopic or endometriosis",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"Which is the ",
+null,
+2
+],
+[
+"best test of tubal patency",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Laparoscopy and dye",
+"Hysterosalpingography",
+"Pelvic MRI",
+"Hysteroscopy"
+],
+"ok": 1,
+"topic": "Infertility",
+"n": 4
+},
+{
+"img": "cycle|cl=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty-two year old woman has been trying to conceive for fifteen months. Ovulation is confirmed, and semen analysis is normal.",
+"She has no history of pelvic infection, ectopic pregnancy, or endometriosis.",
+"Which is the best test of tubal patency?"
+]
+},
+{
+"img": "cycle|cl=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Laparoscopy and dye.",
+"B. Hysterosalpingography.",
+"C. Pelvic M R I.",
+"D. Hysteroscopy."
+]
+},
+{
+"img": "cycle|cl=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · Ovulation",
+"big": "Ovulating",
+"sub": "Not the problem"
+},
+"lines": [
+"Let us decode the clues. Ovulation is confirmed.",
+"So the eggs are being released."
+]
+},
+{
+"img": "sperm",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The man",
+"big": "Normal semen",
+"sub": "Not the problem"
+},
+"lines": [
+"Semen analysis is normal.",
+"So the next thing to check is the tubes."
+]
+},
+{
+"img": "hsg",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "No risk factors",
+"sub": "Low chance of tubal damage"
+},
+"lines": [
+"The key clue: no pelvic infection, no ectopic, no endometriosis.",
+"With no risk factors, we can use a simple, less invasive test."
+]
+},
+{
+"img": "hsg",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Tubes?? → HSG",
+"rows": [
+[
+"No risk factors",
+"hysterosalpingography"
+],
+[
+"PID, ectopic, endometriosis",
+"laparoscopy and dye"
+],
+[
+"HSG shows",
+"dye spills from both tubes"
+],
+[
+"Timing",
+"after period, before ovulation"
+]
+],
+"hi": [
+0,
+2
+]
+},
+"lines": [
+"For women with no risk factors, the first test is hysterosalpingography.",
+"Dye goes through the cervix on X ray. If it spills from both tubes, they are open. With risk factors, use laparoscopy and dye."
+]
+},
+{
+"img": "hsg",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "B · Hysterosalpingography",
+"sub": "No risk factors → HSG"
+},
+"lines": [
+"So the answer is B, hysterosalpingography.",
+"It is simple, outpatient, and shows both tubes."
+]
+},
+{
+"img": "steps|Screen:vial|Timing:calendar|HSG:probe|Result:brain",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Screen first",
+"chlamydia, give antibiotics"
+],
+[
+"Timing",
+"after period, before ovulation"
+],
+[
+"HSG",
+"dye through the cervix, X ray"
+],
+[
+"Blocked",
+"laparoscopy, or plan IVF"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Screen for chlamydia first, and give antibiotic cover.",
+"Time it after the period, before ovulation, so she cannot be pregnant.",
+"Do the H S G: dye through the cervix, on X ray.",
+"If the tubes are blocked, confirm with laparoscopy, or plan I V F."
+]
+},
+{
+"img": "hsg|bad=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "Laparoscopy: invasive",
+"sub": "For risk factors"
+},
+"lines": [
+"Now, why are the others wrong? A, laparoscopy and dye.",
+"It needs general anaesthetic. It is for women with risk factors, like past infection or endometriosis."
+]
+},
+{
+"img": "scan|bad=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p4",
+"big": "MRI: no patency",
+"sub": "Cannot show flow"
+},
+"lines": [
+"C, pelvic M R I.",
+"It shows anatomy, but cannot show whether dye flows through the tubes."
+]
+},
+{
+"img": "scan|bad=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p4",
+"big": "Hysteroscopy: cavity",
+"sub": "Does not see tubes"
+},
+"lines": [
+"D, hysteroscopy.",
+"It looks inside the uterus. It cannot test the tubes."
+]
+},
+{
+"img": "hsg",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"No risk factors",
+"HSG",
+"#10b981"
+],
+[
+"PID, ectopic, endo",
+"LAP AND DYE",
+"#8b5cf6"
+],
+[
+"Before any test",
+"CHLAMYDIA SCREEN",
+"#f59e0b"
+]
+],
+"note": "Spill from both tubes = open"
+},
+"lines": [
+"Remember it like this. No risk factors: hysterosalpingography. Risk factors: laparoscopy and dye.",
+"And screen for chlamydia before any tubal test."
+]
+},
+{
+"img": "hsg",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q5 · Abnormal semen analysis"
+},
+"lines": [
+"Next: question five."
+]
+}
+]

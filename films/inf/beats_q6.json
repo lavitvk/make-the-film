@@ -1,0 +1,428 @@
+[
+{
+"img": "testis",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Azoospermia: Klinefelter"
+},
+"lines": [
+"Infertility. Question six. Azoospermia and Klinefelter syndrome."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"tall 28-year-old man",
+"p1",
+0
+],
+[
+" has ",
+null,
+0
+],
+[
+"small, firm testes and gynaecomastia",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"Two semen analyses show ",
+null,
+1
+],
+[
+"no sperm",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"FSH and LH are high, testosterone low",
+"p4",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"most appropriate investigation",
+"p5",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Karyotype",
+"Scrotal ultrasound",
+"Serum prolactin",
+"CFTR gene test"
+],
+"ok": 0,
+"topic": "Infertility",
+"n": 6
+},
+{
+"img": "testis",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A tall twenty-eight year old man has small, firm testes, and gynaecomastia.",
+"Two semen analyses show no sperm. F S H and L H are high, and testosterone is low.",
+"What is the most appropriate investigation?"
+]
+},
+{
+"img": "testis",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Karyotype.",
+"B. Scrotal ultrasound.",
+"C. Serum prolactin.",
+"D. C F T R gene test."
+]
+},
+{
+"img": "testis",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · The key clue",
+"big": "Small, firm testes",
+"sub": "Testicular failure"
+},
+"lines": [
+"Let us decode the clues. He has small, firm testes, and gynaecomastia.",
+"This points to testicular failure."
+]
+},
+{
+"img": "sperm|n=0",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · The semen",
+"big": "No sperm",
+"sub": "Azoospermia"
+},
+"lines": [
+"Two semen analyses show no sperm.",
+"This is azoospermia."
+]
+},
+{
+"img": "axis",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · The hormones",
+"big": "High FSH, LH",
+"sub": "Testes failing, brain shouting"
+},
+"lines": [
+"F S H and L H are high, and testosterone is low.",
+"The brain is shouting at testes that cannot respond. This is primary testicular failure."
+]
+},
+{
+"img": "testis|xxy=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p5",
+"title": "Investigation?? → karyotype",
+"rows": [
+[
+"Karyotype",
+"47,XXY"
+],
+[
+"Testes",
+"small and firm"
+],
+[
+"Hormones",
+"FSH, LH high; testosterone low"
+],
+[
+"Fertility",
+"sperm retrieval + ICSI"
+]
+],
+"hi": [
+0
+]
+},
+"lines": [
+"Tall, small firm testes, gynaecomastia, and primary testicular failure: think Klinefelter syndrome.",
+"An extra X chromosome, forty-seven X X Y. The karyotype confirms it."
+]
+},
+{
+"img": "testis|xxy=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p4"
+],
+"big": "A · Karyotype",
+"sub": "Klinefelter → karyotype 47,XXY"
+},
+"lines": [
+"So the answer is A, karyotype.",
+"It shows the extra X chromosome."
+]
+},
+{
+"img": "steps|Karyotype:vial|Testosterone:pill|Retrieve:probe|Counsel:brain",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Confirm",
+"karyotype 47,XXY"
+],
+[
+"Bones and mood",
+"testosterone, after sperm plans"
+],
+[
+"Fertility",
+"testicular sperm retrieval + ICSI"
+],
+[
+"Counsel",
+"donor sperm, genetics"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Confirm the diagnosis with a karyotype.",
+"Testosterone helps bones and mood, but only after fertility plans, as it stops sperm.",
+"Some men have sperm that can be retrieved from the testis, for I C S I.",
+"Counsel the couple about donor sperm, and genetics."
+]
+},
+{
+"img": "testis|bad=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p2",
+"big": "Ultrasound: not diagnostic",
+"sub": "Shows size only"
+},
+"lines": [
+"Now, why are the others wrong? B, scrotal ultrasound.",
+"It confirms small testes, but cannot give the cause."
+]
+},
+{
+"img": "prolactin|bad=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p4",
+"big": "Prolactin: wrong pattern",
+"sub": "Would lower FSH"
+},
+"lines": [
+"C, serum prolactin.",
+"High prolactin lowers F S H and L H. Here they are high."
+]
+},
+{
+"img": "testis|bad=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p4",
+"big": "CFTR: obstruction",
+"sub": "Normal FSH, absent vas"
+},
+"lines": [
+"D, C F T R gene test.",
+"It is for absent vas deferens, with normal testes and normal F S H."
+]
+},
+{
+"img": "testis|xxy=1",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"High FSH, no sperm",
+"TESTIS FAILURE",
+"#ef4444"
+],
+[
+"Plus small testes",
+"KARYOTYPE",
+"#10b981"
+],
+[
+"Normal FSH, no vas",
+"CFTR",
+"#3b82f6"
+]
+],
+"note": "Klinefelter = 47,XXY"
+},
+"lines": [
+"Remember it like this. No sperm with high F S H means testicular failure. With small firm testes, send a karyotype.",
+"No sperm with normal F S H and absent vas: think C F T R."
+]
+},
+{
+"img": "testis|xxy=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q7 · Hyperprolactinaemia"
+},
+"lines": [
+"Next: question seven."
+]
+}
+]

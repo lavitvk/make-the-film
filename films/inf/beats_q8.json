@@ -1,0 +1,413 @@
+[
+{
+"img": "lowbmi",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Hypothalamic amenorrhoea"
+},
+"lines": [
+"Infertility. Question eight. Hypothalamic amenorrhoea."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"24-year-old marathon runner",
+"p1",
+0
+],
+[
+" with a ",
+null,
+0
+],
+[
+"BMI of 17.5",
+"p2",
+0
+],
+[
+" has had no periods for 8 months and wants to conceive. ",
+null,
+0
+],
+[
+"FSH, LH and oestradiol are all low",
+"p3",
+1
+],
+[
+". Prolactin and TSH are normal. ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"most appropriate first step",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Clomifene",
+"Gain weight, less exercise",
+"Metformin",
+"Combined pill"
+],
+"ok": 1,
+"topic": "Infertility",
+"n": 8
+},
+{
+"img": "lowbmi",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-four year old marathon runner, with a B M I of seventeen point five, has had no periods for eight months, and wants to conceive.",
+"F S H, L H and oestradiol are all low. Prolactin and T S H are normal.",
+"What is the most appropriate first step?"
+]
+},
+{
+"img": "lowbmi",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Clomifene.",
+"B. Gain weight, and exercise less.",
+"C. Metformin.",
+"D. The combined pill."
+]
+},
+{
+"img": "lowbmi",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · The lifestyle",
+"big": "Marathon runner",
+"sub": "Heavy exercise"
+},
+"lines": [
+"Let us decode the clues. She runs marathons.",
+"Heavy exercise drains the body's energy."
+]
+},
+{
+"img": "lowbmi",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The weight",
+"big": "BMI 17.5",
+"sub": "Underweight"
+},
+"lines": [
+"Her B M I is seventeen point five. She is underweight.",
+"The brain reads this as famine, and stops reproduction."
+]
+},
+{
+"img": "lowbmi|axis=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The key clue",
+"big": "All hormones low",
+"sub": "Hypothalamus switched off"
+},
+"lines": [
+"The key clue: F S H, L H, and oestradiol are all low.",
+"The signal from the hypothalamus has switched off."
+]
+},
+{
+"img": "lowbmi|axis=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "First step?? → restore energy",
+"rows": [
+[
+"Cause",
+"low weight, heavy exercise, stress"
+],
+[
+"Hormones",
+"FSH, LH, oestrogen all low"
+],
+[
+"First step",
+"gain weight, exercise less"
+],
+[
+"If it fails",
+"pulsatile GnRH or gonadotrophins"
+]
+],
+"hi": [
+2
+]
+},
+"lines": [
+"This is functional hypothalamic amenorrhoea.",
+"The fix is to restore energy: gain weight, and exercise less. If that fails, pulsatile G n R H or gonadotrophins."
+]
+},
+{
+"img": "lowbmi|axis=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "B · Gain weight, less exercise",
+"sub": "Low BMI + low FSH → weight gain"
+},
+"lines": [
+"So the answer is B. Gain weight, and exercise less.",
+"Periods and ovulation usually return as energy is restored."
+]
+},
+{
+"img": "steps|Diet:pill|Exercise:bone|Bones:bone|Fertility:vial",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Dietitian",
+"aim for a healthy BMI"
+],
+[
+"Exercise",
+"reduce training"
+],
+[
+"Bones",
+"DEXA, calcium, vitamin D"
+],
+[
+"If needed",
+"pulsatile GnRH"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Involve a dietitian, aiming for a healthy weight. Screen for eating disorders.",
+"Reduce her training.",
+"Low oestrogen thins bones, so check a dexa scan, with calcium and vitamin D.",
+"If she still does not ovulate, refer for pulsatile G n R H."
+]
+},
+{
+"img": "pcos|bad=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "Clomifene: fails",
+"sub": "Needs some oestrogen"
+},
+"lines": [
+"Now, why are the others wrong? A, clomifene.",
+"It works by blocking oestrogen feedback. With almost no oestrogen, it does nothing."
+]
+},
+{
+"img": "pcos|bad=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p2",
+"big": "Metformin: for PCOS",
+"sub": "Wrong condition"
+},
+"lines": [
+"C, metformin.",
+"It is for insulin resistance in P C O S, not for underweight women."
+]
+},
+{
+"img": "pill|bad=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p4",
+"big": "Pill: stops conception",
+"sub": "Masks the problem"
+},
+"lines": [
+"D, the combined pill.",
+"It prevents pregnancy, and only hides the problem with withdrawal bleeds."
+]
+},
+{
+"img": "lowbmi|axis=1",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Low BMI, low FSH",
+"HYPOTHALAMIC",
+"#8b5cf6"
+],
+[
+"First step",
+"WEIGHT + REST",
+"#10b981"
+],
+[
+"Still none",
+"PULSATILE GNRH",
+"#f59e0b"
+]
+],
+"note": "Clomifene fails without oestrogen"
+},
+"lines": [
+"Remember it like this. Low weight with low F S H: hypothalamic amenorrhoea. First, gain weight, and rest.",
+"If that fails, pulsatile G n R H. Clomifene does not work here."
+]
+},
+{
+"img": "lowbmi|axis=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q9 · OHSS after IVF"
+},
+"lines": [
+"Next: question nine."
+]
+}
+]

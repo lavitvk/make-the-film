@@ -1,0 +1,414 @@
+[
+{
+"img": "couple|months=13",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "When to investigate"
+},
+"lines": [
+"Infertility. Question one. When to investigate infertility."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"30-year-old woman",
+"p1",
+0
+],
+[
+" and her partner have had ",
+null,
+0
+],
+[
+"regular unprotected intercourse for 13 months",
+"p2",
+0
+],
+[
+" without conceiving. ",
+null,
+0
+],
+[
+"Both are well",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"most appropriate next step",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Reassure: try another year",
+"Investigate both partners",
+"Refer straight for IVF",
+"Start clomifene"
+],
+"ok": 1,
+"topic": "Infertility",
+"n": 1
+},
+{
+"img": "couple|months=13",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty year old woman and her partner have had regular unprotected intercourse for thirteen months, without conceiving.",
+"Both are well.",
+"What is the most appropriate next step?"
+]
+},
+{
+"img": "couple|months=13",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Reassure, and try for another year.",
+"B. Investigate both partners.",
+"C. Refer straight for I V F.",
+"D. Start clomifene."
+]
+},
+{
+"img": "couple|months=13",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · The time",
+"big": "13 months trying",
+"sub": "Over 12 months = infertility"
+},
+"lines": [
+"Let us decode the clues. They have tried for thirteen months.",
+"No pregnancy after twelve months of regular intercourse defines infertility."
+]
+},
+{
+"img": "couple|months=13|age=1",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 2 · The age",
+"big": "Age 30",
+"sub": "Under 35: wait 12 months"
+},
+"lines": [
+"She is thirty.",
+"Under thirty-five, we investigate after twelve months. From thirty-five, after six."
+]
+},
+{
+"img": "couple|pie=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · Both partners",
+"big": "Both are well",
+"sub": "Cause can be either partner"
+},
+"lines": [
+"Both are well, so there is no obvious cause.",
+"The problem can lie with either partner, so both need testing."
+]
+},
+{
+"img": "couple|pie=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Next step?? → investigate both",
+"rows": [
+[
+"Infertility",
+"no pregnancy after 12 months"
+],
+[
+"Woman 35 or older",
+"investigate after 6 months"
+],
+[
+"Causes",
+"male, ovulation, tubes, unexplained"
+],
+[
+"Investigate",
+"both partners together"
+]
+],
+"hi": [
+0,
+3
+]
+},
+"lines": [
+"So what is the next step? After twelve months, start investigations.",
+"About a third of cases are male, so we always investigate both partners together."
+]
+},
+{
+"img": "couple|pie=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "B · Investigate both partners",
+"sub": "12 months, under 35 → test both"
+},
+"lines": [
+"So the answer is B. Investigate both partners.",
+"Thirteen months of trying is enough to start, and both need testing."
+]
+},
+{
+"img": "steps|History:brain|Semen:vial|Ovulation:calendar|Tubes:probe",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"History",
+"both partners, cycle, sex, drugs"
+],
+[
+"Semen analysis",
+"for the man"
+],
+[
+"Ovulation",
+"mid-luteal progesterone"
+],
+[
+"Tubes",
+"hysterosalpingography"
+]
+]
+},
+"lines": [
+"Now, the full workup.",
+"Take a history from both partners: cycle, sex, drugs, and past illness.",
+"Send a semen analysis for the man.",
+"Confirm ovulation with a mid-luteal progesterone.",
+"And check the tubes, usually with hysterosalpingography."
+]
+},
+{
+"img": "couple|months=13|bad=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p2",
+"big": "Waiting: wrong",
+"sub": "12 months already passed"
+},
+"lines": [
+"Now, why are the others wrong? A, reassure and wait.",
+"Twelve months have already passed. Waiting only delays the diagnosis."
+]
+},
+{
+"img": "ivf|bad=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p3",
+"big": "IVF first: too early",
+"sub": "Find the cause first"
+},
+"lines": [
+"C, refer straight for I V F.",
+"We find the cause first. Many couples need simpler treatment."
+]
+},
+{
+"img": "pcos|bad=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "Clomifene: blind",
+"sub": "Only if not ovulating"
+},
+"lines": [
+"D, start clomifene.",
+"It only helps women who do not ovulate, and it is never given without tests."
+]
+},
+{
+"img": "couple|pie=1",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Under 35",
+"12 MONTHS",
+"#10b981"
+],
+[
+"35 or older",
+"6 MONTHS",
+"#f59e0b"
+],
+[
+"Known cause",
+"REFER NOW",
+"#8b5cf6"
+]
+],
+"note": "Always investigate both partners"
+},
+"lines": [
+"Remember it like this. Under thirty-five, investigate after twelve months. Thirty-five or older, after six.",
+"With a known cause, refer now. And always test both partners."
+]
+},
+{
+"img": "couple|pie=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q2 · Confirming ovulation"
+},
+"lines": [
+"Next: question two."
+]
+}
+]

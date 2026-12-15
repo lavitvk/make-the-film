@@ -1,0 +1,418 @@
+[
+{
+"img": "sperm|n=40",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Abnormal semen analysis"
+},
+"lines": [
+"Infertility. Question five. An abnormal semen analysis."
+],
+"stem": [
+[
+"A couple has been trying for 14 months. The ",
+null,
+0
+],
+[
+"man's first semen analysis",
+"p1",
+0
+],
+[
+" shows a ",
+null,
+0
+],
+[
+"low sperm count",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"He is ",
+null,
+1
+],
+[
+"well, with a normal examination",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"most appropriate next step",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Refer for ICSI now",
+"Repeat in 3 months",
+"Testicular biopsy",
+"Start testosterone"
+],
+"ok": 1,
+"topic": "Infertility",
+"n": 5
+},
+{
+"img": "sperm|n=40",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A couple has been trying for fourteen months. The man's first semen analysis shows a low sperm count.",
+"He is well, with a normal examination.",
+"What is the most appropriate next step?"
+]
+},
+{
+"img": "sperm|n=40",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Refer for I C S I now.",
+"B. Repeat the test in three months.",
+"C. Testicular biopsy.",
+"D. Start testosterone."
+]
+},
+{
+"img": "sperm|n=40",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · The key clue",
+"big": "First test only",
+"sub": "One result can mislead"
+},
+"lines": [
+"Let us decode the clues. This is his first semen analysis.",
+"Sperm counts vary a lot. One result can mislead."
+]
+},
+{
+"img": "sperm|n=10",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The result",
+"big": "Low count",
+"sub": "Mild, not absent"
+},
+"lines": [
+"The count is low, but sperm are present.",
+"So this is not urgent."
+]
+},
+{
+"img": "testis|normal=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The man",
+"big": "Well, normal exam",
+"sub": "No red flags"
+},
+"lines": [
+"He is well, and his examination is normal.",
+"No varicocele, no small testes."
+]
+},
+{
+"img": "sperm|n=10",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Next step?? → repeat",
+"rows": [
+[
+"Normal count",
+"16 million per mL or more"
+],
+[
+"One low result",
+"repeat after 3 months"
+],
+[
+"Why 3 months",
+"sperm take 74 days to make"
+],
+[
+"Very low or none",
+"repeat as soon as possible"
+]
+],
+"hi": [
+1,
+2
+]
+},
+"lines": [
+"Sperm take about seventy-four days to make.",
+"So repeat the test after three months, one full cycle of production. If the count is very low or absent, repeat as soon as possible."
+]
+},
+{
+"img": "sperm|n=40",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2"
+],
+"big": "B · Repeat in 3 months",
+"sub": "One low result → repeat at 3 months"
+},
+"lines": [
+"So the answer is B, repeat the test in three months.",
+"Only a repeated abnormal result confirms a problem."
+]
+},
+{
+"img": "steps|Repeat:vial|Lifestyle:bone|Examine:brain|Refer:pill",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Repeat",
+"after 3 months, 2-7 days abstinence"
+],
+[
+"Lifestyle",
+"stop smoking, alcohol, heat"
+],
+[
+"Examine",
+"testes, varicocele, hormones"
+],
+[
+"Still low",
+"refer: IUI, IVF or ICSI"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Repeat after three months, with two to seven days of abstinence.",
+"Advise stopping smoking, cutting alcohol, and avoiding heat.",
+"Examine the testes, and check hormones if the count stays low.",
+"If it is still low, refer to a fertility specialist."
+]
+},
+{
+"img": "ivf|bad=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p1",
+"big": "ICSI now: too soon",
+"sub": "Confirm first"
+},
+"lines": [
+"Now, why are the others wrong? A, refer for I C S I now.",
+"One low result is not enough. Confirm it first."
+]
+},
+{
+"img": "testis|bad=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p2",
+"big": "Biopsy: not indicated",
+"sub": "Sperm are present"
+},
+"lines": [
+"C, testicular biopsy.",
+"Biopsy is for men with no sperm at all. He has sperm."
+]
+},
+{
+"img": "testis|tes=1|bad=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "Testosterone: harmful",
+"sub": "Switches sperm off"
+},
+"lines": [
+"D, start testosterone.",
+"Testosterone switches off F S H, and stops sperm production. Never give it for fertility."
+]
+},
+{
+"img": "sperm|n=40",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"One low result",
+"REPEAT 3 MONTHS",
+"#10b981"
+],
+[
+"None or very low",
+"REPEAT SOON",
+"#f59e0b"
+],
+[
+"Testosterone",
+"NEVER",
+"#ef4444"
+]
+],
+"note": "Sperm take 74 days to make"
+},
+"lines": [
+"Remember it like this. One low result: repeat after three months. Very low or absent: repeat as soon as possible.",
+"And never give testosterone to a man trying for a baby."
+]
+},
+{
+"img": "sperm|n=40",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q6 · Azoospermia: Klinefelter"
+},
+"lines": [
+"Next: question six."
+]
+}
+]

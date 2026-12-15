@@ -1,0 +1,418 @@
+[
+{
+"img": "cycle|anov=1",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "PCOS and ovulation"
+},
+"lines": [
+"Infertility. Question three. Polycystic ovary syndrome and ovulation induction."
+],
+"stem": [
+[
+"A 27-year-old woman has ",
+null,
+0
+],
+[
+"periods every 2 to 3 months",
+"p1",
+0
+],
+[
+", ",
+null,
+0
+],
+[
+"acne and excess hair",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"Ultrasound shows ",
+null,
+1
+],
+[
+"many small peripheral follicles",
+"p3",
+1
+],
+[
+". Tubes and semen are normal. ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"best first-line treatment",
+"p4",
+2
+],
+[
+" to help her conceive? ",
+null,
+2
+]
+],
+"opts": [
+"Clomifene",
+"Letrozole",
+"Metformin alone",
+"Ovarian drilling"
+],
+"ok": 1,
+"topic": "Infertility",
+"n": 3
+},
+{
+"img": "cycle|anov=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-seven year old woman has periods every two to three months, acne, and excess hair.",
+"Ultrasound shows many small peripheral follicles. Tubes and semen are normal.",
+"What is the best first line treatment to help her conceive?"
+]
+},
+{
+"img": "cycle|anov=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Clomifene.",
+"B. Letrozole.",
+"C. Metformin alone.",
+"D. Ovarian drilling."
+]
+},
+{
+"img": "cycle|anov=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · The cycle",
+"big": "Periods 2-3 monthly",
+"sub": "Not ovulating"
+},
+"lines": [
+"Let us decode the clues. Her periods come every two to three months.",
+"Infrequent periods mean she rarely ovulates."
+]
+},
+{
+"img": "pcos",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 2 · The skin",
+"big": "Acne + hirsutism",
+"sub": "High androgens"
+},
+"lines": [
+"She has acne, and excess hair.",
+"These are signs of high androgens."
+]
+},
+{
+"img": "pcos",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The scan",
+"big": "String of pearls",
+"sub": "Polycystic ovaries"
+},
+"lines": [
+"The scan shows many small follicles around the edge.",
+"Irregular cycles, high androgens, and polycystic ovaries: this is P C O S."
+]
+},
+{
+"img": "pcos|mode=letrozole",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "First line?? → letrozole",
+"rows": [
+[
+"First line",
+"letrozole"
+],
+[
+"Then",
+"clomifene, or add metformin"
+],
+[
+"Second line",
+"gonadotrophins or drilling"
+],
+[
+"Always",
+"weight, folic acid, monitoring"
+]
+],
+"hi": [
+0
+]
+},
+"lines": [
+"How do we make her ovulate? Current international guidelines put letrozole first.",
+"It gives more live births than clomifene. Clomifene, or adding metformin, comes next, then gonadotrophins or ovarian drilling."
+]
+},
+{
+"img": "pcos|mode=letrozole",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "B · Letrozole",
+"sub": "PCOS + anovulation → letrozole"
+},
+"lines": [
+"So the answer is B, letrozole.",
+"It lowers oestrogen briefly, the brain releases more F S H, and one follicle grows and ovulates."
+]
+},
+{
+"img": "steps|Lifestyle:bone|Folic acid:pill|Letrozole:pill|Scan:probe",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Lifestyle",
+"weight loss if overweight"
+],
+[
+"Folic acid",
+"before conception"
+],
+[
+"Letrozole",
+"days 3 to 7 of the cycle"
+],
+[
+"Monitor",
+"scan follicles, avoid twins"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Advise weight loss if she is overweight. Even five percent helps.",
+"Start folic acid before conception.",
+"Give letrozole on days three to seven of the cycle.",
+"And monitor the follicles by ultrasound, to avoid multiple pregnancy."
+]
+},
+{
+"img": "pcos|bad=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p4",
+"big": "Clomifene: second",
+"sub": "Fewer live births"
+},
+"lines": [
+"Now, why are the others wrong? A, clomifene.",
+"It works, but gives fewer live births than letrozole. It is now second line."
+]
+},
+{
+"img": "pcos|bad=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p2",
+"big": "Metformin alone: weak",
+"sub": "Add-on, not first"
+},
+"lines": [
+"C, metformin alone.",
+"It helps insulin resistance, but on its own it is weaker for ovulation."
+]
+},
+{
+"img": "pcos|bad=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "Drilling: second line",
+"sub": "Surgery after drugs fail"
+},
+"lines": [
+"D, ovarian drilling.",
+"It is surgery, kept for women who do not respond to tablets."
+]
+},
+{
+"img": "pcos|mode=letrozole",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"PCOS, wants baby",
+"LETROZOLE",
+"#10b981"
+],
+[
+"No response",
+"CLOMIFENE OR MET",
+"#f59e0b"
+],
+[
+"Still none",
+"FSH OR DRILLING",
+"#8b5cf6"
+]
+],
+"note": "Monitor to avoid twins"
+},
+"lines": [
+"Remember it like this. P C O S and wanting a baby: letrozole first.",
+"No response: clomifene, or add metformin. Then gonadotrophins, or ovarian drilling."
+]
+},
+{
+"img": "pcos|mode=letrozole",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q4 · Checking the tubes"
+},
+"lines": [
+"Next: question four."
+]
+}
+]

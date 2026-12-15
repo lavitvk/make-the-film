@@ -1,0 +1,419 @@
+[
+{
+"img": "ivf",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "OHSS after IVF"
+},
+"lines": [
+"Infertility. Question nine. Ovarian hyperstimulation syndrome."
+],
+"stem": [
+[
+"A 31-year-old woman is ",
+null,
+0
+],
+[
+"5 days after egg collection for IVF",
+"p1",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"She has ",
+null,
+1
+],
+[
+"abdominal swelling, nausea and reduced urine",
+"p2",
+1
+],
+[
+". Ultrasound shows ",
+null,
+1
+],
+[
+"enlarged ovaries and ascites",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"most appropriate management",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Admit: fluids + heparin",
+"Diuretics",
+"Urgent laparotomy",
+"Analgesia, go home"
+],
+"ok": 0,
+"topic": "Infertility",
+"n": 9
+},
+{
+"img": "ivf",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty-one year old woman is five days after egg collection, for I V F.",
+"She has abdominal swelling, nausea, and reduced urine. Ultrasound shows enlarged ovaries, and ascites.",
+"What is the most appropriate management?"
+]
+},
+{
+"img": "ivf",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Admit, with fluids and heparin.",
+"B. Diuretics.",
+"C. Urgent laparotomy.",
+"D. Analgesia, and go home."
+]
+},
+{
+"img": "ivf",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · The setting",
+"big": "After IVF",
+"sub": "Ovaries were stimulated"
+},
+"lines": [
+"Let us decode the clues. She is five days after egg collection.",
+"Her ovaries were stimulated with hormones to grow many follicles."
+]
+},
+{
+"img": "ohss",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · The scan",
+"big": "Big ovaries + ascites",
+"sub": "Fluid leaking out"
+},
+"lines": [
+"Ultrasound shows enlarged ovaries, and ascites.",
+"Leaky vessels pour fluid into the abdomen."
+]
+},
+{
+"img": "ohss|dry=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 3 · The danger",
+"big": "Low urine",
+"sub": "Dry vessels, thick blood"
+},
+"lines": [
+"She is passing less urine.",
+"Her vessels are drying out, so her blood thickens, raising the risk of clots and kidney injury."
+]
+},
+{
+"img": "ohss|mode=treat",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Management?? → admit",
+"rows": [
+[
+"Cause",
+"over-stimulated ovaries, leaky vessels"
+],
+[
+"Signs",
+"big ovaries, ascites, low urine"
+],
+[
+"Treat",
+"admit, fluids, fluid balance"
+],
+[
+"Prevent clots",
+"low molecular weight heparin"
+]
+],
+"hi": [
+2,
+3
+]
+},
+"lines": [
+"This is moderate to severe ovarian hyperstimulation syndrome.",
+"Admit her. Give fluids, measure input and output, and give heparin to prevent clots. Drain ascites only if it is tense."
+]
+},
+{
+"img": "ohss|mode=treat",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p2",
+"p3"
+],
+"big": "A · Admit: fluids + heparin",
+"sub": "OHSS + low urine → admit"
+},
+"lines": [
+"So the answer is A. Admit, with fluids and heparin.",
+"It is supportive care, until the ovaries settle."
+]
+},
+{
+"img": "steps|Bloods:vial|Fluids:pill|Heparin:pill|Monitor:calendar",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Bloods",
+"haematocrit, kidneys, sodium"
+],
+[
+"Fluids",
+"IV, strict input/output"
+],
+[
+"Heparin",
+"prevent thrombosis"
+],
+[
+"Drain",
+"ascites if tense, breathless"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Check haematocrit, kidney function, and sodium.",
+"Give intravenous fluids, and keep a strict fluid balance chart.",
+"Give low molecular weight heparin, to prevent clots.",
+"Drain the ascites only if it is tense, or she is breathless."
+]
+},
+{
+"img": "ohss|dry=1|bad=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p2",
+"big": "Diuretics: dangerous",
+"sub": "Dry her out more"
+},
+"lines": [
+"Now, why are the others wrong? B, diuretics.",
+"She is already dry inside her vessels. Diuretics make clots and kidney injury worse."
+]
+},
+{
+"img": "ohss|bad=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p3",
+"big": "Laparotomy: no",
+"sub": "Only for torsion or rupture"
+},
+"lines": [
+"C, urgent laparotomy.",
+"Surgery is only for torsion, or a bleeding ruptured cyst."
+]
+},
+{
+"img": "ohss|bad=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p2",
+"big": "Home: unsafe",
+"sub": "Moderate to severe"
+},
+"lines": [
+"D, analgesia and home.",
+"Low urine means at least moderate disease. She needs admission."
+]
+},
+{
+"img": "ohss|mode=treat",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Mild OHSS",
+"HOME, REVIEW",
+"#10b981"
+],
+[
+"Low urine, ascites",
+"ADMIT",
+"#ef4444"
+],
+[
+"Never",
+"DIURETICS",
+"#8b5cf6"
+]
+],
+"note": "Fluids + heparin, drain if tense"
+},
+"lines": [
+"Remember it like this. Mild hyperstimulation: home, with review. Low urine or ascites: admit, with fluids and heparin.",
+"And never give diuretics."
+]
+},
+{
+"img": "ohss|mode=treat",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q10 · Blocked tubes"
+},
+"lines": [
+"Next: question ten."
+]
+}
+]
