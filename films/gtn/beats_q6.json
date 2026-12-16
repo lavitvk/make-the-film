@@ -1,0 +1,429 @@
+[
+{
+"img": "mole|hcg=1",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Theca lutein cysts"
+},
+"lines": [
+"Gestational trophoblastic disease. Question six. Ovarian cysts after a mole."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"24-year-old woman",
+"p1",
+0
+],
+[
+" had ",
+null,
+0
+],
+[
+"evacuation of a complete mole",
+"p2",
+0
+],
+[
+" 1 week ago. ",
+null,
+0
+],
+[
+"Ultrasound shows ",
+null,
+1
+],
+[
+"bilateral 8 cm multiloculated ovarian cysts",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"She is ",
+null,
+2
+],
+[
+"pain-free",
+"p4",
+2
+],
+[
+". What is the ",
+null,
+2
+],
+[
+"best management",
+"p5",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Laparoscopic cystectomy",
+"Bilateral oophorectomy",
+"Observe: cysts regress",
+"Start methotrexate"
+],
+"ok": 2,
+"topic": "Gestational Trophoblastic Disease",
+"n": 6
+},
+{
+"img": "mole|hcg=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-four year old woman had evacuation of a complete mole, one week ago.",
+"Ultrasound shows bilateral eight centimetre multiloculated ovarian cysts.",
+"She is pain free. What is the best management?"
+]
+},
+{
+"img": "mole|hcg=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Laparoscopic cystectomy.",
+"B. Bilateral oophorectomy.",
+"C. Observe, as the cysts regress.",
+"D. Start methotrexate."
+]
+},
+{
+"img": "mole|hcg=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · The cause",
+"big": "Recent complete mole",
+"sub": "Very high hCG"
+},
+"lines": [
+"Let us decode the clues. She just had a complete mole.",
+"Her h C G was very high."
+]
+},
+{
+"img": "cyst",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · The cysts",
+"big": "Bilateral, multiloculated",
+"sub": "Theca lutein cysts"
+},
+"lines": [
+"Both ovaries have large multiloculated cysts.",
+"These are theca lutein cysts: h C G over-stimulates the theca cells."
+]
+},
+{
+"img": "cyst|lab=No pain, no torsion",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · The symptoms",
+"big": "Pain-free",
+"sub": "No torsion, no rupture"
+},
+"lines": [
+"She is pain free.",
+"So there is no torsion or rupture."
+]
+},
+{
+"img": "cyst|mode=shrink",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p5",
+"title": "hCG falls → cysts shrink",
+"rows": [
+[
+"Cause",
+"hCG over-stimulates theca cells"
+],
+[
+"Look",
+"big, both sides, many loculi"
+],
+[
+"Treat",
+"observe"
+],
+[
+"Course",
+"shrink as hCG falls"
+]
+],
+"hi": [
+2,
+3
+]
+},
+"lines": [
+"So what do we do? Nothing surgical.",
+"As h C G falls after evacuation, the cysts shrink on their own, over weeks to months."
+]
+},
+{
+"img": "cyst|mode=shrink|lab=Observe",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3",
+"p4"
+],
+"big": "C · Observe: cysts regress",
+"sub": "They regress as hCG falls"
+},
+"lines": [
+"So the answer is C. Observe, because the cysts regress.",
+"Treat the cause, and follow the h C G."
+]
+},
+{
+"img": "steps|hCG:hcg|Scan:probe|Watch:calendar|Torsion?:syringe",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Follow",
+"serial hCG"
+],
+[
+"Repeat scan",
+"cysts shrinking"
+],
+[
+"Warn her",
+"sudden pain needs review"
+],
+[
+"Surgery",
+"only for torsion or rupture"
+]
+]
+},
+"lines": [
+"Now, the plan.",
+"Follow her serial h C G.",
+"Repeat the scan to see the cysts shrink.",
+"Warn her that sudden pain needs urgent review.",
+"Surgery is only for torsion or rupture."
+]
+},
+{
+"img": "cyst|bad=1|lab=Cystectomy: not needed",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p4",
+"big": "Cystectomy: not needed",
+"sub": "They go away alone"
+},
+"lines": [
+"Now, why are the others wrong? A, cystectomy.",
+"The cysts are functional and resolve on their own. Surgery adds risk."
+]
+},
+{
+"img": "cyst|bad=1|lab=Oophorectomy: harmful",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p1",
+"big": "Oophorectomy: harmful",
+"sub": "She is 24: keep ovaries"
+},
+"lines": [
+"B, oophorectomy.",
+"Removing both ovaries at twenty-four would cause early menopause. Never for benign cysts."
+]
+},
+{
+"img": "drug|mode=mtx|bad=1|lab=Methotrexate: not for cysts",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "Methotrexate: no",
+"sub": "Cysts are not cancer"
+},
+"lines": [
+"D, methotrexate.",
+"The cysts are not a tumour. Methotrexate is only for G T N."
+]
+},
+{
+"img": "cyst|mode=shrink",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Cause",
+"hCG",
+"#8b5cf6"
+],
+[
+"Treat",
+"OBSERVE",
+"#10b981"
+],
+[
+"Surgery",
+"TORSION ONLY",
+"#ef4444"
+]
+],
+"note": "Theca lutein cysts regress"
+},
+"lines": [
+"Remember it like this. Theca lutein cysts come from high h C G.",
+"Observe them. They shrink as h C G falls. Operate only for torsion or rupture."
+]
+},
+{
+"img": "cyst|mode=shrink",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q7 · Contraception after a mole"
+},
+"lines": [
+"Next: question seven."
+]
+}
+]

@@ -1,0 +1,429 @@
+[
+{
+"img": "hcg|mode=plateau",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Treating low-risk GTN"
+},
+"lines": [
+"Gestational trophoblastic disease. Question nine. Treating low-risk G T N."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"28-year-old woman",
+"p1",
+0
+],
+[
+" has ",
+null,
+0
+],
+[
+"post-molar GTN",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"Her ",
+null,
+1
+],
+[
+"chest X-ray is normal",
+"p3",
+1
+],
+[
+" and her ",
+null,
+1
+],
+[
+"FIGO risk score is 3",
+"p4",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"best treatment",
+"p5",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Single-agent methotrexate",
+"Hysterectomy",
+"EMA-CO combination",
+"Radiotherapy"
+],
+"ok": 0,
+"topic": "Gestational Trophoblastic Disease",
+"n": 9
+},
+{
+"img": "hcg|mode=plateau",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-eight year old woman has post-molar G T N.",
+"Her chest X ray is normal, and her F I G O risk score is three.",
+"What is the best treatment?"
+]
+},
+{
+"img": "hcg|mode=plateau",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Single agent methotrexate.",
+"B. Hysterectomy.",
+"C. E M A C O combination.",
+"D. Radiotherapy."
+]
+},
+{
+"img": "hcg|mode=plateau",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · The disease",
+"big": "Post-molar GTN",
+"sub": "Needs chemotherapy"
+},
+"lines": [
+"Let us decode the clues. She has post-molar G T N.",
+"It needs chemotherapy, and it is very sensitive to it."
+]
+},
+{
+"img": "lungs",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · The spread",
+"big": "Chest X-ray normal",
+"sub": "No lung spread"
+},
+"lines": [
+"Her chest X ray is normal.",
+"So there is no spread to the lungs."
+]
+},
+{
+"img": "hcg|mode=plateau|lab=Score 3: low risk",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · The score",
+"big": "FIGO score 3",
+"sub": "0 to 6 = low risk"
+},
+"lines": [
+"Her F I G O score is three.",
+"Zero to six is low risk. Seven or more is high risk."
+]
+},
+{
+"img": "drug|mode=mtx",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p5",
+"title": "Low risk → methotrexate",
+"rows": [
+[
+"Stage",
+"FIGO score"
+],
+[
+"Score 0-6",
+"low risk"
+],
+[
+"Low risk",
+"single-agent methotrexate"
+],
+[
+"Score 7 or more",
+"EMA-CO combination"
+]
+],
+"hi": [
+1,
+2
+]
+},
+"lines": [
+"So what is the treatment? Low risk disease is treated with single agent methotrexate.",
+"High risk disease needs combination chemotherapy, E M A C O."
+]
+},
+{
+"img": "drug|mode=mtx|lab=Methotrexate",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3",
+"p4"
+],
+"big": "A · Single-agent methotrexate",
+"sub": "Low risk: single-agent methotrexate"
+},
+"lines": [
+"So the answer is A. Single agent methotrexate.",
+"It cures almost every woman with low risk disease, and keeps her fertility."
+]
+},
+{
+"img": "steps|Score:calendar|Methotrexate:syringe|hCG weekly:hcg|Consolidate:vial",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Score",
+"FIGO 0-6 = low risk"
+],
+[
+"Treat",
+"methotrexate with folinic acid"
+],
+[
+"Monitor",
+"weekly hCG"
+],
+[
+"After normal",
+"extra cycles, then follow-up"
+]
+]
+},
+"lines": [
+"Now, the plan.",
+"Score the disease. Zero to six is low risk.",
+"Give methotrexate with folinic acid rescue.",
+"Monitor h C G weekly.",
+"Once normal, give extra cycles, then continue follow-up."
+]
+},
+{
+"img": "mole|bad=1|lab=Hysterectomy: not first",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p1",
+"big": "Hysterectomy: not first",
+"sub": "She is young; chemo cures"
+},
+"lines": [
+"Now, why are the others wrong? B, hysterectomy.",
+"Chemotherapy cures this, and keeps her fertility."
+]
+},
+{
+"img": "drug|mode=ema|bad=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p4",
+"big": "EMA-CO: high risk only",
+"sub": "Score 7 or more"
+},
+"lines": [
+"C, E M A C O.",
+"Combination chemotherapy is for high risk disease, a score of seven or more. Too toxic here."
+]
+},
+{
+"img": "drug|mode=radio|bad=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "Radiotherapy: no",
+"sub": "Not first line for GTN"
+},
+"lines": [
+"D, radiotherapy.",
+"It has no first line role in G T N."
+]
+},
+{
+"img": "drug|mode=mtx",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Score 0-6",
+"METHOTREXATE",
+"#10b981"
+],
+[
+"Score 7+",
+"EMA-CO",
+"#ef4444"
+],
+[
+"Monitor",
+"hCG",
+"#8b5cf6"
+]
+],
+"note": "GTN: chemotherapy, chosen by FIGO score"
+},
+"lines": [
+"Remember it like this. F I G O score zero to six, single agent methotrexate.",
+"Seven or more, E M A C O. Follow the h C G."
+]
+},
+{
+"img": "drug|mode=mtx",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q10 · Choriocarcinoma"
+},
+"lines": [
+"Next: question ten."
+]
+}
+]

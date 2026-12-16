@@ -1,0 +1,418 @@
+[
+{
+"img": "hcg|mode=fall",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Contraception after a mole"
+},
+"lines": [
+"Gestational trophoblastic disease. Question seven. Contraception during follow-up."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"23-year-old woman",
+"p1",
+0
+],
+[
+" is having ",
+null,
+0
+],
+[
+"hCG follow-up after a complete mole",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"Her ",
+null,
+1
+],
+[
+"hCG is falling but not yet normal",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"most appropriate contraception",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Copper IUD today",
+"Combined oral pill",
+"No contraception needed",
+"Try to conceive now"
+],
+"ok": 1,
+"topic": "Gestational Trophoblastic Disease",
+"n": 7
+},
+{
+"img": "hcg|mode=fall",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-three year old woman is having h C G follow-up after a complete mole.",
+"Her h C G is falling, but not yet normal.",
+"What is the most appropriate contraception?"
+]
+},
+{
+"img": "hcg|mode=fall",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Copper I U D today.",
+"B. Combined oral pill.",
+"C. No contraception needed.",
+"D. Try to conceive now."
+]
+},
+{
+"img": "hcg|mode=fall",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · The follow-up",
+"big": "hCG follow-up",
+"sub": "hCG is the tumour marker"
+},
+"lines": [
+"Let us decode the clues. She is on h C G follow-up.",
+"We rely on h C G to detect any persistent disease."
+]
+},
+{
+"img": "contra|mode=preg",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · Why avoid pregnancy",
+"big": "Pregnancy confuses hCG",
+"sub": "A new rise hides GTN"
+},
+"lines": [
+"A new pregnancy also makes h C G.",
+"Then we cannot tell pregnancy from G T N. So she must avoid pregnancy."
+]
+},
+{
+"img": "contra|mode=iud",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The uterus",
+"big": "hCG not yet normal",
+"sub": "No IUD yet"
+},
+"lines": [
+"Her h C G is not yet normal.",
+"Until it is, an I U D is avoided, because of perforation and bleeding."
+]
+},
+{
+"img": "contra|mode=pill",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Which method? → the pill",
+"rows": [
+[
+"Avoid pregnancy",
+"until follow-up ends"
+],
+[
+"Combined pill",
+"safe to use"
+],
+[
+"IUD",
+"wait until hCG is normal"
+],
+[
+"Why",
+"perforation and bleeding risk"
+]
+],
+"hi": [
+1,
+2
+]
+},
+"lines": [
+"So which method? The combined pill is safe, and can start straight away.",
+"An I U D waits until h C G is normal."
+]
+},
+{
+"img": "contra|mode=pill",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3"
+],
+"big": "B · Combined oral pill",
+"sub": "Pill now, IUD only after hCG normal"
+},
+"lines": [
+"So the answer is B. The combined oral pill.",
+"It is reliable, and safe during follow-up."
+]
+},
+{
+"img": "steps|hCG:hcg|Pill:pill|Normal:calendar|Pregnancy:probe",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Now",
+"combined pill or condoms"
+],
+[
+"IUD",
+"only after hCG is normal"
+],
+[
+"Conceive",
+"after follow-up ends"
+],
+[
+"Next pregnancy",
+"early scan, hCG after"
+]
+]
+},
+"lines": [
+"Now, the plan.",
+"Start the combined pill, or use condoms.",
+"An I U D only after h C G is normal.",
+"She can try to conceive once follow-up ends.",
+"In her next pregnancy, do an early scan, and check h C G afterwards."
+]
+},
+{
+"img": "contra|mode=iud|bad=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "IUD now: avoid",
+"sub": "Perforation risk"
+},
+"lines": [
+"Now, why are the others wrong? A, copper I U D today.",
+"While h C G is raised, an I U D risks perforation and bleeding."
+]
+},
+{
+"img": "contra|mode=preg|bad=1|lab=No contraception: unsafe",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p2",
+"big": "None: unsafe",
+"sub": "Pregnancy hides GTN"
+},
+"lines": [
+"C, no contraception.",
+"A pregnancy would raise h C G, and hide G T N."
+]
+},
+{
+"img": "contra|mode=preg|bad=1|lab=Conceive now: too early",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "Conceive now: too early",
+"sub": "Wait until follow-up ends"
+},
+"lines": [
+"D, try to conceive now.",
+"She should wait until follow-up is complete."
+]
+},
+{
+"img": "contra|mode=pill",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Pill",
+"SAFE",
+"#10b981"
+],
+[
+"IUD",
+"AFTER hCG NORMAL",
+"#f59e0b"
+],
+[
+"Pregnancy",
+"AFTER FOLLOW-UP",
+"#8b5cf6"
+]
+],
+"note": "Avoid pregnancy during hCG follow-up"
+},
+"lines": [
+"Remember it like this. During follow-up, avoid pregnancy. The pill is safe now.",
+"An I U D only after h C G is normal."
+]
+},
+{
+"img": "contra|mode=pill",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q8 · hCG plateau"
+},
+"lines": [
+"Next: question eight."
+]
+}
+]

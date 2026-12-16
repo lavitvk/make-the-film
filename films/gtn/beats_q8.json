@@ -1,0 +1,429 @@
+[
+{
+"img": "mole|evac=1",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "hCG plateau"
+},
+"lines": [
+"Gestational trophoblastic disease. Question eight. When h C G stops falling."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"27-year-old woman",
+"p1",
+0
+],
+[
+" had ",
+null,
+0
+],
+[
+"evacuation of a complete mole",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"Her ",
+null,
+1
+],
+[
+"weekly hCG: 1200, 1180, 1210, 1190 IU/L",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"She is ",
+null,
+2
+],
+[
+"using the pill",
+"p4",
+2
+],
+[
+". What is the ",
+null,
+2
+],
+[
+"most likely diagnosis",
+"p5",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Normal recovery",
+"New pregnancy",
+"Laboratory error",
+"Post-molar GTN"
+],
+"ok": 3,
+"topic": "Gestational Trophoblastic Disease",
+"n": 8
+},
+{
+"img": "mole|evac=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-seven year old woman had evacuation of a complete mole.",
+"Her weekly h C G is about twelve hundred, four weeks in a row.",
+"She is using the pill. What is the most likely diagnosis?"
+]
+},
+{
+"img": "mole|evac=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Normal recovery.",
+"B. New pregnancy.",
+"C. Laboratory error.",
+"D. Post-molar G T N."
+]
+},
+{
+"img": "mole|evac=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · The history",
+"big": "Complete mole evacuated",
+"sub": "hCG should fall to normal"
+},
+"lines": [
+"Let us decode the clues. Her complete mole was evacuated.",
+"After that, h C G should fall steadily to normal."
+]
+},
+{
+"img": "hcg|mode=plateau",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · The trend",
+"big": "Four flat values",
+"sub": "A plateau over 3 weeks"
+},
+"lines": [
+"Her h C G stays at about twelve hundred, four weeks in a row.",
+"That is a plateau. Some tissue is still alive."
+]
+},
+{
+"img": "contra|mode=pill",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · Contraception",
+"big": "On the pill",
+"sub": "New pregnancy unlikely"
+},
+"lines": [
+"She uses the pill.",
+"So a new pregnancy is unlikely."
+]
+},
+{
+"img": "hcg|mode=plateau",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p5",
+"title": "Plateau → post-molar GTN",
+"rows": [
+[
+"Plateau",
+"4 values, same, over 3 weeks"
+],
+[
+"Rise",
+"10% or more over 2 weeks"
+],
+[
+"Persistent",
+"hCG still up at 6 months"
+],
+[
+"Means",
+"post-molar GTN"
+]
+],
+"hi": [
+0,
+3
+]
+},
+"lines": [
+"So what is it? A plateau of four values over three weeks defines post-molar G T N.",
+"So does a rise over two weeks, or h C G still raised at six months."
+]
+},
+{
+"img": "hcg|mode=plateau|lab=Post-molar GTN",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3",
+"p4"
+],
+"big": "D · Post-molar GTN",
+"sub": "Plateau after a mole"
+},
+"lines": [
+"So the answer is D. Post-molar gestational trophoblastic neoplasia.",
+"Persistent tissue is making h C G."
+]
+},
+{
+"img": "steps|Pregnancy?:probe|Chest X-ray:lungs|Score:calendar|Treat:syringe",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Exclude",
+"pregnancy, pelvic ultrasound"
+],
+[
+"Stage",
+"chest X-ray, examination"
+],
+[
+"Score",
+"FIGO risk score"
+],
+[
+"Treat",
+"at a specialist centre"
+]
+]
+},
+"lines": [
+"Now, the workup.",
+"Exclude a new pregnancy, and do a pelvic ultrasound with Doppler.",
+"Stage with a chest X ray and examination.",
+"Calculate the F I G O risk score.",
+"And treat at a specialist centre."
+]
+},
+{
+"img": "hcg|mode=fall|bad=1|lab=Normal: should keep falling",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "Normal: no",
+"sub": "hCG should keep falling"
+},
+"lines": [
+"Now, why are the others wrong? A, normal recovery.",
+"In normal recovery, h C G keeps falling, it does not stay flat."
+]
+},
+{
+"img": "contra|mode=preg|bad=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p4",
+"big": "Pregnancy: unlikely",
+"sub": "On the pill, and hCG flat"
+},
+"lines": [
+"B, new pregnancy.",
+"She is on the pill, and a pregnancy makes h C G rise fast, not stay flat."
+]
+},
+{
+"img": "hcg|mode=plateau|bad=1|lab=Lab error: four times?",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p3",
+"big": "Lab error: no",
+"sub": "Four results agree"
+},
+"lines": [
+"C, laboratory error.",
+"Four results in a row agree. That is real."
+]
+},
+{
+"img": "hcg|mode=plateau",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Plateau 3 weeks",
+"GTN",
+"#ef4444"
+],
+[
+"Rise 2 weeks",
+"GTN",
+"#ef4444"
+],
+[
+"Up at 6 months",
+"GTN",
+"#ef4444"
+]
+],
+"note": "After a mole: hCG must keep falling"
+},
+"lines": [
+"Remember it like this. After a mole, h C G must keep falling.",
+"A plateau, a rise, or h C G still up at six months, means G T N."
+]
+},
+{
+"img": "hcg|mode=plateau",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q9 · Treating low-risk GTN"
+},
+"lines": [
+"Next: question nine."
+]
+}
+]

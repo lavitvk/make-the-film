@@ -1,0 +1,440 @@
+[
+{
+"img": "mole|big=1",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Complete mole"
+},
+"lines": [
+"Gestational trophoblastic disease. Question one. Diagnosing a complete mole."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"22-year-old woman at 11 weeks",
+"p1",
+0
+],
+[
+" has ",
+null,
+0
+],
+[
+"vaginal bleeding and severe vomiting",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"Her ",
+null,
+1
+],
+[
+"uterus is 16-week size",
+"p3",
+1
+],
+[
+" and her ",
+null,
+1
+],
+[
+"hCG is very high",
+"p4",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"Ultrasound shows a snowstorm pattern, with no fetus",
+"p5",
+2
+],
+[
+". ",
+null,
+2
+],
+[
+"What is the ",
+null,
+3
+],
+[
+"most likely diagnosis",
+"p6",
+3
+],
+[
+"? ",
+null,
+3
+]
+],
+"opts": [
+"Partial mole",
+"Missed miscarriage",
+"Complete mole",
+"Choriocarcinoma"
+],
+"ok": 2,
+"topic": "Gestational Trophoblastic Disease",
+"n": 1
+},
+{
+"img": "mole|big=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-two year old woman at eleven weeks has vaginal bleeding and severe vomiting.",
+"Her uterus is sixteen week size, and her h C G is very high.",
+"Ultrasound shows a snowstorm pattern, with no fetus.",
+"What is the most likely diagnosis?"
+]
+},
+{
+"img": "mole|big=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Partial mole.",
+"B. Missed miscarriage.",
+"C. Complete mole.",
+"D. Choriocarcinoma."
+]
+},
+{
+"img": "mole|big=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 1 · The size",
+"big": "Uterus 16-week size",
+"sub": "Large for dates at 11 weeks"
+},
+"lines": [
+"Let us decode the clues. At eleven weeks, her uterus feels like sixteen weeks.",
+"A uterus large for dates means tissue is growing too fast inside it."
+]
+},
+{
+"img": "mole|hcg=1",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 2 · The hormone",
+"big": "hCG very high",
+"sub": "Vomiting comes from the hCG"
+},
+"lines": [
+"Her h C G is very high.",
+"Molar tissue makes huge amounts of h C G, and that drives the severe vomiting."
+]
+},
+{
+"img": "mole|scan=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p5",
+"lbl": "Clue 3 · The scan",
+"big": "Snowstorm, no fetus",
+"sub": "Cavity full of vesicles"
+},
+"lines": [
+"The scan shows a snowstorm, and no fetus.",
+"The cavity is filled with fluid-filled vesicles, like a bunch of grapes."
+]
+},
+{
+"img": "mole",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p6",
+"title": "No fetus + snowstorm → complete mole",
+"rows": [
+[
+"Complete mole",
+"no fetus, 46,XX"
+],
+[
+"Partial mole",
+"fetal parts, 69,XXY"
+],
+[
+"Signs",
+"bleeding, big uterus, vomiting"
+],
+[
+"Scan",
+"snowstorm, grape-like cysts"
+]
+],
+"hi": [
+0,
+3
+]
+},
+"lines": [
+"So what is it? A complete mole has no fetus at all, only swollen villi.",
+"A partial mole has fetal parts. Both bleed, but the complete mole gives the bigger uterus and higher h C G."
+]
+},
+{
+"img": "mole|lab=Complete mole",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p3",
+"p4",
+"p5"
+],
+"big": "C · Complete mole",
+"sub": "Big uterus + high hCG + no fetus"
+},
+"lines": [
+"So the answer is C. Complete hydatidiform mole.",
+"A large uterus, very high h C G, and a snowstorm with no fetus."
+]
+},
+{
+"img": "steps|hCG:hcg|Scan:probe|Evacuate:syringe|Histology:histo",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Workup",
+"serum hCG, ultrasound, blood count"
+],
+[
+"Also",
+"thyroid tests, group and save"
+],
+[
+"Treat",
+"suction evacuation"
+],
+[
+"Confirm",
+"histology of the tissue"
+]
+]
+},
+"lines": [
+"Now, the workup.",
+"Check serum h C G, a pelvic ultrasound, blood count, and group and save.",
+"Very high h C G can cause hyperthyroidism, so check thyroid tests.",
+"Treat with suction evacuation.",
+"And confirm the diagnosis with histology."
+]
+},
+{
+"img": "mole|type=partial",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p5",
+"big": "Partial: has a fetus",
+"sub": "And hCG is less high"
+},
+"lines": [
+"Now, why are the others wrong? A, partial mole.",
+"A partial mole shows fetal parts, and the h C G is lower. Here there is no fetus."
+]
+},
+{
+"img": "hcg|mode=fall|lab=Missed miscarriage: hCG falls|bad=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p4",
+"big": "Missed miscarriage: wrong",
+"sub": "Small uterus, falling hCG"
+},
+"lines": [
+"B, missed miscarriage.",
+"The uterus is small for dates and h C G falls. Not large with a snowstorm."
+]
+},
+{
+"img": "lungs|mets=1|bad=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p1",
+"big": "Choriocarcinoma: later",
+"sub": "Malignant, spreads to lungs"
+},
+"lines": [
+"D, choriocarcinoma.",
+"It is a malignant tumour, usually after a pregnancy, with spread to the lungs. A snowstorm in the first trimester means a mole."
+]
+},
+{
+"img": "mole",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"No fetus",
+"COMPLETE",
+"#ef4444"
+],
+[
+"Fetal parts",
+"PARTIAL",
+"#f59e0b"
+],
+[
+"Both",
+"EVACUATE",
+"#10b981"
+]
+],
+"note": "Snowstorm + big uterus + high hCG = mole"
+},
+"lines": [
+"Remember it like this. Snowstorm with no fetus, complete mole. Fetal parts, partial mole.",
+"Both are treated by evacuation, then h C G follow-up."
+]
+},
+{
+"img": "mole",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q2 · Evacuating a mole"
+},
+"lines": [
+"Next: question two."
+]
+}
+]

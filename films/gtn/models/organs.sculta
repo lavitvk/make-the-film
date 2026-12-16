@@ -1,0 +1,12 @@
+# GTN organ set (Z-up, cm). Exported to GLB (Y-up, metres) and loaded by 3d/gtn.js
+units("cm")
+_outer = revolve([(0,0),(1.0,0),(1.2,0.5),(1.3,1.5),(1.35,2.5),(1.7,3.3),(2.3,4.2),(2.8,5.1),(3.15,6.1),(3.3,7.0),(3.2,7.8),(2.8,8.5),(2.0,9.0),(1.0,9.25),(0,9.3)],segs=64) | scale(1,0.68,1)
+_cav = revolve([(0,-0.5),(0.25,-0.5),(0.3,1.5),(0.35,3.2),(0.8,4.4),(1.5,5.6),(2.0,6.8),(1.9,7.7),(1.2,8.2),(0,8.3)],segs=48) | scale(1,0.55,1)
+uterus = _outer | cut(_cav) | cut(box(20,10,30),at=(0,-5,4)) | mat("uterus",color=(0.86,0.36,0.42),roughness=0.4) | smooth(55)
+lining = _cav | scale(0.92,0.92,0.97) | cut(box(20,10,30),at=(0,-5,4)) | mat("lining",color=(0.62,0.12,0.22),roughness=0.55) | smooth(55)
+def tb(s)=tube([(s*2.9,0,7.6),(s*4.0,0,8.25),(s*5.2,0.1,8.45),(s*6.3,0.2,8.1),(s*7.2,0.35,7.3),(s*7.6,0.5,6.4),(s*7.5,0.6,5.6)],r=0.32) | subsurf(1) | mat("tube",color=(0.95,0.55,0.55),roughness=0.45) | smooth(60)
+tubeL = tb(-1)
+tubeR = tb(1)
+def ov(s)=sphere(1,segs=48) | scale(1.5,0.9,0.95) | move(s*5.7,1.0,5.3) | mat("ovary",color=(0.98,0.85,0.74),roughness=0.6) | smooth(60)
+ovaryL = ov(-1)
+ovaryR = ov(1)

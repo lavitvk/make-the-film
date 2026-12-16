@@ -1,0 +1,413 @@
+[
+{
+"img": "mole|evac=1",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Follow-up after a mole"
+},
+"lines": [
+"Gestational trophoblastic disease. Question three. Follow-up after evacuation."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"26-year-old woman",
+"p1",
+0
+],
+[
+" had ",
+null,
+0
+],
+[
+"suction evacuation of a complete mole",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"Histology confirms the diagnosis",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"most important follow-up",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Ultrasound in 6 weeks",
+"Serial serum hCG until normal",
+"CT chest every 3 months",
+"No follow-up needed"
+],
+"ok": 1,
+"topic": "Gestational Trophoblastic Disease",
+"n": 3
+},
+{
+"img": "mole|evac=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-six year old woman had suction evacuation of a complete mole.",
+"Histology confirms the diagnosis.",
+"What is the most important follow-up?"
+]
+},
+{
+"img": "mole|evac=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Ultrasound in six weeks.",
+"B. Serial serum h C G, until normal.",
+"C. C T chest, every three months.",
+"D. No follow-up needed."
+]
+},
+{
+"img": "mole|evac=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · The procedure",
+"big": "Mole evacuated",
+"sub": "Some tissue may remain"
+},
+"lines": [
+"Let us decode the clues. The mole was evacuated.",
+"But a few trophoblast cells can stay behind and keep growing."
+]
+},
+{
+"img": "mole|lab=Complete mole confirmed",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · The histology",
+"big": "Complete mole",
+"sub": "Highest risk of GTN"
+},
+"lines": [
+"Histology confirms a complete mole.",
+"About fifteen in a hundred complete moles go on to trophoblastic neoplasia."
+]
+},
+{
+"img": "hcg|mode=fall",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · The marker",
+"big": "hCG tracks the tissue",
+"sub": "Living trophoblast makes hCG"
+},
+"lines": [
+"What can we follow?",
+"Every living trophoblast cell makes h C G, so h C G is a perfect tumour marker."
+]
+},
+{
+"img": "hcg|mode=fall",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Follow-up?? → serial hCG",
+"rows": [
+[
+"After evacuation",
+"serum hCG every 1-2 weeks"
+],
+[
+"Until",
+"hCG is normal"
+],
+[
+"Then",
+"follow-up continues"
+],
+[
+"Why",
+"to catch GTN early"
+]
+],
+"hi": [
+0,
+1
+]
+},
+"lines": [
+"So what is the follow-up? Measure serum h C G every one to two weeks, until it is normal.",
+"Then keep checking for some months, to catch any regrowth early."
+]
+},
+{
+"img": "hcg|mode=fall|lab=hCG normal: safe",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3"
+],
+"big": "B · Serial serum hCG until normal",
+"sub": "hCG tells us if tissue remains"
+},
+"lines": [
+"So the answer is B. Serial serum h C G, until normal.",
+"It is the only reliable way to detect persistent disease."
+]
+},
+{
+"img": "steps|hCG:hcg|Register:calendar|Contraception:pill|Plateau?:lungs",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Measure",
+"hCG every 1-2 weeks"
+],
+[
+"Register",
+"with a trophoblastic centre"
+],
+[
+"Contraception",
+"until follow-up ends"
+],
+[
+"Plateau or rise",
+"investigate for GTN"
+]
+]
+},
+"lines": [
+"Now, the follow-up plan.",
+"Measure h C G every one to two weeks.",
+"Register her with a trophoblastic disease centre.",
+"She uses contraception, until follow-up ends.",
+"If h C G plateaus or rises, investigate for G T N."
+]
+},
+{
+"img": "mole|scan=1|bad=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "Ultrasound: misses it",
+"sub": "Cells are too small to see"
+},
+"lines": [
+"Now, why are the others wrong? A, ultrasound.",
+"A few remaining cells are too small to see. h C G detects them much earlier."
+]
+},
+{
+"img": "lungs|bad=1|lab=CT: not routine",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p3",
+"big": "CT chest: not routine",
+"sub": "Only if hCG stays high"
+},
+"lines": [
+"C, C T chest.",
+"Imaging is only needed if h C G plateaus or rises, to look for spread."
+]
+},
+{
+"img": "hcg|mode=rise|bad=1|lab=No follow-up: GTN missed",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p2",
+"big": "No follow-up: unsafe",
+"sub": "GTN would be missed"
+},
+"lines": [
+"D, no follow-up.",
+"Without it, a growing neoplasia would be missed."
+]
+},
+{
+"img": "hcg|mode=fall",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"After a mole",
+"hCG",
+"#8b5cf6"
+],
+[
+"Until",
+"NORMAL",
+"#10b981"
+],
+[
+"Plateau / rise",
+"GTN",
+"#ef4444"
+]
+],
+"note": "hCG is the tumour marker"
+},
+"lines": [
+"Remember it like this. After any mole, follow serial h C G until normal.",
+"A plateau or a rise means G T N."
+]
+},
+{
+"img": "hcg|mode=fall",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q4 · Karyotype of a complete mole"
+},
+"lines": [
+"Next: question four."
+]
+}
+]

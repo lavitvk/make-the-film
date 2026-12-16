@@ -1,0 +1,413 @@
+[
+{
+"img": "mole",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Karyotype of a complete mole"
+},
+"lines": [
+"Gestational trophoblastic disease. Question four. The genetics of a complete mole."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"complete mole",
+"p1",
+0
+],
+[
+" is evacuated from a ",
+null,
+0
+],
+[
+"20-year-old woman",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"Cytogenetics is sent",
+"p3",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"most likely karyotype",
+"p4",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"69,XXY",
+"46,XX, one set from each parent",
+"45,X",
+"46,XX, all paternal"
+],
+"ok": 3,
+"topic": "Gestational Trophoblastic Disease",
+"n": 4
+},
+{
+"img": "mole",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A complete mole is evacuated from a twenty year old woman.",
+"Cytogenetics is sent.",
+"What is the most likely karyotype?"
+]
+},
+{
+"img": "mole",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Sixty-nine, X X Y.",
+"B. Forty-six, X X, one set from each parent.",
+"C. Forty-five, X.",
+"D. Forty-six, X X, all from the father."
+]
+},
+{
+"img": "mole",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 1 · The lesion",
+"big": "Complete mole",
+"sub": "No fetus at all"
+},
+"lines": [
+"Let us decode the clues. This is a complete mole.",
+"There is no fetus, only swollen villi."
+]
+},
+{
+"img": "karyo|type=complete|lab=Empty egg",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p1",
+"lbl": "Clue 2 · The egg",
+"big": "An empty egg",
+"sub": "No maternal genes"
+},
+"lines": [
+"Why no fetus?",
+"The egg has lost its own nucleus. It carries no genes from the mother."
+]
+},
+{
+"img": "karyo|type=complete",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 3 · The sperm",
+"big": "One sperm, copied",
+"sub": "All genes from the father"
+},
+"lines": [
+"One sperm enters, and its genes are copied.",
+"So every chromosome comes from the father."
+]
+},
+{
+"img": "karyo|type=complete",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p4",
+"title": "Complete = 46,XX paternal",
+"rows": [
+[
+"Complete mole",
+"46,XX, all paternal"
+],
+[
+"How",
+"empty egg + 1 sperm, copied"
+],
+[
+"Partial mole",
+"69,XXY, triploid"
+],
+[
+"How",
+"normal egg + 2 sperm"
+]
+],
+"hi": [
+0,
+1
+]
+},
+"lines": [
+"So what is the karyotype? Forty-six X X, all from the father.",
+"A partial mole is different: a normal egg plus two sperm gives sixty-nine chromosomes."
+]
+},
+{
+"img": "karyo|type=complete|lab=46,XX · all paternal",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p1",
+"p3"
+],
+"big": "D · 46,XX, all paternal",
+"sub": "Empty egg + 1 sperm, duplicated"
+},
+"lines": [
+"So the answer is D. Forty-six X X, all paternal.",
+"An empty egg, fertilised by one sperm that copies itself."
+]
+},
+{
+"img": "steps|hCG:hcg|Suction:syringe|Histology:histo|Follow-up:calendar",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Diagnose",
+"ultrasound, then histology"
+],
+[
+"Genetics",
+"only if unclear on histology"
+],
+[
+"Treat",
+"suction evacuation"
+],
+[
+"Follow-up",
+"serial hCG until normal"
+]
+]
+},
+"lines": [
+"Now, the full picture.",
+"The mole is suspected on ultrasound and confirmed on histology.",
+"Genetic testing helps when histology is unclear.",
+"Treat by suction evacuation.",
+"Then follow serial h C G until normal."
+]
+},
+{
+"img": "karyo|type=partial|bad=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p1",
+"big": "69,XXY: partial mole",
+"sub": "Egg + 2 sperm"
+},
+"lines": [
+"Now, why are the others wrong? A, sixty-nine X X Y.",
+"That is a partial mole: a normal egg plus two sperm, with fetal parts."
+]
+},
+{
+"img": "karyo|type=normal|bad=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p1",
+"big": "One set each: normal",
+"sub": "A normal pregnancy"
+},
+"lines": [
+"B, one set from each parent.",
+"That is a normal conception. It does not make a mole."
+]
+},
+{
+"img": "karyo|type=turner|bad=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p1",
+"big": "45,X: Turner",
+"sub": "Not a mole"
+},
+"lines": [
+"C, forty-five X.",
+"That is Turner syndrome, not a molar pregnancy."
+]
+},
+{
+"img": "karyo|type=complete",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Complete",
+"46,XX",
+"#3b82f6"
+],
+[
+"All genes",
+"FATHER",
+"#3b82f6"
+],
+[
+"Partial",
+"69,XXY",
+"#f59e0b"
+]
+],
+"note": "Complete = paternal only · Partial = triploid"
+},
+"lines": [
+"Remember it like this. Complete mole, forty-six X X, all from the father.",
+"Partial mole, sixty-nine X X Y, with a maternal set."
+]
+},
+{
+"img": "karyo|type=complete",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q5 · Partial mole"
+},
+"lines": [
+"Next: question five."
+]
+}
+]

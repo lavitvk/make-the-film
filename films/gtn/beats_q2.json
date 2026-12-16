@@ -1,0 +1,429 @@
+[
+{
+"img": "mole|scan=1",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Evacuating a mole"
+},
+"lines": [
+"Gestational trophoblastic disease. Question two. Treating a molar pregnancy."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"25-year-old woman",
+"p1",
+0
+],
+[
+" at 10 weeks has a ",
+null,
+0
+],
+[
+"molar pregnancy on ultrasound",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"She is ",
+null,
+1
+],
+[
+"stable",
+"p3",
+1
+],
+[
+" and ",
+null,
+1
+],
+[
+"wants more children",
+"p4",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"What is the ",
+null,
+2
+],
+[
+"best management",
+"p5",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Suction evacuation",
+"Misoprostol evacuation",
+"Hysterectomy",
+"Methotrexate"
+],
+"ok": 0,
+"topic": "Gestational Trophoblastic Disease",
+"n": 2
+},
+{
+"img": "mole|scan=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A twenty-five year old woman at ten weeks has a molar pregnancy on ultrasound.",
+"She is stable, and wants more children.",
+"What is the best management?"
+]
+},
+{
+"img": "mole|scan=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Suction evacuation.",
+"B. Medical evacuation with misoprostol.",
+"C. Hysterectomy.",
+"D. Methotrexate."
+]
+},
+{
+"img": "mole|scan=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p2",
+"lbl": "Clue 1 · The scan",
+"big": "Molar pregnancy",
+"sub": "Abnormal tissue must come out"
+},
+"lines": [
+"Let us decode the clues. The scan shows a molar pregnancy.",
+"The molar tissue has to be removed, completely and safely."
+]
+},
+{
+"img": "mole",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 2 · The patient",
+"big": "She is stable",
+"sub": "Planned procedure, not emergency"
+},
+"lines": [
+"She is stable.",
+"So we can plan the procedure properly, with an experienced surgeon."
+]
+},
+{
+"img": "mole|lab=Keep the uterus",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 3 · Fertility",
+"big": "Wants more children",
+"sub": "Keep the uterus"
+},
+"lines": [
+"She wants more children.",
+"So we must keep her uterus."
+]
+},
+{
+"img": "mole|evac=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p5",
+"title": "Best way to empty it?",
+"rows": [
+[
+"Treatment",
+"suction evacuation"
+],
+[
+"Avoid",
+"medical evacuation if possible"
+],
+[
+"Send",
+"tissue for histology"
+],
+[
+"Then",
+"serial hCG follow-up"
+]
+],
+"hi": [
+0,
+1
+]
+},
+"lines": [
+"So how do we empty it? Suction evacuation is the treatment of choice.",
+"It removes the tissue quickly and keeps the uterus. Medical evacuation is avoided if possible."
+]
+},
+{
+"img": "mole|evac=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p2",
+"p3",
+"p4"
+],
+"big": "A · Suction evacuation",
+"sub": "Suction evacuation, then hCG follow-up"
+},
+"lines": [
+"So the answer is A. Suction evacuation.",
+"It empties the uterus and keeps her fertility."
+]
+},
+{
+"img": "steps|Group:vial|Suction:syringe|Histology:histo|hCG:hcg",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Before",
+"blood count, group and save"
+],
+[
+"Evacuate",
+"suction, experienced surgeon"
+],
+[
+"Rhesus negative",
+"give anti-D"
+],
+[
+"After",
+"histology, then serial hCG"
+]
+]
+},
+"lines": [
+"Now, the full plan.",
+"Before surgery, check a blood count, and group and save.",
+"Suction evacuation, by an experienced surgeon.",
+"Give anti D if she is rhesus negative.",
+"Then histology, and serial h C G follow-up."
+]
+},
+{
+"img": "mole|lab=Misoprostol: avoid|bad=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 1,
+"p": "p2",
+"big": "Misoprostol: avoid",
+"sub": "Incomplete, more bleeding"
+},
+"lines": [
+"Now, why are the others wrong? B, misoprostol.",
+"Medical evacuation is often incomplete, bleeds more, and may push tissue into the circulation."
+]
+},
+{
+"img": "mole|lab=Hysterectomy: fertility lost|bad=1",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p4",
+"big": "Hysterectomy: no",
+"sub": "She wants children"
+},
+"lines": [
+"C, hysterectomy.",
+"It ends her fertility. It is only for older women who have finished their family."
+]
+},
+{
+"img": "drug|mode=mtx|bad=1|lab=Methotrexate: only for GTN",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p5",
+"big": "Methotrexate: not yet",
+"sub": "Only for GTN"
+},
+"lines": [
+"D, methotrexate.",
+"It treats gestational trophoblastic neoplasia, not a simple mole. The mole is removed first."
+]
+},
+{
+"img": "mole|evac=1",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Mole",
+"SUCTION",
+"#10b981"
+],
+[
+"Avoid",
+"MISOPROSTOL",
+"#ef4444"
+],
+[
+"After",
+"hCG",
+"#8b5cf6"
+]
+],
+"note": "Suction evacuation keeps fertility"
+},
+"lines": [
+"Remember it like this. A molar pregnancy is removed by suction evacuation.",
+"Avoid medical evacuation, then follow the h C G."
+]
+},
+{
+"img": "mole|evac=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q3 · Follow-up after a mole"
+},
+"lines": [
+"Next: question three."
+]
+}
+]

@@ -1,0 +1,439 @@
+[
+{
+"img": "mole|type=partial",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "title",
+"sub": "Partial mole"
+},
+"lines": [
+"Gestational trophoblastic disease. Question five. Recognising a partial mole."
+],
+"stem": [
+[
+"A ",
+null,
+0
+],
+[
+"30-year-old woman at 14 weeks",
+"p1",
+0
+],
+[
+" has ",
+null,
+0
+],
+[
+"light vaginal bleeding",
+"p2",
+0
+],
+[
+". ",
+null,
+0
+],
+[
+"Ultrasound shows a ",
+null,
+1
+],
+[
+"small fetus",
+"p3",
+1
+],
+[
+" and a ",
+null,
+1
+],
+[
+"thick placenta with cystic spaces",
+"p4",
+1
+],
+[
+". ",
+null,
+1
+],
+[
+"Her ",
+null,
+2
+],
+[
+"hCG is mildly raised",
+"p5",
+2
+],
+[
+". What is the ",
+null,
+2
+],
+[
+"most likely diagnosis",
+"p6",
+2
+],
+[
+"? ",
+null,
+2
+]
+],
+"opts": [
+"Complete mole",
+"Partial mole",
+"Missed miscarriage",
+"Choriocarcinoma"
+],
+"ok": 1,
+"topic": "Gestational Trophoblastic Disease",
+"n": 5
+},
+{
+"img": "mole|type=partial",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "read"
+},
+"lines": [
+"A thirty year old woman at fourteen weeks has light vaginal bleeding.",
+"Ultrasound shows a small fetus, and a thick placenta with cystic spaces.",
+"Her h C G is mildly raised. What is the most likely diagnosis?"
+]
+},
+{
+"img": "mole|type=partial",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "opts"
+},
+"lines": [
+"A. Complete mole.",
+"B. Partial mole.",
+"C. Missed miscarriage.",
+"D. Choriocarcinoma."
+]
+},
+{
+"img": "mole|type=partial",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p3",
+"lbl": "Clue 1 · The fetus",
+"big": "Small fetus",
+"sub": "Fetal parts are present"
+},
+"lines": [
+"Let us decode the clues. There is a fetus, and it is small.",
+"Fetal parts rule out a complete mole."
+]
+},
+{
+"img": "mole|type=partial|lab=Cystic placenta",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "phrase",
+"p": "p4",
+"lbl": "Clue 2 · The placenta",
+"big": "Cystic placenta",
+"sub": "Patchy molar change"
+},
+"lines": [
+"The placenta is thick, with cystic spaces.",
+"Only part of the placenta has molar change."
+]
+},
+{
+"img": "mole|type=partial|hcg=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "phrase",
+"p": "p5",
+"lbl": "Clue 3 · The hormone",
+"big": "hCG mildly raised",
+"sub": "Less than a complete mole"
+},
+"lines": [
+"Her h C G is only mildly raised.",
+"A partial mole makes less h C G than a complete one."
+]
+},
+{
+"img": "karyo|type=partial",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "concept",
+"p": "p6",
+"title": "Fetus + cystic placenta → partial",
+"rows": [
+[
+"Fetus",
+"present, often abnormal"
+],
+[
+"Karyotype",
+"69,XXY, triploid"
+],
+[
+"hCG",
+"raised, less than complete"
+],
+[
+"GTN risk",
+"lower than complete"
+]
+],
+"hi": [
+0,
+1
+]
+},
+"lines": [
+"So what is it? A partial mole has a fetus and patchy cystic villi.",
+"It comes from one egg and two sperm, so it is triploid: sixty-nine X X Y."
+]
+},
+{
+"img": "mole|type=partial|lab=Partial mole",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "answer",
+"rings": [
+"p3",
+"p4",
+"p5"
+],
+"big": "B · Partial mole",
+"sub": "Fetus + cystic placenta"
+},
+"lines": [
+"So the answer is B. Partial mole.",
+"A fetus, a cystic placenta, and a mildly raised h C G."
+]
+},
+{
+"img": "steps|Scan:probe|Suction:syringe|Histology:histo|hCG:hcg",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "mgmt",
+"title": "Workup · Diagnosis · Treatment",
+"rows": [
+[
+"Confirm",
+"ultrasound, then histology"
+],
+[
+"Treat",
+"suction evacuation"
+],
+[
+"Large fetal parts",
+"medical evacuation may be needed"
+],
+[
+"Follow-up",
+"serial hCG until normal"
+]
+]
+},
+"lines": [
+"Now, the workup and treatment.",
+"Ultrasound suggests it, and histology confirms it.",
+"Treat with suction evacuation.",
+"If the fetal parts are too large, medical evacuation may be needed.",
+"Then follow serial h C G until normal."
+]
+},
+{
+"img": "mole|bad=1",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 0,
+"p": "p3",
+"big": "Complete: no fetus",
+"sub": "And hCG is much higher"
+},
+"lines": [
+"Now, why are the others wrong? A, complete mole.",
+"A complete mole has no fetus at all, and a much higher h C G."
+]
+},
+{
+"img": "hcg|mode=fall|bad=1|lab=Miscarriage: no cysts",
+"cam": [
+1.02,
+1.1,
+0,
+-24,
+0,
+-10
+],
+"ov": {
+"type": "wrong",
+"o": 2,
+"p": "p4",
+"big": "Missed miscarriage: no",
+"sub": "Placenta has no cysts"
+},
+"lines": [
+"C, missed miscarriage.",
+"The placenta does not have cystic spaces, and h C G falls."
+]
+},
+{
+"img": "lungs|mets=1|bad=1",
+"cam": [
+1.1,
+1.02,
+-24,
+-6,
+-10,
+0
+],
+"ov": {
+"type": "wrong",
+"o": 3,
+"p": "p3",
+"big": "Choriocarcinoma: no",
+"sub": "No villi, no fetus"
+},
+"lines": [
+"D, choriocarcinoma.",
+"It is a malignant tumour with no villi and no fetus, often with lung spread."
+]
+},
+{
+"img": "mole|type=partial",
+"cam": [
+1.0,
+1.08,
+0,
+-20,
+0,
+-8
+],
+"ov": {
+"type": "rule",
+"items": [
+[
+"Fetus seen",
+"PARTIAL",
+"#f59e0b"
+],
+[
+"69,XXY",
+"TRIPLOID",
+"#f59e0b"
+],
+[
+"No fetus",
+"COMPLETE",
+"#ef4444"
+]
+],
+"note": "Partial mole: fetus + cystic placenta"
+},
+"lines": [
+"Remember it like this. A fetus with a cystic placenta is a partial mole: triploid, sixty-nine X X Y.",
+"No fetus is a complete mole."
+]
+},
+{
+"img": "mole|type=partial",
+"cam": [
+1.08,
+1.0,
+-20,
+0,
+-8,
+0
+],
+"ov": {
+"type": "outro",
+"big": "Next",
+"acc": "Q6 · Theca lutein cysts"
+},
+"lines": [
+"Next: question six."
+]
+}
+]
